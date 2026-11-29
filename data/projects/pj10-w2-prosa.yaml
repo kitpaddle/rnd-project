@@ -1,8 +1,9 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874464.json.
+# Fakta (budget, LFV:s EU-bidrag, partners, alla leverabler) hämtas från data/cordis/874464.json.
+
 id: pj10-w2-prosa
-draft: true
 acronym: PJ10-W2 PROSA
 title:
+  sv: Separationshantering och verktyg för flygledare
   en: Separation Management and Controller Tools
 status: completed
 period:
@@ -12,10 +13,134 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874464"
+
 summary:
-  en: This project is part of the Industrial Research & Validation phase, developed under the SJU
-    Private Public Partnership and will contribute to the SESAR2020 Programme Lifecycle. It will
-    build upon previous work in SESAR2020 Wave 1.  The project will further mature the concept...
-flagships: []
+  sv: >-
+    PROSA utvecklade nya arbetssätt och verktyg för flygledare i en-route och TMA, bland annat
+    flygcentrerad trafikledning, delegering av luftrum mellan flygledningscentraler (virtual centre),
+    mer flexibla behörigheter för flygledare och taligenkänning. LFV deltog inom COOPANS i
+    delegeringen av luftrum mellan Köpenhamn och Malmö samt i arbetet med flexibla behörigheter.
+
+description:
+  sv: |
+    PJ10-W2 PROSA var ett av de stora projekten i SESAR 2020 Wave 2, med ett trettiotal
+    flygtrafiktjänstleverantörer, industripartner och forskningsinstitut under ledning av DFS.
+    Projektet byggde vidare på Wave 1-projektet PJ10 PROSA och arbetade med flera
+    SESAR-lösningar som ska göra flygledarens arbete mer flexibelt och mindre bundet till ett
+    visst geografiskt luftrum:
+
+    - **Lösning 73 – flygcentrerad trafikledning (Flight Centric ATC) och samverkande kontroll.**
+      En flygledare ansvarar för ett antal flygplan genom hela deras färd i ett luftrum, i stället
+      för för en sektor. Dit hör också *IFAV – Increased Flexibility in ATCO Validations*
+      (tidigare NGCV): att flygledare ska kunna hålla behörighet för en *typ* av sektor snarare än
+      en specifik geografisk sektor.
+    - **Lösning 93 – delegering av flygtrafiktjänst mellan flygledningscentraler.** Med en
+      virtual centre-arkitektur, där en ATM-datatjänsteleverantör (ADSP) försörjer flera
+      centraler, kan luftrum lämnas över till en annan central – planerat (t.ex. nattetid),
+      dynamiskt vid hög eller låg trafik, eller vid en kontingenssituation. Lösningen nådde
+      mognadsnivå V3, och den tekniska delen 93a (Y-arkitekturen) TRL6.
+    - **Lösning 96 – automatiserat stöd i flygledarpositionen:** taligenkänning (ASR),
+      uppmärksamhetsstyrning och användarprofiler.
+
+lfv_role:
+  sv: |
+    LFV deltog som partner (EU-bidrag ca 175 000 €) och arbetade i två av lösningarna:
+
+    - **Delegering av luftrum, Köpenhamn ↔ Malmö (lösning 93).** I COOPANS valideringsövning
+      (EXE-005, oktober 2022) validerades ATS-delegering mellan Köpenhamn ACC och **Malmö ACC**
+      i realtidssimuleringar på en distribuerad Thales TopSky-plattform, där ATM-datatjänsten
+      låg i Paris och flygledarpositionerna i Köpenhamn och Malmö. Flygledare och
+      supervisorer från Malmö deltog. Övre sektorer i Köpenhamn delegerades till Malmö när
+      trafiken ökade och lämnades tillbaka när den minskade, med åtta luftrumsvolymer som
+      kunde kombineras över gränsen. Övningen leddes av Naviair tillsammans med Thales.
+    - **Flexibla behörigheter för flygledare (lösning 73 IFAV/NGCV).** LFV var en av partnerna
+      i delen tillsammans med NATS och Indra och granskade koncept- och valideringsdokumenten.
+      Inom COOPANS var målet att förstå konceptet och ta fram krav till Thales, så att
+      flygledare kan få behörighet snabbare och arbeta mer flexibelt mellan COOPANS-
+      medlemmarna – en förutsättning för framtida virtual centre-samarbete. Valideringen
+      (realtidssimulering) genomfördes av NATS i Storbritannien.
+
+results:
+  sv: |
+    - **Delegering av luftrum (93):** Konceptet bedömdes moget på nivå V3. Flygledarna
+      accepterade delegeringsprocedurerna, och en stor majoritet av valideringsmålen uppfylldes
+      i alla fem övningar trots olika plattformar. I Köpenhamn–Malmö-övningen bedömdes
+      arbetsbelastningen före, under och efter delegering som acceptabel. Öppna frågor gäller
+      bl.a. hur anropssignalen för enheten ska hanteras efter en delegering, CPDLC och
+      supervisorns verktyg. Lösningen finns nu med i SDO 6.1 (virtual centre) i Master Plan
+      2025 och i CP2-förslaget.
+    - **Flexibla behörigheter (73 IFAV):** Konceptet nådde V2. Flygledarna accepterade idén om
+      sektortyper, och det var lättast att arbeta i angränsande sektorer. Men utan sektorkunskap
+      saknade flygledarna överblick över gränser och överenskommelser, och störningar blev ett
+      säkerhetsproblem. Rekommendationen var förenklad luftrumsdesign, standardiserade
+      procedurer och nya verktyg, vilket arbetet fortsatte med i PJ33-W3 FALCO och IFAV3.
+
+trl: { start: 2, end: 6 }
+
+flagships: [virtualisation-cyber, capacity-dynamic-airspace]
+
+sesar_solutions:
+  # Endast lösningar som LFV bidragit till.
+  - id: PJ.10-W2-93
+    maturity: { start: V1, end: V3 }
+  - id: PJ.10-W2-93A
+    maturity: { start: TRL4, end: TRL6 }
+  - id: PJ.10-W2-73
+    maturity: { start: V1, end: V2 }
+
+sdo_assessed:
+  - action: "6.1"
+    solution: PJ.10-W2-73
+    rationale:
+      sv: >-
+        Lösning 73 IFAV finns inte själv i SDO-tabellerna, men flexibla behörigheter för
+        flygledare är en förutsättning för att kunna delegera luftrum mellan centraler i en
+        virtual centre. Uppföljaren IFAV3 (lösning 0377) är uttryckligen listad under SDO 6.1.
+
+cp1: []
+development_priorities: [IR-3-01]
+
+builds_on:
+  - project: pj10-prosa
+    how:
+      sv: >-
+        Lösning 73 IFAV fortsätter PJ10.06 (Wave 1), där LFV, NATS och Skyguide validerade
+        konceptet med generiska behörigheter till V1 i en klassrumsövning.
+  - project: pj15-coser
+    how:
+      sv: >-
+        Lösning 93 bygger på PJ15.09 "Delegation of airspace and contingency", som tog fram de
+        första användningsfallen för delegering mellan centraler (operativ del).
+  - project: pj16-cwp-hmi
+    how:
+      sv: >-
+        Lösning 93 bygger på PJ16.03 om virtual centre-teknik och tjänstegränssnitt mellan
+        ATM-datatjänst och flygledarposition (teknisk del).
+
+related:
+  - project: pj32-w3-vc
+    note: { sv: Wave 3-projektet om virtual centre bidrog med valideringsplattformar och tekniskt underlag till lösning 93. }
+  - project: pj33-w3-falco
+    note: { sv: Tog över delar av IFAV-konceptet (PJ.33-W3-01a) med fokus på verktygsstöd. }
+
+documents:
+  # Urval – alla publika leverabler från CORDIS visas automatiskt.
+  - title: PJ.10-W2-93 Solution pack V3 (delegering av luftrum, inkl. Köpenhamn–Malmö-övningen)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ccc09&appId=PPGMS
+    language: en
+  - title: PJ.10-W2-93A Solution pack TRL6 (Y-arkitektur)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ced19&appId=PPGMS
+    language: en
+  - title: PJ.10-W2-73 NGCV/IFAV Solution pack V2 (flexibla behörigheter)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd3a3418&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/874464
+  - "PJ.10-W2-93 Final VALR V3 (D3.2.150), bilaga D: EXE-PJ.10-W2-93-V3-VALP-005 (COOPANS)"
+  - "PJ.10-W2-73 IFAV V2 Final VALR (D2.2.110) och OSED Part I (D2.2.030)"
+  - "Tidigare LFV-intern projektbeskrivning (Google Sheet, rader PJ10-73 och PJ10-93)"
+last_verified: 2026-11-29

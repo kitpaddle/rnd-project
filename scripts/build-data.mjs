@@ -132,7 +132,8 @@ const projects = files.map((f) => {
   const links = new Map()
   for (const s of p.sesar_solutions ?? []) {
     const actions = solutionToActions.get(normSolution(s.id))
-    if (!actions) hints.push(`${file}: lösning ${s.id} finns inte i SDO-tabellerna – överväg sdo_assessed`)
+    const assessedFor = (p.sdo_assessed ?? []).some((a) => a.solution && normSolution(a.solution) === normSolution(s.id))
+    if (!actions && !assessedFor) hints.push(`${file}: lösning ${s.id} finns inte i SDO-tabellerna – överväg sdo_assessed`)
     for (const a of actions ?? []) {
       const l = links.get(a) ?? { action: a, basis: 'official', via: [] }
       l.via.push(s.id)
@@ -141,8 +142,12 @@ const projects = files.map((f) => {
   }
   for (const a of p.sdo_assessed ?? []) {
     const id = String(a.action)
-    if (links.has(id)) hints.push(`${file}: SDO ${id} är redan en officiell koppling – sdo_assessed behövs inte`)
-    else links.set(id, { action: id, basis: 'assessed', rationale: a.rationale })
+    const note = { solution: a.solution ?? null, rationale: a.rationale }
+    if (links.has(id)) {
+      // Redan officiell: behåll bedömningen som tillägg om den gäller en annan lösning
+      if (a.solution) links.get(id).assessed = [...(links.get(id).assessed ?? []), note]
+      else hints.push(`${file}: SDO ${id} är redan en officiell koppling – ange solution om bedömningen gäller en annan lösning`)
+    } else links.set(id, { action: id, basis: 'assessed', assessed: [note] })
   }
   const sdoLinks = [...links.values()].sort((a, b) => a.action.localeCompare(b.action, 'sv', { numeric: true }))
   const sdos = [...new Set(sdoLinks.map((l) => `SDO${l.action.split('.')[0]}`))]
