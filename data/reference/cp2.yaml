@@ -1,0 +1,54 @@
+# Common Project 2 (CP2) – FÖRSLAG, inte antaget ännu.
+# SESAR 3 JU lämnade förslaget till kommissionen i oktober 2026; kommissionen ska göra det till en
+# genomförandeförordning. Införande planeras 2028–2040. Varje delfunktion genomför en eller flera
+# SDO-åtgärder (DA) – därför kan CP2-kopplingar räknas fram från projektens SDO-kopplingar.
+# Källa: https://www.sesarju.eu/sites/default/files/documents/CP2%20final%20proposal.pdf
+# Hämtad 2026-11-29. Uppdatera när förordningen antas.
+
+status: proposal
+functionalities:
+  - id: A
+    sdo: SDO2
+    name: { sv: Flygplatsdatatjänster och integration med nätverket, en: Airport data services and integration with the network }
+    sub:
+      - { id: A.1, sdo_actions: ["2.1"], name: { en: Connected regional airports } }
+      - { id: A.2, sdo_actions: ["2.2"], name: { en: Enhanced airport-NOP tactical planning } }
+      - { id: A.3, sdo_actions: ["2.2"], name: { en: AOP-NOP data enhancement to the strategic and pre-tactical planning phases } }
+  - id: B
+    sdo: SDO3
+    name: { sv: Dynamisk luftrumskonfiguration, en: Dynamic airspace configuration }
+    sub:
+      - { id: B.1, sdo_actions: ["3.1"], name: { en: Dynamic airspace configuration } }
+  - id: C
+    sdo: SDO5
+    name: { sv: Övergång till trajectory-based operations (TBO), en: Transformation to trajectory-based operations (TBO) }
+    sub:
+      - { id: C.1, sdo_actions: ["5.1", "5.2"], name: { en: European ATS B2 Performance-Based Communications and Surveillance area – baseline capability } }
+      - { id: C.2, sdo_actions: ["5.1", "5.2"], name: { en: European ATS B2 Performance-Based Communications and Surveillance area – enhanced capability } }
+      - { id: C.3, sdo_actions: ["5.3"], name: { en: Dynamic RAD } }
+  - id: D
+    sdo: SDO6
+    name: { sv: Virtualisering av verksamheten, en: Virtualisation of operations }
+    sub:
+      - { id: D.1, sdo_actions: ["6.1"], name: { en: Virtualisation of operations } }
+  - id: E
+    sdo: SDO10
+    name: { sv: Innovative air mobility (IAM) och drönare, en: Enable innovative air mobility (IAM) and drone operations }
+    sub:
+      - { id: E.1, sdo_actions: ["10.1"], name: { en: IFR RPAS integration – ground component } }
+      - { id: E.2, sdo_actions: ["10.1"], name: { en: IFR RPAS integration – airborne component } }
+  - id: F
+    sdo: SDO7
+    name: { sv: Högpresterande luft–mark-kommunikation (multilink), en: Transition towards high performance of air-ground connectivity (multilink) }
+    sub:
+      - { id: F.1, sdo_actions: ["7.2"], name: { en: A/G SATCOM over the L-band subnetwork component } }
+      - { id: F.2, sdo_actions: ["7.1"], name: { en: Common European backbone } }
+      - { id: F.3, sdo_actions: ["7.3"], name: { en: A/G subnetwork component LDACS } }
+      - { id: F.4, sdo_actions: ["7.3"], name: { en: A/G subnetwork component HYCON } }
+      - { id: F.5, sdo_actions: ["7.1", "7.2", "7.3"], name: { en: Aircraft multilink connectivity } }
+      - { id: F.6, sdo_actions: [], name: { en: Transition to IPS } }
+  - id: G
+    sdo: SDO8
+    name: { sv: Tjänsteorienterad leveransmodell (datadriven och molnbaserad), en: Service-oriented delivery model (data-driven and cloud-based) }
+    sub:
+      - { id: G.1, sdo_actions: ["8.1"], name: { en: Service-oriented delivery model (data-driven and cloud-based) } }

@@ -19,6 +19,7 @@ const reference = {
   sdo: ref('sdo'),
   eoc: ref('eoc'),
   cp1: ref('cp1'),
+  cp2: ref('cp2'),
   developmentPriorities: ref('development-priorities'),
   organisations: ref('organisations'),
 }
@@ -127,12 +128,21 @@ const projects = files.map((f) => {
   const sdoLinks = [...links.values()].sort((a, b) => a.action.localeCompare(b.action, 'sv', { numeric: true }))
   const sdos = [...new Set(sdoLinks.map((l) => `SDO${l.action.split('.')[0]}`))]
 
+  // CP2 (förslag): delfunktioner som genomför projektets SDO-åtgärder. Ärver grunden (officiell/bedömd).
+  const cp2 = []
+  for (const f of reference.cp2.functionalities ?? []) {
+    for (const sub of f.sub) {
+      const hit = sdoLinks.filter((l) => sub.sdo_actions.includes(l.action))
+      if (hit.length) cp2.push({ id: sub.id, basis: hit.some((l) => l.basis === 'official') ? 'official' : 'assessed', via_sdo_actions: hit.map((l) => l.action) })
+    }
+  }
+
   return {
     ...p,
     period: { start: toDate(p.period?.start), end: toDate(p.period?.end) },
     documents: (p.documents ?? []).map((d) => ({ ...d, date: toDate(d.date) })),
     last_verified: toDate(p.last_verified),
-    derived: { sdo_links: sdoLinks, sdos, led_to: [] },
+    derived: { sdo_links: sdoLinks, sdos, cp2, led_to: [] },
     _file: file,
   }
 })

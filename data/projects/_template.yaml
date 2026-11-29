@@ -44,7 +44,7 @@ sesar_solutions:               # (valfritt) ENDAST lösningar som LFV faktiskt b
 sdo_assessed:                  # (valfritt)
   - action: "4.2"
     rationale: { sv: Varför projektet bidrar till åtgärden. }
-cp1: []                        # (valfritt) AF1–AF6
+cp1: []                        # (valfritt) AF1–AF6. CP2 (förslag) räknas fram automatiskt från SDO-kopplingarna.
 development_priorities: []     # (valfritt) t.ex. [IR-3-06]
 
 # --- Hur projekten byggt på varandra ---

@@ -27,7 +27,8 @@ data/
     development-priorities.yaml   Phase D development priorities (IR/AR/FR) → SRIA flagships
     flagships.yaml                SRIA flagships – used as project topics
     eoc.yaml                      Essential Operational Changes
-    cp1.yaml                      Common Project One, AF1–AF6
+    cp1.yaml                      Common Project One, AF1–AF6 (in force)
+    cp2.yaml                      Common Project 2 proposal (Oct 2026), sub-functionalities → SDO actions
     organisations.yaml            organisation registry (projects refer to these ids)
 ```
 
