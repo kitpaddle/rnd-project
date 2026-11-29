@@ -1,5 +1,6 @@
 # Strategic Deployment Objectives (SDO), European ATM Master Plan 2025
-# Källa: https://sesarju.eu/sites/default/files/documents/Strategic%20Deployment%20Objectives%20-%20MPV3.pdf
+# Källa: SDO Supporting Material, december 2024 (senaste versionen, med officiella SESAR 3-lösningsnummer)
+# https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf
 # Hämtad 2026-11-29. Uppdatera när en ny Master Plan-utgåva kommer.
 
 - id: SDO1
@@ -12,8 +13,8 @@
   actions:
   - id: '1.1'
     text:
-      en: Adapt airport ground safety nets to extend conflicting ATC clearances (CATC) to the entire Aerodrome
-        Movement Area, to enlarge the set of Conformance monitoring (CMAC) alerting functions and to provide
+      en: Adapt airport ground safety nets to extend conflicting ATC clearances (CATC) to the entire aerodrome
+        movement area, to enlarge the set of Conformance monitoring (CMAC) alerting functions and to provide
         integrated occupancy/ conflict status of a runway.
     solutions:
     - PJ.02-W2-21.1
@@ -39,28 +40,29 @@
       en: Implement solutions for better integrate large / very large airports and the network via enhanced
         AOPs-NOP tactical, pre-tactical and strategic planning and AOP to AOP collaborative planning process.
     solutions:
-    - FastNET SOL#1
-    - FastNET SOL#2
+    - FastNET 0346
+    - FastNET 0347
   - id: '2.3'
     text:
       en: Implement environmental performance management at airports and solutions to reduce the airport
-        impact on emissions (single engine taxiing, engine-off taxiing though use of sustainable taxiing
+        impact on emissions (single engine taxiing, engine-off taxiing through use of sustainable taxiing
         vehicles).
     solutions:
     - PJ.04-W2-29.3
   - id: '2.4'
     text:
-      en: Implement capabilities to better manage arrival constraints between different E-AMAN units in
-        cross-border environments and to better integrate the out-of-area inbound flights.
+      en: Implement capabilities to better manage arrival constraints between various extended arrival
+        management (E-AMAN) units in cross-border environments and to better integrate the out-of-area
+        inbound flights.
     solutions:
     - PJ.25-01
     - PJ.25-02
   - id: '2.5'
     text:
       en: Implement optimised descent operations using merge to point and advanced approach procedures
-        (i.e., second runway-aiming point (SRAP), increased second glide slope (ISGS), increased glide
-        slope to a second runway aiming point (IGS-to-SRAP)), which aim at reducing the aviation environmental
-        impact (e.g., noise, fuel consumption, CO2 emissions, etc.) on the neighbouring airport communities.
+        (i.e. second runway-aiming point (SRAP), increased second glide slope (ISGS), increased glide
+        slope to a second runway aiming point (IGS-to-SRAP)), which aim to reduce the aviation environmental
+        impact (e.g., noise, fuel consumption, CO2 emissions, etc.) on the airport neighbouring communities.
     solutions:
     - PJ.02-W2-14.2
     - PJ.02-W2-14.3
@@ -69,8 +71,8 @@
   - id: '2.6'
     text:
       en: Implement new capabilities to increase airport runway capacity both on arrivals and departures
-        based on Wake Turbulence Separations based on static aircraft characteristics, Required Surveillance
-        Performance (RSP) and Runway Occupancy Time (ROT) characterisation of the leader aircraft.
+        based on wake turbulence separations based on static aircraft characteristics, required surveillance
+        performance (RSP) and runway occupancy time (ROT) characterisation of the leader aircraft.
     solutions:
     - PJ.02-01-01
     - PJ.02-01-02
@@ -89,15 +91,15 @@
   actions:
   - id: '3.1'
     text:
-      en: Implement higher granularity and dynamicity in airspace configurations, adjusted to traffic
-        demand and military needs for airspace reservations, enabling cross-border coordination between
-        all civil and military actors.
+      en: Implement higher levels of granularity and dynamicity in airspace configurations, adjusted to
+        traffic demand and military needs for airspace reservations, enabling cross-border coordination
+        between all civil and military actors.
     solutions:
     - PJ.09-W2-44
   - id: '3.2'
     text:
       en: Implement mission trajectory and dynamic mobile areas (DMAs) of type 1 and type 2 using the
-        improved Operational Air Traffic Flight Plan (iOAT FPL) into dynamic airspace configuration processes
+        improved operational air traffic flight plan (iOAT FPL) into dynamic airspace configuration processes
         in medium to short-term ATM planning phase supporting military airspace requirements.
     solutions:
     - PJ.07-03
@@ -113,14 +115,14 @@
   actions:
   - id: '4.1'
     text:
-      en: Implement sector team configurations which, in specific airspace configuration, include the
+      en: Implement sector team configurations, which in specific airspace configurations include the
         combination of one planning ATCO to two tactical/executive ATCOs in En-Route / eTMA environment.
     solutions:
     - PJ.10-01a1
   - id: '4.2'
     text:
       en: Implement automatic speech recognition (ASR), user profile management system (UPMS) and attention
-        AG guidance (AG) to provide higher automation environment to support ATCOs role. UPMS ASR
+        AG guidance (AG) to provide higher automation environment to support the ATCO role. UPMS ASR
     solutions:
     - PJ.10-W2-96
 - id: SDO5
@@ -134,57 +136,58 @@
   actions:
   - id: '5.1'
     text:
-      en: Implement enhanced conflict detection and resolution (CD&R) support tools by using aircraft
-        derived data (i.e., extended projected profile (EPP)) supported by the full implementation of
-        ATS B2 and high-resolution wind models.
+      en: Implement enhanced conflict detection and resolution (CD&R) support tools by using aircraft-derived
+        data (i.e. extended projected profile (EPP)) supported by the full implementation of ATS-B2 and
+        high-resolution wind models.
     solutions:
     - PJ.18-W2-53B
   - id: '5.2'
     text:
       en: Implement multi-element clearances using controller pilot data link communications (CPDLC) with
-        lateral and vertical data link clearances and increased ground automation tools (e.g., CD&R tools)
+        lateral and vertical data link clearances and increased ground automation tools (e.g. CD&R tools)
         and trajectory prediction supporting the earlier detection and resolution of potential conflicts.
+        ATC-TBO ATC-TBO
     solutions:
-    - ATC-TBO SOL#4
-    - ATC-TBO SOL#5
+    - ATC-TBO 0468
+    - ATC-TBO 0469
   - id: '5.3'
     text:
-      en: Implement a dynamic RAD to allow the dynamic management of restrictions based on traffic evolutions,
-        a better integration of Letters of Agreement (LoAs) between ATC centres and NM and the provision
-        of preliminary flight plans by Airspace Users, ahead of dynamic network constraints publications
-        initiated the day before operations for optimising the environmental performance of the network.
+      en: Implement a dynamic route availability document (RAD) to allow the dynamic management of restrictions
+        based on traffic evolutions, better integration of letters of agreement (LoAs) between ATC centres
+        and NM and the provision of preliminary flight plans by Airspace Users. This will feed dynamic
+        network constraints publications initiated the day before operations, to optimise the environmental
+        performance of the network.
     solutions:
     - '#201'
   - id: '5.4'
     text:
-      en: Implement airspace user capabilities to provide, through the UDPP, their preferences and priorities
-        and influence arrival ATFM arrival regulations.
+      en: Implement airspace user capabilities to provide, through the user-driven prioritisation process
+        (UDPP), their preferences and priorities and influence ATFM arrival regulations.
     solutions:
     - PJ.07-W2-39
     - PJ.07-02
   - id: '5.5'
     text:
       en: Implement interaction tools supporting the full integration of the flight operations centre
-        (FOC) into the ATM network process and the flight delay criticality concept, to better integrate
+        (FOC) into the ATM network process, and the flight delay criticality concept, to better integrate
         airspace user priorities in flow management decisions.
     solutions:
     - PJ.07-W2-38
   - id: '5.6'
     text:
-      en: Exploit new FF-ICE/R1 trajectory services beyond the CP1 services, (which are just the filing,
-        data request, notification, publication and trial services), to improve the completeness and accuracy
-        of traffic load calculation and advanced network performance capabilities.
+      en: Exploit new FF-ICE/R1 trajectory services beyond the CP1 services (which are just the filing
+        and trial services) to improve the completeness and accuracy of traffic load calculation and advanced
+        network performance capabilities.
     solutions:
-    - ISLAND SOL#1
-    - TBO SOL#1
+    - ISLAND 0331
+    - NETWORK-TBO 0440
   - id: '5.7'
     text:
-      en: Implementation of seamless ATC-ATC coordination and sharing with NM of the ATC-ATC exchanges,
-        encompassing more complex coordination dialogues implying negotiation between controllers across
-        ACC boundaries.** ATC INTEROPERABILIRY IS ON-GOING.
+      en: Implement seamless ATC-ATC coordination and sharing with NM of the ATC-ATC exchanges, encompassing
+        more complex coordination dialogues implying negotiation between controllers across ACC boundaries.**
     solutions:
     - PJ.18-02b
-    - TBO SOL#3
+    - NETWORK-TBO 0442
 - id: SDO6
   number: 6
   name:
@@ -196,19 +199,19 @@
   actions:
   - id: '6.1'
     text:
-      en: Implement virtual centre to allow decoupling the ATM data service provider (ADSP) and air traffic
-        service unit (ATSU) through service interfaces supporting new ways of dynamic ATS delegation (e.g.,
-        contingency delegation, night delegation (scheduled), fixed time delegation (scheduled ), or “on-demand”).
+      en: Implement virtual centres to enable decoupling of the ATM data service provider (ADSP) and ATSU
+        through service interfaces that support new ways of dynamic ATS delegation (e.g. contingency delegation,
+        night delegation (scheduled), fixed time delegation (scheduled), or “on-demand”).
     solutions:
     - PJ.10-W2-93
-    - ISLAND SOL#2
-    - IFAV3 SOL#1
+    - ISLAND 0332
+    - IFAV3 0377
   - id: '6.2'
     text:
       en: Implement multiple remote tower module (MRTM) flexible and dynamic allocation of different MRTMs
-        accommodated within a Remote Tower Centre (RTC) that allows the ATCO to maintain situational awareness
-        for 2 or more small airports. It includes the deployment of low-cost surveillance service for
-        supporting remote tower operations.
+        accommodated within a remote tower centre (RTC) that allows the ATCO to maintain situational awareness
+        for two or more small airports. It includes the implementation of low-cost surveillance service
+        for supporting remote tower operations.
     solutions:
     - PJ.05-02
     - PJ.05-W2-35
@@ -224,25 +227,24 @@
   - id: '7.1'
     text:
       en: Implement future air-ground communications network infrastructure, which supports multilink
-        capability and complete mobility between different datalink.
+        capability and complete mobility between different data links.
     solutions:
     - PJ.14-W2-77
   - id: '7.2'
     text:
-      en: Implement SatCom class B, which makes feasible to provide data and voice communication services
-        using existing satellite technology systems in oceanic, remote, polar, and gradually continental
-        airspace.
+      en: Implement SatCom class B, which enables data and voice communication services using existing
+        satellite technology systems in oceanic, remote, polar, and progressively continental airspace.
     solutions:
     - '#109'
   - id: '7.3'
     text:
-      en: Implement VDL2 successor (e.g., Terrestrial datalink system L-band-digital aeronautical communication
-        system (LDACS), datalink for ATM and AOC operations over commercial communication systems (Hyper
-        connected ATM), Satellite communications for both the continental and remote/oceanic regions.
+      en: Implement VDL-M2 successor (e.g. terrestrial data link system L-band-digital aeronautical communication
+        system (LDACS), data link for ATM and AOC operations over commercial communication systems (hyper-connected
+        ATM), and satellite communications for both continental and remote/oceanic regions.
     solutions:
     - PJ.14-W2-107
-    - FCDI SOL#4
-    - FCDI SOL#2
+    - FCDI 0339
+    - FCDI 0341
 - id: SDO8
   number: 8
   name:
@@ -254,21 +256,21 @@
   actions:
   - id: '8.1'
     text:
-      en: 'Implement new service-oriented delivery model (data-driven and cloud-based) covering all phases
-        of flight and enabling: • Open ATM patterns enabling integration of components provided by various
-        system providers to facilitate multivendor solutions using open platforms and interfaces. • Decoupling
-        of service and infrastructure layers through cloud computing (including the various system components).
-        • A cloud-native architecture of components with standardised and open interfaces that can be
-        deployed on commodity cloud technologies.'
+      en: 'Implement the new service-oriented delivery model (data-driven and cloud-based) covering all
+        phases of flight and enabling: • open ATM patterns enabling integration of components provided
+        by various system providers to facilitate multi-vendor solutions using open platforms and interfaces.
+        • decoupling of service and infrastructure layers through cloud computing (including the various
+        system components). • a cloud-native architecture of components with standardised and open interfaces
+        that can be deployed on commodity cloud technologies.'
     solutions:
     - PJ.14-W2-101
     - PJ.18-04a
     - PJ.16-03
     - PJ.10-W2-93A
-    - ISNAP SOL#2
-    - VITACY SOL#1
-    - VITACY SOL#2
-    - VITACY SOL#3
+    - ISNAP 0418
+    - VITACY 0386
+    - VITACY 0387
+    - VITACY 0388
 - id: SDO9
   number: 9
   name:
@@ -279,29 +281,22 @@
   actions:
   - id: '9.1'
     text:
-      en: Implement GBAS to support Cat II/III precision approach, landing, and departure procedures in
-        all-weather operations conditions.
-    solutions:
-    - '#55'
-    - PJ.14-W2-79a
-  - id: '9.2'
-    text:
-      en: Implement a secured surveillance functionality enabling detection and when possible, mitigation
+      en: Implement a secured surveillance functionality that enables detection and, when possible, mitigation
         of security threats that could affect the surveillance chain.
     solutions:
     - PJ.14-W2-84c
-  - id: '9.3'
+  - id: '9.2'
     text:
       en: Implement minimum operational network (MON).
     solutions: []
+  - id: '9.3'
+    text:
+      en: Rationalise instrument landing systems (ILS) and implement efficiency measures/methods for more
+        cost-effective maintenance of ILS, providing link between ICAO Doc. 8071 and national CNS provision.
+    solutions: []
   - id: '9.4'
     text:
-      en: Rationalise ILS and Implement efficiency measures / methods for a more cost-effective maintenance
-        of ILS, providing link between ICAO Doc. 8071 and national CNS provision.
-    solutions: []
-  - id: '9.5'
-    text:
-      en: Optimise surveillance leveraging terrestrial and space-based information.
+      en: Optimise surveillance, leveraging terrestrial and space-based information.
     solutions: []
 - id: SDO10
   number: 10
@@ -315,33 +310,33 @@
   actions:
   - id: '10.1'
     text:
-      en: Implementation of system support and procedures for the integration of IFR RPAS and IAM in airspaces
-        A to C are required to have Detect and Avoid (DAA) systems that perform at least as well as TCAS
-        II (Traffic alert and Collision Avoidance System) and See and Avoid.
+      en: Implement system support and procedures to integrate instrument flight rules (IFR) RPAS and
+        IAM in airspaces A to C, which are required to have detect and avoid (DAA) systems that perform
+        at least as well as TCAS II (traffic alert and collision avoidance system) and see and avoid.
     solutions:
     - PJ.13-W2-115
-    - IRINA SOL#1
+    - IRINA 0379
   - id: '10.2'
     text:
-      en: Implementation of foundational (U1) and initial (U2) U-space services as defined by the Regulatory
-        Framework for the U-Space (Commission IR 2021/664).
+      en: Implement foundational (U1) and initial (U2) U-space services as established by the regulatory
+        framework for U-Space (Commission Implementing Regulation (EU) 2021/664).
     solutions:
     - U1 Services
     - U2 Services
   - id: '10.3'
     text:
-      en: Implementation of a common ATM-U-space interface and Dynamic airspace reconfiguration service
-        to help ATC actors in charge of airspace reconfigurations to increase safety keeping crewed and
-        uncrewed aircraft segregated within the designated U-space airspace.
+      en: Implement a common ATM-U-space interface and dynamic airspace reconfiguration service to help
+        ATC actors in charge of airspace reconfigurations to increase safety, keeping crewed and uncrewed
+        aircraft segregated within the designated U-space airspace.
     solutions:
-    - ENSURE SOL#1
-    - ENSURE SOL#2
+    - ENSURE 0394
+    - ENSURE 0395
   - id: '10.4'
     text:
-      en: Implementation of simultaneous non-interfering (SNI) operations (e.g., parallel, or convergent
-        Point-in-Space (PinS) procedures) and capabilities (i.e., GNSS and the RNP navigation specification)
-        allows IAM users (e.g., rotorcraft, VTOL capable aircraft, etc.) to operate to and from airports
-        and TMAs without conflicting other traffic or requiring runway slots.
+      en: Implement simultaneous non-interfering (SNI) operations (e.g. parallel, or convergent point-in-space
+        (PinS) procedures) and capabilities (i.e. GNSS and the RNP navigation specification) allowing
+        airspace users (e.g. rotorcraft, VTOL-capable aircraft, etc.) to operate to and from airports,
+        vertiports and TMAs without conflicting other traffic or requiring runway slots.
     solutions:
     - PJ.01-06
     - PJ.02-05
