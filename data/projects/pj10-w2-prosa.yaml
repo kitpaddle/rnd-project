@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874464.json.
+id: pj10-w2-prosa
+draft: true
+acronym: PJ10-W2 PROSA
+title:
+  en: Separation Management and Controller Tools
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874464"
+summary:
+  en: This project is part of the Industrial Research & Validation phase, developed under the SJU
+    Private Public Partnership and will contribute to the SESAR2020 Programme Lifecycle. It will
+    build upon previous work in SESAR2020 Wave 1.  The project will further mature the concept...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874464

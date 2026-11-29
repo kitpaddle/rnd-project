@@ -1,0 +1,354 @@
+{
+  "grant_id": "734141",
+  "acronym": "PJ16 CWP HMI",
+  "title": "Controller Working Position / Human Machine Interface - CWP/HMI",
+  "teaser": "PJ.16 project aims to reduce development and operating costs of Air Navigation Service Providers (ANSP). These savings will ultimately benefit airlines and their customers. It achieves this by delivering the ATM Master Plan goals (defined by the European Air Traffic Management...",
+  "objective": "PJ.16 project aims to reduce development and operating costs of Air Navigation Service Providers (ANSP). These savings will ultimately benefit airlines and their customers. It achieves this by delivering the ATM Master Plan goals (defined by the European Air Traffic Management (ATM) community) for a more efficient deployment of human resources,  a progressive increase in automation support, the implementation of virtualisation technologies and  the use of standardised and interoperable systems whilst increasing the safety level. \n\nWithin the PJ16 proposal, there are two innovative solutions:\nThe first solution develops a concept for separating the Controller Working Position (CWP) from the datacentre where the data is produced. This lean and efficient use of ANSP infrastructure tackles the issues presented by fragmented European ATM systems and country-specific architectures, enabling Europe to move to an interoperable, cost-effective and flexible service provision infrastructure. Decoupling of the CWPs should enable a more efficient use of the most valuable and expensive resource, the human. By enabling increased flexibility the ANSPs should better manage staffing for prevailing traffic conditions and assure service continuity. \n\nThe second solution deals with new methods of controller interaction with the Human Machine Interface (HMI), applying mature technologies from other domains to ATM. This will increase controller productivity, reduce workload, stress level and enable the use of SESAR advanced tools, safely facilitating performance based operations. Furthermore, the use of modern thin client technology and the processes for developing HMI solutions are investigated, aiming at more efficient CWP development and operation.\n\nPJ16 has expertise from most of the ANSPs in Europe, the major European industrial partners, the leaders of research domains in the previous ATM R&D phase and has an expanded knowledge pool including new participants from Eastern Europe.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 21252138,
+  "ec_max_contribution": 12628762,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-19-2015",
+    "title": "CWP - HMI"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/734141",
+  "doi": "10.3030/734141",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 152215
+  },
+  "participants": [
+    {
+      "cordis_id": "953538325",
+      "name": "ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+      "short": "ROMATSA RA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 122074
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 208271
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 381902
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999980761",
+      "name": "STIFTELSEN SINTEF",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 151628
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 930130
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 475300
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 355791
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 277600
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 24850
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 139388
+    },
+    {
+      "cordis_id": "917763658",
+      "name": "THALES AUSTRALIA LIMITED",
+      "short": null,
+      "country": "AU",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 564319
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 919300
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 2275000
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 2760985
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 546000
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 69198
+    },
+    {
+      "cordis_id": "919808806",
+      "name": "PDTS GMBH",
+      "short": "PDTS",
+      "country": "AT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 17500
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 932750
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 168747
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 152215
+    },
+    {
+      "cordis_id": "917812546",
+      "name": "AVINOR FLYSIKRING AS",
+      "short": "AVINOR",
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 1155816
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6878ef&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ16 CWP HMI (Controller Working Position / Human Machine Interface - CWP/HMI)",
+      "url": "https://cordis.europa.eu/project/id/734141/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

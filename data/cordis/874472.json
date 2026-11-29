@@ -1,0 +1,380 @@
+{
+  "grant_id": "874472",
+  "acronym": "PJ04-W2 TAM",
+  "title": "PJ04 W2 Total Airport Management",
+  "teaser": "The need for European airports to become more operationally efficient is fundamental as Airport Council International forecasts that passenger numbers across the continent will rise an average of 3.3% per annum to reach 3.9 billion by 2036. PJ04-W2 will develop concepts, tools...",
+  "objective": "The need for European airports to become more operationally efficient is fundamental as Airport Council International forecasts that passenger numbers across the continent will rise an average of 3.3% per annum to reach 3.9 billion by 2036. PJ04-W2 will develop concepts, tools and procedures to increase the predictability and resilience of airport operations, improving the punctuality of flights in a safe and environmentally sustainable manner.\n\nThe aim will be to improve airport/network integration for large and medium/regional airports, improve airport airside/landside integration, reduce the impact of MET aspects on airport operations, make  further investigations about how environmental aspects could be monitored and managed in day-to-day airport operations.   \n\nThis will be achieved through increasing the coordination between Airport and the Network, validating the concept of regional connected airports. On the airport side, the project will have a focus on the airport hypervision concept, and how airport operations could be better predicted with anticipated impact, managed in a pro-active way and synchronised in various situations. This includes the development of performance and role-based dashboards as well as what-if, prediction and impact assessment tools. Here data-driven airport operations management and digital technologies are required enablers, as connected, data-based, intelligent toolboxes supporting all airport stakeholders must be developed.\n\nTo ensure that full benefits are achieved and that the expected performance improvements are realised in the context of overall ATM Network, close coordination will take place with other projects, particularly those addressing network management, airport airside and runway throughput, enhanced arrivals and departures as well as the overall integration within the programme.",
+  "start": "2019-12-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 21631660,
+  "ec_max_contribution": 7922172,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-04-2019",
+    "title": "PJ.04 W2 Total airport management"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874472",
+  "doi": "10.3030/874472",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 42000
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999541545",
+      "name": "INGENIERIA DE SISTEMAS PARA LA DEFENSA DE ESPANA SA-SME MP",
+      "short": "ISDEFE",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "929666043",
+      "name": "AEROPORTS DE LYON",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999572294",
+      "name": "UNIWERSYTET WARSZAWSKI",
+      "short": "UNIWARSAW",
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 494428
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 160001
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 112000
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 84000
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 210000
+    },
+    {
+      "cordis_id": "995925967",
+      "name": "THALES ITALIA SPA",
+      "short": "THALIT",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 645575
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 266000
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 402530
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 893025
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 487256
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 161875
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1577010
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 126000
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1550000
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "996227928",
+      "name": "MICROSTEP-MIS SPOL SRO",
+      "short": "MICROSTEP - MIS",
+      "country": "SK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "899914203",
+      "name": "INDRA FACTORIA TECNOLOGICA SL",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 374224
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 42000
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957048464",
+      "name": "AENA S.M.E. SA",
+      "short": "AENA SME",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 336249
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ.04-W2-28.3 V3 Data Pack",
+      "description": "PJ04W2283 V3 data pack will address Connected Large Airports represented by Collaborative Airport Planning Interface AOP fully integrated with NOP  local business rules OI step AO0801BThe data pack will contain the following documents Safety and Performance Requirements  INTEROPerability requirements SPR INTEROP Operational Service and Environment Definition OSED Technical specification TSInterface requirements specification IRS when relevant this includes documentation SDD of the services which are enabled by the SESAR Solution or common services Cost benefit analysis CBA Validation report VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd87902e&appId=PPGMS",
+      "date": "2023-06-30"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Two months prior to the end of the Action the project will prepare and deliver a Final Project Report summarizing its key finding as well as it key achievement towards the European ATM Master Plan In particular the project will report on the achieved maturity steps but also report on the ongoing work in progress supported by a selfmaturity assessment",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500b84c22&appId=PPGMS",
+      "date": "2023-10-03"
+    },
+    {
+      "title": "Solution PJ.04-W2-29.1 V3 Data Pack",
+      "description": "PJ04W2291 data pack will provide the outputs from RD activities at V3 maturity level linked to  AirsideLandside performance management which relate to AO0814 AO0802B and AO0818The data pack will contain the following documents Safety and Performance Requirements  INTEROPerability requirements SPR INTEROP Operational Service and Environment Definition OSED Technical specification TSInterface requirements specification IRS when relevant this includes documentation SDD of the services which are enabled by the SESAR Solution or common services  Cost benefit analysis CBA and Validation report VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fce854e4&appId=PPGMS",
+      "date": "2023-07-23"
+    },
+    {
+      "title": "Solution PJ.04-W2-28.2 V1 Data Pack",
+      "description": "PJ04W2282 V1 data pack will address Regional Airports Collaborative Management represented by lite APOC for regional airports AO0815 OI step The data pack will contain the following document Safety and Performance Requirements  INTEROPerability requirements SPR INTEROP Operational Service and Environment Definition OSED initial Cost benefit analysis CBA elements will be embedded in this document",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e20b358c&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Solution PJ.04-W2 28.2 V2 Data Pack",
+      "description": "PJ04W2282 V2 data pack will address Regional Airports collaborative management represented by lite APOC for regional airports AO0815 OI Step This data pack will contain the following documents  Safety and Performance requirements  INTEROPerability requirements SPRINTEROP Operational Service and Environment Definition OSED  Technical specification TSInterface requirements specification IRS when relevant this incldes documentation SDD of the services which are enabled by the SESAR Solution or common services  Cost benefit analysis CBA  Validation Report VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fce72a69&appId=PPGMS",
+      "date": "2023-07-23"
+    },
+    {
+      "title": "Solution PJ.04-W2-28.1 V3 Data Pack",
+      "description": "PJ04W2281 V3 data pack will address Connected Regional Airports represented by NetworkConnected Regional Airports AO0824 OI step The data pack will contain the following documents Safety and Performance Requirements  INTEROPerability requirements SPR INTEROP Operational Service and Environment Definition OSED Technical specification TSInterface requirements specification IRS when relevant this includes documentation SDD of the services which are enabled by the SESAR Solution or common services Cost benefit analysis CBA Validation report VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e505438fa2&appId=PPGMS",
+      "date": "2023-12-08"
+    },
+    {
+      "title": "Solution PJ.04-W2-29.2 V3 Data Pack",
+      "description": "PJ04W2292 data pack will provide the outputs from RD activities at V3 maturity level linked to MET performance management which relate to AO0819 OI stepThe data pack will contain the following documents  Safety and Performance Requirements  INTEROPerability requirements SPR INTEROP Operational Service and Environment Definition OSED Technical specification TSInterface requirements specification IRS when relevant this includes documentation SDD of the services which are enabled by the SESAR Solution or common services Cost benefit analysis CBA Validation report VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fe0c0100&appId=PPGMS",
+      "date": "2023-07-16"
+    },
+    {
+      "title": "Solution PJ.04-W2-29.3 V2 Data Pack",
+      "description": "PJ04W2293 data pack will provide the outputs from RD activities at V2 maturity level linked to Environmental performance management which relate to AO0822 OI stepThe data pack will contain the following documents Safety and Performance Requirements  INTEROPerability requirements SPR INTEROP Operational Service and Environment Definition OSED Technical specification TSInterface requirements specification IRS when relevant this includes documentation SDD of the services which are enabled by the SESAR Solution or common services  Cost benefit analysis CBA  Validation report VALR ",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fe0c4109&appId=PPGMS",
+      "date": "2023-07-23"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ04-W2 TAM (PJ04 W2 Total Airport Management)",
+      "url": "https://cordis.europa.eu/project/id/874472/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

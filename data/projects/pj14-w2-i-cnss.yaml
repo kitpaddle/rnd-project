@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874478.json.
+id: pj14-w2-i-cnss
+draft: true
+acronym: PJ14-W2 I-CNSS
+title:
+  en: Integrated Communication, Navigation and Surveillance System
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874478"
+summary:
+  en: The PJ14-W2 I-CNSS aims to specify and develop the future Technologies coming from the
+    Communication, Navigation and Surveillance domains in order to support and manage the
+    Operational Services, like the 4D Trajectory Management, in the future ATM System.Performance...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874478

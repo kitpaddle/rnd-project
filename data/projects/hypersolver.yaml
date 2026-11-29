@@ -1,0 +1,23 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114820.json.
+id: hypersolver
+draft: true
+acronym: HYPERSOLVER
+title:
+  en: Artificial Intelligence controller able to manage Air traffic Control (ATC) and Air Traffic Flow
+    Management (ATFM) within a single framework
+status: completed
+period:
+  start: 2023-06-01
+  end: 2025-11-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Exploratory Research (2022)
+    grant_id: "101114820"
+summary:
+  en: Air Traffic Flow Management (ATFM) is the problem of adjusting the traffic demand in each
+    traffic volume using ATFM measures so that aircraft can be safely separated during the
+    subsequent Air Traffic Control (ATC) process. On the other hand, ATC officers (ATCOs) give
+    different...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114820

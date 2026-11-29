@@ -1,0 +1,304 @@
+{
+  "grant_id": "101017587",
+  "acronym": "PJ32-W3 VC",
+  "title": "Virtual Centre",
+  "teaser": "PJ32-W3-01 Virtual Centre - Complement of PJ10-W2-93 Delegation of airspace amongst Air Traffic Service Units (ATSUs). While PJ10 W2-93 addresses the ATC aspects of airspace delegation amongst ATSUs, this solution will further investigate the Air Traffic Flow and Capacity...",
+  "objective": "PJ32-W3-01 Virtual Centre - Complement of PJ10-W2-93 Delegation of airspace amongst Air Traffic Service Units (ATSUs). While PJ10 W2-93 addresses the ATC aspects of airspace delegation amongst ATSUs, this solution will further investigate the Air Traffic Flow and Capacity Management (ATFCM) aspects of such airspace delegation amongst ATSUs. \nThis proposal addresses also the need to develop the technical infrastructure to support the validation activities planned by SESAR2020 Wave 2 solution PJ10-W2-93 on the ATC aspects of airspace delegation amongst ATSUs and the validation activities required on the ATFCM aspects of airspace delegation amongst ATSUs.",
+  "start": "2021-01-01",
+  "end": "2023-05-31",
+  "status": "CLOSED",
+  "total_cost": 15214484,
+  "ec_max_contribution": 5579565,
+  "call": "H2020-SESAR-2020-2",
+  "topic": {
+    "id": "H2020_SESAR-WAVE3-01-2020",
+    "title": "Virtual Centre"
+  },
+  "programme": "SESAR 2020 Wave 3",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101017587",
+  "doi": "10.3030/101017587",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 147500
+  },
+  "participants": [
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 87500
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 74900
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "890100228",
+      "name": "S.I.T.T.I. SPECIALE IMPIANTI TELESCRIVENTI TELEFONICI INTERNI SPA",
+      "short": "SITTI",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 690000
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 593927
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 350000
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 279302
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 60375
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 87500
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 200000
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 500000
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 177000
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1799999
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919808806",
+      "name": "PDTS GMBH",
+      "short": "PDTS",
+      "country": "AT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 360063
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 87500
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 147500
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 84000
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "PJ32-W3 Solution Data Pack V2",
+      "description": "Contractual Deliverable provided to support the Solution V2 Maturity Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc1beb19&appId=PPGMS",
+      "date": "2023-12-19"
+    },
+    {
+      "title": "VC Maturity Report",
+      "description": "Virtual Centre Maturity Report providing complete assessment of VC concept taking into account PJ32 and PJ944 and PJ1093",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc1bef4b&appId=PPGMS",
+      "date": "2023-12-19"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ32-W3 VC (Virtual Centre)",
+      "url": "https://cordis.europa.eu/project/id/101017587/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

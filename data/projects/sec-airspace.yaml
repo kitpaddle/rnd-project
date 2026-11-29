@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114635.json.
+id: sec-airspace
+draft: true
+acronym: SEC-AIRSPACE
+title:
+  en: Cyber SECurity Risk Assessment in virtualized AIRSPACE scenarios and stakeholders’ awareness of
+    building resilient ATM
+status: completed
+period:
+  start: 2023-09-01
+  end: 2026-02-28
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Exploratory Research (2022)
+    grant_id: "101114635"
+summary:
+  en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
+    of virtualization and increased data-sharing between all components of the ATM infrastructure
+    and the relevant stakeholders. The project will enhance the state-of-the-art security...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114635

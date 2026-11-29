@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017682.json.
+id: corus-xuam
+draft: true
+acronym: CORUS-XUAM
+title:
+  en: CONCEPT OF OPERATIONS FOR EUROPEAN U-SPACE SERVICES - EXTENSION FOR URBAN AIR MOBILITY
+status: completed
+period:
+  start: 2021-01-01
+  end: 2023-04-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Very Large Demonstrators (VLD2)
+    grant_id: "101017682"
+summary:
+  en: CORUS-XUAM is a 24-month VLD project that will demonstrate how U-space services and solutions
+    could support integrated Urban Air Mobility (UAM) flight operations,  allowing eVTOLs/UAS and
+    other airspace users (unmanned and manned) to operate safely, securely, sustainably and...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101017682

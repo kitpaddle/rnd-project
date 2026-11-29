@@ -1,0 +1,326 @@
+{
+  "grant_id": "101287174",
+  "acronym": "PARADISE",
+  "title": "PARADISE – the Airport Platform of the Future",
+  "teaser": "The PARADISE project (Precise and Automated Runway and Airport Decision-making for Intelligent and Safe Execution) aims to develop a next-generation ATS platform that supports safe, efficient, and scalable airport operations. It introduces four integrated solutions, each...",
+  "objective": "The PARADISE project (Precise and Automated Runway and Airport Decision-making for Intelligent and Safe Execution) aims to develop a next-generation ATS platform that supports safe, efficient, and scalable airport operations. It introduces four integrated solutions, each addressing a critical aspect of airport performance, supported by two transversal threads for cybersecurity and architectural harmonisation.\n\n1. Dynamic Calibration of Airport Capacity: This solution applies AI-driven analytics to dynamically calibrate airport capacity based on real-time and historical data. It enhances strategic, tactical, and post-operational planning, enabling more accurate demand forecasting, improved resource allocation, and reduced delays, while maintaining safety and resilience.\n\n2. Optimisation of Runway Throughput: Combining machine learning and aircraft-derived data, this solution improves arrival and departure spacing and sequencing. It integrates enhanced tools to increase runway capacity, reduce fuel burn and emissions, and improve punctuality without requiring additional infrastructure.\n\n3. Intelligent Surface Management: This solution leverages automation, digital ATCO assistants, and enhanced connectivity to optimise surface operations. It supports SESAR Automation Level 4, enabling safer taxiing, reduced controller workload, and improved situational awareness through integrated surveillance and communication systems.\n\n4. Prediction and Optimisation in Adverse Weather: This solution uses sensor fusion, AI, and improved data exchange to optimise planning and operations during severe weather. It enhances turnaround monitoring, de-icing coordination, and dynamic routing, reducing delays and fuel consumption.\n\nThe transversal threads, Secure Exchange of Data and a New Service Delivery Model, ensure cyber-resilience and interoperability across all solutions. The PARADISE platform contributes to nine SESAR capabilities and advances automation towards Level 4.",
+  "start": "2026-09-01",
+  "end": "2029-08-31",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 11999913,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA4-1",
+    "title": "Next generation ATS platform for airport operations"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101287174",
+  "doi": "10.3030/101287174",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 508234
+  },
+  "participants": [
+    {
+      "cordis_id": "868099076",
+      "name": "Saab Air Traffic Management AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 429531
+    },
+    {
+      "cordis_id": "972434992",
+      "name": "ROSENBAUER INTERNATIONAL AG",
+      "short": null,
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 162932
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 223324
+    },
+    {
+      "cordis_id": "891456967",
+      "name": "LETISTE PRAHA AS",
+      "short": null,
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 106488
+    },
+    {
+      "cordis_id": "997710476",
+      "name": "CENTRO INTERNAZIONALE IN MONITORAGGIO AMBIENTALE - FONDAZIONE CIMA",
+      "short": "FONDAZIONE CIMA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 137386
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927065376",
+      "name": "LUFTHANSA SYSTEMS GMBH & CO KG",
+      "short": "LSY",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 431017
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 56235
+    },
+    {
+      "cordis_id": "999965532",
+      "name": "DEUTSCHE LUFTHANSA AKTIENGESELLSCHAFT",
+      "short": "LUFTHANSA",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 102036
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 52500
+    },
+    {
+      "cordis_id": "887286355",
+      "name": "TERN SYSTEMS EHF",
+      "short": null,
+      "country": "IS",
+      "role": "partner",
+      "ec_contribution": 669041
+    },
+    {
+      "cordis_id": "999756788",
+      "name": "EML SPEECH TECHNOLOGY GMBH",
+      "short": "EML",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 212393
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 114832
+    },
+    {
+      "cordis_id": "870091747",
+      "name": "Tern Systems kft",
+      "short": null,
+      "country": "HU",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 307388
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 330322
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 295389
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 447344
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 247608
+    },
+    {
+      "cordis_id": "923657475",
+      "name": "FREQUENTIS ROMANIA SRL",
+      "short": "FREQUENTIS ROMANIA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "983036413",
+      "name": "FRAPORT AG FRANKFURT AIRPORT SERVICES WORLDWIDE",
+      "short": null,
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 237893
+    },
+    {
+      "cordis_id": "986590687",
+      "name": "SOCIETA' PER AZIONI ESERCIZI AEROPORTUALI SEA",
+      "short": "SEA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 236218
+    },
+    {
+      "cordis_id": "957912443",
+      "name": "FREQUENTIS ORTHOGON GMBH",
+      "short": "Frequentis Orthogon GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "coordinator",
+      "ec_contribution": 1672443
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 527503
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 382857
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 2010096
+    },
+    {
+      "cordis_id": "884180221",
+      "name": "ADB SAFEGATE Austria GmbH",
+      "short": null,
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 828859
+    },
+    {
+      "cordis_id": "998162690",
+      "name": "PILDO CONSULTING SL",
+      "short": "PILDOLABS",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 560613
+    },
+    {
+      "cordis_id": "999993953",
+      "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
+      "short": "UNIBO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 188821
+    },
+    {
+      "cordis_id": "970508475",
+      "name": "AEROPORTI DI ROMA SPA",
+      "short": "ADR",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 239461
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 508234
+    },
+    {
+      "cordis_id": "957048464",
+      "name": "AENA S.M.E. SA",
+      "short": "AENA SME",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 151040
+    },
+    {
+      "cordis_id": "868098009",
+      "name": "Saab Air Traffic Management Nederland B.V.",
+      "short": null,
+      "country": "NL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "877514769",
+      "name": "AIRSIDE INNOVATION AS",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 130113
+    },
+    {
+      "cordis_id": "885348392",
+      "name": "ATRiCS Advanced Traffic Solutions GmbH",
+      "short": null,
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

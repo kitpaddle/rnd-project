@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101075332.json.
+id: haiku
+draft: true
+acronym: HAIKU
+title:
+  en: Human AI teaming Knowledge and Understanding for aviation safety
+status: completed
+period:
+  start: 2022-09-01
+  end: 2025-08-31
+funding:
+  - funder: european-commission
+    programme: Horizon Europe
+    grant_id: "101075332"
+summary:
+  en: "The aim of the HAIKU Project is to deliver prototypes of AI Digital Assistants for different
+    aviation segments and users: commercial aviation pilots, urban air mobility and sky taxis,
+    remotely piloted drones, remote towers, and air traffic controllers. It is essential both
+    for..."
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101075332

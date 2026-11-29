@@ -1,0 +1,298 @@
+{
+  "grant_id": "101017479",
+  "acronym": "PJ33-W3 FALCO",
+  "title": "Flexible ATCO Endorsement and LDACS Complement",
+  "teaser": "The overall objective of PJ.33 is to increase (cost) efficiency of the air traffic management (ATM) in two different ways:On one hand, the goal is to increase air traffic control (ATC) capacity by investigating and validating technical and procedural means based on the...",
+  "objective": "The overall objective of PJ.33 is to increase (cost) efficiency of the air traffic management (ATM) in two different ways:\n\nOn one hand, the goal is to increase air traffic control (ATC) capacity by investigating and validating technical and procedural means based on the previous work done in PJ.10, enabling the re-organization of the endorsement of air traffic controllers working in lower and upper area control service (explicitly excluding approach control service), which will also lead to a reduction in personnel costs and an increase in ATC cost efficiency. This will be achieved by introducing new endorsement rules which are more based on traffic complexity, sector classes and the level of skills, experience and training a controller has received on a specific class of working environment and supporting system.\n\nOn the other hand, the efficiency of air-ground communication will be increased (e.g. maximum information throughput per minute) by investigating the technical enabler to broadly introduce the voice capability supported by L-Band Digital Aeronautical Communication System (LDACS) with the ultimate goal to replace analogue voice communication. Furthermore, the future air-ground terrestrial datalink (LDACS) will increase connectivity between air and ground that is essentially to support the future concepts, according to the Master Plan principles of service-orientation and scalability, and it will support also the resilience of aircraft navigation.",
+  "start": "2021-01-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 8350466,
+  "ec_max_contribution": 5315207,
+  "call": "H2020-SESAR-2020-2",
+  "topic": {
+    "id": "H2020_SESAR-WAVE3-02-2020",
+    "title": "Increased flexibility in the allocation of ATCO resources"
+  },
+  "programme": "SESAR 2020 Wave 3",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101017479",
+  "doi": "10.3030/101017479",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 111411
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 293254
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 266350
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 37800
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 200001
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 50009
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 511301
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 1848408
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 600000
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 445999
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 630000
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 130375
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 111411
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 143500
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 46799
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "The LDACS Digital Voice Data pack (TRL4)",
+      "description": "The LDACS Digital Voice Data pack TRL4",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f6216944&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "LDACS Digital Voice Standardization report",
+      "description": "LDACS Digital Voice Standardization report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f6210ea0&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50266c654&appId=PPGMS",
+      "date": "2023-12-04"
+    },
+    {
+      "title": "PJ.33-01a V2 Data Pack",
+      "description": "PJ3301a V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fee0407f&appId=PPGMS",
+      "date": "2023-10-17"
+    },
+    {
+      "title": "PJ.33-01b V1 ongoing Data Pack",
+      "description": "PJ3301b V1 ongoing Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb5b0b41&appId=PPGMS",
+      "date": "2023-10-17"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ33-W3 FALCO (Flexible ATCO Endorsement and LDACS Complement)",
+      "url": "https://cordis.europa.eu/project/id/101017479/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

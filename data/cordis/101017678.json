@@ -1,0 +1,232 @@
+{
+  "grant_id": "101017678",
+  "acronym": "ALBATROSS",
+  "title": "ALBATROSS: The most energy efficient flying bird",
+  "teaser": "Mobility and transportation are at the heart of our society which facilitate access to jobs, goods and services. And because air travel is one of the fastest and most progressive branches of the transportation sector it is also exposed to large visibility and strong European...",
+  "objective": "Mobility and transportation are at the heart of our society which facilitate access to jobs, goods and services. And because air travel is one of the fastest and most progressive branches of the transportation sector it is also exposed to large visibility and strong European and worldwide pressure on sustainability. \nALBATROSS is a wide scale initiative of major European aviation stakeholder groups to demonstrate how the technical and operational R&D achievements of the past years can transform the current fuel intensive aviation to an environment-friendly industry sector.\nTo reach this goal ALBATROSS follows a holistic approach by covering all flight phases, directly involving all relevant stakeholder groups (such as Airlines, ANSPs, Network Manager, Airports and Industries) and addressing both operational and technological aspects of aviation and Air Traffic Management (ATM). The project will demonstrate the complementary of some solutions, from alternative aircraft fuel to enhanced ATM and Airspace Users operations on the ground, TMA and en-route. To foster increased flexibility and scalability the demonstrated approaches will also leverage cutting-edge technologies, such modern as air-ground connectivity means, and novel highly collaborative ATM procedures.\nThe possibilities of implementing a “Flight with Zero waste of Fuel and CO2 emissions” will be explored and extensively demonstrated in real conditions, through a series of live trials in various European operating environments. The demonstrations will span through a period of several months and will utilize over 1000 demonstration flights, which will be supported by Air France, Novair, Lufthansa, Wizz Air and Swiss on Airbus and Boeing aircraft, 2 Airports and major ANSPs. During this effort a strong pressure will be put on objective measurability and representativeness of the results, built on systematic data collection, utilizing Big Data Analytics, Machine Learning and Artificial Intelligence.",
+  "start": "2020-12-01",
+  "end": "2023-05-31",
+  "status": "CLOSED",
+  "total_cost": 6940248,
+  "ec_max_contribution": 3996331,
+  "call": "H2020-SESAR-2020-1",
+  "topic": {
+    "id": "H2020_SESAR-VLD2-04-2020",
+    "title": "Environmental sustainability"
+  },
+  "programme": "SESAR 2020 Very Large Demonstrators (VLD2)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101017678",
+  "doi": "10.3030/101017678",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 61000
+  },
+  "participants": [
+    {
+      "cordis_id": "997953267",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "short": null,
+      "country": "US",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 313555
+    },
+    {
+      "cordis_id": "958574371",
+      "name": "NAVBLUE",
+      "short": "AIRBUS PROSKY",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927320680",
+      "name": "SWISS INTERNATIONAL AIR LINES AG",
+      "short": "SWISS",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 187600
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 95025
+    },
+    {
+      "cordis_id": "999965532",
+      "name": "DEUTSCHE LUFTHANSA AKTIENGESELLSCHAFT",
+      "short": "LUFTHANSA",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 495488
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 105000
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 155700
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 157500
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "894885335",
+      "name": "SMART AIRPORT SYSTEMS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 245000
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "895775795",
+      "name": "WIZZ AIR UK LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 64260
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 505250
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 175078
+    },
+    {
+      "cordis_id": "881803915",
+      "name": "AVISEQ CRITICAL COMMUNICATION AB",
+      "short": null,
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "912700743",
+      "name": "NOVA AIRLINES AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 481250
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 61000
+    },
+    {
+      "cordis_id": "937590070",
+      "name": "AIR FRANCE SA",
+      "short": "SOCIETE AIR FRANCE",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 709625
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 245000
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Demo Plan - Final",
+      "description": "Description of the different tasks their links organisation of activities and a general schedule for the preparation and execution of the clusters live trials WP Leader will be responsible of coordination with the subwork package leaders for the consolidation of the road maps into the demo plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ef3e65ba&appId=PPGMS",
+      "date": "2023-04-16"
+    },
+    {
+      "title": "Final Dissemination and Communication Plan",
+      "description": "Summarizes and assesses the dissemination exploitation and communication activities carried out during the demonstration phase of the project and plans the corresponding activities for the dissemination phase of the project",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f1c33439&appId=PPGMS",
+      "date": "2023-04-14"
+    },
+    {
+      "title": "Methodologic Approach Towards Green Flights",
+      "description": "Finalized version of the Concept of Operation based on all feedbacks from live flight trials This document will give top level guidance Concept of Operation that serves as the main common reference The objective is to describe the ATM operation envisaged so that Airspace Users Service Providers Airports Aviation and ATM industries and SESAR Programme gain common understanding of the operational characteristics of the Green Flights",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc5b0480&appId=PPGMS",
+      "date": "2023-10-02"
+    },
+    {
+      "title": "Demo Report",
+      "description": "Description of the results of the demonstration exercises defined in the Demonstration plan and how they have been conducted",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50231e0bf&appId=PPGMS",
+      "date": "2023-10-17"
+    },
+    {
+      "title": "Demo Plan",
+      "description": "Description of the different tasks their links organisation of activities and a general schedule for the preparation and execution of the clusters live trials WP Leader will be responsible of coordination with the subwork package leaders for the consolidation of the road maps into the demo plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e781a9e7&appId=PPGMS",
+      "date": "2023-05-09"
+    },
+    {
+      "title": "Final Report on Dissemination and Communication Activities",
+      "description": "Summarizes and assesses the dissemination exploitation and communication activities carried out during the project",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc5b0ea7&appId=PPGMS",
+      "date": "2023-10-02"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - ALBATROSS (ALBATROSS: The most energy efficient flying bird)",
+      "url": "https://cordis.europa.eu/project/id/101017678/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

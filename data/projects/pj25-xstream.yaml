@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734145.json.
+id: pj25-xstream
+draft: true
+acronym: PJ25 XSTREAM
+title:
+  en: Cross Border SESAR Trials for Enhanced Arrival Management
+status: completed
+period:
+  start: 2017-01-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734145"
+summary:
+  en: There are periods during the day when variation in aircraft arrival times combine to exceed the
+    capacity of the destination airport to handle them without incurring airborne delay. Such delay
+    causes increased emissions and noise in the vicinity of the airport, as well as...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734145

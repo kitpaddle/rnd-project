@@ -1,0 +1,408 @@
+{
+  "grant_id": "874464",
+  "acronym": "PJ10-W2 PROSA",
+  "title": "Separation Management and Controller Tools",
+  "teaser": "This project is part of the Industrial Research & Validation phase, developed under the SJU Private Public Partnership and will contribute to the SESAR2020 Programme Lifecycle. It will build upon previous work in SESAR2020 Wave 1.  The project will further mature the concept...",
+  "objective": "This project is part of the Industrial Research & Validation phase, developed under the SJU Private Public Partnership and will contribute to the SESAR2020 Programme Lifecycle. It will build upon previous work in SESAR2020 Wave 1.  The project will further mature the concept of “Flight Centric ATC” where an air traffic controller is responsible for a certain number of aircraft throughout their entire flight segment within a given airspace whereas other controllers are responsible for different aircraft within the same airspace. Another objective is to enable collaborative control operations, where ATCOs will be able to issue instructions to aircraft that involve out-of-sector manoeuvring, without the coordination required in conventional operations. This will be accompanied by an activity to identify and validate needs that might allow a Controller to operate in any airspace classified as a particular type. That is, the ATCO will be validated on method and tools rather than a geographic specified airspace.  In addition, the project will investigate and develop the Contingency and Delegation of Airspace Operational Use Cases. It will identify the impacts on the services defined in the Virtual Centre concept and validate the concept within a realistic environment based on contingency needs or on organisation needs (either static, on a fixed-time transfer schedule, or dynamic, when the traffic density is below/above a certain level).  In order to reduce the workload and mental strain on the controllers in the ATC centre, especially under high traffic density/complexity situations, the project will investigate new human machine interface interaction modes and technologies. This work will consider modern design and development approaches as well as methodologies such as modularity, service-oriented architecture, adaptive automation. The project will in  particular address Automatic Speech Recognition, Attention Guidance and enhanced User Profile Management Systems.",
+  "start": "2019-12-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 32020820,
+  "ec_max_contribution": 20057736,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-10-2019",
+    "title": "PJ.10 W2 Separation Management and Controller Tools"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874464",
+  "doi": "10.3030/874464",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 175366
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 171499
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "909847876",
+      "name": "VMWARE BULGARIA EOOD",
+      "short": "VMWARE BULGARIA",
+      "country": "BG",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 209699
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 507829
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 630000
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 67485
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 1400084
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 259000
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 665000
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1613580
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 140000
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 70000
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 143077
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 629942
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 357982
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 2617847
+    },
+    {
+      "cordis_id": "972124301",
+      "name": "BUSINESS INTEGRATION PARTNERS SPA",
+      "short": "BIP",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 4343040
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 1295000
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919808806",
+      "name": "PDTS GMBH",
+      "short": "PDTS",
+      "country": "AT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 16627
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 2297819
+    },
+    {
+      "cordis_id": "922644213",
+      "name": "AGENTFLY TECHNOLOGIES SRO",
+      "short": null,
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 140000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 175366
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 2306861
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "PJ.10-W2-96 ASR solution pack TLR6",
+      "description": "Consists ofTechnical Validation Report TVALR TRL6Cost Benefit Analysis tailored for the specific Technological Solution CBAT TRL6Final Technical Requirements TSIRS TRL6",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd7c56d5&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-73 FCA solution pack V3",
+      "description": "Consists ofSafety Performance and Operational Requirements SPRINTEROPOSED V3Technical Specification TSIRS V3Validation Report VALR V3Cost Benefit Analysis CBA for V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd7cf0b7&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-93C solution pack TLR4",
+      "description": "Consists of Technical Specification TSIRS TLR4  will be TSIRS from Solution 93A containing info on Solution 93C Validation Report TVALR TLR4  will be VALR from Solution 93 containing info on Solution 93C Cost Benefit Analysis TCBA TLR4  will be CBA from Solution 93 containing info on Solution 93C",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ce9af&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-93A solution pack TLR6",
+      "description": "Consists of Technical Specification TSIRS TLR6 Validation Report TVALR TLR6  will be VALR from Solution 93 containing info on Solution 93A Cost Benefit Analysis TCBA TLR6  will be CBA from Solution 93 containing info on Solution 93A",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ced19&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-73 NGCV solution pack V2",
+      "description": "Consists ofSafety Performance and Operational Requirements SPRINTEROPOSED V2Technical Specification TSIRS V2Validation Report VALR V2Cost Benefit Analysis CBA V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd3a3418&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-93 solution pack V3",
+      "description": "Consists ofSafety Performance and Operational Requirements SPRINTEROPOSED V3Technical Specification TSIRS V3Validation Report VALR V3Cost Benefit Analysis CBA for V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ccc09&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-96 AG solution pack TLR6",
+      "description": "Consists ofTechnical Validation Report TVALR TRL6Cost Benefit Analysis tailored for the specific Technological Solution CBAT TRL6Final Technical Requirements TSIRS TRL6",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f8764475&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-93B solution pack TLR4",
+      "description": "Consists of Technical Specification TSIRS TLR4  will be TSIRS from Solution 93A containing info on Solution 93B  Validation Report TVALR TLR4  will be VALR from Solution 93 containing info on Solution 93B Cost Benefit Analysis TCBA TLR4  will be CBA from Solution 93 containing info on Solution 93B",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ced1c&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "PJ.10-W2-93 solution pack V2",
+      "description": "Consists ofSafety Performance and Operational Requirements SPRINTEROPOSED V2Technical Specification TSIRS V2Validation Report VALR V2Cost Benefit Analysis CBA V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5de107830&appId=PPGMS",
+      "date": "2022-09-14"
+    },
+    {
+      "title": "PJ.10-W2-73 CC solution pack V2",
+      "description": "Consists ofSafety Performance and Operational Requirements SPRINTEROPOSED V2Technical Specification TSIRS V2Validation Report VALR V2Cost Benefit Analysis CBA V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fda6fa78&appId=PPGMS",
+      "date": "2023-10-16"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ10-W2 PROSA (Separation Management and Controller Tools)",
+      "url": "https://cordis.europa.eu/project/id/874464/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

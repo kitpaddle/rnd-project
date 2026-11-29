@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734129.json.
+id: pj06-tobefree
+draft: true
+acronym: PJ06 ToBeFREE
+title:
+  en: Trajectory based Free Routing
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734129"
+summary:
+  en: The Free Routing concept enables Airspace Users (AU) to fly as close as possible to their
+    preferred trajectory, without being constrained by fixed airspace structures or fixed route
+    networks.Free Routing (FR) implementation represents a step towards a less fragmented
+    European...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734129

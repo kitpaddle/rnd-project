@@ -1,0 +1,374 @@
+{
+  "grant_id": "101288975",
+  "acronym": "ATC-TBO 2",
+  "title": "Air Traffic Control - Trajectory Based Operations 2",
+  "teaser": "\"The Air Traffic Control - Trajectory Based Operations 2 (ATC-TBO 2) project proposes to validate four TBO SESAR Solutions for flights in the tactical execution phase for enroute and TMA operations, thus making a significant contribution to the realisation of the Digital...",
+  "objective": "\"The Air Traffic Control - Trajectory Based Operations 2 (ATC-TBO 2) project proposes to validate four TBO SESAR Solutions for flights in the tactical execution phase for enroute and TMA operations, thus making a significant contribution to the realisation of the Digital European Sky vision in SESAR Phase D. The results are expected to contribute to capacity, operational efficiency, safety, environment and cost efficiency benefits. \n\nThe SESAR Solutions, with the TRL levels at the start and end of the project, are:\n•\tSolution #EFA =: EFB-FMS ATC interactions (Initial = TRL 1/2; Target = TRL4).\n•\tSolution #DLE = AU/ATC trajectory synchronisation (CPDLC) En-Route (Initial = TRL4; Target = TRL6). \n•\tSolution #DLT = AU/ATC trajectory synchronization (CPDLC) TMA and Extended TMA (Initial = TRL1/2; Target = TRL4).\n•\tSolution #HAA = High Automated ATC (Initial = TRL2; Target = TRL4).\n\nThe ATC-TBO 2 contribution to the SESAR Global TBO document (led by NETWORK-TBO 2) will be performed within the SPR-INTEROP/OSED tasks for each of the four ATC-TBO Solutions.\n\nThe ATC-TBO 2 project consortium – with EUROCONTROL as the project coordinator, and with steering from the project management board, the joint NETWORK-TBO and ATC-TBO advisory board, and the SJU - brings together complementary air and ground resources from 14 air navigation service providers, 4 airspace users, 15 airborne and ground industry partners, 8 research and consulting establishments, and 1 university from 14 member states, Island, Switzerland, Turkey and the UK are represented. \n\"",
+  "start": "2026-09-01",
+  "end": "2029-08-31",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 9982853,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA1-1",
+    "title": "Transformation to trajectory-based operations"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101288975",
+  "doi": "10.3030/101288975",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 29148
+  },
+  "participants": [
+    {
+      "cordis_id": "992602068",
+      "name": "PACE AEROSPACE ENGINEERING AND INFORMATION TECHNOLOGY GMBH",
+      "short": "PACE",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 53375
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 271009
+    },
+    {
+      "cordis_id": "927320680",
+      "name": "SWISS INTERNATIONAL AIR LINES AG",
+      "short": "SWISS",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 170757
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 29168
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "partner",
+      "ec_contribution": 29168
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 106894
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 687164
+    },
+    {
+      "cordis_id": "999965532",
+      "name": "DEUTSCHE LUFTHANSA AKTIENGESELLSCHAFT",
+      "short": "LUFTHANSA",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 178806
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 209038
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 399349
+    },
+    {
+      "cordis_id": "887286355",
+      "name": "TERN SYSTEMS EHF",
+      "short": null,
+      "country": "IS",
+      "role": "partner",
+      "ec_contribution": 40976
+    },
+    {
+      "cordis_id": "937877190",
+      "name": "INNOVACION Y GESTION EN NAVEGACION AEREA SL",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 62698
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 1104918
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 154875
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 933373
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 133875
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 137383
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 299556
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 29119
+    },
+    {
+      "cordis_id": "997849574",
+      "name": "AVTECH SWEDEN AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 64750
+    },
+    {
+      "cordis_id": "999648730",
+      "name": "BOEING AEROSPACE SPAIN",
+      "short": "BAS",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 426685
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 1014583
+    },
+    {
+      "cordis_id": "884862131",
+      "name": "UKRAINIAN STATE AIR TRAFFIC SERVICES ENTERPRISE",
+      "short": null,
+      "country": "UA",
+      "role": "partner",
+      "ec_contribution": 62121
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 149749
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 100321
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 848229
+    },
+    {
+      "cordis_id": "997800201",
+      "name": "ROCKWELL COLLINS FRANCE SAS",
+      "short": "RCF",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "884000383",
+      "name": "TXT E-TECH SRL",
+      "short": "TXT E-TECH",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 72625
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 116979
+    },
+    {
+      "cordis_id": "999993953",
+      "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
+      "short": "UNIBO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 105206
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 34929
+    },
+    {
+      "cordis_id": "922644213",
+      "name": "AGENTFLY TECHNOLOGIES SRO",
+      "short": null,
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 203000
+    },
+    {
+      "cordis_id": "881850281",
+      "name": "THE IRISH AIR NAVIGATION SERVICE",
+      "short": "AIRNAV IRELAND",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 29168
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 29168
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 29148
+    },
+    {
+      "cordis_id": "937590070",
+      "name": "AIR FRANCE SA",
+      "short": "SOCIETE AIR FRANCE",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 419465
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 100005
+    },
+    {
+      "cordis_id": "926827338",
+      "name": "NEOMETSYS",
+      "short": "NeoMetSys",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 212800
+    },
+    {
+      "cordis_id": "917836117",
+      "name": "FREQUENTIS COMSOFT GMBH",
+      "short": "FREQUENTIS COMSOFT GMBH",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 42000
+    },
+    {
+      "cordis_id": "887876309",
+      "name": "GUNES EKSPRES HAVACILIK ANONIM SIRKETI",
+      "short": null,
+      "country": "TR",
+      "role": "partner",
+      "ec_contribution": 69913
+    },
+    {
+      "cordis_id": "971136162",
+      "name": "COLLINS AEROSPACE IRELAND, LIMITED",
+      "short": null,
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 820507
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

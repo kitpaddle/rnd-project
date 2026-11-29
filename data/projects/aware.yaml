@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101167442.json.
+id: aware
+draft: true
+acronym: AWARE
+title:
+  en: ACHIEVING HUMAN-MACHINE COLLABORATION WITH ARTIFICIAL SITUATIONAL AWARENESS
+status: ongoing
+period:
+  start: 2024-06-01
+  end: 2026-11-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Exploratory Research (2023)
+    grant_id: "101167442"
+summary:
+  en: The goal of the project is to enable human-machine collaboration by using an artificial
+    situational awareness system which is enabling AI to anticipate and respond to human needs by
+    understanding human intent and goals. While humans are extensively trained to understand the...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101167442

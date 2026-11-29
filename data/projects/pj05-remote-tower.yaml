@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/730195.json.
+id: pj05-remote-tower
+draft: true
+acronym: PJ05 Remote Tower
+title:
+  en: Remote Tower for Multiple Airports
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-11-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "730195"
+summary:
+  en: '"Cost-effectiveness, clearly described in the topic SESAR.IR-VLD.Wave1-08-2015 as the main key
+    performance area (KPA), is the principal KPA addressed by “PJ05 Remote Tower” project. It
+    proposes the development of a remotely provided aerodrome air traffic service by a...'
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/730195

@@ -1,0 +1,396 @@
+{
+  "grant_id": "730195",
+  "acronym": "PJ05 Remote Tower",
+  "title": "Remote Tower for Multiple Airports",
+  "teaser": "\"Cost-effectiveness, clearly described in the topic SESAR.IR-VLD.Wave1-08-2015 as the main key performance area (KPA), is the principal KPA addressed by “PJ05 Remote Tower” project. It proposes the development of a remotely provided aerodrome air traffic service by a...",
+  "objective": "\"Cost-effectiveness, clearly described in the topic SESAR.IR-VLD.Wave1-08-2015 as the main key performance area (KPA), is the principal KPA addressed by “PJ05 Remote Tower” project. It proposes the development of a remotely provided aerodrome air traffic service by a \"\"multiple\"\" and/or \"\"center\"\" setting. Those settings help to combine ATS services from various aerodromes in a centralized control room  independent on airport location in order to make use of the valuable resource ATS provider more efficiently. “Single” remote tower settings have already been deployed in former project, but most significant impacts in cost-effectiveness are to be expected with multiple and/or center settings that was only partly covered so far and needs immediate development effort to deploy it short term. PJ05 will bring the multiple/center concept to a higher matured level. In the end, the passengers will benefit from: More cost-effective aerodrome ATS would allow rural, less frequented airports to work cost-effective and to keep them in operations or even to increase the service levels for more day hours operations or even to upgrade non-controlled to controlled airports. All this would contribute to a better passenger comfort in terms of shorter travel times and better point to point connections.\nThe PJ05 aim attracted plenty of European organisations to participate: ANSPs, industries, R&D and airport stakeholder intends to provide their specific competences to broaden the operational needs and technological expertises. The PJ05 variety of partners and validation activities will help to adequately reflect the variety of operational needs and technical solutions which in the end of the project will consolidate into a harmonized and widely accepted SESAR2020 PJ05 solution. The complete work is structured in a very collaborative way throughout all work packages and will ensure the transfer of knowledge and know-how between all participants and external to SESAR2020 projects.\n\"",
+  "start": "2016-11-01",
+  "end": "2019-11-30",
+  "status": "CLOSED",
+  "total_cost": 13877477,
+  "ec_max_contribution": 9013121,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-08-2015",
+    "title": "Remote Tower for Multiple Airports"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/730195",
+  "doi": "10.3030/730195",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 1992700
+  },
+  "participants": [
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 150150
+    },
+    {
+      "cordis_id": "924404957",
+      "name": "NAV CANADA",
+      "short": null,
+      "country": "CA",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 1040000
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 355125
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 252001
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 35000
+    },
+    {
+      "cordis_id": "999980761",
+      "name": "STIFTELSEN SINTEF",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 12625
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 315000
+    },
+    {
+      "cordis_id": "998683871",
+      "name": "SAAB KOCKUMS AKTIEBOLAG",
+      "short": null,
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 190885
+    },
+    {
+      "cordis_id": "923657475",
+      "name": "FREQUENTIS ROMANIA SRL",
+      "short": "FREQUENTIS ROMANIA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 87500
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 312375
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952375586",
+      "name": "INDRA NAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 680221
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 1245325
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1072501
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 21100
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 171465
+    },
+    {
+      "cordis_id": "996227928",
+      "name": "MICROSTEP-MIS SPOL SRO",
+      "short": "MICROSTEP - MIS",
+      "country": "SK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 267150
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 1992700
+    },
+    {
+      "cordis_id": "917812546",
+      "name": "AVINOR FLYSIKRING AS",
+      "short": "AVINOR",
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 812000
+    },
+    {
+      "cordis_id": "917947861",
+      "name": "SEARIDGE TECHNOLOGIES INC.",
+      "short": null,
+      "country": "CA",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ.05-02: V2 Data Pack",
+      "description": "Development and update of V2 OSEDSPRINTEROP for solution 02 at V2 maturity for SDM0208 This activity will consist on the development of operational safety performance and interoperability requirements Initial versions of OSEDSPRINTEROP will be prepared as input to the validation plan VALP and an initial set of technical requirements TS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c1a64a52&appId=PPGMS",
+      "date": "2022-09-14"
+    },
+    {
+      "title": "Solution PJ.05-05: TRL4 Data Pack",
+      "description": "D51 Solution PJ0505 TRL4 Data PackinclD51002 TS PJ0505 TRL4 finalD51004 TVALP PJ0505 TRL4 finalD51006 AN EXE0505TRL451LPS finalD51005 TVALR PJ0505 TRL4 finalD51007 PJ0505 CBA TRL4D51008 TVALP PJ0505 TRL6 interim",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8ef6366&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Solution PJ.05-03: V2 Data Pack",
+      "description": "Development and update of V2 OSEDSPRINTEROP for solution 03 at V2 maturity for SDM0209 and SDM0210 This activity will consist of the development of operational safety performance and interoperability requirements Initial versions of OSEDSPRINTEROP will be prepared as input to the validation plan VALP and an initial set of technical requirements TS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9cad79a&appId=PPGMS",
+      "date": "2022-09-16"
+    },
+    {
+      "title": "Solution PJ.05-02: V3 Data Pack",
+      "description": "Development and update of V3 OSEDSPRINTEROP for solution 02 at V3 maturity for SDM0207 and SDM0208 This activity will consist on the development of operational safety performance and interoperability requirements Initial versions of OSEDSPRINTEROP will be prepared as input to the validation plan VALP and an initial set of technical requirements TS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d2b1bcd5&appId=PPGMS",
+      "date": "2022-09-14"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ05 Remote Tower (Remote Tower for Multiple Airports)",
+      "url": "https://cordis.europa.eu/project/id/730195/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

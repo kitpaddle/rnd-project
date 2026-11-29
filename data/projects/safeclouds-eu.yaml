@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/724100.json.
+id: safeclouds-eu
+draft: true
+acronym: SafeClouds.eu
+title:
+  en: Data-driven research addressing aviation safety intelligence
+status: completed
+period:
+  start: 2016-10-01
+  end: 2019-09-30
+funding:
+  - funder: european-commission
+    programme: Horizon 2020
+    grant_id: "724100"
+summary:
+  en: SafeClouds is a research project supported by EASA and powered by a full spectrum of aviation
+    stakeholders (Airlines, Airports, ANSPs, Eurocontrol, Research Entities, Safety Agencies) that
+    develops cutting-edge technologies for aviation safety assurance in a cost-effective...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/724100

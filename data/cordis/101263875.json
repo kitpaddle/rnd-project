@@ -1,0 +1,155 @@
+{
+  "grant_id": "101263875",
+  "acronym": "SPESAR",
+  "title": "Space-based Presicion & Exact Surveillance with multilAteRation as a Service",
+  "teaser": "\"The SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service) project directly addresses Work Area WA3.2, “Enhanced CNS capabilities” of the IR02 Work Programme, with a focus on two R&I needs: “Satellite based multilateration (MLAT)”, and...",
+  "objective": "\"The SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service) project directly addresses Work Area WA3.2, “Enhanced CNS capabilities” of the IR02 Work Programme, with a focus on two R&I needs: “Satellite based multilateration (MLAT)”, and “CNS as a service\"\", targeting to raise up to TRL6 the IR-3-09 “Surveillance capabilities to increase ATM system robustness” and IR-3-01 “Resilient integrated Surveillance as a service” development actions.\nSPESAR leverages the outcomes of the ESA EURIALO project, a major space-centric initiative conducted by the same core partners, and intends to bring benefits to ANSPs through four main ambitions: \n-\tdelivering by 2030-40 a global, space-based surveillance MLAT service, highly resilient to GNSS jamming and spoofing, certified for ATC separation\n-\tpaving the way for the defragmentation of ATC Surveillance assets, as a strong move towards the Digital Sky.\n-\tenabling for the future optimization of Surveillance infrastructures, through the flexible combination of terrestrial and space assets\n-\tcreating the basis of a global, EU-centric sovereign ATC surveillance infrastructure, securing the future of the wider EU aviation ecosystem in a changing geopolitical environment.\nSPESAR will therefore address the following objectives:\n-\tconsolidate the operational needs of ANSPs, and further possible users, e.g. Military\n-\tdevelop a new SESAR Solution, the “Integrated Space & Ground Surveillance”, delivering a “Space-MLAT” service and an “Integrated Surveillance” service\n-\tperform an end-to-end validation of the new services, on multiple use cases in various operational environments  \n-\tassess their business perspective through a CBA, and prepare for future operations through a certification roadmap\nSPESAR involves a core team of 6 ATM, Space and ICT industry players, a panel of 11 ANSPs from Europe and Asia, and an External Advisory Board involving Eurocontrol and ESA.\"",
+  "start": "2026-06-01",
+  "end": "2029-05-31",
+  "status": "TERMINATED",
+  "total_cost": 0,
+  "ec_max_contribution": 8256810,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA3-2",
+    "title": "Enhanced CNS capabilities"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101263875",
+  "doi": "10.3030/101263875",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 413137
+  },
+  "participants": [
+    {
+      "cordis_id": "953538325",
+      "name": "ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+      "short": "ROMATSA RA",
+      "country": "RO",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 209493
+    },
+    {
+      "cordis_id": "869478416",
+      "name": "Perusahaan Umum Lembaga Penyelenggara Pelayanan Navigasi Penerbangan Indonesia",
+      "short": "AirNav Indonesia",
+      "country": "ID",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 106421
+    },
+    {
+      "cordis_id": "868732292",
+      "name": "CIVIL AVIATION AUTHORITY MALAYSIA",
+      "short": null,
+      "country": "MY",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 112769
+    },
+    {
+      "cordis_id": "995925967",
+      "name": "THALES ITALIA SPA",
+      "short": "THALIT",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1107779
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 347550
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 4329023
+    },
+    {
+      "cordis_id": "969294229",
+      "name": "EUROPEAN SATELLITE SERVICES PROVIDER SAS",
+      "short": "ESSP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 631255
+    },
+    {
+      "cordis_id": "893684475",
+      "name": "FINTRAFFIC LENNONVARMISTUS OY",
+      "short": null,
+      "country": "FI",
+      "role": "partner",
+      "ec_contribution": 199019
+    },
+    {
+      "cordis_id": "999908205",
+      "name": "THALES ALENIA SPACE FRANCE SAS",
+      "short": "THALES ALENIA SPACE FRANCE",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 800366
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 413137
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "other",
+      "ec_contribution": null
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service)",
+      "url": "https://cordis.europa.eu/project/id/101263875/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

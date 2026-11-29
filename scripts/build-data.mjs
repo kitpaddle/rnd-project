@@ -63,6 +63,16 @@ const isDate = (v) => v instanceof Date || /^\d{4}-\d{2}-\d{2}$/.test(String(v))
 const toDate = (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : v == null ? null : String(v))
 const hasText = (t) => t && typeof t === 'object' && (t.sv || t.en)
 
+// CORDIS-cache (skapas av scripts/import-cordis.mjs)
+const cordisDir = join(dataDir, 'cordis')
+const cordis = new Map()
+try {
+  for (const f of readdirSync(cordisDir).filter((f) => f.endsWith('.json'))) {
+    const c = JSON.parse(readFileSync(join(cordisDir, f), 'utf8'))
+    cordis.set(String(c.grant_id), c)
+  }
+} catch { /* ingen cache än */ }
+
 const projectDir = join(dataDir, 'projects')
 const files = readdirSync(projectDir).filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))
 
@@ -83,14 +93,23 @@ const projects = files.map((f) => {
   }
   if (!p.funding?.length) err(file, 'funding saknas')
 
+  // CORDIS-fakta för EU-projekt (via grant_id)
+  const cordisFacts = (p.funding ?? []).map((fu) => fu.grant_id && cordis.get(String(fu.grant_id))).filter(Boolean)
+  for (const fu of p.funding ?? []) {
+    if ((fu.funder === 'sesar-ju' || fu.funder === 'european-commission') && fu.grant_id && !cordis.has(String(fu.grant_id)))
+      hints.push(`${file}: grant_id ${fu.grant_id} saknas i data/cordis – kör npm run import:cordis`)
+  }
+
+  // Organisationer: handskrivna (organisations) + deltagare från CORDIS
   const orgs = p.organisations ?? []
   for (const o of orgs) {
     if (!known.org.has(o.org)) err(file, `organisation "${o.org}" finns inte i organisations.yaml`)
     if (!ENUMS.orgRole.includes(o.role)) err(file, `organisation ${o.org}: ogiltig roll "${o.role}"`)
   }
-  if (!orgs.some((o) => o.org === 'lfv')) err(file, 'LFV saknas i organisations')
+  const lfvInCordis = cordisFacts.some((c) => c.lfv?.role)
+  if (!lfvInCordis && !orgs.some((o) => o.org === 'lfv')) err(file, 'LFV saknas i organisations')
 
-  if (!p.flagships?.length) err(file, 'minst ett flaggskepp krävs')
+  if (!p.draft && !p.flagships?.length) err(file, 'minst ett flaggskepp krävs (eller draft: true)')
   for (const x of p.flagships ?? []) if (!known.flagship.has(x)) err(file, `okänt flaggskepp "${x}"`)
   for (const x of p.cp1 ?? []) if (!known.cp1.has(x)) err(file, `okänd CP1-funktion "${x}"`)
   for (const a of p.sdo_assessed ?? []) {
@@ -142,6 +161,7 @@ const projects = files.map((f) => {
     period: { start: toDate(p.period?.start), end: toDate(p.period?.end) },
     documents: (p.documents ?? []).map((d) => ({ ...d, date: toDate(d.date) })),
     last_verified: toDate(p.last_verified),
+    cordis: cordisFacts,
     derived: { sdo_links: sdoLinks, sdos, cp2, led_to: [] },
     _file: file,
   }
@@ -178,7 +198,8 @@ if (errors.length) {
 }
 
 for (const h of hints) console.log(`  ℹ ${h}`)
-console.log(`✓ ${projects.length} projekt, ${reference.sdo.length} SDO:er, ${reference.organisations.length} organisationer`)
+const drafts = projects.filter((p) => p.draft).length
+console.log(`✓ ${projects.length} projekt (${drafts} utkast), ${reference.sdo.length} SDO:er, ${reference.organisations.length} organisationer`)
 
 if (!checkOnly) {
   const outDir = join(root, 'src', 'generated')

@@ -1,0 +1,142 @@
+{
+  "grant_id": "101290769",
+  "acronym": "EvoFLIGHT",
+  "title": "EVOLUTIONARY FRAMEWORK FOR LOAD-AWARE IN-COCKPIT GUIDANCE TOWARDS HIGHLY-AUTOMATED ATC OPERATIONS IN TMAS AND ON THE AIRPORT SURFACE",
+  "teaser": "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable workload for pilots and air traffic controllers (ATCOs). This transition demands new...",
+  "objective": "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable workload for pilots and air traffic controllers (ATCOs). This transition demands new avionics, advanced HMIs, AI-based assistants, and redesigned air/ground procedures to safeguard human oversight, particularly during critical phases such as Terminal Manoeuvring Areas (TMAs) and taxiing. EvoFLIGHT responds to this challenge by delivering an evolutionary framework for cockpit automation, human–AI teaming, and integration with ATM systems.\n\nEvoFLIGHT aims to develop load-aware, certifiable in-cockpit guidance and assistance that:\n• maintain or enhance safety in multi-crew and SiPO settings;\n• reduce cognitive workload and improve response times, even in emergencies;\n• ensure transparent, explainable automation aligned with EASA’s AI Roadmap;\n• scale across commuter, business, and mainline aircraft.\n\nThe project will advance AI-based pilot state monitoring, trajectory prediction, fault-tolerant flight control, and automated take-off/landing to address SiPO risks such as missing cross-checks or incapacitation. Adaptive AI assistants will dynamically allocate ATM-related tasks using physiological and contextual cues. A Flight-Deck ATM Assistant (FDAA) will provide multimodal CPDLC/voice interfaces, tactical trajectory management, “what-if” clearance analysis, and digital support for sustainable taxiing, wake-vortex avoidance, and low-visibility operations. EvoFLIGHT will also extend ATS B2 CPDLC to tactical taxi/departure clearances with push-to-load functionality and automate QNH transmission to eliminate a persistent source of error.",
+  "start": "2026-10-01",
+  "end": "2029-09-30",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 5736754,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA5-1",
+    "title": "Increased automation assistance for the pilot for ATM tasks"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101290769",
+  "doi": "10.3030/101290769",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 380144
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 237475
+    },
+    {
+      "cordis_id": "999484994",
+      "name": "ATHENS INTERNATIONAL AIRPORT S.A.",
+      "short": "DIETHNIS AEROLIMENAS ATHINON AE",
+      "country": "EL",
+      "role": "partner",
+      "ec_contribution": 114100
+    },
+    {
+      "cordis_id": "937877190",
+      "name": "INNOVACION Y GESTION EN NAVEGACION AEREA SL",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 175194
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 2003137
+    },
+    {
+      "cordis_id": "884862131",
+      "name": "UKRAINIAN STATE AIR TRAFFIC SERVICES ENTERPRISE",
+      "short": null,
+      "country": "UA",
+      "role": "partner",
+      "ec_contribution": 73507
+    },
+    {
+      "cordis_id": "999848744",
+      "name": "CESKE VYSOKE UCENI TECHNICKE V PRAZE",
+      "short": "CVUT",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 296249
+    },
+    {
+      "cordis_id": "973862153",
+      "name": "F.U.N.K.E. AVIONICS GMBH",
+      "short": "FAV",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 332054
+    },
+    {
+      "cordis_id": "922644213",
+      "name": "AGENTFLY TECHNOLOGIES SRO",
+      "short": null,
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 223125
+    },
+    {
+      "cordis_id": "869618678",
+      "name": "Baykar Piaggio Aerospace spa",
+      "short": null,
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 178500
+    },
+    {
+      "cordis_id": "914300273",
+      "name": "UPVISION S.R.O.",
+      "short": null,
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 78243
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 380144
+    },
+    {
+      "cordis_id": "999630009",
+      "name": "UNIVERSITAET DER BUNDESWEHR MUENCHEN",
+      "short": "UniBw M",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 356109
+    },
+    {
+      "cordis_id": "999853206",
+      "name": "JULIUS-MAXIMILIANS-UNIVERSITAT WURZBURG",
+      "short": "UNI WUERZBURG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 392142
+    },
+    {
+      "cordis_id": "874051772",
+      "name": "3T-IM INNOVATION MACHINE GMBH",
+      "short": "3T-IM",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 896777
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

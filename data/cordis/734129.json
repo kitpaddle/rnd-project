@@ -1,0 +1,292 @@
+{
+  "grant_id": "734129",
+  "acronym": "PJ06 ToBeFREE",
+  "title": "Trajectory based Free Routing",
+  "teaser": "The Free Routing concept enables Airspace Users (AU) to fly as close as possible to their preferred trajectory, without being constrained by fixed airspace structures or fixed route networks.Free Routing (FR) implementation represents a step towards a less fragmented European...",
+  "objective": "The Free Routing concept enables Airspace Users (AU) to fly as close as possible to their preferred trajectory, without being constrained by fixed airspace structures or fixed route networks.\nFree Routing (FR) implementation represents a step towards a less fragmented European airspace foreseen by Single European Sky (SES) and provides the AUs with the possibility to fly their user preferred routes in accordance with their business needs or mission requirements.  FR will result in a seamless airspace enabling more efficient flight, a reduction in AU costs and will promote cheaper travel, increasing personal mobility and trade. In addition, implementing Free Routing Airspace (FRA) will reduce the greenhouse gas emissions that currently contribute to global warming, thereby creating a greener airspace.\n\nFR was addressed within the SESAR 1 programme but additional R&D activities are required to support the implementation of FRA in high and very high complexity airspace (The EU Regulation No 716/2014 mandates FRA above FL 310 from 1 January 2022) and also to extend this implementation below FL310 thereby allowing other AUs to benefit (The European Air Traffic Management Master Plan version 2015 identifies the need for R&D work to support the management of performance-based Free Routing in lower airspace)\n\nThe partners in PJ06 will validate both the benefit to AUs and the impact on ATM of this extension of FRA into complex airspace and lower vertical limits through modelling and Real Time Simulations.  The results will seek to provide evidence that FRA can be implemented, cost effectively, in all the SES airspace.\n \nThe PJ06 Consortium involves key stakeholders of ground industry, Air Navigation Services Providers, universities and EUROCONTROL and includes a wide range of expertise and competence, all committed to delivering high-quality results.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 9722503,
+  "ec_max_contribution": 5965008,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-13-2015",
+    "title": "Trajectory Based Free Routing"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/734129",
+  "doi": "10.3030/734129",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 70000
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 66500
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 823384
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 963200
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 1007881
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 428505
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 733669
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 234019
+    },
+    {
+      "cordis_id": "999886186",
+      "name": "POLITECHNIKA RZESZOWSKA IM IGNACEGO  LUKASIEWICZA PRZ",
+      "short": "PRZ",
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941846236",
+      "name": "KONTROLA LETENJE SRBIJE I CRNE GORESMATSA DOO BEOGRAD",
+      "short": "SERBIA AND MONTENEGRO AIR TRAFFIC SERVICES SMATSALLC",
+      "country": "RS",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 6300
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 617907
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 444017
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999578890",
+      "name": "METEO-FRANCE",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 436151
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 133476
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 70000
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ06-02 V2 Data Pack",
+      "description": "Solution PJ06-02 V2 Data Pack content:\n•\tOSED/SPR/INTEROP V2\n•\tReport of Technical specification (TS) and Interface requirements (IRS) check\n•\tCBA V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9205f15&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ06-02 V1 Data Pack",
+      "description": "Solution PJ06-02 V1 Data Pack content:\n- OSED V1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b993e848&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6524cc&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ06-01 V3 Data Pack",
+      "description": "Solution PJ06-01 V3 Data Pack content:\n•\tOSED/SPR/INTEROP V3\n•\tReport of Technical specification (TS) and Interface requirements (IRS) check  \n•\tCBA V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c978eae4&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ06 ToBeFREE (Trajectory based Free Routing)",
+      "url": "https://cordis.europa.eu/project/id/734129/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

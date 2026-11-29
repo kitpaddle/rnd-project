@@ -1,0 +1,160 @@
+{
+  "grant_id": "892970",
+  "acronym": "MAHALO",
+  "title": "Modern ATM via Human/Automation Learning Optimisation",
+  "teaser": "MAHALO asks a simple but profound question: in the emerging age of Machine Learning (ML), should we be developing automation that matches human behavior (i.e., conformal), or automation that is understandable to the human (i.e., transparent)? Further, what tradeoffs exist, in...",
+  "objective": "MAHALO asks a simple but profound question: in the emerging age of Machine Learning (ML), should we be developing automation that matches human behavior (i.e., conformal), or automation that is understandable to the human (i.e., transparent)? Further, what tradeoffs exist, in terms of controller trust, acceptance, and performance? To answer these questions, MAHALO will:\n• Develop an individually-tuned ML system comprised of layered deep learning and reinforcement models, trained on controller performance (context-specific solutions), strategies (eye tracking), and physiological data, which learns to solve ATC conflicts;\n• Couple this to an enhanced en-route CD&R prototype display to present machine rationale with regards to ML output;\n• Evaluate in realtime simulations the relative impact of ML conformance, transparency, and traffic complexity, on controller understanding, trust, acceptance, workload, and performance; and\n• Define a framework to guide design of future AI systems, including guidance on the effects of conformance, transparency, complexity, and non-nominal conditions.\nBuilding on the collective experience within the team, past research, and recent advances in the areas of ML and ecological interface design (EID), MAHALO will take a bold step forward: to create a system that learns from the individual operator, but also provides the operator insight into what the machine has learnt. Several models will be trained and evaluated to reflect a continuum from individually-matched to group-average. Most recent work in areas of automation transparency, Explainable AI (XAI) and ML interpretability will be explored to afford understanding of ML advisories. The user interface will present ML outputs, in terms of: current and future (what-if) traffic patterns; intended resolution maneuvers; and rule-based rationale. The project’s output will add knowledge and design principles on how AI and transparency can be used to improve ATM performance, capacity, and safety.",
+  "start": "2020-06-01",
+  "end": "2022-11-30",
+  "status": "CLOSED",
+  "total_cost": 997213,
+  "ec_max_contribution": 997213,
+  "call": "H2020-SESAR-2019-2",
+  "topic": {
+    "id": "H2020_SESAR-ER4-01-2019",
+    "title": "Digitalisation and Automation principles for ATM"
+  },
+  "programme": "SESAR 2020 Exploratory Research (ER4)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/892970",
+  "doi": "10.3030/892970",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 150680
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 188450
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "coordinator",
+      "ec_contribution": 193125
+    },
+    {
+      "cordis_id": "927646988",
+      "name": "CHPR CENTER FOR HUMAN PERFORMANCE RESEARCH BV",
+      "short": "CHPR CENTER FOR HUMAN PERFORMANCE RESEARCH",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 199275
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 150680
+    },
+    {
+      "cordis_id": "999977366",
+      "name": "TECHNISCHE UNIVERSITEIT DELFT",
+      "short": "TU Delft",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 265683
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Machine Learning report",
+      "description": "D3.1 will document the development and tuning of the component SL and RL models, their integration into a hybrid ML system, the synthetic traffic generator capability, HITL runs, and analysis of both ML system performance and participant subjective data.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e325481a&appId=PPGMS",
+      "date": "2021-11-17"
+    },
+    {
+      "title": "Analysis & report, Sim 1",
+      "description": "A full report on the setup and results of Sim 1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e8899319&appId=PPGMS",
+      "date": "2022-03-17"
+    },
+    {
+      "title": "Concept report",
+      "description": "The D2.2 report will present the MAHALO ATM concept of operations, including anticipated human roles and information requirements, and candidate test protocols.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ddfe2b7e&appId=PPGMS",
+      "date": "2021-08-20"
+    },
+    {
+      "title": "Final Project Results Report",
+      "description": "In addition to documenting project activities developments results and conclusions this final report will also provide a framework of specific guidelines for designing future automation and a set of recommendations for followup dissemination and exploitation especially with respect to relevant other domains",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f73e3801&appId=PPGMS",
+      "date": "2023-02-10"
+    },
+    {
+      "title": "E-UI validation report",
+      "description": "This report will document the low fidelity validation of the E-UI.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e1a62c3c&appId=PPGMS",
+      "date": "2021-09-29"
+    },
+    {
+      "title": "Project website",
+      "description": "A project website will be established within one month of the kickoff meeting, and will contain at a minimum links to news items of relevance, project results, project calendar, related project links, and demonstration media (images and or video links).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d4315d7e&appId=PPGMS",
+      "date": "2020-01-01"
+    },
+    {
+      "title": "Machine Learning demonstrator",
+      "description": "A related but standalone deliverable D32 which presents the software realization of the hybrid ML modelSince this will be intended for demonstration purposes only it is anticipated that this will be a playback only noninteractive presentation",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e8b7e942&appId=PPGMS",
+      "date": "2022-04-20"
+    },
+    {
+      "title": "Integrated State-of-the-Art Review",
+      "description": "This deliverable will present an integrated report on the output of the human performance- and ML reviews, highlighting the latest theoretical and empirical work into each. T1.1 and T1.2 effort will also feed directly into the production of D2.2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d6d6b786&appId=PPGMS",
+      "date": "2020-12-15"
+    },
+    {
+      "title": "1st Workshop report",
+      "description": "Reports will be issued within one month of completion of each of the two workshops Contents would cover at a minimum agenda participants links to any public access documents or materials discussed Minutes of the workshop and a summary of action items",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e7cc1fa4&appId=PPGMS",
+      "date": "2022-02-10"
+    },
+    {
+      "title": "2nd Workshop report",
+      "description": "Reports will be issued within one month of completion of each of the two workshops Contents would cover at a minimum agenda participants links to any public access documents or materials discussed Minutes of the workshop and a summary of action items",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ee02a259&appId=PPGMS",
+      "date": "2022-07-07"
+    },
+    {
+      "title": "Field simulation report",
+      "description": "A full report on the setup and results of Sims 2A and 2B",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f115f882&appId=PPGMS",
+      "date": "2022-10-06"
+    },
+    {
+      "title": "Experimental design document",
+      "description": "Documenting the experimental design variables test procedures methods materials and analysis routines for the closed loop simulation 2A Notice that amendments might have to be made to simulation 2B design based on the outcome of simulation 2A",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e6995908&appId=PPGMS",
+      "date": "2022-02-04"
+    },
+    {
+      "title": "E-UI design document and demonstrator",
+      "description": "This report will document design choices, implementation details, and also include a non-interactive video playback of the E-UI, for demonstration purposes.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e1a63439&appId=PPGMS",
+      "date": "2021-09-29"
+    },
+    {
+      "title": "Analysis & report, integration",
+      "description": "Documenting the integration activities of WP5",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e5cc5bd2&appId=PPGMS",
+      "date": "2022-01-17"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 2 - MAHALO (Modern ATM via Human/Automation Learning Optimisation)",
+      "url": "https://cordis.europa.eu/project/id/892970/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

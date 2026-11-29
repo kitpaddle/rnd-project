@@ -1,0 +1,175 @@
+{
+  "grant_id": "101114635",
+  "acronym": "SEC-AIRSPACE",
+  "title": "Cyber SECurity Risk Assessment in virtualized AIRSPACE scenarios and stakeholders’ awareness of building resilient ATM",
+  "teaser": "The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks of virtualization and increased data-sharing between all components of the ATM infrastructure and the relevant stakeholders. The project will enhance the state-of-the-art security...",
+  "objective": "The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks of virtualization and increased data-sharing between all components of the ATM infrastructure and the relevant stakeholders. The project will enhance the state-of-the-art security risk assessment methodology(ies) currently adopted in ATM with prominent cyber security components. Further, the project will investigate the potential of applying the concept of People Analytics (PA) to increase cyber security awareness in ATM organizations. The project results will be validated and demonstrated through two realistic use cases, involving relevant stakeholders.",
+  "start": "2023-09-01",
+  "end": "2026-02-28",
+  "status": "SIGNED",
+  "total_cost": 999765,
+  "ec_max_contribution": 999764,
+  "call": "HORIZON-SESAR-2022-DES-ER-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-ER-01-WA1-4",
+    "title": "Fundamental Science and Outreach for Virtualisation and Cyber-secure Data Sharing"
+  },
+  "programme": "SESAR 3 – Exploratory Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114635",
+  "doi": "10.3030/101114635",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 62500
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 95000
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 134500
+    },
+    {
+      "cordis_id": "999647178",
+      "name": "CEFRIEL SOCIETA CONSORTILE A RESPONSABILITA LIMITATA SOCIETA BENEFIT",
+      "short": "CEFRIEL",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 99250
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "coordinator",
+      "ec_contribution": 227125
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 160702
+    },
+    {
+      "cordis_id": "996313288",
+      "name": "ADVANCED LABORATORY ON EMBEDDED SYSTEMS SRL",
+      "short": "ALES",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 85687
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 62500
+    },
+    {
+      "cordis_id": "905493546",
+      "name": "ZENABYTE SRL",
+      "short": null,
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 91250
+    },
+    {
+      "cordis_id": "926959355",
+      "name": "SKYWAY AIR NAVIGATION SEVICES SA",
+      "short": "Skyway",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 43750
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Communication, dissemination and exploitation plan (final)",
+      "description": "Plan for dissemination and exploitation including communication activities (final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e528a468ed&appId=PPGMS",
+      "date": "2026-04-06"
+    },
+    {
+      "title": "Exploratory Research Report (ERR)",
+      "description": "Consolidates the results obtained by the exploratory research activities once the validation activities, experiments, etc. have been completed.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e525018a06&appId=PPGMS",
+      "date": "2025-11-24"
+    },
+    {
+      "title": "Concept Outline: Holistic and dynamic security risk assessment for the ATM domain (draft)",
+      "description": "High level description of the concepts developed in WP1, with identification of potential benefits and associated risks (draft version).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5153758b1&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Concept Outline: Personalised cyber security training and awareness for ATM actors (final)",
+      "description": "High level description of the concepts developed in WP2, with identification of potential benefits and associated risks (final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e525017f7b&appId=PPGMS",
+      "date": "2025-11-24"
+    },
+    {
+      "title": "Data management plan (intermediate)",
+      "description": "Describes how to manage data during the project and after it has finished (intermediate version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5114b84b1&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Concept Outline: Personalised cyber security training and awareness for ATM actors (Draft)",
+      "description": "High level description of the concepts developed in WP2, with identification of potential benefits and associated risks (draft version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e515375d6a&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Exploratory Research Plan (ERP)",
+      "description": "Describes the way in which the use-case based validation activities are to be prepared and executed to achieve the validation objectives of the exploratory research results.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5153753ab&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Communication, dissemination and exploitation plan (initial)",
+      "description": "Plan for dissemination and exploitation including communication activities (draft version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50e80292b&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Communication, dissemination and exploitation plan (intermediate)",
+      "description": "Plan for dissemination and exploitation including communication activities (intermediate version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5114c6fe4&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Concept Outline: Holistic and dynamic security risk assessment for the ATM domain (final)",
+      "description": "High level description of the concepts developed in WP1, with identification of potential benefits and associated risks (final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52501888f&appId=PPGMS",
+      "date": "2025-11-24"
+    },
+    {
+      "title": "Data management plan (initial)",
+      "description": "Describes how to manage data during the project and after it has finished (draft version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50522b433&appId=PPGMS",
+      "date": "2025-06-25"
+    },
+    {
+      "title": "Data management plan (final)",
+      "description": "Describes how to manage data during the project and after it has finished (final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52175d0fe&appId=PPGMS",
+      "date": "2025-11-24"
+    }
+  ],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

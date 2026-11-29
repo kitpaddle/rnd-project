@@ -1,0 +1,142 @@
+{
+  "grant_id": "101286541",
+  "acronym": "HAVEN",
+  "title": "Highly Automated and Virtualised ATS Platform for EN-route and TMA Operations",
+  "teaser": "The HAVEN project aims to demonstrate the next generation of Air Traffic Services (ATS) platform for EN-ROUTE and Terminal Manoeuvring Area (TMA) operations. It involves key industry partners and major European Air Navigation Service Providers (ANSPs), addressing several...",
+  "objective": "The HAVEN project aims to demonstrate the next generation of Air Traffic Services (ATS) platform for EN-ROUTE and Terminal Manoeuvring Area (TMA) operations. It involves key industry partners and major European Air Navigation Service Providers (ANSPs), addressing several topics including Artificial Intelligence, open architecture, flexible deployment, and Air Traffic Management (ATM) in the cloud. The project supports concepts like trajectory-based operations, demand capacity balancing, and environmentally friendly operations. It will also consider safety, cyber-security, standardisation, and certification with EASA support.\n\nThe project is organized into two technological solutions:\nTS-1 “ATS platform support to advanced operational concepts in EN-ROUTE and TMA” focuses on supporting the operational concepts defined for EN-ROUTE and TMA. \nThese will be defined in other WAs of the SESAR3 IR2 call, such as TBO, DCB, Civil/Military coordination etc. This solution will cover the way that the platform supports these different concepts and they will be prototyped and validated through real time simulations, with human in the loop (with ATC controllers involved).\nTS-2 “Next generation architecture and deployment architecture for ATS platform” is more technical and  linked to the architecture, infrastructure and deployment patterns and intends to cover the impacts of the new service delivery model in the architecture.\nTransition aspects, as per the new service delivery model recommendation task force, will be studied to clarify how these services can be packaged to allow a smooth transition.\nMoreover, third parties services interchangability will be validated through a cross-project experimentation, and the benefit from the Cloud-ready platform, going one step further to implement different ways of deployment, taking advantage of the flexibility it offers, will be demonstrated.",
+  "start": "2026-09-01",
+  "end": "2029-08-31",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 27499897,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA3-1",
+    "title": "Next generation ATS platforms for en-route and TMA operations"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101286541",
+  "doi": "10.3030/101286541",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 536633
+  },
+  "participants": [
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 116293
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "partner",
+      "ec_contribution": 116664
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 91883
+    },
+    {
+      "cordis_id": "890100228",
+      "name": "S.I.T.T.I. SPECIALE IMPIANTI TELESCRIVENTI TELEFONICI INTERNI SPA",
+      "short": "SITTI",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1950060
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1239700
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 116664
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2348326
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 17957317
+    },
+    {
+      "cordis_id": "881850281",
+      "name": "THE IRISH AIR NAVIGATION SERVICE",
+      "short": "AIRNAV IRELAND",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 116666
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 105000
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 116666
+    },
+    {
+      "cordis_id": "951375807",
+      "name": "SOPRA STERIA GROUP",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2288024
+    },
+    {
+      "cordis_id": "999751938",
+      "name": "THALES",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 400000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 536633
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

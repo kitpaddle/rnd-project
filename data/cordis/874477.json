@@ -1,0 +1,638 @@
+{
+  "grant_id": "874477",
+  "acronym": "PJ02-W2 AART",
+  "title": "Airport airside and runway throughput",
+  "teaser": "To improve the efficiency and resilience of arrival and departure operations at capacity constrained airports and access to secondary airports, the project will addresses human, technical, procedural and performance aspects of the following proposed improvements: •\tAdvanced...",
+  "objective": "To improve the efficiency and resilience of arrival and departure operations at capacity constrained airports and access to secondary airports, the project will addresses human, technical, procedural and performance aspects of the following proposed improvements: \n•\tAdvanced geometric GNSS based procedures in the TMA\nThe project will enhance TMA efficiency using more GNSS and advanced PBN curved for arrival and departure operations. Development of new support tools for ATC and airspace design concepts will enable greater usage of CDO.\n•\tEvolution of separation minima for increased runway throughput\nThe project will refine separation minima as a function of the operational conditions. The most constraining minima (wake, runway occupancy,...) to be applied will be determined and ATCO support tool further developed for better separations delivery including separation delegation to the flight crew.\n•\tImproved access to secondary airports\nThe project will enhance availability and accessibility of airports with limited infrastructure in low visibility conditions. Alternative Ground Surveillance will increase runway safety and will include both ATC and A-FIS requirements as a more cost-efficient and flexible ATS provision. From an airborne perspective, Enhanced Flight Vision System and Synthetic Vision Guidance System, Combined Vision System and LPV-100 capability will enable approach and landing.\n•\tDigital evolution of integrated surface management\nThe extension of the A-SMGCS routing functions will improve tactical conflict management in the taxi phase. Optimised Routing and planning will deliver more accurate taxi times, improve predictability, minimize delays and ATCO's workload. Automation, A-CDM and Datalink will support conflict management.\n•\tSafety support tools for avoiding runway excursions\nThe project will aim to detect, prevent and alert on risks of runway excursions by synchronising air-ground information exchange about runway surface condition.",
+  "start": "2019-12-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 41624488,
+  "ec_max_contribution": 16212101,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-03-2019",
+    "title": "PJ.02 W2 Airport airside and runway throughput"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874477",
+  "doi": "10.3030/874477",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 589873
+  },
+  "participants": [
+    {
+      "cordis_id": "997953267",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "short": null,
+      "country": "US",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2761545
+    },
+    {
+      "cordis_id": "950777705",
+      "name": "INDRA BUSINESS CONSULTING SL",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999572294",
+      "name": "UNIWERSYTET WARSZAWSKI",
+      "short": "UNIWARSAW",
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924404957",
+      "name": "NAV CANADA",
+      "short": null,
+      "country": "CA",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 1185865
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 189200
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 217000
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999939051",
+      "name": "TELESPAZIO SPA",
+      "short": null,
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997626571",
+      "name": "ALTYS TECHNOLOGIES",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 997006
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 969498
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 750387
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 177308
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952375586",
+      "name": "INDRA NAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 42000
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1106478
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 2256801
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 21000
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2223307
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 315000
+    },
+    {
+      "cordis_id": "999957675",
+      "name": "DASSAULT AVIATION",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 878229
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "996227928",
+      "name": "MICROSTEP-MIS SPOL SRO",
+      "short": "MICROSTEP - MIS",
+      "country": "SK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "917851540",
+      "name": "WASKO S.A.",
+      "short": null,
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 862303
+    },
+    {
+      "cordis_id": "999939730",
+      "name": "THALES EDISOFT PORTUGAL, S.A.",
+      "short": "Thales Edisoft Portugal",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "892379922",
+      "name": "ALG GLOBAL INFRASTRUCTURE ADVISORSSLU",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 589873
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 669302
+    },
+    {
+      "cordis_id": "917947861",
+      "name": "SEARIDGE TECHNOLOGIES INC.",
+      "short": null,
+      "country": "CA",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ.02-W2-14.14 TRL4 Data Pack",
+      "description": "Data pack for the solution including VALR TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb8dfc51&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.7 V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS CBA and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb869cd6&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "Solution PJ.02-W2-25.1 V3 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fff264d3&appId=PPGMS",
+      "date": "2023-10-11"
+    },
+    {
+      "title": "Solutions PJ02-W2-14.9a and PJ02-W2-14.9b V2 Data Pack",
+      "description": "Data pack for the two solutions including VALR OSEDSPRInterop TSIRS CBA and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ff85c8f9&appId=PPGMS",
+      "date": "2024-01-24"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.3 V3 Data Pack",
+      "description": "Data pack for the solution including ALlR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f9813e4d&appId=PPGMS",
+      "date": "2023-04-29"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.2 V3 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f98134b9&appId=PPGMS",
+      "date": "2023-04-29"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.11 V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fabadf4f&appId=PPGMS",
+      "date": "2023-06-23"
+    },
+    {
+      "title": "Solution PJ.02-W2-21.1 V3 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fdb4228c&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.13 V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb8e2f97&appId=PPGMS",
+      "date": "2023-06-23"
+    },
+    {
+      "title": "Solution PJ.02-W2-21.4 V3 Data Pack",
+      "description": "Data pack for the two solutions including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fbceab4d&appId=PPGMS",
+      "date": "2023-12-19"
+    },
+    {
+      "title": "Solution PJ.02-W2-21.5 V3 Data Pack",
+      "description": "Data pack for the two solutions including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f8656eed&appId=PPGMS",
+      "date": "2023-10-20"
+    },
+    {
+      "title": "Solution PJ.02-W2-17.4a V2 Data Pack",
+      "description": "Data pack for the solution including VALR and OSEDSPRInterop",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f83e6970&appId=PPGMS",
+      "date": "2023-07-28"
+    },
+    {
+      "title": "Solution PJ.02-W2-17.4b V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f83e5f7f&appId=PPGMS",
+      "date": "2023-07-28"
+    },
+    {
+      "title": "Solutions PJ.02-W2-17.1 and PJ.02-W2-17.3 V3 Data Pack",
+      "description": "Data pack for the solutions including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd511f48&appId=PPGMS",
+      "date": "2023-06-30"
+    },
+    {
+      "title": "Solution PJ.02-W2-17.2 TRL4 Data Pack",
+      "description": "Data pack for the solution including VALR TSIRS CBA and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb8ff9ee&appId=PPGMS",
+      "date": "2023-06-23"
+    },
+    {
+      "title": "Solution PJ.02-W2-17.4c V2 Data Pack",
+      "description": "Data pack for the solution including VALR and OSEDSPRInterop",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fabaf525&appId=PPGMS",
+      "date": "2023-06-23"
+    },
+    {
+      "title": "Solutions PJ.02-W2-04.1, PJ.02-W2-04.2 and PJ.02-W2-04.3 V2 Data Pack",
+      "description": "Data pack for the three solutions including VALR OSEDSPRInterop TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb887ef7&appId=PPGMS",
+      "date": "2023-10-13"
+    },
+    {
+      "title": "Solution PJ.02-01.06 V3 Data Pack",
+      "description": "Data Pack for the solution including OSEDSPRInterop and VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f83e5cf4&appId=PPGMS",
+      "date": "2023-07-28"
+    },
+    {
+      "title": "Solutions PJ.02-W2-14.6a and PJ.02-W2-6b V2 Data Pack",
+      "description": "Data pack for the two solutions including VALR OSEDSPRInterop TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ff85cbc4&appId=PPGMS",
+      "date": "2024-01-24"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "The Final Project Report will summarise the achievements of the project describe the potential further validation activities needed and map the results documented in various deliverables",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc7b21c3&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "Solution PJ.02-W2-25.2 V1 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb8eb6b5&appId=PPGMS",
+      "date": "2023-06-23"
+    },
+    {
+      "title": "Solution PJ.02-01.04 V3 Data Pack",
+      "description": "Data Pack for the solution including OSEDSPRInterop only",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f83e5cf3&appId=PPGMS",
+      "date": "2023-07-28"
+    },
+    {
+      "title": "Solution PJ.02-W2-21.3 and 21.6 V3 Data Pack",
+      "description": "Data pack for the two solutions including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fabaf561&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.10 V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f86b2ea4&appId=PPGMS",
+      "date": "2023-10-20"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.5 V3 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fbd6cc97&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "Solution PJ.02-W2-14.8 V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS CB and VALP for next maturity level",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb86aaf0&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "Solution PJ.02-W2-17.4d V2 Data Pack",
+      "description": "Data pack for the solution including VALR OSEDSPRInterop TSIRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fabaf9a2&appId=PPGMS",
+      "date": "2023-06-23"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ02-W2 AART (Airport airside and runway throughput)",
+      "url": "https://cordis.europa.eu/project/id/874477/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/890599.json.
+id: safeland
+draft: true
+acronym: SAFELAND
+title:
+  en: SAFE LANDing through enhanced ground support
+status: completed
+period:
+  start: 2020-07-01
+  end: 2022-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Exploratory Research (ER4)
+    grant_id: "890599"
+summary:
+  en: The SAFELAND project aims at supporting flight and landing of aircraft operated by a single
+    pilot, in case of partial or total incapacitation of the pilot. SAFELAND will focus on the
+    ground side and in particular on the role ATM could have in managing the transition from a...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/890599

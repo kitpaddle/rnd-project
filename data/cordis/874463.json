@@ -1,0 +1,292 @@
+{
+  "grant_id": "874463",
+  "acronym": "PJ09-W2 DNMS",
+  "title": "Digital Network Management Services",
+  "teaser": "Project PJ09, Digital Network Management Services is focusing on improvement of the network traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace configurations, integrated network management and ATC planning (INAP) and collaborative network...",
+  "objective": "Project PJ09, Digital Network Management Services is focusing on improvement of the network traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace configurations, integrated network management and ATC planning (INAP) and collaborative network performance management.  \nThis project is structured along 3 solutions:  \n\nSolution 44 Dynamic Airspace Configurations (DAC) will address the user acceptability and operational feasibility of the proposed DAC solutions and it will focus on integration of the DAC with DCB. \n\nSolution 45 Enhanced Network Traffic Prediction and shared complexity representation aims to develop the multi-layer traffic prediction model improving the forecast in pre-tactical, early D day, tactical and execution time horizons. \n\nSolution 49 will validate an operational states prediction algorithm to anticipate the performance degradation in identified areas within the network. It will also validate the transition from local to regional measures in critical state.",
+  "start": "2019-12-01",
+  "end": "2023-03-31",
+  "status": "CLOSED",
+  "total_cost": 23794461,
+  "ec_max_contribution": 6735750,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-07-2019",
+    "title": "PJ.09 W2 Digital Network Management Services"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874463",
+  "doi": "10.3030/874463",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 35000
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 35070
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 69142
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 350000
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1221332
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 565600
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1149855
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 189000
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 555499
+    },
+    {
+      "cordis_id": "999994438",
+      "name": "OFFICE NATIONAL D'ETUDES ET DE RECHERCHES AEROSPATIALES",
+      "short": "ONERA",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1154932
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1039320
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 301000
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999939730",
+      "name": "THALES EDISOFT PORTUGAL, S.A.",
+      "short": "Thales Edisoft Portugal",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 70000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 35000
+    },
+    {
+      "cordis_id": "989482063",
+      "name": "SVEUCILISTE U ZAGREBU FAKULTET PROMETNIH ZNANOSTI",
+      "short": "FTTS",
+      "country": "HR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Data Pack PJ.09-W2-44-V3",
+      "description": "Solution PJ09W244   V3 Data Pack consisting of  OSEDSPR Technical Specs VALR CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb9459b8&appId=PPGMS",
+      "date": "2023-05-21"
+    },
+    {
+      "title": "Data Pack PJ.09-W2-45-V3",
+      "description": "Solution PJ09W245   V3 Data Pack consisting of  Initial OSEDSPR Initial Technical Specs Initial VALP",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e32ff320&appId=PPGMS",
+      "date": "2022-09-08"
+    },
+    {
+      "title": "Data Pack PJ.09-W2-49-V3",
+      "description": "Solution PJ09W249   V3 Data Pack consisting of  Initial OSEDSPR Initial Technical Specs Initial VALP",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e3304ddf&appId=PPGMS",
+      "date": "2022-09-08"
+    },
+    {
+      "title": "FPR-PJ09-W2 Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb997ffa&appId=PPGMS",
+      "date": "2023-06-13"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ09-W2 DNMS (Digital Network Management Services)",
+      "url": "https://cordis.europa.eu/project/id/874463/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

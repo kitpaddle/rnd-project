@@ -1,0 +1,234 @@
+{
+  "grant_id": "724100",
+  "acronym": "SafeClouds.eu",
+  "title": "Data-driven research addressing aviation safety intelligence",
+  "teaser": "SafeClouds is a research project supported by EASA and powered by a full spectrum of aviation stakeholders (Airlines, Airports, ANSPs, Eurocontrol, Research Entities, Safety Agencies) that develops cutting-edge technologies for aviation safety assurance in a cost-effective...",
+  "objective": "SafeClouds is a research project supported by EASA and powered by a full spectrum of aviation stakeholders (Airlines, Airports, ANSPs, Eurocontrol, Research Entities, Safety Agencies) that develops cutting-edge technologies for aviation safety assurance in a cost-effective manner. SafeClouds proposes a data-driven approach to achieve a deeper understanding of the dynamics of the system, where risks are pro-actively identified and mitigated in a continuous effort to enhance the already excellent European aviation safety records.\n\nSafeClouds develops an innovative aviation safety data analysis approach. Currently each stakeholder owns different isolated datasets and data-sharing paradigms are rare. However, the combination of those datasets is critical in discovering unknown safety hazards and in understanding and defining a performance-based system safety concept. The new data-driven paradigm, capable of extracting safety intelligence in a fast, connected and inexpensive way requires the collaboration of aviation and IT entities sharing their raw datasets, tools, techniques and information.\n\nSafeClouds high level objectives are:\n\n- To define a user-requirement driven approach for data mining in aviation safety, covering several current safety challenges within airlines and runway operations.\n- To develop novel data structures and safety intelligence representation. Given the complexity of the datasets, SafeClouds aims to solve their current challenges in data handling and knowledge discovery.\n- To develop the proof of concept and validate in a laboratory the safety data analysis paradigms, at different levels: historical analysis, predictive analytics, automatic safety data monitoring and unknown hazards identification.\n- To assemble a group of entities that encompasses the entire data-cycle for a unified, achievable vision for the future of safety analytics in Europe, including: users, data providers, data infrastructure researchers, operators and data scientists.",
+  "start": "2016-10-01",
+  "end": "2019-09-30",
+  "status": "CLOSED",
+  "total_cost": 5576289,
+  "ec_max_contribution": 5576289,
+  "call": "H2020-MG-2016-SingleStage-INEA",
+  "topic": {
+    "id": "H2020_MG-3.1-2016",
+    "title": "Addressing aviation safety challenges"
+  },
+  "programme": "Horizon 2020",
+  "funder": "european-commission",
+  "url": "https://cordis.europa.eu/project/id/724100",
+  "doi": "10.3030/724100",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 357500
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 398438
+    },
+    {
+      "cordis_id": "952587337",
+      "name": "VUELING AIRLINES SA",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 126250
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 458625
+    },
+    {
+      "cordis_id": "956762411",
+      "name": "IBERIA LINEAS AEREAS DE ESPANA SA OPERADORA",
+      "short": "IBERIA OPERADORA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 126250
+    },
+    {
+      "cordis_id": "999984059",
+      "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+      "short": "Fraunhofer",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 810389
+    },
+    {
+      "cordis_id": "999977463",
+      "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+      "short": "TUM",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 516388
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 435891
+    },
+    {
+      "cordis_id": "918350896",
+      "name": "AGENCIA ESTATAL DE SEGURIDAD AEREA",
+      "short": "SPANISH AIR SAFETY AGENCY",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 146015
+    },
+    {
+      "cordis_id": "996741349",
+      "name": "FUNDACION INSTITUTO DE INVESTIGACION INNAXIS",
+      "short": "INNAXIS",
+      "country": "ES",
+      "role": "coordinator",
+      "ec_contribution": 1129225
+    },
+    {
+      "cordis_id": "957234219",
+      "name": "AIR EUROPA LINEAS AEREAS SA",
+      "short": "AIR EUROPA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 76250
+    },
+    {
+      "cordis_id": "928976082",
+      "name": "PEGASUS HAVA TASIMACILIGI ANONIM SIRKETI",
+      "short": "PEGASUS AIRLINES",
+      "country": "TR",
+      "role": "partner",
+      "ec_contribution": 103938
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 357500
+    },
+    {
+      "cordis_id": "926937530",
+      "name": "TADOREA INNOVATION SARL",
+      "short": "TADOREA INNOVATION",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 433725
+    },
+    {
+      "cordis_id": "929052809",
+      "name": "NORWEGIAN AIR SHUTTLE ASA",
+      "short": "NORWEGIAN AIR SHUTTLE ASA",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 142000
+    },
+    {
+      "cordis_id": "999977366",
+      "name": "TECHNISCHE UNIVERSITEIT DELFT",
+      "short": "TU Delft",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 315406
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Information representation",
+      "description": "Reporting on Task 3.2 activities which aims at answering the following research questions:\n•\tCan the amount of data be reduced, without compromising subsequent analyses? For instance, reducing records (data sampling), variables (dimensionality reduction), values (data discretization)?  \n•\tShould new variables and/or better data types be created?\nThe mathematical structure for modelling the data will be chosen.",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb21030a&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "Visualisation and user experience",
+      "description": "Reporting on Task 2.3 activities aimed at:\n•\tDevelop visual metaphors able to create synergies between the human cognition and the artificial computation.\n•\tDevelop of Semantic Interaction solutions, i.e. approaches in which data are visualised in an interactive form, and the user's analytical reasoning is inferred and in turn used to steer the underlying models (Endert et al., 2012a, b; Endert et al., 2014). This can be initially achieved by coupling different controls to the parameters of the visual representation, as the parameters of the underlying analytic models are represented by the constructs of the visualisation, tacit knowledge of the user's reasoning can be inferred through inverting these analytic models. Semantic interaction also allows a more direct interaction with the information; and the creation of sets of optimal inputs, which once inserted in the system, would produce the output desired by the user in his/her explorations.\n•\tVisual data exploration aims at the integration of the human in the data exploration process. Leveraging on human perceptual abilities, visual data exploration is especially useful when little is known about the data and the exploration goals are vague (Andrienko and Andrienko, 1999; Keim, 2001). While the visual exploration can in principle be complemented by other automatic techniques, a framework for such integration is still missing and needs to be addressed. Visual exploration can easily deal with highly heterogeneous and noisy data, and has the advantage of requiring no understanding of complex mathematical and statistical algorithms.\n•\tProvide both intelligently summarised fast-access reporting as well as more detailed in-depth reporting. Another aspect to be addressed is the prioritisation and ontological structuring of data, information and knowledge and the advanced ability to include certain trade-off comparisons in the visualisation layout concept for more holistic decision-making purposes.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7b07b91&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "Large Scale Infrastructure v0 development",
+      "description": "Reporting on Task 5.1, including:\n- Defining interfaces for the automated data collection system, thus linking the users with the data storage infrastructure. These interfaces can be internal (i.e. between open data) and external, the latter needs to address privacy concerns of projects partners. The privacy concerns could be addressed by providing part of the data or anonymised or aggregated data.\n- Implementing interfaces: in the case of external interfaces these need to be implemented within the LSI and by the partners providing external data.\n- Testing interface to the automated data collection system\n- Starting to integrate workflows provided by WP4 (see Tasks T4.2 and T4.3) into the GPI-Space environment (see Section 3.1.2), and validate high performance, real-time analytics implementations and automatic safety data monitoring.",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bc219e2d&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "Historical Analysis through descriptive analytics",
+      "description": "Reporting on task 4.2 activities which refers to procedures and algorithms that help describe, show, or summarise data in a meaningful way. Its focus is on the macro-scale, that is, the system as a whole, and not on individual events and elements. This deliverable will include:\n•\tDefinition of descriptive analyses following the requirements developed in Task 4.1.\n•\tImplementation of basic historical analysis algorithms with an analysis of their computational cost and parallelisation possibilities.\n•\tDefinition and execution of test, validation, and usability plans.\n•\tCreation of the documentation required for an optimal use of the algorithms by the end users.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bedea176&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "Final Results Assessment",
+      "description": "Final results assessment. Further research in the field, progress beyond the state of art in safety and in the data mining tools.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7ccc219&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "SafeOps Laboratory Validation",
+      "description": "Reporting on the results of task 6.1 regarding the following activities:\n•\tValidating the laboratory environment following the requirements developed in WP1\n•\tIntegrating all of the technological elements with reasonably realistic supporting elements\n•\tAssessing the performance of the system through as set of correctly represented set of indicators and the sensibility of the indicators shall allows performance monitoring\n•\tEnsuring the performance of the algorithms must meet the application goals in terms of speed, precision and resolution to support the application concept. \n•\tDelivering information in time according to the user's requirements for each case study.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7b0c18d&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "Large Scale Infrastructure v1 development",
+      "description": "Deliverable reporting on task 5.2 which includes:\n\n•\tFunctional tests of infrastructure to check that all required features are available.\n•\tFinal high performance integration of finalised workflows provided by WP4 into GPI-Space, supporting the historical analysis, the predictive analytics and the identification of known hazards.\n•\tAutomatic safety data monitoring for the selected Case Studies and known hazards. \n•\tRobustness checks, such as against missing data, inaccurate data or communication, and tests with a series of safety incidents to stress test the infrastructure.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7b0c5db&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "Supporting techniques for knowledge discovery",
+      "description": "Reporting on Task 4.1 findings, including:\n•\tSelection of a set of training/testing data sets for each problem to be solved.\n•\tDefinition and first implementation of algorithms for predictive analysis, taking into account the low frequency of the events of interest\n•\tPerformance evaluation of the algorithms, in terms of accuracy and speed, for the training/testing datasets\n•\tDefinition and implementation of algorithms for causality analysis between sets of multivariate data, both static and time evolving (i.e. time series) and definition and implementation of advanced ways of representing causality relationships, e.g. by means of complex networks of relations.\n•\tDevelopment of ways for including causality analysis in standard data mining algorithms.\n•\tIdentification of suitable SMC primitives and protocols for performing secure computations.\n•\tAssessment of the computational cost of each devised solution (both for predictive analytics, causality and secure computation), and development of parallelisation strategies.\n•\tDefinition of security test plans.",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb39278e&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "Regulation and Certification",
+      "description": "Reporting on the results of task 6.3 activities, concretely:\n•\tIdentifying implementation issues to avoid implementation constraints\n•\tClarifying the need for coordination and identification of the necessary steps foreseen for demonstration \n•\tElaborating a deployment plan and selection of the corresponding monitoring mechanism.  \n•\tAssessing the regulations and regulatory material (CS, AMC or GM) to be applied across the different SafeClouds technological elements to ensure uniform implementation of proportional technical requirements and to facilitate their deployment \n•\tAssessing the regulations and regulatory material (CS, AMC or GM) needed to appropriately protect safety data/ information and related sources of SafeClouds solutions \n•\tRecommending regarding future certification of SafeClouds technology",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7ce2fa8&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "Predictive analytics and identification of unknown hazards",
+      "description": "Reporting on Task 4.3 activities: \n•\tDefinition of predictive and hypothesis testing analyses following the requirements developed in WP2.\n•\tDefinition of the methodologies for the identification of unknown hazards through feature selection and combination algorithms.\n•\tImplementation of algorithms with an analysis of their computational cost and parallelisation possibilities.\n•\tImplementation of the algorithms and protocols for secure computation and causality analysis, as developed in Task 4.1.\n•\tDefinition and execution of test, validation, and usability plans.\n•\tCreation of the documentation required for optimal use of the algorithms by the end users.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7b0c5d9&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "SafeRunway Laboratory Validation",
+      "description": "Reporting on the results of task 6.2 activities, specifically:\n•\tValidating the laboratory environment following the requirements developed in WP1\n•\tIntegrating all of the technological elements with reasonably realistic supporting elements\n•\tProviding necessary fast time and real time simulators facilities for the conduction of SafeRunway Validation\n•\tUtilising big data studies results as an input for the validation platform\n•\tAssessing the performance of the system through as set of correctly represented set of indicators and the sensibility of the indicators shall allows performance monitoring\n•\tConfirming the performance of the algorithms is meeting the application goals in terms of speed, precision and resolution to support the application concept. \n•\tDelivering the information in time according to the user's requirements",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7b0ad6c&appId=PPGMS",
+      "date": "2020-02-05"
+    },
+    {
+      "title": "Project website",
+      "description": "An initial version of the project website, including its private domain (www.SafeClouds.eu), will be developed and launched within the first months of the project. The website content (including its blog, see Task 7.3) will be developed and updated according to the communication strategy defined in the Dissemination Policy Plan and in line with the visual identity defined. It will be regularly updated as part of Task 7.3.",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ae90adb0&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "Data preparation",
+      "description": "Reporting on Task 3.1. The communication interfaces developed to link with the SafeClouds Large Scale Infrastructure (WP 5) will be reported, and guidance will be given to the Consortium partners in the process of inputting available data into the system. Additionally, a first data preparation process will be defined.",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b7a60385&appId=PPGMS",
+      "date": "2019-05-31"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 2 - SafeClouds.eu (Data-driven research addressing aviation safety intelligence)",
+      "url": "https://cordis.europa.eu/project/id/724100/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

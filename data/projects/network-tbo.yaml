@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114748.json.
+id: network-tbo
+draft: true
+acronym: NETWORK TBO
+title:
+  en: Network Trajectory Based Operations
+status: completed
+period:
+  start: 2023-09-01
+  end: 2026-08-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2022)
+    grant_id: "101114748"
+summary:
+  en: '"The NETWORK Trajectory based operations (NETWORK TBO) project proposes to validate TBO SESAR
+    Solutions covers all aspects of Trajectory management processes involving – but not limited to -
+    Network actors. It covers both planning and execution phases. The proposed SESAR...'
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114748

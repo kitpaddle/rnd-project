@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874463.json.
+id: pj09-w2-dnms
+draft: true
+acronym: PJ09-W2 DNMS
+title:
+  en: Digital Network Management Services
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-03-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874463"
+summary:
+  en: Project PJ09, Digital Network Management Services is focusing on improvement of the network
+    traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace
+    configurations, integrated network management and ATC planning (INAP) and collaborative
+    network...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874463

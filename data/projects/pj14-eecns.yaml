@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734168.json.
+id: pj14-eecns
+draft: true
+acronym: PJ14 EECNS
+title:
+  en: Essential and Efficient Communication Navigation and Surveillance Integrated System
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734168"
+summary:
+  en: The PJ 14 CNS aims to specify and develop the future Technologies coming from the Communication,
+    Navigation and Surveillance domains in order to support and manage the Operational Services,
+    like the 4D Trajectory Management, in the future ATM System.Performance requirements...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734168

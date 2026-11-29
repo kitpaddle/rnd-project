@@ -1,0 +1,370 @@
+{
+  "grant_id": "731864",
+  "acronym": "PJ01 EAD",
+  "title": "Enhanced Arrivals and Departures",
+  "teaser": "In order to meet forecast traffic growth, PJ01 will develop concepts, tools and procedures to increase the capacity of Terminal Manoeuvring Areas (TMAs) in a safe, cost-effective and environmentally sustainable manner.  This will be achieved by taking advantage of the latest...",
+  "objective": "In order to meet forecast traffic growth, PJ01 will develop concepts, tools and procedures to increase the capacity of Terminal Manoeuvring Areas (TMAs) in a safe, cost-effective and environmentally sustainable manner.  This will be achieved by taking advantage of the latest technological developments from both an airborne and a ground-system perspective and through the secure sharing of data. The needs of all Airspace Users will be addressed including General Aviation and Rotorcraft.\n \nAll types of European TMA environments will be considered. For low to medium density/complexity TMAs the driver will be to exploit the environmental benefits achieved from Continuous Climb Operations, Continuous Descent Operations and improved arrival sequencing.  For the capacity-constrained high-density/complexity TMAs, particularly including multiple airports, the focus will be to minimise delays and improve resilience alongside providing environmental benefits. This will be achieved by enhancing arrival and departure management by the dynamic use of precision navigation routes.  Traffic flows will be optimised by improving the integration of the management of arrivals with departures and by improving the capability to balance traffic demand and available capacity across the network and airports.\n \nTo provide increased resilience in poor weather and a reduction in go-arounds, investigations will assess the use of tools that display traffic information in the cockpit. This will help manage airborne spacing, sequencing and merging with other aircraft, under the overall control of Air Traffic Control in systemised airspace. \n \nTo ensure that the full benefits are achieved and that the expected performance improvements are realised in the context of the overall ATM network, close co-ordination will take place with other projects, particularly those addressing airport management, network management, separation management and the overall content integration within the programme.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 33878059,
+  "ec_max_contribution": 16934064,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-12-2015",
+    "title": "Enhanced Arrivals and Departures"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/731864",
+  "doi": "10.3030/731864",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 955782
+  },
+  "participants": [
+    {
+      "cordis_id": "917866769",
+      "name": "LEIDOS INNOVATIONS UK LTD",
+      "short": "LOCKHEED MARTIN BUSINESS TECHNOLOGY SOLUTIONS LIMITED",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997953267",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "short": null,
+      "country": "US",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2199999
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 32936
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998157452",
+      "name": "AIRBUS HELICOPTERS DEUTSCHLAND GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 188366
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 292434
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 772100
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 942879
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 582285
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 223353
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 69700
+    },
+    {
+      "cordis_id": "957912443",
+      "name": "FREQUENTIS ORTHOGON GMBH",
+      "short": "Frequentis Orthogon GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 853512
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2136000
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1451288
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1839000
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "coordinator",
+      "ec_contribution": 1942500
+    },
+    {
+      "cordis_id": "999957675",
+      "name": "DASSAULT AVIATION",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 277562
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1111183
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 74787
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 955782
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 988400
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ.01-05: V2 Data Pack",
+      "description": "Solution PJ.01-05: V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8feae03&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-07: V2 Data Pack",
+      "description": "Solution PJ.01-07: V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca5d8418&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-03A: V2 Data Pack",
+      "description": "Solution PJ.01-03A: V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c5b4c3b6&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ce547597&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-03A: V1 Data Pack",
+      "description": "Solution PJ.01-03A: V1 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b695264c&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-03B.: Activity Report (V2)",
+      "description": "Solution PJ.01-03B: Activity Report (V2)\nAs V2 for PJ.01-03B will only be partially achieved in Wave 1, there is no V2 Data Pack produced. Instead, the contractual deliverable is an Activity Report which will describe the status of the documents which relate to the V2 work.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c97a6783&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-02: V2 Data Pack",
+      "description": "Solution PJ.01-02: V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c85decd6&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-06: V3 Data Pack",
+      "description": "Solution PJ.01-06: V3 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ccbe3b0c&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.01-01: V2 Data Pack",
+      "description": "Solution PJ.01-01: V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c97a954b&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ01 EAD (Enhanced Arrivals and Departures)",
+      "url": "https://cordis.europa.eu/project/id/731864/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

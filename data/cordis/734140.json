@@ -1,0 +1,163 @@
+{
+  "grant_id": "734140",
+  "acronym": "PJ27 IOPVLD",
+  "title": "Flight Object Interoperability VLD Demonstration",
+  "teaser": "\"One essential goal of the Single European Sky is to improve the Interoperability of the Air Traffic Management (ATM) network. The SESAR approach towards this goal is the introduction of a 4D-trajectory, which is common across all ATM stakeholders, called Reference Business...",
+  "objective": "\"One essential goal of the Single European Sky is to improve the Interoperability of the Air Traffic Management (ATM) network. The SESAR approach towards this goal is the introduction of a 4D-trajectory, which is common across all ATM stakeholders, called Reference Business Trajectory (RBT). The Flight Object concept is seen as a key enabler for implementing the RBT for Air Navigation Service Providers. The main objective of PJ27 is the demonstration that Flight Object Interoperability works in a real world upper En-route airspace environment of Air Traffic Control Centers (ACCs) from DFS, DSNA, ENAV and EUROCONTROL over spanning a large area of European core airspace. The demonstration will be executed as a set of Shadow Mode trials during which Air Traffic Controllers (ATCOs) will use Flight Object and SWIM equipped systems and perform flight coordination and transfer operations on the current air traffic as well as fallback operations. The only difference to real operations is that the ATCOs clearances will not be sent to the real aircraft. The project will assess the benefits of the Flight Object to improve ATM Network performance and situational awareness supporting demand and capacity balancing between and within the participating ACCs. The demonstration is expected to provide a proof that the Flight Object Concept is ready for deployment as required in the AF#5 of the PCP Regulation (EU) No 716/2014. This demonstration is an important milestone for Air Navigation Service Providers and the Network Manager, because it will constitute an ultimate step of validation before these stakeholders will start PCP AF#5 deployment activities. Finally the demonstration will provide valuable input into the SESAR Deployment Programme which will facilitate the coordination of PCP AF#5 deployment roadmaps and deployment scenarios.\"",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "TERMINATED",
+  "total_cost": 9693963,
+  "ec_max_contribution": 1233047,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-28-2015",
+    "title": "Flight Information Exchange"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/734140",
+  "doi": "10.3030/734140",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 31766
+  },
+  "participants": [
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 7198
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 127780
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 140973
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 63459
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 221667
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 6552
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 257588
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 60847
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 3785
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 44622
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 16931
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 31766
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 249880
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 2 - PJ27 IOPVLD (Flight Object Interoperability VLD Demonstration)",
+      "url": "https://cordis.europa.eu/project/id/734140/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

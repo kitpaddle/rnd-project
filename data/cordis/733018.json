@@ -1,0 +1,426 @@
+{
+  "grant_id": "733018",
+  "acronym": "PJ20 AMPLE",
+  "title": "Master Plan Maintenance",
+  "teaser": "Within the Single European Sky technological pillar, the European ATM Master Plan (ATM MP) is the roadmap to the horizon 2035+ to guide and connect ATM Research and Innovation and Deployment in building the future European ATM System.  The European ATM Master Plan Edition 2015...",
+  "objective": "Within the Single European Sky technological pillar, the European ATM Master Plan (ATM MP) is the roadmap to the horizon 2035+ to guide and connect ATM Research and Innovation and Deployment in building the future European ATM System.  The European ATM Master Plan Edition 2015 approved by the SESAR Joint Undertaking (SJU) Administrative Board and the European Commission and recently published, sets out Performance Ambitions and a Vision for European ATM, in full alignment with ICAO Global Air Navigation Plan.\n\nThe ATM MP is composed of three Levels; it can be consulted in the ATM MP Public Portal www.atmmasterplan.eu.\n\nBy EU Regulation 409/2013, the ATM MP is the essential instrument allowing all European ATM key civil and military stakeholders - Airspace users, Air Navigation Service providers, Airports, Network Manager, Airborne and Ground industry, Standardisation bodies and Professional Staff organisations - to share and further develop this common vision for the future European ATM and setting forth the SESAR solutions which following successful research are likely to be elicited to compose future Common Projects for operationally seamless and cost effective deployment.\n\nThe ATM MP needs to be a living plan, kept abreast of evolutions of the European ATM performance, progresses of the SESAR solutions research results and of deployment.  The duty of SESAR PJ20 AMPLE (ATM Master PLan for Europe) is to ensure the maintenance, update and alignment of the ATM MP three Levels and its associated Portal as a Common Support Activity of the SESAR 2020 Programme.\n\nUnder the leadership of EUROCONTROL through facilitated access to information rich performance based civil-military ATM data, PJ20 will bring together contributions of 15 (of 19) SESAR2020 members, ensuring the broad ATM representativeness required from air navigation service providers, airports, airborne and ground industry and network manager; all having a keen interest in future ATM evolution.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 24973448,
+  "ec_max_contribution": 3327676,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-02-2015",
+    "title": "Master Plan Maintenance"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/733018",
+  "doi": "10.3030/733018",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 98995
+  },
+  "participants": [
+    {
+      "cordis_id": "917929722",
+      "name": "UAB VG CONSULT",
+      "short": "\"UAB  \"\"VG CONSULT\"\"\"",
+      "country": "LT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 714950
+    },
+    {
+      "cordis_id": "950777705",
+      "name": "INDRA BUSINESS CONSULTING SL",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 32293
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 56000
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 73500
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 72100
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 140000
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 294525
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 28000
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 383113
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 35175
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999648730",
+      "name": "BOEING AEROSPACE SPAIN",
+      "short": "BAS",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 202801
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 98000
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 195000
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 203000
+    },
+    {
+      "cordis_id": "917949122",
+      "name": "A SPRENDIMAI UAB",
+      "short": null,
+      "country": "LT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999957675",
+      "name": "DASSAULT AVIATION",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 102191
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 164450
+    },
+    {
+      "cordis_id": "999844961",
+      "name": "KAUNO TECHNOLOGIJOS UNIVERSITETAS",
+      "short": "UNIVERSITY OF TECHNOLOGY, KAUNAS",
+      "country": "LT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 63093
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 98995
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 328491
+    },
+    {
+      "cordis_id": "997239832",
+      "name": "ADVANCED LOGISTICS GROUP SAU",
+      "short": "ALG",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 42000
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "PJ.20: Update to Regulatory Roadmap (2017)",
+      "description": "Outlines the proposed regulatory activities and means of compliance (EASA CS/AMC) required to meet the objectives of the European ATM Master Plan-edition 2017",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb11cf3a&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: Consolidated Business Case (2017)",
+      "description": "It provides Business Cases for New Implementation Objectives identified in 2017",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b836b358&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 3 - Report (2019)",
+      "description": "Level 3 Report, reporting on the Stakeholders implementation progress in 2018",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c5400505&appId=PPGMS",
+      "date": "2019-11-20"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 3 - Report (2017)",
+      "description": "Level 3 Report, reporting on the Stakeholders implementation progress in 2016",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b53423f7&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: Update to Regulatory Roadmap (2019)",
+      "description": "Outlines the proposed regulatory activities and means of compliance (EASA CS/AMC) required to meet the objectives of the European ATM Master Plan-edition 2019",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca0008bc&appId=PPGMS",
+      "date": "2019-12-16"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 2 (2018)",
+      "description": "Dataset 2018 (after draft MP delivery)",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c47c12b5&appId=PPGMS",
+      "date": "2019-07-15"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 3 - Report (2018)",
+      "description": "Level 3 Report, reporting on the Stakeholders implementation progress in 2017",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bbe6ff71&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: Update to Regulatory Roadmap (2018)",
+      "description": "Outlines the proposed regulatory activities and means of compliance (EASA CS/AMC)* required to meet the objectives of the European ATM Master Plan-edition 2018",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c3f51a91&appId=PPGMS",
+      "date": "2019-06-03"
+    },
+    {
+      "title": "PJ.20: Consolidated Business Case (2018) and (2019)",
+      "description": "It provides Business Cases for New Implementation Objectives identified in 2018 and in 2019.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c73a5ee3&appId=PPGMS",
+      "date": "2019-11-20"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 3 - Plan (2018)",
+      "description": "Level 3 Plan including the 2018 Implementation Objectives",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bbe41e13&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 2 (2019)",
+      "description": "Dataset 2019 (Ref. after MP formal approval)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca523da7&appId=PPGMS",
+      "date": "2020-01-22"
+    },
+    {
+      "title": "PJ.20: Update to Standardisation Roadmap (2017)",
+      "description": "Outlines the proposed standardisation activities required to meet the needs of the European ATM Master Plan-edition 2017",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb11cbc3&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: Update to Standardisation Roadmap (2019)",
+      "description": "Outlines the proposed standardisation activities required to meet the needs of the European ATM Master Plan-edition 2019",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9ec6a75&appId=PPGMS",
+      "date": "2019-12-16"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 2 (2017)",
+      "description": "Data Set 2017",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b8c1baf4&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 3 - Plan (2017)",
+      "description": "Level 3 Plan including the 2017 Implementation Objectives",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b8af927b&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ.20: ATM Master Plan Level 3 - Plan (2019)",
+      "description": "Level 3 Plan including the 2019 Implementation Objectives",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c964ac5e&appId=PPGMS",
+      "date": "2019-11-20"
+    },
+    {
+      "title": "PJ.20: Update to Standardisation Roadmap (2018)",
+      "description": "Outlines the proposed standardisation activities required to meet the needs of the European ATM Master Plan-edition 2018",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c3f50c97&appId=PPGMS",
+      "date": "2019-06-03"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ20 AMPLE (Master Plan Maintenance)",
+      "url": "https://cordis.europa.eu/project/id/733018/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

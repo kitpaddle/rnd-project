@@ -1,0 +1,524 @@
+{
+  "grant_id": "731765",
+  "acronym": "PJ19 CI",
+  "title": "Content Integration",
+  "teaser": "SESAR 2020 Programme aims to modernise and harmonise the European ATM System from operational and technological perspective. It will develop and validate different ATM solutions that will contribute to achieving its high level performance objectives. In this complex context...",
+  "objective": "SESAR 2020 Programme aims to modernise and harmonise the European ATM System from operational and technological perspective. It will develop and validate different ATM solutions that will contribute to achieving its high level performance objectives. In this complex context, it is crucial to have a transversal activity that generates a consolidated big picture of the future European ATM System – the SESAR 2020 Concept of Operations, the High Level Architecture options, Services and the associated performance results. In SESAR2020 this important task will be under the responsibility of PJ19 – Content Integration.\nThe other main task of the PJ19 will be to provide steering guidance, principles and frameworks to support and facilitate the production and the integration of the content produced by SESAR2020 Solution and Enabling projects. It will enable the assessment of the overall performance of the SESAR Solutions brought together against the performance improvements expectations. It will provide the main input for the future updates of the European ATM Master Plan.\nPJ19 will bring together 16 partners. The broad representation of experts from the European Air Navigation Service Providers, Airports, Airborne and Ground industries and Network Manager will provide the necessary skills to successfully and efficiently carry out the project tasks and to meet the expectations of the SJU.\nPJ19 will produce a set of deliverables that consolidate the SESAR2020 Programme outcomes and provide an integrated reference material on a yearly basis. All these tasks will be performed in collaboration with all SESAR 2020 projects throughout an interactive, continuous and iterative process on all aspects of content integration.\nPJ19 deliverables will support the SJU to assess the maturity of the SESAR Solutions for delivery to the SESAR Deployment Manager, to monitor the SESAR2020 Programme execution and to support the SJU decision making.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 25145687,
+  "ec_max_contribution": 6849142,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-01-2015",
+    "title": "Content Integration"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/731765",
+  "doi": "10.3030/731765",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 330750
+  },
+  "participants": [
+    {
+      "cordis_id": "917866769",
+      "name": "LEIDOS INNOVATIONS UK LTD",
+      "short": "LOCKHEED MARTIN BUSINESS TECHNOLOGY SOLUTIONS LIMITED",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 714950
+    },
+    {
+      "cordis_id": "950777705",
+      "name": "INDRA BUSINESS CONSULTING SL",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999541545",
+      "name": "INGENIERIA DE SISTEMAS PARA LA DEFENSA DE ESPANA SA-SME MP",
+      "short": "ISDEFE",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 28112
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "932440534",
+      "name": "MALTA AIR TRAFFIC SERVICES LIMITED",
+      "short": "MATS",
+      "country": "MT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999980761",
+      "name": "STIFTELSEN SINTEF",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 149427
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 154000
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 116900
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 630000
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 599343
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 68393
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 130000
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 25410
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 370572
+    },
+    {
+      "cordis_id": "999648730",
+      "name": "BOEING AEROSPACE SPAIN",
+      "short": "BAS",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "965560408",
+      "name": "TELESPAZIO GERMANY GMBH",
+      "short": "TELESPAZIO",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 162500
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 354900
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 540999
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 822500
+    },
+    {
+      "cordis_id": "999957675",
+      "name": "DASSAULT AVIATION",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 102191
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 358419
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 57813
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 330750
+    },
+    {
+      "cordis_id": "917812546",
+      "name": "AVINOR FLYSIKRING AS",
+      "short": "AVINOR",
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 1131963
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997239832",
+      "name": "ADVANCED LOGISTICS GROUP SAU",
+      "short": "ALG",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "PJ19: ADD (2018)",
+      "description": "ADD",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c363baf4&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ19: CONOPS (2019)",
+      "description": "CONOPS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c91e877d&appId=PPGMS",
+      "date": "2019-12-09"
+    },
+    {
+      "title": "PJ19: RSIT (2019)",
+      "description": "Report of progress with Standardisation of Services, Information and Terminology - edition 2019\nEx ISRM, AIRM and LEXICON deliverables merged into a single deliverable.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8e2f7f2&appId=PPGMS",
+      "date": "2019-12-11"
+    },
+    {
+      "title": "PJ19: EATMA release note (2019)",
+      "description": "EATMA release note produced at the end of a given content integration cycle",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8a1b543&appId=PPGMS",
+      "date": "2019-11-04"
+    },
+    {
+      "title": "PJ19: RSIT (2018)",
+      "description": "Report of progress with Standardisation of Services, Information and Terminology - edition 2018\nEx ISRM, AIRM and LEXICON deliverables merged into a single deliverable.",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c350592e&appId=PPGMS",
+      "date": "2019-06-24"
+    },
+    {
+      "title": "PJ19: Validation Targets (2017)",
+      "description": "Validation Targets",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b1d7bd63&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: Performance Framework (2018)",
+      "description": "PJ19: Performance Framework (2018)",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bd313425&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ19: CONOPS (2018)",
+      "description": "CONOPS",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c3317a30&appId=PPGMS",
+      "date": "2019-05-29"
+    },
+    {
+      "title": "PJ19: EATMA guidance material (2019)",
+      "description": "EATMA guidance material produced at the start of a given content integration cycle",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8c63150&appId=PPGMS",
+      "date": "2019-11-04"
+    },
+    {
+      "title": "PJ19: AIRM (2017)",
+      "description": "AIRM",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b74cb377&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: Yearly Lifecycle Reference Material (2017)",
+      "description": "Yearly Lifecycle Reference Material",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b2fd287c&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: Validation Targets (2018)",
+      "description": "PJ19: Validation Targets (2018)",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b8ebdd05&appId=PPGMS",
+      "date": "2018-06-04"
+    },
+    {
+      "title": "PJ19: EATMA release note (2018)",
+      "description": "EATMA release note produced at the end of a given content integration cycle",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5be781f3a&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ19: EATMA guidance material (2018)",
+      "description": "EATMA guidance material produced at the start of a given content integration cycle",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c2428ad7&appId=PPGMS",
+      "date": "2019-05-31"
+    },
+    {
+      "title": "PJ19: Integrated Roadmap Data Set (2017)",
+      "description": "Integrated Roadmap Data Set",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b26f9abf&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: EATMA guidance material and report (2016)",
+      "description": "EATMA guidance material and report",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b2deab5c&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: Performance Framework (2017)",
+      "description": "Performance Framework",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b5afec7e&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: ADD (2019)",
+      "description": "ADD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8c883a9&appId=PPGMS",
+      "date": "2019-12-11"
+    },
+    {
+      "title": "PJ19: EATMA guidance material and report (2017)",
+      "description": "EATMA guidance material and report",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b9d8a08a&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: CONOPS (2017)",
+      "description": "CONOPS",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b6d2b912&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: ADD (2017)",
+      "description": "ADD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b9390259&appId=PPGMS",
+      "date": "2022-09-07"
+    },
+    {
+      "title": "PJ19: Validation Targets (2019)",
+      "description": "Validation Targets",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c31343dd&appId=PPGMS",
+      "date": "2019-05-29"
+    },
+    {
+      "title": "PJ19: ISRM (2017)",
+      "description": "ISRM",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b74ded88&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: VALS (2019)",
+      "description": "Validation Strategy",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8971a8b&appId=PPGMS",
+      "date": "2019-11-04"
+    },
+    {
+      "title": "PJ19: Performance Framework (2019)",
+      "description": "Performance Framework",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9cd5e06&appId=PPGMS",
+      "date": "2019-12-09"
+    },
+    {
+      "title": "PJ19: VALS (2018)",
+      "description": "Validation Strategy",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c26842b0&appId=PPGMS",
+      "date": "2019-05-29"
+    },
+    {
+      "title": "PJ19: Update to SESAR Lexicon (2017)",
+      "description": "Update to SESAR Lexicon",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b74a9aaa&appId=PPGMS",
+      "date": "2018-03-14"
+    },
+    {
+      "title": "PJ19: EATMA Portal and model release notes (2017)",
+      "description": "EATMA Portal and model release notes",
+      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b7e809dc&appId=PPGMS",
+      "date": "2018-03-14"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ19 CI (Content Integration)",
+      "url": "https://cordis.europa.eu/project/id/731765/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

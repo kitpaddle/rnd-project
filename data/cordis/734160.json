@@ -1,0 +1,334 @@
+{
+  "grant_id": "734160",
+  "acronym": "PJ15 COSER",
+  "title": "Common Services",
+  "teaser": "The legacy of  Air Traffic Management (ATM)  evolution in Europe has resulted in today’s highly fragmented, country-based, services. A consequence of this fragmentation, there is a negative impact on the cost in the provision of ATM service in Europe.  A fundamental goal of...",
+  "objective": "The legacy of  Air Traffic Management (ATM)  evolution in Europe has resulted in today’s highly fragmented, country-based, services. A consequence of this fragmentation, there is a negative impact on the cost in the provision of ATM service in Europe.  \nA fundamental goal of the Single European Sky initiative is to “provide ATM services to airspace users at a cost of at least 50 % less”. \nThe notion of Common Service aims to contribute to this goal. Common Services, defined as “a service that provides capability to consumers in the same way that they would otherwise need to provide themselves”, aims to mitigate this issue. Common Service approach follows a general principle within the Single European Sky initiative that encourages the harmonisation on the provision of common air navigation services wherever it is possible.\nThe main benefit of this approach is to deliver enhanced cost effectiveness to both the providing and consuming organisations and this could in turn potentially benefit the whole chain in the European air transportation business, making it more attractive as means of transport. Additionally, there could be a positive impact on other ATM performance areas as well, such as capacity, safety, flight efficiency, etc.\nThe providing organisations would benefit from economy of scale, while the consumers would not need to maintain and update proprietary solutions anymore. Overall, a better rationalisation of deployment should be expected.\nTherefore this Common Service approach, if it is proved to be successful, could be viewed as an essential means to improve the overall cost effectiveness of the ATM business in Europe. \nPJ15 encompasses air navigation service providers and ground industry covering both provider and consumer perspectives. Thanks to its unique combination of operational and technical knowledge and experience, the group is in an excellent position to deliver high-quality results.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 9259834,
+  "ec_max_contribution": 5037931,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-18-2015",
+    "title": "Common Services"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/734160",
+  "doi": "10.3030/734160",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 34125
+  },
+  "participants": [
+    {
+      "cordis_id": "950777705",
+      "name": "INDRA BUSINESS CONSULTING SL",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "996539492",
+      "name": "SITA INFORMATION NETWORKING COMPUTING BV",
+      "short": "SITA",
+      "country": "NL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 20475
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 23800
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 430500
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 222540
+    },
+    {
+      "cordis_id": "923657475",
+      "name": "FREQUENTIS ROMANIA SRL",
+      "short": "FREQUENTIS ROMANIA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 9494
+    },
+    {
+      "cordis_id": "919792025",
+      "name": "FREQUENTIS CZECH REPUBLIC SRO",
+      "short": "FREQUENTIS CZECH REPUBLIC SRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 447500
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "coordinator",
+      "ec_contribution": 1235862
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1562000
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 504000
+    },
+    {
+      "cordis_id": "988750004",
+      "name": "SNOWFLAKE SOFTWARE LIMITED",
+      "short": "SNOWFLAKE",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 238564
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 40705
+    },
+    {
+      "cordis_id": "999617496",
+      "name": "I.D.S. INGEGNERIA DEI SISTEMI SPA",
+      "short": "IDS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 34125
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 268366
+    },
+    {
+      "cordis_id": "917836117",
+      "name": "FREQUENTIS COMSOFT GMBH",
+      "short": "FREQUENTIS COMSOFT GMBH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Final Project Report",
+      "description": "Summarizes project’s goals and achievements and highlights the link between the project activities and SESAR outcomes",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca859ab5&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-11: V2 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V2 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c5ca8095&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-02: V2 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V2 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c18dbde5&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-09: V1 Data Pack",
+      "description": "SPR/INTEROP/OSED (V1) Contingency and delegation of Airspace",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6f3583&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-10: V3 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V3 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca868adb&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-01: V3 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V3 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca45265c&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-01: V2 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V2 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c1de09a4&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-10: V2 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V2 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c5ca7ba8&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-11: V3 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V3 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca868f13&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-02: V3 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V3 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6f65cc&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.15-08: V2 Data Pack",
+      "description": "Pack of mandatory deliverables required for the V2 Gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6f93a7&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ15 COSER (Common Services)",
+      "url": "https://cordis.europa.eu/project/id/734160/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

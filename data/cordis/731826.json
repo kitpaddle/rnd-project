@@ -1,0 +1,360 @@
+{
+  "grant_id": "731826",
+  "acronym": "PJ17 SWIM-TI",
+  "title": "SWIM Technical Infrastructure",
+  "teaser": "Single European Sky – the vision is clearly described in the European ATM Master Plan. Reaching the goals for the European Airspace is only possible with focused and extensive technical developments on European level. One of the major challenges is making sure every actor in...",
+  "objective": "Single European Sky – the vision is clearly described in the European ATM Master Plan. Reaching the goals for the European Airspace is only possible with focused and extensive technical developments on European level. One of the major challenges is making sure every actor in ATM has the right information at the right time and in a consistent manner, as ATM information is the key to many concepts developed in SESAR. Extensive research was conducted in SESAR 1 under this topic called “System-Wide Information Management (SWIM)”.\n\nOur project addresses the technical infrastructure of SWIM as an enabler to the other projects. It will build on the SESAR 1 research results by integrating the aircraft on the one hand and the military stakeholders on the other hand into the SWIM infrastructure. The aircraft is an essential provider of information with regard to the flight trajectory and an information user, e.g. for meteorological information, which ensures a more efficient flight progress. Integration with the military will contribute to a more complete picture of the traffic situation. Both aspects will improve trajectory based operations and thus improve the experience for the passengers. The common runtime registry will extend the capability of the SESAR 1 SWIM design-time (static) registry by acting as a real-time directory, used to dynamically discover and connect to deployed SWIM services, suited best for the current request during operation, like the internet’s Domain Name Service. This will provide the consumers with an efficient access to the SWIM services, thus facilitating cost-effective operation.\n\nThe companies involved in this project are the only ones that can deliver this kind of result. Not on their own – but as the unique cooperation between air navigation service providers and air and ground industry. This ensures the capabilities not only to come up with the concepts and develop prototypes, but also to provide sustainable results usable throughout Europe.",
+  "start": "2016-11-01",
+  "end": "2020-03-31",
+  "status": "CLOSED",
+  "total_cost": 16221752,
+  "ec_max_contribution": 9033142,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-20-2015",
+    "title": "SWIM Infrastructures"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/731826",
+  "doi": "10.3030/731826",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 0
+  },
+  "participants": [
+    {
+      "cordis_id": "917866769",
+      "name": "LEIDOS INNOVATIONS UK LTD",
+      "short": "LOCKHEED MARTIN BUSINESS TECHNOLOGY SOLUTIONS LIMITED",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997953267",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "short": null,
+      "country": "US",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 200000
+    },
+    {
+      "cordis_id": "953538325",
+      "name": "ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+      "short": "ROMATSA RA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 104300
+    },
+    {
+      "cordis_id": "996539492",
+      "name": "SITA INFORMATION NETWORKING COMPUTING BV",
+      "short": "SITA",
+      "country": "NL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 77999
+    },
+    {
+      "cordis_id": "999980761",
+      "name": "STIFTELSEN SINTEF",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952774935",
+      "name": "AIRBUS CYBERSECURITY SAS",
+      "short": "ACS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 390000
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 56989
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923657475",
+      "name": "FREQUENTIS ROMANIA SRL",
+      "short": "FREQUENTIS ROMANIA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 950001
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 275600
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1603388
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 2784999
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 87500
+    },
+    {
+      "cordis_id": "999957675",
+      "name": "DASSAULT AVIATION",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 3400
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 24166
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 23100
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 2180099
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 85052
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 186550
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ.17-08: Reduced V2 Data Pack",
+      "description": "Solution PJ.17-08: Reduced V2 Data Pack",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9daa572&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ccfba83b&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ17 SWIM-TI (SWIM Technical Infrastructure)",
+      "url": "https://cordis.europa.eu/project/id/731826/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

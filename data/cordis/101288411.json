@@ -1,0 +1,118 @@
+{
+  "grant_id": "101288411",
+  "acronym": "EUPHORIA",
+  "title": "Environmental, User-driven Prioritisation with the Heart in the centralised lite Operation centre of Regional airports supported by Integration of Artificial Intelligence",
+  "teaser": "The EUPHORIA project addresses the SESAR 2025 call HORIZON-SESAR-2025-DES-IR-02-WA4-2 by developing and validating four airport-focused solutions that strengthen operational efficiency, environmental sustainability, and passenger experience at European airports.The first...",
+  "objective": "The EUPHORIA project addresses the SESAR 2025 call HORIZON-SESAR-2025-DES-IR-02-WA4-2 by developing and validating four airport-focused solutions that strengthen operational efficiency, environmental sustainability, and passenger experience at European airports.\n\nThe first solution advances the concept of a Centralised Lite Airport Operations Centre (APOC) to provide collaborative management and performance monitoring across single or multiple regional airports, leveraging enhanced connectivity with the Network Manager and applying automation up to Level 4 within bounded scopes.\n\nThe second solution integrates the User-Driven Prioritisation Process (UDPP) concept into airport-driven local DCB, introducing a multi-criteria prioritisation engine that accounts for passenger connectivity, readiness, delay propagation, and special handling needs, thereby aligning local demand-capacity balancing with network-wide objectives.\n\nThe third solution develops an Environmental noise performance management framework, enabling airports to monitor and assess community impact through dynamic noise contour modelling.\n\nThe fourth solution introduces an air quality dispersion tool that combines modelling, measurement data, and machine learning to provide predictive assessments of pollutant concentrations, supporting proactive measures to mitigate local air quality impacts.\n\nCollectively, these solutions are designed to reach TRL6 maturity, building on previous SESAR research while ensuring modularity, scalability, and regulatory alignment.\n\nThe consortium, composed of airports, airlines, air navigation service providers, technology firms, and advisory partners, will validate the solutions in operational contexts, ensuring transferability and readiness for integration into the future airport platform defined by the European ATM Master Plan.",
+  "start": "2026-09-01",
+  "end": "2029-08-31",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 2995287,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA4-2",
+    "title": "Smart airports, airports as multimodal nodes and passenger experience"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101288411",
+  "doi": "10.3030/101288411",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 43304
+  },
+  "participants": [
+    {
+      "cordis_id": "891456967",
+      "name": "LETISTE PRAHA AS",
+      "short": null,
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 255408
+    },
+    {
+      "cordis_id": "993054088",
+      "name": "ENVISA SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 464756
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 391396
+    },
+    {
+      "cordis_id": "870104357",
+      "name": "THY Teknoloji ve Bilisim Anonim Sirketi",
+      "short": null,
+      "country": "TR",
+      "role": "partner",
+      "ec_contribution": 105875
+    },
+    {
+      "cordis_id": "886135353",
+      "name": "IGA HAVALIMANI ISLETMESI ANONIM SIRKETI",
+      "short": null,
+      "country": "TR",
+      "role": "partner",
+      "ec_contribution": 239138
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 224018
+    },
+    {
+      "cordis_id": "921007629",
+      "name": "AIRPORT GURUS SL",
+      "short": null,
+      "country": "ES",
+      "role": "coordinator",
+      "ec_contribution": 862750
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 202580
+    },
+    {
+      "cordis_id": "905428071",
+      "name": "FRAPORT ETAIRIA DIACHEIRISIS TON PERIFEREIAKON AERODROMION TIS ELLADAS ANONYMI ETAIREIA",
+      "short": "FRAPORT REGIONAL AIRPORTS OF GREECE MANAGEMENT SA",
+      "country": "EL",
+      "role": "partner",
+      "ec_contribution": 206063
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 43304
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

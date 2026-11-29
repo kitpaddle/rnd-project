@@ -1,0 +1,394 @@
+{
+  "grant_id": "101114785",
+  "acronym": "CONCERTO",
+  "title": "dynamicC cOllaboration to geNeralize eCo-friEndly tRajecTOries",
+  "teaser": "\"CONCERTO aims to provide the means to maximize the opportunities for CO2 reduction and to introduce non-CO2 impact management in daily operations. The goal is to reach TRL6 processes and tools that allow the ecosystem to achieve more eco-friendly trajectories and thus higher...",
+  "objective": "\"CONCERTO aims to provide the means to maximize the opportunities for CO2 reduction and to introduce non-CO2 impact management in daily operations. The goal is to reach TRL6 processes and tools that allow the ecosystem to achieve more eco-friendly trajectories and thus higher climate impact reduction without requiring major changes on legacy ATM and airlines systems.  \nTo do so, two specific objectives are declined for CONCERTO. The first one focuses on CO2 emissions reduction when the second one introduces non-CO2 climate impact reduction mitigation means. Finally, as CONCERTO is a data driven project, generating data on CO2 and non-CO2 effects and opportunities at TMA, ATSU and possibly network level, the project presents the opportunity to contribute to the improvement of european environmental performances dashboards.\nAmbition #1- Keep the pace on CO2 emissions reduction, integrate Green ATC capacity in ATM processes, with the appropriate level of automation, and support ATM actors in balancing permanently regularity and environmental performance at local and network level. \nAmbition #2- By leveraging state-of-the-art climate science, allow ATM actors to take their “eco-responsibility” to the next level \nAmbition #3- Strengthen cooperation, anticipation and exchange of information between NM, Air Traffic Control, Airlines and Flight Planning Service providers. \nAmbition #4- Demonstrate that mitigation measures such as the eco-friendly orchestrator and ECHO area avoidance concepts can be deployed progressively at network level, in close connection with scientific progress\"",
+  "start": "2023-07-01",
+  "end": "2026-06-30",
+  "status": "SIGNED",
+  "total_cost": 9039268,
+  "ec_max_contribution": 5054857,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA2-1",
+    "title": "Industrial Research & Validation for Aviation Green Deal"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114785",
+  "doi": "10.3030/101114785",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 129425
+  },
+  "participants": [
+    {
+      "cordis_id": "937561261",
+      "name": "ICELANDAIR EHF",
+      "short": "Icelandair",
+      "country": "IS",
+      "role": "partner",
+      "ec_contribution": 153563
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 335118
+    },
+    {
+      "cordis_id": "896093664",
+      "name": "AVIANS EHF",
+      "short": null,
+      "country": "IS",
+      "role": "partner",
+      "ec_contribution": 81205
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 140875
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 387100
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 319081
+    },
+    {
+      "cordis_id": "998059094",
+      "name": "DEUTSCHER WETTERDIENST",
+      "short": "DWD",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 31419
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "959140463",
+      "name": "LENNULIIKLUSTEENINDUSE AS",
+      "short": "ESTONIANANS",
+      "country": "EE",
+      "role": "partner",
+      "ec_contribution": 43141
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 395381
+    },
+    {
+      "cordis_id": "913789859",
+      "name": "VALSTS AKCIJU SABIEDRIBA LATVIJAS GAISA SATIKSME",
+      "short": "LGS",
+      "country": "LV",
+      "role": "partner",
+      "ec_contribution": 28761
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 500000
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 1451511
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "893684475",
+      "name": "FINTRAFFIC LENNONVARMISTUS OY",
+      "short": null,
+      "country": "FI",
+      "role": "partner",
+      "ec_contribution": 28761
+    },
+    {
+      "cordis_id": "881850281",
+      "name": "THE IRISH AIR NAVIGATION SERVICE",
+      "short": "AIRNAV IRELAND",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 129425
+    },
+    {
+      "cordis_id": "999751938",
+      "name": "THALES",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 143627
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 129425
+    },
+    {
+      "cordis_id": "917812546",
+      "name": "AVINOR FLYSIKRING AS",
+      "short": "AVINOR",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 28761
+    },
+    {
+      "cordis_id": "937590070",
+      "name": "AIR FRANCE SA",
+      "short": "SOCIETE AIR FRANCE",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 393400
+    },
+    {
+      "cordis_id": "885210264",
+      "name": "AIR SUPPORT A/S",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 103250
+    },
+    {
+      "cordis_id": "999977366",
+      "name": "TECHNISCHE UNIVERSITEIT DELFT",
+      "short": "TU Delft",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 231053
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Final CBA (Solution 1)",
+      "description": "Final CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5301eb4d5&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "STAND V1 (Solution 1)",
+      "description": "Initial STAND",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50aa20918&appId=PPGMS",
+      "date": "2024-05-03"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan (CDE) - V2",
+      "description": "D1.2- Communication, Dissemination and Exploitation Plan (CDE)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e518f114d0&appId=PPGMS",
+      "date": "2025-04-22"
+    },
+    {
+      "title": "REG V3 (Solution 1)",
+      "description": "Final REG",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e530252fff&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "STAND V2 (Solution 2)",
+      "description": "STAND V2 (WP3)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51f6dc104&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "Contextual Note (Solution 1)",
+      "description": "Contextual Note",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53044fdc3&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "SPR-Interop/ OSED (Solution 2)",
+      "description": "Initial SPR-Interop/ OSED",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53273df3c&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "Data Management Plan (DMP) - V3",
+      "description": "D1.3- Data Management Plan (DMP)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5327495d5&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "VALP (Solution 2)",
+      "description": "VALP",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e518f154c7&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "VALP (Solution 1)",
+      "description": "VALP",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e523358716&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "STAND V2 (Solution 1)",
+      "description": "STAND V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51f6db6e2&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "TS/IRS (Solution 2)",
+      "description": "TS/IRS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5327403f5&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "REG V2 (Solution 2)",
+      "description": "REG V2 (WP3)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51f6dcd0f&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "Data Management Plan (DMP) - V2",
+      "description": "D1.3- Data Management Plan (DMP)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e518f11c1e&appId=PPGMS",
+      "date": "2025-04-22"
+    },
+    {
+      "title": "REG V1 (Solution 2)",
+      "description": "Initial REG",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e510c39dcc&appId=PPGMS",
+      "date": "2024-09-17"
+    },
+    {
+      "title": "VALR (Solution 2)",
+      "description": "VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532745cd9&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan (CDE) - V3",
+      "description": "D1.2- Communication, Dissemination and Exploitation Plan (CDE)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532748093&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "STAND V1 (Solution 2)",
+      "description": "Initial STAND",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50aa1e7c5&appId=PPGMS",
+      "date": "2024-05-03"
+    },
+    {
+      "title": "Final CBA (Solution 2)",
+      "description": "Final CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532745830&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "SPR-Interop/ OSED (Solution 1)",
+      "description": "Initial SPR-Interop/ OSED",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53024e429&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "STAND V3 (Solution 1)",
+      "description": "Final STAND",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53025404f&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "REG V1 (Solution 1)",
+      "description": "Initial REG",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50aa2ac07&appId=PPGMS",
+      "date": "2024-05-03"
+    },
+    {
+      "title": "STAND V3 (Solution 2)",
+      "description": "Final STAND",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532bf76fc&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan (CDE) - V1",
+      "description": "D1.2- Communication, Dissemination and Exploitation Plan (CDE)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50a7eebd9&appId=PPGMS",
+      "date": "2024-04-01"
+    },
+    {
+      "title": "VALR (Solution 1)",
+      "description": "VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5301ea3c6&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "REG V3 (Solution 2)",
+      "description": "Final REG",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532bf81b5&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "REG V2 (Solution 1)",
+      "description": "REG V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51f6db6e5&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "Data Management Plan (DMP) - V1",
+      "description": "D1.3- Data Management Plan (DMP)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50a7f290c&appId=PPGMS",
+      "date": "2024-04-01"
+    },
+    {
+      "title": "TS/IRS (Solution 1)",
+      "description": "TS/IRS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5301eb4d2&appId=PPGMS",
+      "date": "2026-09-16"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - CONCERTO (dynamicC cOllaboration to geNeralize eCo-friEndly tRajecTOries)",
+      "url": "https://cordis.europa.eu/project/id/101114785/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

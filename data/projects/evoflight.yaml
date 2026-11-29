@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101290769.json.
+id: evoflight
+draft: true
+acronym: EvoFLIGHT
+title:
+  en: EVOLUTIONARY FRAMEWORK FOR LOAD-AWARE IN-COCKPIT GUIDANCE TOWARDS HIGHLY-AUTOMATED ATC
+    OPERATIONS IN TMAS AND ON THE AIRPORT SURFACE
+status: ongoing
+period:
+  start: 2026-10-01
+  end: 2029-09-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2025)
+    grant_id: "101290769"
+summary:
+  en: "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
+    enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
+    workload for pilots and air traffic controllers (ATCOs). This transition demands new..."
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101290769

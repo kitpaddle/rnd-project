@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101288411.json.
+id: euphoria
+draft: true
+acronym: EUPHORIA
+title:
+  en: Environmental, User-driven Prioritisation with the Heart in the centralised lite Operation
+    centre of Regional airports supported by Integration of Artificial Intelligence
+status: ongoing
+period:
+  start: 2026-09-01
+  end: 2029-08-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2025)
+    grant_id: "101288411"
+summary:
+  en: The EUPHORIA project addresses the SESAR 2025 call HORIZON-SESAR-2025-DES-IR-02-WA4-2 by
+    developing and validating four airport-focused solutions that strengthen operational efficiency,
+    environmental sustainability, and passenger experience at European airports.The first...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101288411

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114715.json.
+id: island
+draft: true
+acronym: ISLAND
+title:
+  en: INTELLIGENT SUITE FOR LOCAL AND NETWORK DEMAND AND CAPACITY BALANCING
+status: ongoing
+period:
+  start: 2023-06-01
+  end: 2026-11-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2022)
+    grant_id: "101114715"
+summary:
+  en: The Project encompasses the industrial research aimed to timely and efficiently create and use
+    airspace capacity, in combination with targeted, effective demand and/or capacity measures. As
+    such, it will focus on advanced levels of dynamic airspace configuration, Leveraging...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114715

@@ -1,0 +1,346 @@
+{
+  "grant_id": "101006601",
+  "acronym": "AiRMOUR",
+  "title": "Enabling sustainable AiR MObility in URrban contexts via emergency and medical services",
+  "teaser": "AiRMOUR focuses on research and validating novel concepts and solutions to make urban air mobility safe, secure, quiet and green but also more accessible, faster, affordable and publicly accepted. In response to the call, AiRMOUR presents an approach that takes on one of the...",
+  "objective": "AiRMOUR focuses on research and validating novel concepts and solutions to make urban air mobility safe, secure, quiet and green but also more accessible, faster, affordable and publicly accepted. In response to the call, AiRMOUR presents an approach that takes on one of the most critical and challenging early real life applications of UAM in Emergency Medical Services (EMS). EMS provides a versatile scenario pool that facilitates thoroughly investigating the urgent challenges at hand applying a result driven quadruple helix approach. AiRMOUR fills in the excellence gaps and drastically advances the understanding of needed near-future actions by urban communities, operators, regulators, academia and businesses. The approach and the outcomes will massively benefit the entire UAM development in EMS, but also widely within e.g. the vision of true airborne mobility genuinely supplementing traditional transport modes. AiRMOUR concept centers on thorough research of safety, regulation, user acceptance, sustainability; leveraging them into practical and real-life tangible UAM tools after TRL6 live validations. A strong consortium of research, national aviation, regional and local urban authorities, UAM operators and EMS can guide cities making sure that the impacts are replicated widely. Main outputs are UAM toolbox with a UAM GIS tool for authorities, a UAM guidebook (for cities, operators and other stakeholders) and a UAM training programme together with Eurocontrol, all tested by cities and replicators. The crucial impact of AiRMOUR will be increased UAM competence of city and regional staff and their partners in public transport, energy, innovation and funding. Participation in AiRMOUR allows hands-on testing of the UAM toolbox as well as take-up of future UAM scenarios. Each European local cluster of aviation and urban actors will be able to set-up their own UAM realisation. European policy making and investments will be reinforced with AiRMOUR findings and knowledge.",
+  "start": "2021-01-01",
+  "end": "2023-12-31",
+  "status": "CLOSED",
+  "total_cost": 5646150,
+  "ec_max_contribution": 5646150,
+  "call": "",
+  "topic": {
+    "id": "H2020_MG-3-6-2020",
+    "title": "Towards sustainable urban air mobility"
+  },
+  "programme": "Horizon 2020",
+  "funder": "european-commission",
+  "url": "https://cordis.europa.eu/project/id/101006601",
+  "doi": "10.3030/101006601",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 455500
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 244375
+    },
+    {
+      "cordis_id": "994034079",
+      "name": "Stavanger kommune",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 370250
+    },
+    {
+      "cordis_id": "997534324",
+      "name": "FORUM VIRIUM HELSINKI OY",
+      "short": "RADIO- JATELEVISIOTEKNIIKAN TUTKIMUS RTT",
+      "country": "FI",
+      "role": "partner",
+      "ec_contribution": 490500
+    },
+    {
+      "cordis_id": "932760440",
+      "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+      "short": "VTT",
+      "country": "FI",
+      "role": "coordinator",
+      "ec_contribution": 769125
+    },
+    {
+      "cordis_id": "984295764",
+      "name": "TRAFIKVERKET - TRV",
+      "short": "TRV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 76250
+    },
+    {
+      "cordis_id": "956368494",
+      "name": "REGIONAL MANAGEMENT NORDHESSEN GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 273500
+    },
+    {
+      "cordis_id": "999914801",
+      "name": "ACADEMISCH ZIEKENHUIS GRONINGEN",
+      "short": "UNIVERSITAIR MEDISCH CENTRUM GRONINGEN",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 277500
+    },
+    {
+      "cordis_id": "895820124",
+      "name": "EHANG SKANDINAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 655750
+    },
+    {
+      "cordis_id": "892828935",
+      "name": "REGIONALE AMBULANCEVOORZIENING UMCG BV",
+      "short": null,
+      "country": "NL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954490089",
+      "name": "HOCHSCHULE FUR ANGEWANDTE WISSENSCHAFTEN KEMPTEN",
+      "short": null,
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 285000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 455500
+    },
+    {
+      "cordis_id": "944276474",
+      "name": "LUXMOBILITY",
+      "short": "LUXMOBILITY",
+      "country": "LU",
+      "role": "partner",
+      "ec_contribution": 599500
+    },
+    {
+      "cordis_id": "905860788",
+      "name": "NORCE RESEARCH AS",
+      "short": "NORCE",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 487775
+    },
+    {
+      "cordis_id": "906736504",
+      "name": "INNOAVIA OY",
+      "short": "INNOAVIA",
+      "country": "FI",
+      "role": "partner",
+      "ec_contribution": 661125
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Feedback and Summary report on capacity building activities",
+      "description": "Feedback and Summary report on capacity building activities. This report will provide a feedback on the executed online courses, 2 master classes provided twice to 120 training participants to the online courses and 60 Masterclass participants and the establishment of an urban air mobility curriculum. It will include a summary report on the capacity building activities (Task 8.1).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e506a54e6a&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "eVTOL vehicle model integrated in simulator",
+      "description": "Reports the eVTOL vehicle model integrated in simulator Relates to task 72",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ee21a93c&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Evolvement of public and stakeholder acceptance and citizen engagement strategies",
+      "description": "Evolvement of public and stakeholder acceptance (final version) and citizen engagement strategies. This deliverable will provide insights into relevant dimensions of acceptance and following the demonstration and simulation allow to understand more specifically the evolving public acceptance and attitudes following the introduction of EMS UAM services and to assure effective Citizens’ engagement in line with the SUMP principles (Task 4.1).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e505bbf2f0&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "Description on the integration of UAM services in the SUMP processes and other relevant policies including co-modality",
+      "description": "Description on the integration of UAM services in the Sustainable Mobility planning processes and other relevant policies including co-modality. Following an initial analysis of the different urban (e.g. SUMPS, Urban planning) and other urban (e.g. land, social) and national (e.g. Health) policies influenced by EMS UAM services and including a multidimensional map of public acceptance, stakeholder interests and citizen engagement strategies, this deliverable will describe how to effective integrate UAM in the Sustainable Urban Mobility planning processes and other relevant public policies (i.e. health, urban planning and integration with other transport modes) (relating to all tasks of WP4).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5066dcff0&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "Overview legal environment EMS scenarios",
+      "description": "Overview legal environment EMS scenarios. D3.1 Overview legal environment EMS scenarios. The deliverable is a preliminary “discrepancy/ gap” analysis that shows how well the current legal and regulatory framework supports and enables the EMS scenarios. Recommendations and possible mitigations will be made with objective to enable and facilitate the introduction of UAM in particular for the EMS scenarios. Relates to task 3.1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e503a97624&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "Report on the effects of interaction and integration with other EMS transportation modes",
+      "description": "Report on the effects of interaction and integration with other EMS transportation modes covering issues like how UAM EMS services can augment or replace other modes of EMS transportation including the integration with established dispatcher112 services and what the requirements are for airspace integration including flight prioritisation From Task 24",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f86577e6&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "EMS UAM business models for companies and public sector",
+      "description": "EMS UAM business models for companies and public sector D52  aims to provide EMS UAM business models for companies and public sector As an outcome 35 EMS UAM business models for companies and public sector will be identified and described The deliverable will exploit the results of T41",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501de6584&appId=PPGMS",
+      "date": "2023-10-17"
+    },
+    {
+      "title": "Functional requirements for selected manned and unmanned UAM EMS scenarios",
+      "description": "Functional requirements for selected manned and unmanned UAM EMS scenarios Report that defines the functional common requirements and local variations for the selected manned and unmanned UAM EMS scenarios from all three participating citiesregions outlining the situation types of mission and how they need to be executed Related Tasks 22 and 23",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e3c74e94&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Evolvement of public and stakeholder acceptance (interim version) and citizen engagement strategies",
+      "description": "Evolvement of public and stakeholder acceptance interim version and citizen engagement strategies This deliverable will provide insights into relevant dimensions of acceptance and following the demonstration and simulation allow to understand more specifically the evolving public acceptance and attitudes following the introduction of EMS UAM services and to assure effective Citizens engagement in line with the SUMP principles Task 41",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ee219c32&appId=PPGMS",
+      "date": "2022-09-15"
+    },
+    {
+      "title": "Report on cybersecurity threats for the EMS scenarios",
+      "description": "Report on cybersecurity threats for the EMS scenarios",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5016e7228&appId=PPGMS",
+      "date": "2023-10-17"
+    },
+    {
+      "title": "GIS tool",
+      "description": "GIS tool The deliverable is a document covering the concept of a UAM GIS tool as well as a minimum viable product implementation of the described software relying on Open Source tools The tool will include support for data on suggested drone noise abatement areas zones with varying public acceptance population density charts landing sites additional emergency landing sites ground risk data such as lowobstacle data data link connectivity charts navigation precision charts turbulence risk charts Existing and relevant open city data will be imported for each of the partner cities where UAM operations will be simulated or live trialled",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e40cdddc&appId=PPGMS",
+      "date": "2022-09-15"
+    },
+    {
+      "title": "Comparative CBA analysis of manned and unmanned EMS UAM operations in comparison for traditional EMS transport.",
+      "description": "Comparative CBA analysis of manned and unmanned EMS UAM operations in comparison for traditional EMS transport The deliverable will provide an overview of total operation cost as well as benefits are useful indicators to understand the overall impact of the EMS UAM service on its potential to be more extensively used within the entire EMS transportation and logistics chain It will also look at cost effectiveness by considering all the cost categories ranging from primary and transport costs by ground transport helicopter and drones Task 53",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50200f3ba&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "Public final report",
+      "description": "Public final report, collating all the accumulated data, new knowledge and SoA in the project. From task 1.1. Works as a concise report on the most remarkable and impactful findings, and other than that, mostly refers to other main project deliveries (e.g. UAM guidebook, GIS tool, training regime and task deliveries).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e514cc4dea&appId=PPGMS",
+      "date": "2024-12-23"
+    },
+    {
+      "title": "Assessment of all Validation Objectives for the simulations and live validations",
+      "description": "Assessment of all Validation Objectives for the simulations and live validations. The deliverable is a spreadsheet containing an evaluated KPI tree, where each KPI (Success Criterium) has been evaluated based on project results. The Success Criteria evaluation results are then rolled up to assess each Validation Objective separately for each simulation and each live validation.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5020d1bcb&appId=PPGMS",
+      "date": "2024-11-19"
+    },
+    {
+      "title": "Model for CO2 emissions, Dashboard tool to visualize CO2 emissions",
+      "description": "Model for CO2 emissions Dashboard tool to visualize CO2 emissions The deliverable is a mathematical model and an interactive transport mode emission GIS visualisation tool for the model The model calculates the endtoend emissions from various components of the UAM ecosystem with focus on airborne and ground emissions and also includes emission data from other transport modes  Emissions will be modeled for all demonstration locations",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc782683&appId=PPGMS",
+      "date": "2023-10-17"
+    },
+    {
+      "title": "Three online courses and two masterclasses developed",
+      "description": "3 Online courses and 2 Masterclasses developed. Based on the outcomes of WP3, WP4 and WP5 the AiRMOUR’s dedicated e-courses and Masterclasses will be developed. The content of this deliverable will consist of all material developed for the 3 online courses and 2 Masterclasses (Task 6.3).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e506a7468f&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "Live validation of manned UAM EMS concepts",
+      "description": "Report on the live validation process of manned UAM EMS concepts, and the demonstration of the scenario 1: Air Taxi to “bring a doctor to the scene or a patient to the hospital. Relates to task 7.3.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e502b23376&appId=PPGMS",
+      "date": "2024-12-23"
+    },
+    {
+      "title": "Success Criteria for each Validation Objective and Concept of Operations or the selected UAM EMS scenarios",
+      "description": "Success Criteria for each Validation Objective and Concept of Operations or the selected UAM EMS scenarios The deliverable is twofold A a spreadsheet containing a KPI tree The KPI tree contains one or more quantifiable Success Criterium for each Validation Objective B a concept of operation CONOPS document describing each scenario to be simulated or live validated and associated validation preparation documents a detailed Validation Script for simulations and live validation trial and a Safety Case for each live validation not for simulations",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ecf18237&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Foresight analysis and UAM EMS integration process management",
+      "description": "Foresight analysis and UAM EMS integration process management The deliverable is a document containing i A qualitative analysis on the current situation of transportation systems and EMS in particular in the partner Cities and Regions ii Identified challenges and gaps which can be addressed by the UAM implementation and those related to integrating UAM EMS services iii A UAM integration management recommendations package",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e40cd249&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Public perceived risk and safety mitigation strategies",
+      "description": "Public perceived risk and safety mitigation strategies. D4.2 Public perceived risk and safety mitigation strategies. The deliverable build on data collected from dependent work packages and data collected in conjunction with the preparation and execution of the validations of EMS. There will be a perceived risk, subjective, and an objective assessment from the tools used. An analysis will increase understanding on how risk is perceived in the EMS context this will enable the development of a more efficient strategy to moderate the public perception of the EMS. From task 4.2.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5049118c9&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "EMS scenarios impact on aviation and future UAM regulations",
+      "description": "EMS scenarios impact on aviation and future UAM regulations The deliverable is a document containing  i air ground landing site and cybersecurity risk analysis and a mitigations roadmap ii Project recommendations for standardisation and regulation development for UAM EMS operations in the Specific and Certified categories iii Key learnings from simulations on airspace integration in a mixed environment",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e502004bcf&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "UAM EMS simulation framework established",
+      "description": "UAM EMS simulation framework established  Reports a simulation system that is a sandbox allowing for virtual realistic testing of UAM EMS in the specific environments where the live demonstrations will take place The simulation  system results will contribute to the city planning toolbox WP6 Input to the validation and demonstration success criteria defined in Task 71 Successful simulation of the planned demonstration in each of the 4 participating cities is a requirement before commencing with the live demonstrations Relates to task 34 73 and 74",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f3464a32&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "Operational and environmental attractiveness and sustainability of Urban Air Mobility",
+      "description": "Operational and environmental attractiveness and sustainability of Urban Air Mobility. From task 5.6, D5.5 will consolidate the findings of T5.1-T5.4 and assess the overall impacts and sustainability of UAM. Building from the previous tasks and identification of the business related and environmental indicators, it will assess the impact of existing regulations, rules, procedures on UAM and provide recommendations on how to approach Urban Air Mobility concepts.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e506955253&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "ARC (air risk class) to determine SAIL for SORA",
+      "description": "ARC air risk class to determine SAIL for SORA D33  ARC air risk class to determine SAIL for SORA LIU  The deliverable will list the identified air risks to provide prerequisites for dialogue with and recommendations to regulators and Air Navigation Service Providers ANSP for better use of the available airspace The risks will be listed based on work in Task 32",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5eb42f953&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "Report on technical and procedural mitigating technology implementations for UAM EMS scenarios",
+      "description": "Report on technical and procedural mitigating technology implementations for UAM EMS scenarios This deliverable will report the effectiveness of solutions developed in T32 and T33 though stress testing in the simulation environment developed in T72  This includes UTM and regulatory requirements and failsafe implementations with respect to communication navigation emergency landing site selection and power systems failure Relates to task 34 but builds on T72 and assessing results from T32 and T33",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f7cacdcf&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "GRC (ground risk class) to determine SAIL (specific assurance and integrity levels) for SORA",
+      "description": "GRC ground risk class to determine SAIL specific assurance and integrity levels for SORA This deliverable reports a method for assessments of ground risks associated with UAM takeoff and landings in urban areas specifically the EMS scenarios will be assessed but synergies to other applications are believed to be significant We will modify existing tools today used to assess risks for airport systems helipads etc and align to recent achievements within air risk assessment Further the approach of Equal Level Of Safety ELOS will be applied Reported will be a method to assess risks in the context of start and landing for UAM traffic at planned and ad hoc landing sites A set of requirements for landing sites and infrastructure valid for the EMS scenarios Relates to task 32",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f1ea50d4&appId=PPGMS",
+      "date": "2022-11-09"
+    },
+    {
+      "title": "Visual outputs",
+      "description": "Visual outputs (videos, animation). Aim: The visual outputs consist of, at least, 3 photoshoots and 3 videos: one of each of the WP7 demonstrations; as well as 1 project video and 1 animation that show the project outcomes in an accessible way to a broader audience. The material is made available on the project website, social media, via replicator channels and presented at workshops and other dissemination events where appropriate. Related to: Task 8.2 Project visibility",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e514cc5d43&appId=PPGMS",
+      "date": "2024-12-23"
+    },
+    {
+      "title": "Guidebook for UAM integration process management - Draft version",
+      "description": "Guidebook for UAM integration process management  Draft version The deliverable is a document The contents include aspects of urban design and mobility aviation safety public acceptance and UAM integration process management The contents cover urban inferastructure modification and establishment energy supply noise and visual pollution distance to urban infrastructure elements safety management environmental issues regulative and legal issues integration process management standardization of procedures and what elements from all relevant domains including urban aviation environment The guidebook will be a living document during the duration of the project with the deliverable being the state of the document at the time of the deliverable The draft guidebook will be in English",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ecf2353f&appId=PPGMS",
+      "date": "2022-09-15"
+    },
+    {
+      "title": "Guidebook for UAM integration process management - Final version",
+      "description": "Guidebook for UAM integration process management - Final version. The deliverable is a document. The contents include aspects of urban design and mobility, aviation safety, public acceptance and UAM integration process management. The contents cover noise and visual pollution, distance to urban infrastructure elements, safety management, environmental issues, regulative and legal issues, integration process management, standardization of procedures and what elements from all relevant domains (urban, aviation, environment, etc.). The guidebook will be a living document during the duration of the project, with the deliverable being the state of the document at the time of the deliverable. The final guidebook will be translated into German, French, Dutch, Norwegian, Swedish, and Finnish.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e514cf1723&appId=PPGMS",
+      "date": "2024-12-23"
+    },
+    {
+      "title": "Noise and visual pollution mapping tool",
+      "description": "Noise and visual pollution mapping tool D43 Noise and visual pollution mapping tool LIU The deliverable will show noise and visual pollution maps for several mission flights studied during the project The maps should be produced based on work in Task 43",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50200cdab&appId=PPGMS",
+      "date": "2023-10-16"
+    },
+    {
+      "title": "Live validation of unmanned UAM EMS concepts",
+      "description": "Report on the live validation process of un-manned UAM EMS concepts, and the demonstration of the scenario 2: ‘UAS to deliver EMS equipment or supplies to the scene’. Relates to task 7.4.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5067295b0&appId=PPGMS",
+      "date": "2024-12-23"
+    },
+    {
+      "title": "Final Results Event",
+      "description": "Final Results Event. Aim: The Final Conference is an important event to share the results of AiRMOUR to a wide audience. A part will be dedicated to next steps or folluw-up activiites. We try to piggyback the final event to one of the existing international conferences around the same theme. We aim for at least 100 participatns of over 15 different countries. Related to: Task 8.2 Project visibility",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5063c10c8&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "UAM citizen privacy handbook",
+      "description": "UAM citizen privacy handbook The deliverable is a document containing guidelines for addressing privacy concerns to enable the widespread acceptance of UAM applications The scope of document includes EMS scenariorelated concerns of EMS personnel of patients transported and UAM medical services provided The deliverable contains privacy protection guidelines for urban and building design and for drone operations planning",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc781e1a&appId=PPGMS",
+      "date": "2023-10-17"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 2 - AiRMOUR (Enabling sustainable AiR MObility in URrban contexts via emergency and medical services)",
+      "url": "https://cordis.europa.eu/project/id/101006601/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114735.json.
+id: irina
+draft: true
+acronym: IRINA
+title:
+  en: IFR RPAS Integration into EuropeaN Airspace
+status: completed
+period:
+  start: 2023-06-01
+  end: 2026-05-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2022)
+    grant_id: "101114735"
+summary:
+  en: The project aims to continue the research work done in SESAR 2020 PJ 13 ERICA. It will finalize
+    the effort for the ATM infrastructure and services and DAA regarding IFR RPAS integration in
+    Airspace Class A to C. Also it will in an additional working package newly address the...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114735

@@ -1,0 +1,218 @@
+{
+  "grant_id": "874520",
+  "acronym": "VLD3-W2 SORT",
+  "title": "Safely Optimized Runway Throughput",
+  "teaser": "The expected rapid growth in air traffic will lead to an increasing number of capacity constrained airports. Therefore airports have to improve significantly the runway and airport throughput while maintaining or increasing runway safety levels. In SESAR 2020 WAVE-1 this was...",
+  "objective": "The expected rapid growth in air traffic will lead to an increasing number of capacity constrained airports. Therefore airports have to improve significantly the runway and airport throughput while maintaining or increasing runway safety levels. In SESAR 2020 WAVE-1 this was mainly addressed by PJ02 with the four solutions:\n   \n   PJ.02-01: Wake turbulence separation optimisation \n   PJ.02-02: Enhanced arrival procedures\n   PJ.02-03: Minimum Pair Separations based on required surveillance performance   \n   PJ.02-08: Traffic optimisation on single and multiple runway airports\n\nThis VLD covers four solutions:\n\nThe use of aircraft type-specific pairwise separation will be used at Heathrow Airport, focusing on the runway occupancy time part of the overall TBS concept. At Vienna, the use of a wake decay enhancing device is intended to be demonstrated. There will be a demonstration at Zurich Airport of a concept known as ROCAT, which enables a reduction in the surveillance separation minimum for in-trail pairs on final approach, including a revised runway occupancy time aircraft classification. The benefits of an integrated AMAN-DMAN runway sequencer will be demonstrated at Stockholm Arlanda in shadow mode. \n\nTogether these demonstrations will collect evidence of the concept(s) within the overall time-based separation concept. As such the proposed large scale demo VLD3-W2 SORT closes the gap between the actual concept development and the deployment (or pre-industrialization) phases by demonstrating the operational and technical readiness. And by doing so de-risking the later deployment phases of  these four solutions, either in real life trials and/or shadow modes trials at major European airports, this will ensure trust in the SESAR results.",
+  "start": "2020-04-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 7019757,
+  "ec_max_contribution": 4500000,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-16-2019",
+    "title": "VLD.03 W2 Improving runway throughput in one airport"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874520",
+  "doi": "10.3030/874520",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 490000
+  },
+  "participants": [
+    {
+      "cordis_id": "917866769",
+      "name": "LEIDOS INNOVATIONS UK LTD",
+      "short": "LOCKHEED MARTIN BUSINESS TECHNOLOGY SOLUTIONS LIMITED",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 315000
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "coordinator",
+      "ec_contribution": 703763
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 45000
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 800000
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 918736
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 150000
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 1077500
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 490000
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "DEMOR-VLD3-W2",
+      "description": "DEMO Report DR of VLD3W2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fce963df&appId=PPGMS",
+      "date": "2023-06-30"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - VLD3-W2 SORT (Safely Optimized Runway Throughput)",
+      "url": "https://cordis.europa.eu/project/id/874520/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

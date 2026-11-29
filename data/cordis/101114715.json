@@ -1,0 +1,290 @@
+{
+  "grant_id": "101114715",
+  "acronym": "ISLAND",
+  "title": "INTELLIGENT SUITE FOR LOCAL AND NETWORK DEMAND AND CAPACITY BALANCING",
+  "teaser": "The Project encompasses the industrial research aimed to timely and efficiently create and use airspace capacity, in combination with targeted, effective demand and/or capacity measures. As such, it will focus on advanced levels of dynamic airspace configuration, Leveraging...",
+  "objective": "The Project encompasses the industrial research aimed to timely and efficiently create and use airspace capacity, in combination with targeted, effective demand and/or capacity measures. As such, it will focus on advanced levels of dynamic airspace configuration, Leveraging different virtualization models, digital INAP applications as well as Network-wide monitoring, all with high levels of automation. The project addresses the R&I need for on-demand air traffic services reflective of traffic demand, and the continuity of ATM service despite disruption. The project exploits the latest advancements in artificial intelligence and machine learning, to supply a variety of supporting toolsets to ATM stakeholders that enable rapid exploration of options for the deployment of capacity-on-demand solutions, whenever and wherever required. The benefits include increased en-route capacity and improved cost-efficiency of ATS provision, without compromising the current safety levels.",
+  "start": "2023-06-01",
+  "end": "2026-11-30",
+  "status": "SIGNED",
+  "total_cost": 21449960,
+  "ec_max_contribution": 7842112,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA3-3",
+    "title": "Industrial Research & Validation for Capacity-on-Demand and Dynamic Airspace"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114715",
+  "doi": "10.3030/101114715",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 164456
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 29925
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "partner",
+      "ec_contribution": 77350
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 401886
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 460600
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 2500363
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 116375
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 29925
+    },
+    {
+      "cordis_id": "999994438",
+      "name": "OFFICE NATIONAL D'ETUDES ET DE RECHERCHES AEROSPATIALES",
+      "short": "ONERA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 318548
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 351330
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 826516
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2500000
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "881850281",
+      "name": "THE IRISH AIR NAVIGATION SERVICE",
+      "short": "AIRNAV IRELAND",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 29925
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 34913
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 164456
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "VALR - SOL 0332",
+      "description": "Validation Report Sol 0332",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534bb042a&appId=PPGMS",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "DMP Final",
+      "description": "Data Management Plan final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e535fef3f4&appId=PPGMS",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Initial SPR-INTEROP/OSED  - SOL B",
+      "description": "SPR-INTEROP/OSED  for Sol B initial version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5137d7af9&appId=PPGMS",
+      "date": "2024-12-02"
+    },
+    {
+      "title": "TS/IRS  - SOL 0332",
+      "description": "Technical specification for Sol 0332 final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532436823&appId=PPGMS",
+      "date": "2026-08-30"
+    },
+    {
+      "title": "CBA - SOL 0332",
+      "description": "Sol 0332 Cost-Benefit Analysis",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534baf7e2&appId=PPGMS",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "\"CDE Plan intermediate #2\"",
+      "description": "\"Communication Dissemination and  Exploitation Plan Intermediate version #2\"",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51b0fd663&appId=PPGMS",
+      "date": "2025-04-22"
+    },
+    {
+      "title": "DMP Intermediate",
+      "description": "Data Management Plan intermediate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e515274831&appId=PPGMS",
+      "date": "2024-12-17"
+    },
+    {
+      "title": "CDE Plan Final",
+      "description": "Communication Dissemination and  Exploitation Plan final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5362da865&appId=PPGMS",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "STAND - SOL 0332",
+      "description": "Standards deliverable for Sol 0332 final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532438a8e&appId=PPGMS",
+      "date": "2026-08-30"
+    },
+    {
+      "title": "SPR-INTEROP/OSED  - SOL 0332",
+      "description": "SPR-INTEROP/OSED for Sol 0332 final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534badf09&appId=PPGMS",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "CDE Plan Initial",
+      "description": "Initial Communication Dissemination and  Exploitation Plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5064f6a53&appId=PPGMS",
+      "date": "2025-02-26"
+    },
+    {
+      "title": "Final VALP  - SOL 0332",
+      "description": "Validation Plan for Sol 0332 final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e522509f47&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "DMP Initial",
+      "description": "Data Management Plan initial",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5040ab699&appId=PPGMS",
+      "date": "2023-11-15"
+    },
+    {
+      "title": "CONTEXTUAL NOTE - SOL 0332",
+      "description": "Contextual Note Sol 0332",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534bb2138&appId=PPGMS",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "REG - SOL 0332",
+      "description": "Regulations deliverable for Sol 0332 final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5285d62b5&appId=PPGMS",
+      "date": "2026-07-21"
+    },
+    {
+      "title": "Development snapshot REG  - SOL B",
+      "description": "Regulations deliverable for Sol B development snapshot",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5137d7af0&appId=PPGMS",
+      "date": "2024-10-29"
+    },
+    {
+      "title": "\"CDE Plan intermediate #1\"",
+      "description": "\"Communication Dissemination and  Exploitation Plan Intermediate version #1\"",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5137e43ac&appId=PPGMS",
+      "date": "2024-10-29"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - ISLAND (INTELLIGENT SUITE FOR LOCAL AND NETWORK DEMAND AND CAPACITY BALANCING)",
+      "url": "https://cordis.europa.eu/project/id/101114715/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

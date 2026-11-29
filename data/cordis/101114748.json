@@ -1,0 +1,368 @@
+{
+  "grant_id": "101114748",
+  "acronym": "NETWORK TBO",
+  "title": "Network Trajectory Based Operations",
+  "teaser": "\"The NETWORK Trajectory based operations (NETWORK TBO) project proposes to validate TBO SESAR Solutions covers all aspects of Trajectory management processes involving – but not limited to - Network actors. It covers both planning and execution phases. The proposed SESAR...",
+  "objective": "\"The NETWORK Trajectory based operations (NETWORK TBO) project proposes to validate TBO SESAR Solutions covers all aspects of Trajectory management processes involving – but not limited to - Network actors. It covers both planning and execution phases. The proposed SESAR Solutions, with an indication of the Technology Readiness Levels (with the associated EOCVM level) at the end of the project, are:\n* Solution #1: TBO Planning and Impact on Execution. Taking as baseline FF-ICE/1 implementation in progress, this solution will develop focusing on the planning phase and the transition to execution including the EPP data improvement. (Target = TRL6 (V3)).\n* Solution NETWORK TBO-2: Strategic trajectory revision in execution. This solution will address trajectory management during the (strategic) execution phase, including a contribution to the development of the ICAO’s FF-ICE 2 TBO concept. (Target = TRL6 (V3)).\n* Solution NETWORK TBO-3: Improve both ATC and network processes through synchronization of network and local trajectories. This solution will aim in particular at improving information exchanges between the Network Manager and ANSPs in order to enable a reference Network 4D trajectory supporting coordination processes. (Target = TRL6 (V3)).\nThe NETWORK TBO project consortium - with EUROCONTROL as the project coordinator, and with steering from the project management board and the SJU - brings together 9 air navigation service providers, 2 airspace users, 8 airborne and ground industry partners, 2 research establishments. The main 'design', 'development & validation', and 'data pack and maturity gate' phases are planned throughout the second half of 2023, 2024, 2025 and the first half of 2026.\nThe NETWORK TBO IR project will be executed in strong coordination with European initiatives and projects related to TBO implementation as well as the ATMRPP ICAO working group ensuring complementary and maximising the R&D outputs towards implementation and standardisation.\"",
+  "start": "2023-09-01",
+  "end": "2026-08-31",
+  "status": "SIGNED",
+  "total_cost": 16498233,
+  "ec_max_contribution": 5628988,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA3-2",
+    "title": "Industrial Research & Validation for Air-Ground Integration and Autonomy"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114748",
+  "doi": "10.3030/101114748",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 10063
+  },
+  "participants": [
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1092194
+    },
+    {
+      "cordis_id": "953538325",
+      "name": "ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+      "short": "ROMATSA RA",
+      "country": "RO",
+      "role": "partner",
+      "ec_contribution": 76688
+    },
+    {
+      "cordis_id": "927485289",
+      "name": "FLIGHTKEYS GMBH",
+      "short": "FLIGHTKEYS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 203000
+    },
+    {
+      "cordis_id": "927320680",
+      "name": "SWISS INTERNATIONAL AIR LINES AG",
+      "short": "SWISS",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 43192
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 545633
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 263550
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 282608
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 218750
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "partner",
+      "ec_contribution": 54250
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 109795
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1150000
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "997800201",
+      "name": "ROCKWELL COLLINS FRANCE SAS",
+      "short": "RCF",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 94828
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 844375
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 179375
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 10063
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 10063
+    },
+    {
+      "cordis_id": "884813728",
+      "name": "CAE FLIGHT SERVICES AUSTRIA GMBH",
+      "short": null,
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 450625
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Sol 1 VALR",
+      "description": "Validation Report Solution NETWORK TBO-1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e535805be5&appId=PPGMS",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Sol 1 SPR-Interop/OSED",
+      "description": "SPR-Interop/OSED Solution NETWORK TBO-1 V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368901de&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 2 VALR",
+      "description": "Validation Report Solution NETWORK TBO-2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5344d5c81&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 3 REG-v3",
+      "description": "Regulations Solutions NETWORK TBO-3 (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53432a3d3&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 2 STAND-v3",
+      "description": "Standards Solution NETWORK TBO-2 (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534336f32&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 1 VALP",
+      "description": "Validation Plan Solution NETWORK TBO-1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e527ce813c&appId=PPGMS",
+      "date": "2026-02-02"
+    },
+    {
+      "title": "Sol 1 STAND-v3",
+      "description": "Standards Solution A-V3 (Final Version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5343270f1&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 1 CBA",
+      "description": "Cost-Benefit Analysis Solution NETWORK TBO-1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e535805be6&appId=PPGMS",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Sol 3 CBA",
+      "description": "Cost-Benefit Analysis Solution NETWORK TBO-3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5343307f1&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 1 Contextual Note",
+      "description": "Contextual Note Solution NETWORK TBO-1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368ed433&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 2 SPR-Interop/OSED",
+      "description": "SPR-Interop/OSED Solution NETWORK TBO-2 V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5344d1b72&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 3 VALR",
+      "description": "Validation Report Solution NETWORK TBO-3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53432c360&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 3 STAND-v3",
+      "description": "Regulations Solutions NETWORK TBO-2 (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53432ad54&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "DMP-v3",
+      "description": "Data Management Plan (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5301122bf&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 3 Contextual Note",
+      "description": "Contextual Note Solution NETWORK TBO-3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53688e3fb&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "CDEP-v3",
+      "description": "Communication dissemination and exploitation plan (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e535807543&appId=PPGMS",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Sol 3 TS/IRS",
+      "description": "TS/IRS Solution NETWORK TBO-3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53432f5de&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 2 REG-v3",
+      "description": "Regulations Solutions NETWORK TBO-2 (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534336d32&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 3 SPR-Interop/OSED",
+      "description": "SPR-Interop/OSED Solution NETWORK TBO-3 V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5343333eb&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 3 VALP",
+      "description": "Validation Plan Solution NETWORK TBO-3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52f6f86df&appId=PPGMS",
+      "date": "2026-06-28"
+    },
+    {
+      "title": "Sol 2 TS/IRS",
+      "description": "TS/IRS Solution NETWORK TBO-2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5344d393d&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 1 TS/IRS",
+      "description": "TS/IRS Solution NETWORK TBO-1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5358074c0&appId=PPGMS",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Sol 2 CBA",
+      "description": "Cost-Benefit Analysis Solution NETWORK TBO-2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5344d5281&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 2 VALP",
+      "description": "Validation Plan Solution NETWORK TBO-2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5291c22fa&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 1 REG-v3",
+      "description": "Regulations Solution NETWORK TBO-1 (Final Version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e534326e46&appId=PPGMS",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "Sol 2 Contextual Note",
+      "description": "Contextual Note Solution NETWORK TBO-2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5343287b7&appId=PPGMS",
+      "date": "2026-10-12"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - NETWORK TBO (Network Trajectory Based Operations)",
+      "url": "https://cordis.europa.eu/project/id/101114748/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

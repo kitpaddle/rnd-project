@@ -21,6 +21,7 @@ All project data lives in the repo as YAML and is bundled into the site at build
 
 ```
 data/
+  cordis/              facts per EU project from CORDIS (generated – npm run import:cordis)
   projects/            one file per project (<id>.yaml) – see _template.yaml
   reference/
     sdo.yaml                      Strategic Deployment Objectives 1–10 with actions → SESAR solutions (Master Plan 2025)
@@ -38,3 +39,9 @@ data/
 SDO links come in two kinds: **official** (a project's `sesar_solutions` match solutions listed under an SDO action)
 and **assessed** (`sdo_assessed`, with a required rationale – e.g. TRV projects without SESAR solutions).
 Lineage: `builds_on` lists predecessors (in the database or external); "led to" is derived automatically.
+
+### Import from CORDIS
+
+`npm run import:cordis` finds every CORDIS project where Luftfartsverket is a participant, refreshes
+`data/cordis/<grant-id>.json` (dates, budget, LFV contribution, participants, public deliverables) and
+creates a `draft: true` project file for any project not yet in `data/projects/`. Existing project files are never touched.

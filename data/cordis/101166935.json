@@ -1,0 +1,144 @@
+{
+  "grant_id": "101166935",
+  "acronym": "DeepFlow",
+  "title": "enabled Dynamic Air Traffic Flow Configuration for Flow-Centric Airspace Management",
+  "teaser": "Facing the air traffic growth and the challenges in balancing air traffic between geographical sectors, the air traffic control paradigm is shifting from local sector-based solutions to cross-border flow-based approaches. Such flow-centric approaches can be promising to...",
+  "objective": "Facing the air traffic growth and the challenges in balancing air traffic between geographical sectors, the air traffic control paradigm is shifting from local sector-based solutions to cross-border flow-based approaches. Such flow-centric approaches can be promising to overcome the scalability limits of geographical sectors and optimize the traffic at a regional level. Under this paradigm, this project proposes to develop a dynamic air traffic flow configuration method to assess, predict, manage, and optimize the evolving air traffic flows to enable more efficient flow-centric ATFCM and airspace management. \n\nTo realize this, first, a flow-pattern extraction module will be developed to identify the major air traffic flows and to characterize the traffic flow structure. Second, with the identified traffic flow pattern, a flow monitor module will be developed to observe the evolution of major traffic flows, such as flow density, flow rate, and flow interactions, integrating as well weather and environmental impact key performance indicators. Third, with the monitored traffic flow data, a traffic flow assessment module will be designed to measure the congestion and flow/capacity imbalance in the airspace, followed by a flow prediction module to provide forecasts of the future air traffic flow features. The fifth module, traffic flow configuration, will investigate the dynamic flow management strategies, such as flow merge and split and flow regulation, based on the flow assessment/prediction outcome. This last module will allow for installation of Flow Regulation Gates to monitor flow interactions and to regulate flights according to flow capacity. An integration of these modules into a flow-centric airspace management framework can pave the way to the dynamic airspace management. Finally, all the developments will be integrated into an innovative platform to validate the concept and methods proposed by the project.",
+  "start": "2024-09-01",
+  "end": "2027-02-28",
+  "status": "SIGNED",
+  "total_cost": 1431030,
+  "ec_max_contribution": 989637,
+  "call": "HORIZON-SESAR-2023-DES-ER-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2023-DES-ER2-WA1-3",
+    "title": "ATM Excellent science and outreach for capacity on demand and dynamic airspace"
+  },
+  "programme": "SESAR 3 – Exploratory Research (2023)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101166935",
+  "doi": "10.3030/101166935",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 106512
+  },
+  "participants": [
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "coordinator",
+      "ec_contribution": 363750
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "986321512",
+      "name": "NANYANG TECHNOLOGICAL UNIVERSITY",
+      "short": null,
+      "country": "SG",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "885071360",
+      "name": "INGENUITY I O",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 241875
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 277500
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 106512
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "DeepFlow HMI proof of concept document",
+      "description": "Synthesis report detailing the requirements and design principles of DeepFlow HMI.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e524e478d7&appId=PPGMS",
+      "date": "2025-11-24"
+    },
+    {
+      "title": "Intermediate Communication, Dissemination and Exploitation Plan",
+      "description": "This deliverable comprises the planning of the dissemination, exploitation and communication activities. Intermediate version.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e522c7281c&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "Initial Communication, Dissemination and Exploitation Plan",
+      "description": "This deliverable comprises the planning of the dissemination, exploitation and communication activities. Initial version.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51568b6f9&appId=PPGMS",
+      "date": "2024-12-30"
+    },
+    {
+      "title": "DeepFlow exploratory research report",
+      "description": "Report documenting the results of the full set of experimental validation activities conducted.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53320fd8d&appId=PPGMS",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "Concept Outline final",
+      "description": "Operational Concept Description and Functional Requirement Description (Final version)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5302dd549&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "DeepFlow exploratory research plan",
+      "description": "This document develops a clear plan of the validation activities that will be conducted within the project, including the scope of the validation, approach and methodology, relevant criteria to be assessed and human-specific measures that need to be gathered for the defined scenarios.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52291c891&appId=PPGMS",
+      "date": "2025-10-29"
+    },
+    {
+      "title": "DeepFlow methodologies for flow prediction, dynamic configuration and flow regulation",
+      "description": "Document describing the methodology and technical details of the implementation of the proposed methods for flow prediction, dynamic configuration and flow regulation.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52cefb9c1&appId=PPGMS",
+      "date": "2026-05-11"
+    },
+    {
+      "title": "Initial Concept Outline",
+      "description": "Operational Concept Description and Functional Requirement Description.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5212c2f72&appId=PPGMS",
+      "date": "2025-10-28"
+    },
+    {
+      "title": "DeepFlow methodologies for flow detection, flow monitoring and congestion assessment",
+      "description": "Document describing the methodology and technical details of the implementation of the proposed methods for flow detection, flow monitoring and flow congestion assessment.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52bbb87e0&appId=PPGMS",
+      "date": "2026-05-11"
+    },
+    {
+      "title": "Initial Data Management Plan",
+      "description": "Document specifying how research data will be managed regarding quality, sharing and security. Initial version.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51aa2691a&appId=PPGMS",
+      "date": "2025-04-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - DeepFlow (enabled Dynamic Air Traffic Flow Configuration for Flow-Centric Airspace Management)",
+      "url": "https://cordis.europa.eu/project/id/101166935/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

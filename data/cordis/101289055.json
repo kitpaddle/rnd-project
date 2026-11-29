@@ -1,0 +1,94 @@
+{
+  "grant_id": "101289055",
+  "acronym": "EHRA",
+  "title": "EVOLUTION OF THE HUMAN ROLE SUPPORTED BY AUTOMATION",
+  "teaser": "The evolution toward highly automated Air Traffic Management systems, central to the Digital European Sky vision, presents regulatory, operational, and human-factors challenges that current frameworks cannot adequately address. Critical gaps include the unpredictability of...",
+  "objective": "The evolution toward highly automated Air Traffic Management systems, central to the Digital European Sky vision, presents regulatory, operational, and human-factors challenges that current frameworks cannot adequately address. Critical gaps include the unpredictability of automation behavior, regulatory uncertainty for Levels 3–4 autonomy, weak integration of military aviation needs, and the absence of standardized human performance and safety metrics. These deficiencies risk eroding operator trust, weakening safety assurance, and creating legal ambiguity—ultimately jeopardizing the safe and acceptable deployment of higher automation.\n\nThe EHRA project aims to deliver a validated, regulator-ready methodology for assessing the human–automation interface in both civil and military ATM contexts. By combining regulatory and interoperability analysis with model-based, simulation-validated use-case experimentation, EHRA will provide a robust evidence base to support higher levels of automation. The methodology will systematically integrate legal, operational, human factors, and technical perspectives to: (i) identify regulatory enablers and gaps in areas such as liability, licensing, certification, and insurance; (ii) quantify the effects of advanced automation on vigilance, fatigue, workload, situational awareness, and cognitive skills; and (iii) develop hazard identification and mitigation strategies for supervisory human–machine teaming roles. The ambition is to establish a repeatable, multidisciplinary framework that bridges research and regulation, enables evidence-based decision-making, ensures civil–military interoperability, and prepares regulation for both deterministic and AI-based automation technologies. By providing actionable insights, standardized validation methods, and regulatory recommendations, EHRA will directly contribute to harmonised European airspace integration and the safe, efficient, and human-centric introduction of advanced ATM automation.",
+  "start": "2026-09-01",
+  "end": "2029-02-28",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 1999798,
+  "call": "HORIZON-SESAR-2025-DES-ER-03",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-ER-03-WA2-1",
+    "title": "Research to help shape the future regulatory framework for a DES"
+  },
+  "programme": "SESAR 3 – Exploratory Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101289055",
+  "doi": "10.3030/101289055",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 242333
+  },
+  "participants": [
+    {
+      "cordis_id": "899059730",
+      "name": "INTERNATIONAL FEDERATION OF AIR TRAFFIC CONTROLLERS ASSOCIATIONS",
+      "short": "IFATCA",
+      "country": "CA",
+      "role": "partner",
+      "ec_contribution": 196531
+    },
+    {
+      "cordis_id": "999901318",
+      "name": "LUNDS UNIVERSITET",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 333813
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 158000
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 315697
+    },
+    {
+      "cordis_id": "999848744",
+      "name": "CESKE VYSOKE UCENI TECHNICKE V PRAZE",
+      "short": "CVUT",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 332925
+    },
+    {
+      "cordis_id": "999846707",
+      "name": "UNIVERSITAT DE LES ILLES BALEARS",
+      "short": "UNIVERSIDAD DE LAS ISLAS BALEARES",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 210500
+    },
+    {
+      "cordis_id": "922644213",
+      "name": "AGENTFLY TECHNOLOGIES SRO",
+      "short": null,
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 210000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 242333
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

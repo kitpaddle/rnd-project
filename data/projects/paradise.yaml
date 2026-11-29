@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101287174.json.
+id: paradise
+draft: true
+acronym: PARADISE
+title:
+  en: PARADISE – the Airport Platform of the Future
+status: ongoing
+period:
+  start: 2026-09-01
+  end: 2029-08-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2025)
+    grant_id: "101287174"
+summary:
+  en: The PARADISE project (Precise and Automated Runway and Airport Decision-making for Intelligent
+    and Safe Execution) aims to develop a next-generation ATS platform that supports safe,
+    efficient, and scalable airport operations. It introduces four integrated solutions, each...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101287174

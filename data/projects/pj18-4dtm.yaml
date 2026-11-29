@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734161.json.
+id: pj18-4dtm
+draft: true
+acronym: PJ18 4DTM
+title:
+  en: 4D Trajectory Management
+status: completed
+period:
+  start: 2016-11-01
+  end: 2020-11-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734161"
+summary:
+  en: One of the main obstacles of reaching Single European Sky’s objectives is management of flight
+    trajectories. Inaccuracies are difficult to spot and information given to stakeholders about the
+    trajectory is limited, arriving late, and full of inconsistencies and wrong...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734161

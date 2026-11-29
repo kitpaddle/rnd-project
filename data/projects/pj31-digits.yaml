@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/731818.json.
+id: pj31-digits
+draft: true
+acronym: PJ31 DIGITS
+title:
+  en: Initial Trajectory Information Sharing
+status: completed
+period:
+  start: 2016-09-01
+  end: 2020-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "731818"
+summary:
+  en: '"DIGITS will contribute to reinforce the “Enabling Aviation infrastructure” key feature of
+    SESAR 2020 by demonstrating the ATM benefits that can be realized through the use of downlinked
+    4D trajectory data in ground systems.The project proposes, in a close to operational...'
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/731818

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017479.json.
+id: pj33-w3-falco
+draft: true
+acronym: PJ33-W3 FALCO
+title:
+  en: Flexible ATCO Endorsement and LDACS Complement
+status: completed
+period:
+  start: 2021-01-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 3
+    grant_id: "101017479"
+summary:
+  en: The overall objective of PJ.33 is to increase (cost) efficiency of the air traffic management
+    (ATM) in two different ways:On one hand, the goal is to increase air traffic control (ATC)
+    capacity by investigating and validating technical and procedural means based on the...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101017479

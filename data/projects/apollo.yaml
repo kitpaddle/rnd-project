@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101286328.json.
+id: apollo
+draft: true
+acronym: APOLLO
+title:
+  en: APOLLO - Architecture, Planning, mOnitoring and LifecycLe Oversight
+status: ongoing
+period:
+  start: 2026-07-01
+  end: 2029-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2025)
+    grant_id: "101286328"
+summary:
+  en: The Architecture, Planning, mOnitoring and LifecycLe Oversight (APOLLO) project supports the
+    SESAR 3 JU by producing and maintaining the SESAR Architecture. It provides top-down guidance,
+    consolidates programme-level results, and ensures alignment with international standards...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101286328

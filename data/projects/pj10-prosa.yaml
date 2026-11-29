@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734143.json.
+id: pj10-prosa
+draft: true
+acronym: PJ10 PROSA
+title:
+  en: Controller Tools and Team Organisation for the Provision of Separation in Air Traffic Management
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734143"
+summary:
+  en: Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the goals
+    for the European Airspace is only possible with focused technical developments on European
+    level.The air traffic controller is the main player in the traffic management at...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734143

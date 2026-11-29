@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114683.json.
+id: ifav3
+draft: true
+acronym: IFAV3
+title:
+  en: INCREASED FLEXIBILITY OF ATCO VALIDATIONS – V3
+status: completed
+period:
+  start: 2023-07-01
+  end: 2026-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2022)
+    grant_id: "101114683"
+summary:
+  en: Growing traffic numbers, environmental aspects and cost effectiveness issues create a huge
+    demand on the Air Traffic Management to continuously optimize its processes and use of
+    resources.One key resource is the availability air traffic controllers of the air navigation...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114683

@@ -1,0 +1,131 @@
+{
+  "grant_id": "101114735",
+  "acronym": "IRINA",
+  "title": "IFR RPAS Integration into EuropeaN Airspace",
+  "teaser": "The project aims to continue the research work done in SESAR 2020 PJ 13 ERICA. It will finalize the effort for the ATM infrastructure and services and DAA regarding IFR RPAS integration in Airspace Class A to C. Also it will in an additional working package newly address the...",
+  "objective": "The project aims to continue the research work done in SESAR 2020 PJ 13 ERICA. It will finalize the effort for the ATM infrastructure and services and DAA regarding IFR RPAS integration in Airspace Class A to C. Also it will in an additional working package newly address the ATM infrastructure and services and DAA regarding IFR RPAS accommodation in Airspace Class D to G. Both Work Packages aim to support the full integration of RPAS into European Airspace and to address the transition between ATM and UTM airspaces.",
+  "start": "2023-06-01",
+  "end": "2026-05-31",
+  "status": "SIGNED",
+  "total_cost": 8631552,
+  "ec_max_contribution": 4979600,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA6-2",
+    "title": "Industrial Research & Validation for Master Plan Phase C Air-ground Integration and Autonomy"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114735",
+  "doi": "10.3030/101114735",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 122561
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 646078
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 378000
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 500000
+    },
+    {
+      "cordis_id": "999971934",
+      "name": "THALES SIX GTS FRANCE SAS",
+      "short": "THALES SIX GTS France",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 876750
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 474564
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 890000
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 540677
+    },
+    {
+      "cordis_id": "999954668",
+      "name": "SAFRAN ELECTRONICS & DEFENSE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 550970
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 122561
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - IRINA (IFR RPAS Integration into EuropeaN Airspace)",
+      "url": "https://cordis.europa.eu/project/id/101114735/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

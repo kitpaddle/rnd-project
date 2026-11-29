@@ -1,0 +1,204 @@
+{
+  "grant_id": "101167442",
+  "acronym": "AWARE",
+  "title": "ACHIEVING HUMAN-MACHINE COLLABORATION WITH ARTIFICIAL SITUATIONAL AWARENESS",
+  "teaser": "The goal of the project is to enable human-machine collaboration by using an artificial situational awareness system which is enabling AI to anticipate and respond to human needs by understanding human intent and goals. While humans are extensively trained to understand the...",
+  "objective": "The goal of the project is to enable human-machine collaboration by using an artificial situational awareness system which is enabling AI to anticipate and respond to human needs by understanding human intent and goals. While humans are extensively trained to understand the capabilities, limitations, and functionality of the machines they are using, further improvements in human-machine collaboration are currently hindered by lack of awareness of human's intent on the side of machines. The project will develop and test an AI Assistant Application providing adaptable human-centric support to enhance air traffic controller's (ATCO) performance and to reduce ATCO’s workload despite high task complexity. This will be achieved by development of human-machine collaboration environment that relies on recognition of ATCO intent, ATCO situation awareness (compared to machine situation awareness) and ATCO mental load. ATCO's intent will be analysed by tracking their attention and human-machine interactions and comparing them to the tasks that need solving as assessed by the artificial situational awareness system. Adaptable support will then be provided either in solving the task they are currently focused on or solving an unrelated task autonomously. This will allow ATCOs to maintain their skills and expertise while preventing a shift towards supervisory control that has been demonstrated to undermine human capability to take-over in situations with degraded automation. A goal of the adaptable and human-aware system is to maintain ATCOs in an active role, to train their skills and expertise on the job while selectively using higher levels of automation to augment capacity. ATCOs are supported in their tasks rather than substituted by automation. It is expected that ATCOs can handle high-complexity scenarios when assisted by an attention-aware support system. ATCO workload is expected to decrease with the use of support functions.",
+  "start": "2024-06-01",
+  "end": "2026-11-30",
+  "status": "SIGNED",
+  "total_cost": 1940625,
+  "ec_max_contribution": 1940625,
+  "call": "HORIZON-SESAR-2023-DES-ER-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2023-DES-ER2-WA2-4",
+    "title": "ATM application-oriented research for Artificial Intelligence (AI) for aviation"
+  },
+  "programme": "SESAR 3 – Exploratory Research (2023)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101167442",
+  "doi": "10.3030/101167442",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 217625
+  },
+  "participants": [
+    {
+      "cordis_id": "899059730",
+      "name": "INTERNATIONAL FEDERATION OF AIR TRAFFIC CONTROLLERS ASSOCIATIONS",
+      "short": "IFATCA",
+      "country": "CA",
+      "role": "partner",
+      "ec_contribution": 96500
+    },
+    {
+      "cordis_id": "887286355",
+      "name": "TERN SYSTEMS EHF",
+      "short": null,
+      "country": "IS",
+      "role": "partner",
+      "ec_contribution": 637188
+    },
+    {
+      "cordis_id": "999539508",
+      "name": "SLOT CONSULTING KERESKEDELMI, SZOLGALTATO, TANACSADO KORLATOLT FELELOSEGU TARSASAG",
+      "short": "SLOT CONSULTING LTD",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 158875
+    },
+    {
+      "cordis_id": "999892976",
+      "name": "UNIVERSITAT LINZ",
+      "short": "JOHANNES KEPLER UNIVERSITÄT LINZ",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 250625
+    },
+    {
+      "cordis_id": "884862131",
+      "name": "UKRAINIAN STATE AIR TRAFFIC SERVICES ENTERPRISE",
+      "short": null,
+      "country": "UA",
+      "role": "partner",
+      "ec_contribution": 172688
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 217625
+    },
+    {
+      "cordis_id": "989482063",
+      "name": "SVEUCILISTE U ZAGREBU FAKULTET PROMETNIH ZNANOSTI",
+      "short": "FTTS",
+      "country": "HR",
+      "role": "coordinator",
+      "ec_contribution": 285875
+    },
+    {
+      "cordis_id": "998291506",
+      "name": "ZURCHER HOCHSCHULE FUR ANGEWANDTE WISSENSCHAFTEN",
+      "short": "ZHAW",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999974844",
+      "name": "UNIVERSIDAD POLITECNICA DE MADRID",
+      "short": "UPM",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 121250
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Report on updated ASA System Architecture",
+      "description": "Report on updated ASA System Architecture as to improved maintainability, extensibility and performance of monitoring and reasoning tasks.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51f5436ef&appId=PPGMS",
+      "date": "2025-08-25"
+    },
+    {
+      "title": "Data Management Plan - Final",
+      "description": "Description of the strategy and actions for Data Management. Final version.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52fbfb11e&appId=PPGMS",
+      "date": "2026-10-16"
+    },
+    {
+      "title": "Report on AI Assistant Application Performance and Hazards",
+      "description": "Report on AI Assistant Application performance and hazard assessment with proposed improvement and mitigation measures.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52fbf9a94&appId=PPGMS",
+      "date": "2026-10-16"
+    },
+    {
+      "title": "A Method for ATCO Intent Assessment",
+      "description": "Description of the development of the ATCO intent identification method based on the tracking data.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52976efd8&appId=PPGMS",
+      "date": "2026-03-09"
+    },
+    {
+      "title": "Report on ATCO support tools",
+      "description": "Description of the four tools developed to provide support to ATCOs. Description of their method of work, performance, and limitations.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52a272922&appId=PPGMS",
+      "date": "2026-05-04"
+    },
+    {
+      "title": "Website",
+      "description": "Project website containing a short description of research motivations, themes, and Consortium members. Updated regularly during the project with documents marked public.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51e2fdcb8&appId=PPGMS",
+      "date": "2025-07-14"
+    },
+    {
+      "title": "Report on Integration of the Improved ASA System with ATC Simulator",
+      "description": "Description of the updated and expanded ASA System integration with the ATC simulator.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52c70ae34&appId=PPGMS",
+      "date": "2026-05-04"
+    },
+    {
+      "title": "A Module for Mapping ATCO Intent to Tasks",
+      "description": "Description of the development of the module which connects ATCO intention with specific ATCO tasks.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52fbfd355&appId=PPGMS",
+      "date": "2026-10-16"
+    },
+    {
+      "title": "Report on Attention and HMI Tracking",
+      "description": "Report on ATCO attention, measured with the gaze tracking, and HMI tracking results.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5202dd2f6&appId=PPGMS",
+      "date": "2025-08-04"
+    },
+    {
+      "title": "Exploratory Research Plan - Final",
+      "description": "Description of how the experiments will be performed, to be used later for the concept assessment. Final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5281ce239&appId=PPGMS",
+      "date": "2026-03-09"
+    },
+    {
+      "title": "Operational Services and Environmental Description - Final",
+      "description": "Description of the basis for assessing and establishing operational, performance, safety, and environment requirements of the concept. Final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53409235a&appId=PPGMS",
+      "date": "2026-10-16"
+    },
+    {
+      "title": "Exploratory Research Report",
+      "description": "Report on the final concept assessment.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52fbfc201&appId=PPGMS",
+      "date": "2026-10-16"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan - Final",
+      "description": "Document with descriptions of DCE activities, updated periodically during the entire project. Final",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52af5f96d&appId=PPGMS",
+      "date": "2026-06-01"
+    },
+    {
+      "title": "Concept of Operations for ASA-based AI Assistant Application",
+      "description": "Description of the concept of operations, its implementation and future operation.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51f544430&appId=PPGMS",
+      "date": "2025-07-21"
+    },
+    {
+      "title": "TRL Assessment Report",
+      "description": "Explanation of how the system and project results fulfil TRL requirements.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53409226f&appId=PPGMS",
+      "date": "2026-10-16"
+    },
+    {
+      "title": "Assessment Scenarios",
+      "description": "Definition of simulation scenarios to be used for experiments and assessment.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52a26e92e&appId=PPGMS",
+      "date": "2026-04-20"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - AWARE (ACHIEVING HUMAN-MACHINE COLLABORATION WITH ARTIFICIAL SITUATIONAL AWARENESS)",
+      "url": "https://cordis.europa.eu/project/id/101167442/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

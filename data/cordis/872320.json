@@ -1,0 +1,376 @@
+{
+  "grant_id": "872320",
+  "acronym": "PJ18-W2 4D Skyways",
+  "title": "4D Skyways",
+  "teaser": "The PJ18-W2 4D Skyway project aims to continue the research on Trajectory Management (TM) to enable the deployment of the SESAR Trajectory Based Operations (TBO). PJ18-W2 will deliver mature TM operational improvements to accelerate their deployment and to get the associated...",
+  "objective": "The PJ18-W2 4D Skyway project aims to continue the research on Trajectory Management (TM) to enable the deployment of the SESAR Trajectory Based Operations (TBO). \nPJ18-W2 will deliver mature TM operational improvements to accelerate their deployment and to get the associated benefits and will also work on a longer term on the definition of the consolidated TM solution to drive the coherence and efficiency of the research on TM and on architecture alternatives to address the European ATM fragmentation.\nIn details, PJ18-W2 will:\n•\tPrepare the deployment of improvements to the ground trajectory prediction and separation management/ monitoring tools by using aircraft trajectory data, more precise meteo data, improved algorithms and machine learning techniques. This will decrease trajectory uncertainty and thus will reduce ATCO workload and increase airspace capacity.\n•\tPrepare the deployment of complex CPDLC clearances sent in advance of the horizontal, vertical and longitudinal trajectory change to enhance the synchronisation of the airborne trajectory with the ground trajectory. Automation will keep the flight crew and the ATCO workload to a low level. It will decrease trajectory uncertainty and increase airspace capacity.\n•\tDefine the Ground-Ground and Air-Ground TM exchanges between the European ATM actors by consolidating the different initiatives and bridging the gaps. This will drive the current and the future TM research and the ICAO FF-ICE discussions. Also, explore new automation for Trajectory exchanges (big data, machine learning, voice recognition…).\n•\tDefine a trajectory common service as an alternative architecture for Trajectory exchanges between ground ATM actors compared to the current European ATM fragmented approach to improve its cost effectiveness.\nPJ18-W2 will work on the definition and validation of operational TM solutions using prototypes and the expertise of European ANSPs, Ground and airborne industries, Research centres and EUROCONTROL.",
+  "start": "2019-12-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 39185499,
+  "ec_max_contribution": 18336854,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-09-2019",
+    "title": "PJ.18 W2 4D skyways"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/872320",
+  "doi": "10.3030/872320",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 293600
+  },
+  "participants": [
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2158548
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 175025
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 269150
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 277200
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 60001
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 1484891
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 818720
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 557844
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 32001
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 191800
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 700000
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 187070
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "917763658",
+      "name": "THALES AUSTRALIA LIMITED",
+      "short": null,
+      "country": "AU",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999994438",
+      "name": "OFFICE NATIONAL D'ETUDES ET DE RECHERCHES AEROSPATIALES",
+      "short": "ONERA",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 100000
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1383526
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 2465824
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 3118652
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 1346422
+    },
+    {
+      "cordis_id": "999809265",
+      "name": "AIRBUS DEFENCE AND SPACE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 147834
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1085707
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 333723
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 293600
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 1111260
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 38057
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Trajectory Management Document (Final)",
+      "description": "Trajectory Management Document Final",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd5a8031&appId=PPGMS",
+      "date": "2023-09-27"
+    },
+    {
+      "title": "Data Pack PJ18-W2-56-V2",
+      "description": "Contractual DataPack for this V2 subsolution solution is V2 Data Packo OSED V2o TSIRS V2o VALR V2o CBA V2o Initial Validation Plan VALP V3 defining the validation roadmap for phase V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fff53e1d&appId=PPGMS",
+      "date": "2024-01-24"
+    },
+    {
+      "title": "WP5 (Solution 88) TPCS Service Description",
+      "description": "Set of Deliverables that describes the current development of Trajectory Prediction Common Service Solution 88 including Service Definition Documents Updates to the High Level Architecture Udates to the Business Model Service Verification Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f85ca3ad&appId=PPGMS",
+      "date": "2023-09-27"
+    },
+    {
+      "title": "Data Pack PJ18-W2-57-V1",
+      "description": "Contractual DataPack for this V1 solution is V1 Data Pack o  SPRINTEROPOSED Operational Services and Environment Definition OSED part and SPRINTEROP only when applicable  V1o  VALR V1  when applicableo  Initial Validation Plan VALP V2 defining the validation roadmap for phase V2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd5aa1f4&appId=PPGMS",
+      "date": "2024-01-24"
+    },
+    {
+      "title": "Data Pack PJ18-W2-53A-V2",
+      "description": "Contractual DataPack for this subsolution solution is V2 Data Packo OSED V2o TSIRS V2o VALR V2o CBA V2o Initial Validation Plan VALP V3 defining the validation roadmap for phase V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fff4c842&appId=PPGMS",
+      "date": "2024-01-24"
+    },
+    {
+      "title": "Data Pack PJ18-W2-53B-V3",
+      "description": "Contractual DataPack for this V3 subsolution is V3 Data Packo OSED V3o TSIRS V3o VALR V3o CBA V3",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501b5733e&appId=PPGMS",
+      "date": "2024-01-24"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ18-W2 4D Skyways (4D Skyways)",
+      "url": "https://cordis.europa.eu/project/id/872320/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

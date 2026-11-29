@@ -1,0 +1,206 @@
+{
+  "grant_id": "101288550",
+  "acronym": "SCAN",
+  "title": "SCAN: Reviewing, Adapting and Developing CNS Infrastructure and Services to Ensure the Safe Integration of HAO And STO Vehicles",
+  "teaser": "In the context of integrating Space and Higher Altitude Operations in European ATM, there is a need to evaluate and mitigate the potential performance gap between current CNS and HAO specific requirements. Moreover, it has been established that altimetry solutions based on...",
+  "objective": "In the context of integrating Space and Higher Altitude Operations in European ATM, there is a need to evaluate and mitigate the potential performance gap between current CNS and HAO specific requirements. Moreover, it has been established that altimetry solutions based on barometric measurements are not reliable for safe operations above FL 600. It is therefore needed to identify non-barometric altimetry solutions compatible with HAO.\n\nSCAN will build on the outcome of CNS infrastructure studies and flight trials currently ongoing in the ECHO2 project and will move forward with the ambition to:\na.\tPropose a set of feasible technical components and services to serve the CNS needs for diverse vehicles operating in the higher airspace within Europe and beyond;\nb.\tEngage with airspace users (conventional aviation and HAO operators), ANSPs, industry and aviation authorities to align expectations on benefits and operational acceptability of the proposed CNS solutions or new paradigms for air traffic management.\nc.\tSupport a clear path forward for future CNS developments, including standardisation and regulatory framework evolution to support the European pioneer initiatives on HAO.",
+  "start": "2026-07-01",
+  "end": "2029-06-30",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 9686591,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA3-2",
+    "title": "Enhanced CNS capabilities"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101288550",
+  "doi": "10.3030/101288550",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 254710
+  },
+  "participants": [
+    {
+      "cordis_id": "869703941",
+      "name": "HAPS Alliance",
+      "short": "High Altitude Platform Station Alliance Inc.",
+      "country": "US",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 99225
+    },
+    {
+      "cordis_id": "875281053",
+      "name": "ELSON SPACE ESPAÑA SL",
+      "short": "ELSON SPACE ESPAÑA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 911563
+    },
+    {
+      "cordis_id": "892237138",
+      "name": "SKYDWELLER SL",
+      "short": "SKYDWELLER",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "894907645",
+      "name": "ANRA TECHNOLOGIES UK LTD",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 193910
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 182656
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 322866
+    },
+    {
+      "cordis_id": "875470494",
+      "name": "SKYDWELLER CANARIAS SL",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1339800
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "906263241",
+      "name": "PARQUE TECNOLOGICO DE FUERTEVENTURASA MP",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 164281
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 687226
+    },
+    {
+      "cordis_id": "870906450",
+      "name": "SkyNav Europe",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 561398
+    },
+    {
+      "cordis_id": "870545901",
+      "name": "SCEYE SPAIN S.L.",
+      "short": "SCEYE SPAIN",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 3586975
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 56148
+    },
+    {
+      "cordis_id": "998162690",
+      "name": "PILDO CONSULTING SL",
+      "short": "PILDOLABS",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 233188
+    },
+    {
+      "cordis_id": "969294229",
+      "name": "EUROPEAN SATELLITE SERVICES PROVIDER SAS",
+      "short": "ESSP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 95988
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 178190
+    },
+    {
+      "cordis_id": "873172467",
+      "name": "OPENUTM LIMITED",
+      "short": null,
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 81280
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 124163
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 254710
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 137681
+    },
+    {
+      "cordis_id": "881888402",
+      "name": "SKYPUZZLER APS",
+      "short": "Skypuzzler",
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 475344
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

@@ -1,0 +1,406 @@
+{
+  "grant_id": "874470",
+  "acronym": "PJ05-W2 DTT",
+  "title": "PJ05-W2 Digital Technologies for Tower",
+  "teaser": "\"PJ.05-W2 Digital technologies for Tower - SESAR-IR-VLD-WAVE2-05-2019 deals with two main technical work packages: WP2: \"\"Multiple Remote Tower and Remote Tower centre\"\" and WP3: \"\"HMI Interaction modes for Airport Tower\"\". 14 SESAR members (in sum 31 legal beneficiaries)...",
+  "objective": "\"PJ.05-W2 Digital technologies for Tower - SESAR-IR-VLD-WAVE2-05-2019 deals with two main technical work packages: WP2: \"\"Multiple Remote Tower and Remote Tower centre\"\" and WP3: \"\"HMI Interaction modes for Airport Tower\"\". 14 SESAR members (in sum 31 legal beneficiaries) showed interest in this project. For WP2 cost-effectiveness is the principal key performance area (KPA). It proposes the development of a remotely provided aerodrome air traffic service by a \"\"multiple\"\" and/or \"\"center\"\" setting. Those settings help to combine ATS services from various aerodromes in a centralized control room  independent on airport location in order to make use of the valuable resource ATS provider more efficiently. In the end, the passengers will benefit from by a better passenger comfort in terms of shorter travel times and better point to point connections. PJ.05-W2 will bring the multiple/center concept to such a matured level ready for industrialization. \nPJ.05-W2 WP3 aims to validate, in different Airport operating environments, innovative HMI modes and associated technologies. Those solutions are expected to positively contribute to the Safety and HP KPAs with reduced Controllers’ head down time and workload, as well as increased situation awareness and controllers' productivity.\nThe PJ05-W2 DTT attracted plenty of European organisations to participate: ANSPs, industries, R&D and airport stakeholder intends to provide their specific competences to broaden the operational needs and technological expertises. The PJ.05-W2 variety of partners and validation activities will help to adequately reflect the variety of operational needs and technical solutions which in the end of the project will consolidate into a harmonized and widely accepted SESAR2020 PJ05 solution. The complete work is structured in a very collaborative way throughout all work packages and will ensure the transfer of knowledge and know-how between all participants and external to SESAR2020 projects.\"",
+  "start": "2019-12-01",
+  "end": "2023-03-31",
+  "status": "CLOSED",
+  "total_cost": 13994186,
+  "ec_max_contribution": 9217244,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-05-2019",
+    "title": "PJ.05 W2 Digital technologies for Tower"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874470",
+  "doi": "10.3030/874470",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 475762
+  },
+  "participants": [
+    {
+      "cordis_id": "993020041",
+      "name": "HITACHI RAIL   GTS DEUTSCHLAND GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 210116
+    },
+    {
+      "cordis_id": "898945949",
+      "name": "IDS AIRNAV SRL",
+      "short": "IDS AIRNAV",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 98073
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 599999
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 275942
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 210000
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 140196
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1125667
+    },
+    {
+      "cordis_id": "998683871",
+      "name": "SAAB KOCKUMS AKTIEBOLAG",
+      "short": null,
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 364000
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 280000
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 63000
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 208847
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952375586",
+      "name": "INDRA NAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 629649
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 988903
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1803943
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "972124301",
+      "name": "BUSINESS INTEGRATION PARTNERS SPA",
+      "short": "BIP",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 180000
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999993953",
+      "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
+      "short": "UNIBO",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 876169
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 63000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 475762
+    },
+    {
+      "cordis_id": "917812546",
+      "name": "AVINOR FLYSIKRING AS",
+      "short": "AVINOR",
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 623978
+    },
+    {
+      "cordis_id": "917836117",
+      "name": "FREQUENTIS COMSOFT GMBH",
+      "short": "FREQUENTIS COMSOFT GMBH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "TRL4 Data Pack",
+      "description": "D31 Solution PJ0597 TRL4 Data Pack the datapack will include the final versions ofFinal TRL4 TSIRS  0822 this deliverable will provide the updated set of System Requirements after the execution of the validationsCBAT this deliverable will provide a quantitative assessment of costs and benefits in order to figure out the economic feasibility of the solutionSupported byTRL4 TVALP This deliverable will describe the context of validation and the validation approach including the identified validation objectives the benefits mechanisms the validation scenarios the assumptions and the list of exercisesTRL4 TVALR  0822 this report will provide an overview of the different validations and a summary of the conclusions and recommendationsComplemented byTRL6 Roadmap draft TVALP This deliverable will represent the initial Technical Validation Roadmap for TRL 6",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f896bac5&appId=PPGMS",
+      "date": "2023-04-16"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fcfea05b&appId=PPGMS",
+      "date": "2023-06-23"
+    },
+    {
+      "title": "PJ.05-35-V3 Data Pack",
+      "description": "Data Pack V3 including OSEDSPRINTEROP TS CBA for PJ0535",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fcff4aa9&appId=PPGMS",
+      "date": "2023-06-23"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ05-W2 DTT (PJ05-W2 Digital Technologies for Tower)",
+      "url": "https://cordis.europa.eu/project/id/874470/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

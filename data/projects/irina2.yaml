@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101287470.json.
+id: irina2
+draft: true
+acronym: IRINA2
+title:
+  en: Integration of RPAS In the EuropeaN Airspace
+status: ongoing
+period:
+  start: 2026-09-01
+  end: 2029-08-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2025)
+    grant_id: "101287470"
+summary:
+  en: IRINA2's ATM solutions aim to enable safe and efficient integration of Remotely Piloted Aircraft
+    Systems (RPAS) into ATC-separated and non-ATC-separated airspaces with main focus, but not
+    limited to, on airspace classes D, E and G, through a coordinated conflict management...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101287470

@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874520.json.
+id: vld3-w2-sort
+draft: true
+acronym: VLD3-W2 SORT
+title:
+  en: Safely Optimized Runway Throughput
+status: completed
+period:
+  start: 2020-04-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874520"
+summary:
+  en: The expected rapid growth in air traffic will lead to an increasing number of capacity
+    constrained airports. Therefore airports have to improve significantly the runway and airport
+    throughput while maintaining or increasing runway safety levels. In SESAR 2020 WAVE-1 this
+    was...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874520

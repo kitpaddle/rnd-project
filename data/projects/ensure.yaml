@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114732.json.
+id: ensure
+draft: true
+acronym: ENSURE
+title:
+  en: atm-uspacE iNterface and airSpace reconfigURation sErvice
+status: completed
+period:
+  start: 2023-06-01
+  end: 2026-07-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2022)
+    grant_id: "101114732"
+summary:
+  en: This project aims to refine and complete the definition of the common ATM U-space interface by
+    identifying new working areas with impact and providing a consolidated interface with a
+    standardized data model, architecture and an operation method to achieve a minimum TRL7. This...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114732

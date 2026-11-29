@@ -1,0 +1,396 @@
+{
+  "grant_id": "733121",
+  "acronym": "PJ04 TAM",
+  "title": "Total Airport Management",
+  "teaser": "\"Why ? : Airport Operations Management in SESAR1 promoted enhanced situational awareness via the Airport Operations Plan (AOP) whilst reinforcing the collaborative decision making process through the Airport Operations Centre (APOC).  Validation activities stressed the need to...",
+  "objective": "\"\nWhy ? : Airport Operations Management in SESAR1 promoted enhanced situational awareness via the Airport Operations Plan (AOP) whilst reinforcing the collaborative decision making process through the Airport Operations Centre (APOC).  Validation activities stressed the need to further develop the Performance Monitoring and Management services promoting the evolution from a reactive (“firefighting”) approach toward one of pro-active collaborative decision making.\n\nImpact : Includes the evolution toward a “performance-driven” airport through holistic monitoring of demand and capacity.  Decision making will be based on more reliable information with enhanced decision impact assessment.  Expected is an increase in the predictability, flexibility and efficiency of airport operations as well as increased resilience through shorter recovery to normal operations. \n\nFocus : PJ04  is articulated around two ‘SESAR Solutions’, emphasising  all of the key airport processes. Integration of airports into the ATM network will be addressed through sharing information in a timely manner between the Network Operations Plan and the individual AOPs using SWIM technology. \n\nWho ?: PJ04 unites key European aviation industry partners combining the right expertise to address these challenges and to drive deployment of  validated improvements.\n\nBenefits : As clients of airport services, airlines will  benefit from enhanced operational efficiency. For passengers, benefits will be tangible. Information available will be of high quality and the more efficient use of airport resources will lead to enhanced service quality.\n\nEU Strategic :  PJ04 will focus on  a range of different airport complexity levels developing scalable and cost-effective solutions, optimising both the local benefits and those for the European network. Societal concerns will be addressed by ensuring that environmental mitigation measures and impact are included in the airport performance \"\"trade off\"\".\"",
+  "start": "2016-12-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 19850987,
+  "ec_max_contribution": 8135654,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-07-2015",
+    "title": "Total Airport Management"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/733121",
+  "doi": "10.3030/733121",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 0
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999541545",
+      "name": "INGENIERIA DE SISTEMAS PARA LA DEFENSA DE ESPANA SA-SME MP",
+      "short": "ISDEFE",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 5329
+    },
+    {
+      "cordis_id": "929666043",
+      "name": "AEROPORTS DE LYON",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999572294",
+      "name": "UNIWERSYTET WARSZAWSKI",
+      "short": "UNIWARSAW",
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 124453
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 308000
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 195186
+    },
+    {
+      "cordis_id": "999980761",
+      "name": "STIFTELSEN SINTEF",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 33856
+    },
+    {
+      "cordis_id": "917929625",
+      "name": "R-SYS SRO",
+      "short": null,
+      "country": "SK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995925967",
+      "name": "THALES ITALIA SPA",
+      "short": "THALIT",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 689828
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 113540
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 268750
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 108255
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 252125
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 625370
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 441968
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 143829
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1387912
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 54950
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2552000
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 282385
+    },
+    {
+      "cordis_id": "996058081",
+      "name": "BULL SAS",
+      "short": "BULL",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "996227928",
+      "name": "MICROSTEP-MIS SPOL SRO",
+      "short": "MICROSTEP - MIS",
+      "country": "SK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999578890",
+      "name": "METEO-FRANCE",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 383223
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957048464",
+      "name": "AENA S.M.E. SA",
+      "short": "AENA SME",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 164694
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ.04-02: V2 Data Pack",
+      "description": "The V2 Data Pack provides the pack of mandatory documentation required to the v2 maturity gate.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca939cf5&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.04-02: V1 Data Pack",
+      "description": "The v1 data pack ((D.04-02.V1)  provides the pack of mandatory deliverables required to the v1 maturity gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b764ea64&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "The Final project report summarizes project’s goals and achievements and highlights the link between the project activities and SESAR outcomes.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca0971f2&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ.04-01: V2 Data Pack",
+      "description": "The V2 data pack provides the pack of mandatory documents required to the v2 maturity gate",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c1e01f7e&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ04 TAM (Total Airport Management)",
+      "url": "https://cordis.europa.eu/project/id/733121/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

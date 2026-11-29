@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874473.json.
+id: pj19-w2-ci
+draft: true
+acronym: PJ19-W2 CI
+title:
+  en: PJ.19 W2 Content Integration, Performance Management and Business Case Development
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874473"
+summary:
+  en: PJ19 W2 CI  is a transversal activity of the SESAR 2020 Programme in continuation of the SESAR
+    Wave 1 PJ19 CI Content Integration project.It aims to integrate the SESAR Solutions into the
+    integrated European ATM System in order to achieve the objectives set by the ATM Master...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874473

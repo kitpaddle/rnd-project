@@ -1,0 +1,538 @@
+{
+  "grant_id": "731781",
+  "acronym": "PJ02 EARTH",
+  "title": "Increased Runway and Airport Throughput",
+  "teaser": "EUROCONTROL’s 2013 Challenges of Growth Report “by 2035 more than 20 airports are operating at 80% or more of capacity for 6 or more hours per day … drives ATFCM airport delay up from around 1 minute/flight in 2012 to 5-6 minutes in 2035.”Whereas social, economic and...",
+  "objective": "EUROCONTROL’s 2013 Challenges of Growth Report “by 2035 more than 20 airports are operating at 80% or more of capacity for 6 or more hours per day … drives ATFCM airport delay up from around 1 minute/flight in 2012 to 5-6 minutes in 2035.”\nWhereas social, economic and environmental constraints impede building new runways, secondary airports are hindered by technical, infrastructure and meteorological limitations from absorbing additional traffic.\nEARTH unites key European aviation partners combining the right expertise and investment to address issues and drive deployment of operational and technical improvements to enhance infrastructure, increase traffic throughput whilst preserving safety and environment.\nAligned with the ATM-Masterplan, EARTH focuses on separation and procedures to improve runway and airport throughput considering wake-vortex, weather, environment and noise whilst taking account of different traffic demand, future aircraft capability and airport configurations.\nPartners validate reduction of arrival/departure separations delivered through optimised runway delivery support tools and study new procedures designed to reduce environmental and noise impact whilst confirming increased runway throughput enabled by ground and on-board space-based augmented navigation systems including GBAS and SBAS.\nPartners investigate independent rotorcraft operations, fixed-wing and helicopter non-interfering simultaneous approaches, on-board and low-cost ground technology improving access to secondary airports in low visibility, optimising single and multi-runway operations in mixed-mode and dependent runway configurations and enhanced terminal airspace operations through curved approaches.\nEARTH supports the SESAR Deployment regulation and addresses European concerns on environmental sustainability, reduction of noise and fuel consumption and brings low cost improved access to regional airports making regions economically attractive with potential for new jobs.",
+  "start": "2016-12-01",
+  "end": "2020-03-31",
+  "status": "CLOSED",
+  "total_cost": 37430159,
+  "ec_max_contribution": 15592783,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-04-2015",
+    "title": "Increased Runway and Airport Throughput"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/731781",
+  "doi": "10.3030/731781",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 1750000
+  },
+  "participants": [
+    {
+      "cordis_id": "917866769",
+      "name": "LEIDOS INNOVATIONS UK LTD",
+      "short": "LOCKHEED MARTIN BUSINESS TECHNOLOGY SOLUTIONS LIMITED",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997953267",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "short": null,
+      "country": "US",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2197658
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 422727
+    },
+    {
+      "cordis_id": "999572294",
+      "name": "UNIWERSYTET WARSZAWSKI",
+      "short": "UNIWARSAW",
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 670975
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 81150
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 37380
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 78260
+    },
+    {
+      "cordis_id": "999980761",
+      "name": "STIFTELSEN SINTEF",
+      "short": null,
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 183754
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 718433
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 216999
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1042237
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 627881
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 663671
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 277746
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "917763658",
+      "name": "THALES AUSTRALIA LIMITED",
+      "short": null,
+      "country": "AU",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999994438",
+      "name": "OFFICE NATIONAL D'ETUDES ET DE RECHERCHES AEROSPATIALES",
+      "short": "ONERA",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952375586",
+      "name": "INDRA NAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 266500
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 43260
+    },
+    {
+      "cordis_id": "984806469",
+      "name": "CONSORZIO SICTA SISTEMI INNOVATIVI PER IL CONTROLLO DEL TRAFFICO AEREO",
+      "short": "SICTA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 275939
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1002863
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 25900
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2219500
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 1309000
+    },
+    {
+      "cordis_id": "999957675",
+      "name": "DASSAULT AVIATION",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 73150
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "917851540",
+      "name": "WASKO S.A.",
+      "short": null,
+      "country": "PL",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 1407799
+    },
+    {
+      "cordis_id": "999939730",
+      "name": "THALES EDISOFT PORTUGAL, S.A.",
+      "short": "Thales Edisoft Portugal",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999751938",
+      "name": "THALES",
+      "short": "THALES",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 1750000
+    },
+    {
+      "cordis_id": "917947861",
+      "name": "SEARIDGE TECHNOLOGIES INC.",
+      "short": null,
+      "country": "CA",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957048464",
+      "name": "AENA S.M.E. SA",
+      "short": "AENA SME",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Solution PJ02-05: V3 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cd82ed14&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ02-02: V3 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cda41659&appId=PPGMS",
+      "date": "2020-12-19"
+    },
+    {
+      "title": "Solution PJ02-03: V3 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cdafc062&appId=PPGMS",
+      "date": "2020-12-19"
+    },
+    {
+      "title": "Solution PJ02-01: V3 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cdb07d9f&appId=PPGMS",
+      "date": "2020-12-19"
+    },
+    {
+      "title": "Final Project Report",
+      "description": "Final Project Report will summarise the achievements of the project, describe the potential further validation activities needed and map the results documented in various deliverables.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d5dd2d0e&appId=PPGMS",
+      "date": "2020-12-19"
+    },
+    {
+      "title": "Solution PJ02-06: V2 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cdf16ad8&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ02-08: V2 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bf1643a5&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ02-08: V3 Data Pack",
+      "description": "The data pack will include OSED/SPR/INTEROP, TS/IRS and CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cd81d16b&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Solution PJ02-11: V1 Data Pack",
+      "description": "The data pack will include OSED",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7673246&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ02 EARTH (Increased Runway and Airport Throughput)",
+      "url": "https://cordis.europa.eu/project/id/731781/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

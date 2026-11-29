@@ -1,0 +1,266 @@
+{
+  "grant_id": "101114697",
+  "acronym": "ECHO 2",
+  "title": "European Concept for Higher Altitude Operations Phase 2: Towards the integration between Air Traffic Management and Higher Altitude Operations",
+  "teaser": "The European airspace above FL550 is expected to become an area where operations will significantly expand as a result of increased new entrants presence representing both aviation and space domains, with estimated business values in the order of  billions of euros per year...",
+  "objective": "The European airspace above FL550 is expected to become an area where operations will significantly expand as a result of increased new entrants presence representing both aviation and space domains, with estimated business values in the order of  billions of euros per year. \nThe European Air Traffic Management (ATM) system, including ATC’s operational procedures and systems, needs  modernization and adaptation to allow seamless integration of Higher Altitude Operations (HAO) because of vastly different characteristics of vehicles and associated operational, safety and performance requirements.\nECHO-2 will build on the deliverables of the ECHO (European Concept of Higher airspace Operations) project, starting from the Concept of Operations, to propose validated solutions paving the way towards the operational integration of HAO in ATM, on three directions:\n- Space Launch Real Time Monitoring Module and associated working station for the European ATM Network Manager for increased situational awareness at Network level, supporting Air Traffic Flow Management as well as crisis and contingency management. \n- Procedural Package covering specific ground and air-ground operational integration issues (including for communications, navigation and surveillance means) associated with the integration of High-Altitude Platform Systems (HAPS) operations into ATM\n- Procedural Package covering specific ground and air-ground operational integration issues (including for communications, navigation and surveillance means) associated with the integration of supersonic, hypersonic and suborbital vehicles operations into ATM.\nThese solutions will propose all the elements needed by the European ATM Network operational stakeholders for a rapid, harmonized and cost-effective implementation of a European approach towards the integration between ATM and HAO, at TRL6 maturity. They will also include assessments of potential specific related standardization and regulatory activities.",
+  "start": "2023-09-01",
+  "end": "2026-12-31",
+  "status": "SIGNED",
+  "total_cost": 14785366,
+  "ec_max_contribution": 6797588,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA3-2",
+    "title": "Industrial Research & Validation for Air-Ground Integration and Autonomy"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114697",
+  "doi": "10.3030/101114697",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 328387
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "partner",
+      "ec_contribution": 48446
+    },
+    {
+      "cordis_id": "892237138",
+      "name": "SKYDWELLER SL",
+      "short": "SKYDWELLER",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1800000
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 92575
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 276719
+    },
+    {
+      "cordis_id": "885144983",
+      "name": "DESTINUS SPAIN SL",
+      "short": "Destinus Spain SL",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 699672
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 274116
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 761250
+    },
+    {
+      "cordis_id": "884809751",
+      "name": "AALTO HAPS LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 91875
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999944095",
+      "name": "AIRBUS OPERATIONS SL",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 178646
+    },
+    {
+      "cordis_id": "969294229",
+      "name": "EUROPEAN SATELLITE SERVICES PROVIDER SAS",
+      "short": "ESSP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 44133
+    },
+    {
+      "cordis_id": "896816023",
+      "name": "OKAPI:ORBITS GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 39305
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 378613
+    },
+    {
+      "cordis_id": "905210888",
+      "name": "HYIMPULSE TECHNOLOGIES GMBH",
+      "short": "HYIMPULSE",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 262500
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 568750
+    },
+    {
+      "cordis_id": "999908205",
+      "name": "THALES ALENIA SPACE FRANCE SAS",
+      "short": "THALES ALENIA SPACE FRANCE",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "988366078",
+      "name": "ENTE NAZIONALE PER L'AVIAZIONE CIVILE - ENAC ITALIAN CIVIL AVIATION AUTHORITY",
+      "short": "ENAC",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 370899
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 110688
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 328387
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 135774
+    },
+    {
+      "cordis_id": "971136162",
+      "name": "COLLINS AEROSPACE IRELAND, LIMITED",
+      "short": null,
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 335241
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "\"Intermediate DMP #1\"",
+      "description": "Data management plan (DMP) - first updateLead: EUROCONTROLContributors: EUROCONTROL, DLR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51d2bd01a&appId=PPGMS",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "Initial CDE Plan",
+      "description": "Initial Plan for communication, dissemination and exploitation activities (CDE plan)Lead: EUROCONTROLContributors: EURCONTROL, CIRA, LEONARDO, DESTINUS, ENAIRE, INECO, ENAC (IT), ENAV, OKAPI, LIU, CAI, DLR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5079543f1&appId=PPGMS",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "External website",
+      "description": "External (open access) website.Lead: EUROCONTROLContributors: EUROCONTROL, CIRA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51d2baa1f&appId=PPGMS",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "Project Kick-off meeting report",
+      "description": "Project Kick-off meeting reportLead: EUROCONTROLContributors: EUROCONTROL, ENAV, LIU, CAI, DLR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e507955e77&appId=PPGMS",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "Initial DMP",
+      "description": "Initial data management plan (DMP)Lead: EUROCONTROLContributors: EUROCONTROL, DLR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e507956cee&appId=PPGMS",
+      "date": "2026-08-19"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - ECHO 2 (European Concept for Higher Altitude Operations Phase 2: Towards the integration between Air Traffic Management and Higher Altitude Operations)",
+      "url": "https://cordis.europa.eu/project/id/101114697/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

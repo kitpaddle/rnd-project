@@ -1,0 +1,230 @@
+{
+  "grant_id": "734145",
+  "acronym": "PJ25 XSTREAM",
+  "title": "Cross Border SESAR Trials for Enhanced Arrival Management",
+  "teaser": "There are periods during the day when variation in aircraft arrival times combine to exceed the capacity of the destination airport to handle them without incurring airborne delay. Such delay causes increased emissions and noise in the vicinity of the airport, as well as...",
+  "objective": "There are periods during the day when variation in aircraft arrival times combine to exceed the capacity of the destination airport to handle them without incurring airborne delay. Such delay causes increased emissions and noise in the vicinity of the airport, as well as increasing the aircraft operator’s fuel costs. Greater congestion increases the air traffic control workload and can result in less efficient aircraft profiles.\nTo reduce airborne delays near the destination airport and the associated negative effects, two concepts can be used. One is to adjust an aircraft’s departure time by holding it on the ground so that its arrival time avoids the predicted peak in arriving traffic. Other methods involve trajectory extension or slowing down an aircraft in flight. This requires the arrival sequence to be calculated earlier than in current operations so that action can be taken early enough to have a meaningful effect.\nThe XSTREAM project will demonstrate the benefits gained through this latter concept. These methods can be used in combination with the former concept, traditionally regarded as a network management action, but refined through the use of arrival management tools. The project will demonstrate the use of arrival management techniques for pre-departure aircraft, the calculation, updating and passing of arrival management actions for airborne aircraft such as target time, time-to-lose/gain, or speed advisory from the destination arrival management system to upstream control units, and the impact of multiple arrival constraints within an Upper Airspace Control unit.\nThe operational demonstrations will be performed upon aircraft arriving at Paris CDG and Orly, London Heathrow and Gatwick, and Zurich. These optimized arrivals will be supported by several en-route Control units, which also will demonstrate how ‘multiple arrival constraints’ can be handled. The project will demonstrate the use of SWIM and remain aligned with engineering standardization work",
+  "start": "2017-01-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 5784526,
+  "ec_max_contribution": 3909905,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-25-2015",
+    "title": "Arrival Management extended to en-route Airspace"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/734145",
+  "doi": "10.3030/734145",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 83265
+  },
+  "participants": [
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 37800
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 510300
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 630000
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 699519
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957912443",
+      "name": "FREQUENTIS ORTHOGON GMBH",
+      "short": "Frequentis Orthogon GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 599935
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 200001
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 588000
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 3180
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 165905
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 83265
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 392000
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "XSTREAM Brochure",
+      "description": "This short brochure will summarize PJ25 main results and achievements. It will be used as a communication support intended for all external stakeholders.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cc7d2fc4&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Concept of operations",
+      "description": "CONOPS describes common principles of all exercises. Also explains the site-specific information of each trial.\nDocument continuously maintained in consistency with the project results and SESAR2020 objectives.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9cb2b67&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration Report",
+      "description": "Provides the official agreed output of a Demonstration activity, enabling the Solution to progress through the maturity Gate Demo",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9d020bf&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ25 XSTREAM (Cross Border SESAR Trials for Enhanced Arrival Management)",
+      "url": "https://cordis.europa.eu/project/id/734145/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874472.json.
+id: pj04-w2-tam
+draft: true
+acronym: PJ04-W2 TAM
+title:
+  en: PJ04 W2 Total Airport Management
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874472"
+summary:
+  en: The need for European airports to become more operationally efficient is fundamental as Airport
+    Council International forecasts that passenger numbers across the continent will rise an average
+    of 3.3% per annum to reach 3.9 billion by 2036. PJ04-W2 will develop concepts, tools...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874472

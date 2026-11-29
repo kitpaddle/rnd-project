@@ -1,0 +1,364 @@
+{
+  "grant_id": "101114808",
+  "acronym": "ATC-TBO",
+  "title": "Air Traffic Control Trajectory Based Operations",
+  "teaser": "\"The Air Traffic Control - Trajectory Based Operations (ATC-TBO) project proposes to validate TBO SESAR Solutions for flights in the tactical execution phase for en-route and TMA operations, thus contributing to the finalisation of the SESAR Phase C developed in SESAR 2020 and...",
+  "objective": "\"The Air Traffic Control - Trajectory Based Operations (ATC-TBO) project proposes to validate TBO SESAR Solutions for flights in the tactical execution phase for en-route and TMA operations, thus contributing to the finalisation of the SESAR Phase C developed in SESAR 2020 and the realisation of the Digital European Sky vision in SESAR Phase D. The results are expected to contribute to capacity, operational efficiency, safety, environment and cost efficiency.\n\nThe SESAR Solutions, with the TRL/EOCVM levels at the start and end of the project are:\n\n•\tSolution #4: Improved automation in sector planning and separation management via enhanced trajectory predictions and controller tools, including the completion of Solution 53A from SESAR 2020 to V3 (Initial = TRL4/V2; Target = TRL6/V3)\n\n•\tSolution #5: Improved air/ground trajectory synchronisation via lateral and vertical complex CPDLC clearances to support TBO, including completion of Solution 56 from SESAR 2020 to V3 (Initial = TRL4/V2; Target = TRL6 /V3)\n\n•\tSolution #6: Advanced separation management function concepts and tools, making use of more reliable trajectory information and advanced use of datalink/CPDLC (Initial = TRL1/2 (V0/V1); Target = TRL4/V2)\n\nThe ATC TBO project consortium - with EUROCONTROL as the project coordinator, and steering from the PMB and the SJU - brings together 14 ANSPs, 1 airspace user, 10 airborne and ground industry partners, 5 research establishments, and 1 university.  14 EU member states, Switzerland and the UK are represented.  The proposal describes 21 validation exercises including real-time simulations, fast-time simulations, and expert groups.  The  'design', 'development & validation', and 'data pack & maturity gate' phases are planned for the second half of 2023, 2024, 2025 and the first half of 2026.\"",
+  "start": "2023-10-01",
+  "end": "2026-09-30",
+  "status": "SIGNED",
+  "total_cost": 25730682,
+  "ec_max_contribution": 11808173,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA3-1",
+    "title": "Industrial Research & Validation for Connected and Automated ATM"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114808",
+  "doi": "10.3030/101114808",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 236469
+  },
+  "participants": [
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 92750
+    },
+    {
+      "cordis_id": "953538325",
+      "name": "ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN",
+      "short": "ROMATSA RA",
+      "country": "RO",
+      "role": "partner",
+      "ec_contribution": 620250
+    },
+    {
+      "cordis_id": "927320680",
+      "name": "SWISS INTERNATIONAL AIR LINES AG",
+      "short": "SWISS",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 196219
+    },
+    {
+      "cordis_id": "999572294",
+      "name": "UNIWERSYTET WARSZAWSKI",
+      "short": "UNIWARSAW",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 92400
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "partner",
+      "ec_contribution": 196219
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 267792
+    },
+    {
+      "cordis_id": "957781978",
+      "name": "INTEGRA CONSULT AS",
+      "short": "INTEGRA",
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 116025
+    },
+    {
+      "cordis_id": "920803153",
+      "name": "SKYSOFT-ATM SA",
+      "short": "SKYSOFT-ATM",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 179731
+    },
+    {
+      "cordis_id": "958184334",
+      "name": "SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES",
+      "short": "SKYGUIDE",
+      "country": "CH",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 237125
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 721875
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 640500
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 642543
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 196219
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 218750
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "partner",
+      "ec_contribution": 210875
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1425373
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2129999
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "997800201",
+      "name": "ROCKWELL COLLINS FRANCE SAS",
+      "short": "RCF",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 310636
+    },
+    {
+      "cordis_id": "999809265",
+      "name": "AIRBUS DEFENCE AND SPACE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1199872
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 114625
+    },
+    {
+      "cordis_id": "881850281",
+      "name": "THE IRISH AIR NAVIGATION SERVICE",
+      "short": "AIRNAV IRELAND",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 171063
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 187250
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 306906
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 236469
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 945000
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 151708
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Sol 5 VALP",
+      "description": "Sol 5 VALP including:- Sol 5 VALP Part II SAP (EUROCONTROL)- Sol 5 VALP Part II HPAP (Integra)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51b3e5d6c&appId=PPGMS",
+      "date": "2026-02-02"
+    },
+    {
+      "title": "Sol 6 STAND-v3",
+      "description": "Final",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d486b&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 6 TS/IRS",
+      "description": "Sol 6 TS/IRS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d8450&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "TMD",
+      "description": "Revision of the TMD from Project 18 Wave 2 to take into account:- the outcomes of the Project 18 Wave 2 Solutions- ensuring coherency between the SESAR3 ATC-TBO and NET-TBO projects",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e512d2d0e9&appId=PPGMS",
+      "date": "2024-11-18"
+    },
+    {
+      "title": "PMP",
+      "description": "Project Management Plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e508132eab&appId=PPGMS",
+      "date": "2024-05-03"
+    },
+    {
+      "title": "Sol 4 VALP",
+      "description": "Sol 4 VALP including- Sol 4 VALP Part II SAP (EUROCONTROL)- Sol 4 VALP Part II HPAP (Deep Blue)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51ac391c8&appId=PPGMS",
+      "date": "2025-06-01"
+    },
+    {
+      "title": "Sol 6 VALR",
+      "description": "Sol 6 VALR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d7205&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 6 CBA",
+      "description": "Sol 6 CBA",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d483d&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 6 VALP",
+      "description": "Sol 6 VALP including:- Sol 6 VALP Part II SAP (EUROCONTROL)- Sol 6 VALP Part II HPAP (Deep Blue)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51b90e5e7&appId=PPGMS",
+      "date": "2025-07-03"
+    },
+    {
+      "title": "Sol 6 REG-v3",
+      "description": "Final version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d2ff8&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 6 SPR-Interop/OSED",
+      "description": "Sol 6 SPR-Interop/OSED including:- Sol 6 SPR/INTEROP-OSED Part II SAR (EUROCONTROL)- Sol 6 SPR/INTEROP-OSED Part IV HPAR (Deep Blue)- Sol 6 SPR/INTEROP-OSED Part V PAR (ENAIRE)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d9a71&appId=PPGMS",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "Sol 4 STAND-v2",
+      "description": "Intermediate version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51b3f0f9c&appId=PPGMS",
+      "date": "2026-02-02"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - ATC-TBO (Air Traffic Control Trajectory Based Operations)",
+      "url": "https://cordis.europa.eu/project/id/101114808/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

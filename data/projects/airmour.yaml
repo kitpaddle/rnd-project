@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101006601.json.
+id: airmour
+draft: true
+acronym: AiRMOUR
+title:
+  en: Enabling sustainable AiR MObility in URrban contexts via emergency and medical services
+status: completed
+period:
+  start: 2021-01-01
+  end: 2023-12-31
+funding:
+  - funder: european-commission
+    programme: Horizon 2020
+    grant_id: "101006601"
+summary:
+  en: AiRMOUR focuses on research and validating novel concepts and solutions to make urban air
+    mobility safe, secure, quiet and green but also more accessible, faster, affordable and publicly
+    accepted. In response to the call, AiRMOUR presents an approach that takes on one of the...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101006601

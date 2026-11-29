@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/731765.json.
+id: pj19-ci
+draft: true
+acronym: PJ19 CI
+title:
+  en: Content Integration
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "731765"
+summary:
+  en: SESAR 2020 Programme aims to modernise and harmonise the European ATM System from operational
+    and technological perspective. It will develop and validate different ATM solutions that will
+    contribute to achieving its high level performance objectives. In this complex context...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/731765

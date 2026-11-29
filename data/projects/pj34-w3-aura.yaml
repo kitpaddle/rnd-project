@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017521.json.
+id: pj34-w3-aura
+draft: true
+acronym: PJ34-W3 AURA
+title:
+  en: PJ34-W3 AURA “ATM U-SPACE INTERFACE”
+status: completed
+period:
+  start: 2021-01-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 3
+    grant_id: "101017521"
+summary:
+  en: The global objective of AURA is to lay the foundations for the integration of the new entrants
+    in current and future air traffic environment, developing the required concept of operations and
+    validating U-space services information exchanges with ATM systems. In order to...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101017521

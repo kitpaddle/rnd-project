@@ -1,0 +1,150 @@
+{
+  "grant_id": "101286328",
+  "acronym": "APOLLO",
+  "title": "APOLLO - Architecture, Planning, mOnitoring and LifecycLe Oversight",
+  "teaser": "The Architecture, Planning, mOnitoring and LifecycLe Oversight (APOLLO) project supports the SESAR 3 JU by producing and maintaining the SESAR Architecture. It provides top-down guidance, consolidates programme-level results, and ensures alignment with international standards...",
+  "objective": "The Architecture, Planning, mOnitoring and LifecycLe Oversight (APOLLO) project supports the SESAR 3 JU by producing and maintaining the SESAR Architecture. It provides top-down guidance, consolidates programme-level results, and ensures alignment with international standards and regulatory needs, while delivering reports to monitor solution maturity and progress on key Master Plan dimensions. In addition, APOLLO assists SESAR 3 JU with strategic deployment planning and monitoring, and remains flexible to perform ad-hoc activities such as airspace architecture studies, future Common Project proposals, and SRIA updates.\n\nThe success of the APOLLO project relies on contributions from a broad and representative set of ATM stakeholders, covering all aspects of the European ATM system. The project brings together stakeholders from airborne and ground systems, air navigation service providers, airport operators, and EUROCONTROL. The consortium includes 14 organisations from 7 EU member states and 2 from non-EU countries (the UK and Switzerland), carefully selected for their relevant skills and experience. Work is structured collaboratively across all work packages, enabling effective knowledge transfer and exchange of expertise among participants\n \nEUROCONTROL will coordinate the project without requesting funding (100% of EUROCONTROL’s costs will be considered IKOP). However, EUROCONTROL fully engages in the project and is committed to contributing effort, deliverables and to other activities as set out in this tender and the accompanying administrative forms.",
+  "start": "2026-07-01",
+  "end": "2029-06-30",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 932036,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA7-2",
+    "title": "Support to programme execution on SESAR architecture and on Strategic deployment planning and monitoring"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101286328",
+  "doi": "10.3030/101286328",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 114207
+  },
+  "participants": [
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 126762
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 92278
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 57011
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 171938
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 54250
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999648730",
+      "name": "BOEING AEROSPACE SPAIN",
+      "short": "BAS",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 11718
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 122771
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 57798
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 56048
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 11852
+    },
+    {
+      "cordis_id": "892379922",
+      "name": "ALG GLOBAL INFRASTRUCTURE ADVISORSSLU",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 114207
+    },
+    {
+      "cordis_id": "888337447",
+      "name": "EUROPEAN REGION OF THE AIRPORTS COUNCIL INTERNATIONAL",
+      "short": "ACI EUROPE",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 55405
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

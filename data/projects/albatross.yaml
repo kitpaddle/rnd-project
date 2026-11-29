@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017678.json.
+id: albatross
+draft: true
+acronym: ALBATROSS
+title:
+  en: "ALBATROSS: The most energy efficient flying bird"
+status: completed
+period:
+  start: 2020-12-01
+  end: 2023-05-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Very Large Demonstrators (VLD2)
+    grant_id: "101017678"
+summary:
+  en: Mobility and transportation are at the heart of our society which facilitate access to jobs,
+    goods and services. And because air travel is one of the fastest and most progressive branches
+    of the transportation sector it is also exposed to large visibility and strong European...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101017678

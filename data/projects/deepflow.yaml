@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101166935.json.
+id: deepflow
+draft: true
+acronym: DeepFlow
+title:
+  en: enabled Dynamic Air Traffic Flow Configuration for Flow-Centric Airspace Management
+status: ongoing
+period:
+  start: 2024-09-01
+  end: 2027-02-28
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Exploratory Research (2023)
+    grant_id: "101166935"
+summary:
+  en: Facing the air traffic growth and the challenges in balancing air traffic between geographical
+    sectors, the air traffic control paradigm is shifting from local sector-based solutions to
+    cross-border flow-based approaches. Such flow-centric approaches can be promising to...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101166935

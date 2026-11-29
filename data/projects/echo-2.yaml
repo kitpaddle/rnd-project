@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114697.json.
+id: echo-2
+draft: true
+acronym: ECHO 2
+title:
+  en: "European Concept for Higher Altitude Operations Phase 2: Towards the integration between Air
+    Traffic Management and Higher Altitude Operations"
+status: ongoing
+period:
+  start: 2023-09-01
+  end: 2026-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2022)
+    grant_id: "101114697"
+summary:
+  en: The European airspace above FL550 is expected to become an area where operations will
+    significantly expand as a result of increased new entrants presence representing both aviation
+    and space domains, with estimated business values in the order of  billions of euros per year...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101114697

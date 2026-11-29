@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/892970.json.
+id: mahalo
+draft: true
+acronym: MAHALO
+title:
+  en: Modern ATM via Human/Automation Learning Optimisation
+status: completed
+period:
+  start: 2020-06-01
+  end: 2022-11-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Exploratory Research (ER4)
+    grant_id: "892970"
+summary:
+  en: "MAHALO asks a simple but profound question: in the emerging age of Machine Learning (ML),
+    should we be developing automation that matches human behavior (i.e., conformal), or automation
+    that is understandable to the human (i.e., transparent)? Further, what tradeoffs exist, in..."
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/892970

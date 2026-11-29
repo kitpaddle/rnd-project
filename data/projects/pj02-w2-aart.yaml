@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874477.json.
+id: pj02-w2-aart
+draft: true
+acronym: PJ02-W2 AART
+title:
+  en: Airport airside and runway throughput
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874477"
+summary:
+  en: "To improve the efficiency and resilience of arrival and departure operations at capacity
+    constrained airports and access to secondary airports, the project will addresses human,
+    technical, procedural and performance aspects of the following proposed improvements:
+    •\tAdvanced..."
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874477

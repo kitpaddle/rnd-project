@@ -1,0 +1,147 @@
+{
+  "grant_id": "101114820",
+  "acronym": "HYPERSOLVER",
+  "title": "Artificial Intelligence controller able to manage Air traffic Control (ATC) and Air Traffic Flow Management (ATFM) within a single framework",
+  "teaser": "Air Traffic Flow Management (ATFM) is the problem of adjusting the traffic demand in each traffic volume using ATFM measures so that aircraft can be safely separated during the subsequent Air Traffic Control (ATC) process. On the other hand, ATC officers (ATCOs) give different...",
+  "objective": "Air Traffic Flow Management (ATFM) is the problem of adjusting the traffic demand in each traffic volume using ATFM measures so that aircraft can be safely separated during the subsequent Air Traffic Control (ATC) process. On the other hand, ATC officers (ATCOs) give different aircraft heading, speed, and flight level change instructions to separate them in flight. Both ATFM and ATC problems have been subject of research during decades, however, all previous works addressed the ATFM and ATC problems independently. The project aims to develop an HyperSolver based on advanced Artificial Intelligent Reinforcement Learning method with continuous reassessment and dynamic updates, i.e. an holistic solver from end-to-end, covering the whole process to manage, density of aircraft, complexity of trajectories, interactions (potential conflict in Dynamic Capacity Balancing timeframe) of trajectories, conflict of trajectories at medium-term and conflict of trajectories at short-term.",
+  "start": "2023-06-01",
+  "end": "2025-11-30",
+  "status": "SIGNED",
+  "total_cost": 1291439,
+  "ec_max_contribution": 759200,
+  "call": "HORIZON-SESAR-2022-DES-ER-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-ER-01-WA1-1",
+    "title": "Fundamental Science and Outreach for Connected and Automated ATM"
+  },
+  "programme": "SESAR 3 – Exploratory Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114820",
+  "doi": "10.3030/101114820",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 275450
+  },
+  "participants": [
+    {
+      "cordis_id": "999943125",
+      "name": "MICROSOFT NV",
+      "short": "MICROSOFT",
+      "country": "BE",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "986321512",
+      "name": "NANYANG TECHNOLOGICAL UNIVERSITY",
+      "short": null,
+      "country": "SG",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999976784",
+      "name": "UNIVERSITY OF WARWICK",
+      "short": null,
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 150000
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 275450
+    },
+    {
+      "cordis_id": "926827338",
+      "name": "NEOMETSYS",
+      "short": "NeoMetSys",
+      "country": "FR",
+      "role": "coordinator",
+      "ec_contribution": 333750
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "HYPERSOLVER Final Data Management Plan (DMP)",
+      "description": "Document specifying how research data will be managed regarding quality,sharing and security - Fina version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e87efd8&appId=PPGMS",
+      "date": "2026-06-22"
+    },
+    {
+      "title": "HYPERSOLVER Final Communication, Dissemination and Exploitation Plan (CDEP Final)",
+      "description": "CDE-ReportFinal version of the Communication, Dissemination & Exploitation PlanThis deliverable comprises the results of the implementation of the communication, dissemination and exploitation activities according to the Exploitation and Dissemination  plan.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e88083d&appId=PPGMS",
+      "date": "2026-06-22"
+    },
+    {
+      "title": "HYPERSOLVER Initial Communication, Dissemination and Exploitation Plan (CDEP Initial)",
+      "description": "Communication, Dissemination & Exploitation PlanThis deliverable comprises the planning of the dissemination, exploitation  andcommunication activities. It will be continuously updated.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5100a4558&appId=PPGMS",
+      "date": "2024-10-29"
+    },
+    {
+      "title": "HYPERSOLVER Initial Exploratory Research Plan (ERP)",
+      "description": "\"Exploratory Research PlanThis document develops a clear plan of the validation activities that will beResearch Plan conducted within the project, including the scope of the validation, approach and methodology, relevant criteria to be assessed and human-specific measures that need to be gathered for the defined scenarios.To be ready for the Project Review meeting #1.\"",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51707f4b7&appId=PPGMS",
+      "date": "2026-06-22"
+    },
+    {
+      "title": "HYPERSOLVER Intermediate Data Management Plan (DMP)",
+      "description": "Document specifying how research data will be managed regarding quality,sharing and security - Intermediate version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e510fbec5b&appId=PPGMS",
+      "date": "2024-10-29"
+    },
+    {
+      "title": "HYPERSOLVER Exploratory Research Report (ERR)",
+      "description": "Exploratory Research ReportReport documenting the results of the full set of experimental validation activities conducted.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e667f8c&appId=PPGMS",
+      "date": "2026-06-22"
+    },
+    {
+      "title": "HYPERSOLVER Initial Data Management Plan (DMP)",
+      "description": "Document specifying how research data will be managed regarding quality,sharing and security - Initial version",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5079d9855&appId=PPGMS",
+      "date": "2024-07-16"
+    },
+    {
+      "title": "HYPERSOLVER Concept Outline CO)",
+      "description": "Concept OutlineOperational concept of the proposed solution including the definition of the new operating procedures, the associated process model, workflow, use-cases and functional requirementsdescription",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5103b10ed&appId=PPGMS",
+      "date": "2024-10-29"
+    },
+    {
+      "title": "HYPERSOLVER Final Exploratory Research Plan (ERP)",
+      "description": "Final version of Exploratory Research Plan (ERP)",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e668653&appId=PPGMS",
+      "date": "2026-06-22"
+    },
+    {
+      "title": "HYPERSOLVER Intermediate Communication, Dissemination and Exploitation Plan (CDEP Intermediate)",
+      "description": "CDE-ReportIntermediate update of the Communication, Dissemination & Exploitation PlanThis deliverable comprises the update of the CDE plan and the results of the implemented  communication, dissemination and exploitation activities.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e510fbf8a5&appId=PPGMS",
+      "date": "2024-10-29"
+    }
+  ],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

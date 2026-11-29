@@ -1,0 +1,622 @@
+{
+  "grant_id": "874478",
+  "acronym": "PJ14-W2 I-CNSS",
+  "title": "Integrated Communication, Navigation and Surveillance System",
+  "teaser": "The PJ14-W2 I-CNSS aims to specify and develop the future Technologies coming from the Communication, Navigation and Surveillance domains in order to support and manage the Operational Services, like the 4D Trajectory Management, in the future ATM System.Performance...",
+  "objective": "The PJ14-W2 I-CNSS aims to specify and develop the future Technologies coming from the Communication, Navigation and Surveillance domains in order to support and manage the Operational Services, like the 4D Trajectory Management, in the future ATM System.\nPerformance requirements for CNS systems are becoming increasingly complex and demanding and need to be considered as part of an integrated and holistic System of Systems, which includes air and ground CNS solutions considering convergence towards a common infrastructure, and a unified concept of operations, where possible.\nIn parallel, CNS systems and infrastructure for both airborne and ground must take a more business- and performance oriented approach with efficient use of resources delivering the required capability in a cost-effective and spectrum efficient manner.\nAll the activities performed in the PJ14-W2 I-CNSS will be developed at European Level in order to avoid a fragmented approach and to ensure the interoperability as depicted in the ICAO Global Air Navigation Plan (GANP). \nThe CNS technologies support the GANP in terms of:\n• Airport Operations\n• Globally Interoperable System Data\n• Optimum capacity and flexible flights\nThe PJ14-W2 I-CNSS aims to develop and improve solution, not already available, from the technological point of view to support the future ATM global system, according the timeframe addressed by the ATM Master Plan, mainly in:\n• Surface Data Sharing to let a huge data exchange for an effective and efficient airport operations and awareness\n• New Data Communications infrastructure to reduce the ATCo Workload avoiding misunderstandings and improve the efficiency\n• Collaborative Air Traffic Management to support the ATCos, pilots, airport operators to improve the situation awareness\n• Optimisation of Capacity, Flexible Use of Airspace and Turn-around operations to avoid congestion in ATM domain\nIn the PJ14 all the main stakeholders are involved to ensure that all the operational needs.",
+  "start": "2019-12-01",
+  "end": "2023-06-30",
+  "status": "CLOSED",
+  "total_cost": 38518715,
+  "ec_max_contribution": 18467876,
+  "call": "H2020-SESAR-2019-1",
+  "topic": {
+    "id": "H2020_SESAR-IR-VLD-WAVE2-12-2019",
+    "title": "PJ.14 W2 Integrated CNSS"
+  },
+  "programme": "SESAR 2020 Wave 2",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/874478",
+  "doi": "10.3030/874478",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 0
+  },
+  "participants": [
+    {
+      "cordis_id": "997953267",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "short": null,
+      "country": "US",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "993020041",
+      "name": "HITACHI RAIL   GTS DEUTSCHLAND GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 2104276
+    },
+    {
+      "cordis_id": "958574371",
+      "name": "NAVBLUE",
+      "short": "AIRBUS PROSKY",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927320680",
+      "name": "SWISS INTERNATIONAL AIR LINES AG",
+      "short": "SWISS",
+      "country": "CH",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "955596471",
+      "name": "NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE",
+      "short": "NAV PORTUGAL",
+      "country": "PT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "954552363",
+      "name": "RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK",
+      "short": "ANS CR",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952774935",
+      "name": "AIRBUS CYBERSECURITY SAS",
+      "short": "ACS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 840000
+    },
+    {
+      "cordis_id": "999939051",
+      "name": "TELESPAZIO SPA",
+      "short": null,
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999971934",
+      "name": "THALES SIX GTS FRANCE SAS",
+      "short": "THALES SIX GTS France",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 68935
+    },
+    {
+      "cordis_id": "995925967",
+      "name": "THALES ITALIA SPA",
+      "short": "THALIT",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923041331",
+      "name": "HONEYWELL AEROSPACE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1787890
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 585927
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "921022373",
+      "name": "EMS SATCOM UK LTD",
+      "short": "EMS SATCOM UK LTD",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999488195",
+      "name": "THALES ALENIA SPACE ITALIA SPA",
+      "short": "TASITALIA",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923657475",
+      "name": "FREQUENTIS ROMANIA SRL",
+      "short": "FREQUENTIS ROMANIA",
+      "country": "RO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923069461",
+      "name": "EVIDEN BELGIUM",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "910945140",
+      "name": "SINTEF AS",
+      "short": "SINTEF",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 377254
+    },
+    {
+      "cordis_id": "944419355",
+      "name": "LEONARDO GERMANY GMBH",
+      "short": "LEONARDO Germany GmbH",
+      "country": "DE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "917736983",
+      "name": "INMARSAT NAVIGATION VENTURES LIMITED",
+      "short": "INMARSAT",
+      "country": "UK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952375586",
+      "name": "INDRA NAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 435275
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 1446409
+    },
+    {
+      "cordis_id": "998307317",
+      "name": "FREQUENTIS AG",
+      "short": "FREQUENTIS",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 1518854
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 2175968
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 3660450
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 105000
+    },
+    {
+      "cordis_id": "969294229",
+      "name": "EUROPEAN SATELLITE SERVICES PROVIDER SAS",
+      "short": "ESSP",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957126452",
+      "name": "LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK",
+      "short": null,
+      "country": "SK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "919808806",
+      "name": "PDTS GMBH",
+      "short": "PDTS",
+      "country": "AT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "coordinator",
+      "ec_contribution": 2702276
+    },
+    {
+      "cordis_id": "901839071",
+      "name": "FREQUENTIS SOLUTIONS & SERVICES SRO",
+      "short": null,
+      "country": "SK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 42000
+    },
+    {
+      "cordis_id": "999751938",
+      "name": "THALES",
+      "short": "THALES",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 141986
+    },
+    {
+      "cordis_id": "997604649",
+      "name": "AIRTEL ATN LIMITED",
+      "short": "AIRTEL",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 475377
+    },
+    {
+      "cordis_id": "957048464",
+      "name": "AENA S.M.E. SA",
+      "short": "AENA SME",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "PJ14-W2-77 TRL6 Data Pack- FCI services",
+      "description": "D51 PJ14W277 TRL6 Data Pack  FCI services  at T033This will includeD51120 PJ14W277 TRL6 Final TSIRS  FCI ServicesD51400 PJ14W277 TRL6 TVALR  FCI ServicesD51500 PJ14W277 TRL6 CBAT   FCI Services",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f6378ae2&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "PJ14-W2-81a- TRL6 on-going Data Pack Alternative Position, Navigation and Timing - Multi-DME and RAIM algorithm",
+      "description": "D102 PJ14W281a TRL6 ongoing Data Pack Alternative Position Navigation and Timing  MultiDME and RAIM algorithm solution at T034 This will include 1 D102120 PJ14W281a TRL6 Initial TSIRS Alternative Position Navigation and Timing  MultiDME and RAIM algorithm2 D102400 PJ14W281a On going TRL6 TVALR Alternative Position Navigation and Timing  MultiDME and RAIM algorithm3 D102500 PJ14W281a On going TRL6 CBA Alternative Position Navigation and Timing  MultiDME and RAIM algorithm",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac55508&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "PJ14-W2-110 - TRL4 Data Pack Aircraft as an AIM/MET sensor and consumer",
+      "description": "D111 PJ14W2110  TRL4 Data Pack Aircraft as an AIMMET sensor and consumer at T037 This will include     D111120 PJ14W2110  TRL4 Final TSIRS  Aircraft as an AIMMET sensor and consumer      D111400 PJ14W2110  TRL4 TVALR  Aircraft as an AIMMET sensor and consumer       D111500 PJ14W2110  TRL4 CBAT  Aircraft as an AIMMET sensor and consumer",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fda32258&appId=PPGMS",
+      "date": "2023-07-16"
+    },
+    {
+      "title": "PJ14-W2-81b- TRL2 Data Pack Alternative Position, Navigation and Timing - Enhanced DME",
+      "description": "D103 PJ14W281b TRL2 Data Pack Alternative Position Navigation and Timing  Enhanced DME at T020This will include5D103120 PJ14W281b TRL2 FRD Alternative Position Navigation and Timing  Enhanced DME 6D103400 PJ14W281b TRL2 TVALR Alternative Position Navigation and Timing  Enhanced DME7D103500 PJ14W281b TRL2 CBAT Alternative Position Navigation and Timing  Enhanced DME",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e2b85893&appId=PPGMS",
+      "date": "2022-09-14"
+    },
+    {
+      "title": "PJ14-W2-84d-TRL6 - Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance - Future ADS-B Communications Link",
+      "description": "D124 PJ14W284dTRL6  Data Pack  New use and evolution of Cooperative and NonCooperative Surveillance  Future ADSB Communications Link at T033This will includeD124120 PJ14W284dTRL6 Final TSIRS  Future ADSB Communications LinkD124400 PJ14W284dTRL6 TVALR Future ADSB Communications LinkD124500 PJ14W284dTRL6 CBAT Future ADSB Communications Link",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac58012&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-84f-TRL6 - Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance - Surveillance Performance Monitoring - end-to-end",
+      "description": "D127 PJ14W284fTRL6  Data Pack New use and evolution of Cooperative and NonCooperative Surveillance   Surveillance Performance Monitoring  endtoend at T034This will includeD127120 PJ14W284f TRL6 Final TSIRS Surveillance Performance Monitoring  endtoend D127400 PJ14W284f TRL6 TVALR Surveillance Performance Monitoring  endtoendD127500 PJ14W284f TRL6 CBAT Surveillance Performance Monitoring  endtoend",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fbdb9f92&appId=PPGMS",
+      "date": "2023-07-16"
+    },
+    {
+      "title": "PJ14-W2-100 TRL2 Data Pack - SWIM TI Purple Profile for Air/Ground Safety Critical Information Sharing",
+      "description": "13 Grant deliverable D71  PJ14W2100 TRL2 Data Pack  SWIM TI Purple Profile for AirGround Safety Critical Information at T014 This will include  D71100 PJ14W2100 TRL2 FRD  SWIM TI Purple Profile for AirGround Safety Critical Information Sharing  D71200 PJ14W2100 TRL2 Initial TVALP for TRL4  D71300 PJ14W2100 TRL2 CBAT  SWIM TI Purple Profile for AirGround SafetyCritical Information Sharing",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5de9cdc79&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "PJ14-W2-84a -TRL6 Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance - Multi sensor Data Fusion",
+      "description": "D121 PJ14W284a TRL6 Data Pack New use and evolution of Cooperative and NonCooperative Surveillance  Multi sensor Data Fusion at T033This will includeD121120 PJ14W284a TRL6 Final TSIRS  Multi Sensor Data fusionD121400 PJ14W284a TRL6 TVALR  Multi Sensor Data fusionD121500 PJ14W284a TRL6 CBAT  Multi Sensor Data fusion",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f97fe7b2&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-84c-TRL6- Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance - Secured Surveillance Systems (Single and Composite Systems)",
+      "description": "D123 PJ14W284cTRL6 Data Pack New use and evolution of Cooperative and NonCooperative Surveillance   Secured Surveillance Systems Single and Composite Systemsat T034This will includeD123120 PJ14W284cTRL6 Final TSIRS  Secured Surveillance Systems Single and Composite SystemsD123400 PJ14W284cTRL6 TVALR Secured Surveillance Systems Single and Composite SystemsD123500 PJ14W284cTRL6 CBAT Secured Surveillance Systems Single and Composite Systems",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac57bd9&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "PJ14-W2 Annual Progress Report 2021",
+      "description": "D14 PJ14W2 Annual Progress Report 2021 at T023 Oct 2021 will provide the status of the project in terms of progress respect to the plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e5485cdd&appId=PPGMS",
+      "date": "2022-09-14"
+    },
+    {
+      "title": "PJ14-W2 Final Project Report",
+      "description": "D12 PJ14W2 Final Project Report at T041 will be produced at the end of the project in order tocheck the final compliance of requirements achieved by the consortium providing an overview of the results provide a description of the exploitation and dissemination activities and of the socioeconomic impact of  the project",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd4cc7d3&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-84b -TRL6 Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance -Multi Remote Tower Surveillance (MRT-SUR)",
+      "description": "D122 PJ14W284b TRL6 Data Pack New use and evolution of Cooperative and NonCooperative Surveillance Multi Remote Tower Surveillance MRTSUR  at T034This will includeD122130 PJ14W284b TRL6 Final TSIRS Multi Remote Tower Surveillance MRTSUR       D122400 PJ14W284b TRL6 TVALR  Multi Remote Tower Surveillance MRTSUR       D122500 PJ14W284b TRL6 CBAT  Multi Remote Tower Surveillance MRTSUR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac57222&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "\"PJ14-W2-107 \"\"TRL 6 on-going\"\" Data Pack- Future Satellite Communications Data Link\"",
+      "description": "D61 PJ14W2107 TRL 6 ongoing Data Pack Future Satellite Communications Data Link T034This will includeD61120 PJ14W2107 TRL 6 ongoing Final TSIRS Future Satellite Communication LinkD61400 PJ14W2107 TRL 6 ongoing TVALR Future Satellite Communication LinkD61500 PJ14W2107 TRL 6 ongoing CBAT  Future Satellite Communication Link",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd4bd284&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-61 TRL2 Hyper Connected ATM Data Pack",
+      "description": "D41 PJ14W261 TRL2  Hyper Connected ATM Data Pack   at T033This will includeD41120 PJ14W261 TRL2 FRD Hyper Connected ATM v2D41400 PJ14W261 TRL2 TVALR Hyper Connected ATMD41500 PJ14W261 TRL2 CBAT  Hyper Connected ATM",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f3199887&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-81b- TRL4 Data Pack Alternative Position, Navigation and Timing - Enhanced DME",
+      "description": "D104 PJ14W281b TRL4 Data Pack Alternative Position Navigation and Timing  Enhanced DME at T033This will include8D104120 PJ14W281b TRL4 Final TSIRS Alternative Position Navigation and Timing  Enhanced DME 9D104400 PJ14W281b TRL4 TVALR Alternative Position Navigation and Timing  Enhanced DME10D104500 PJ14W281b TRL4 CBAT Alternative Position Navigation and Timing  Enhanced DME",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac56220&appId=PPGMS",
+      "date": "2023-07-16"
+    },
+    {
+      "title": "PJ14-W2-79a-TRL6 Data Pack Dual Frequency / Multi Constellation DFMC GBAS -GAST-D Extended scope",
+      "description": "D91 PJ14W279aTRL6 Data Pack Dual Frequency  Multi Constellation DFMC GBAS GASTD Extended scope at T033This will include  D91120 PJ14W279aTRL6 Final TSIRS GASTD Extended Scope D91400 PJ14W279aTRL6 TVALR  GASTD and D91500 PJ14W279aTRL6 CBAT  GASTD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f637be1e&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-79b-TRL4 Data Pack Dual Frequency / Multi Constellation DFMC GBAS - GAST-F",
+      "description": "D92 PJ14W279bTRL4 Data Pack Dual Frequency  Multi Constellation DFMC GBAS  GASTF at T033 This will include  D92120 PJ14W279bTRL4 Final TSIRS GASTF D92400 PJ14W279bTRL4 TVALR GASTF and D92500 PJ14W279bTRL4 CBAT GASTF",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac54916&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-100 TRL4 Data Pack - SWIM TI Purple Profile for Air/Ground Safety Critical Information Sharing",
+      "description": "14 Grant deliverable D72  PJ14W2100 TRL4 Data Pack  SWIM TI Purple Profile for AirGround Safety Critical Information Sharing at T035This will include  D72120 PJ14W2100 TRL4 Final TSIRS  SWIM TI Purple Profile for AirGround SafetyCritical Information Sharing  D72400 PJ14W2100 TRL4 TVALR  SWIM TI Purple Profile for Air Ground SafetyCritical Information Sharing  D72500 PJ14W2100 TRL4 CBAT SWIM TI Purple Profile for Air Ground SafetyCritical Information Sharing",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fac52fac&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "PJ14-W2-76 Data Pack iCNSS Transversal Version 2",
+      "description": "It will include the following documnets Deliverable D22100  PJ14W276 CNS Service Assessment Version 2 2022 Deliverable D22200  PJ14W276 CNS Evolution Roadmap and Strategy Version 5 2022 Deliverable D22300  PJ14W276 CNS Performance Based  Version 4 2022",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f6378299&appId=PPGMS",
+      "date": "2023-07-16"
+    },
+    {
+      "title": "PJ14-W2-76 iCNSS Transversal Version 1 Data Pack",
+      "description": "It will include the following documentsD21100  PJ14W276  CNS service assessment v1D21200  PJ14W276 CNS Evolution Roadmap and Strategy Version 4D21300 PJ14W276CNS PerformanceBased V3 2020",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5eaaaddb5&appId=PPGMS",
+      "date": "2022-09-26"
+    },
+    {
+      "title": "PJ14-W2-81c- TRL4 Data Pack Alternative Position, Navigation and Timing - LDACS analysis",
+      "description": "D105 PJ14W281c TRL4 Data Pack Alternative Position Navigation and Timing  LDACS analysis at T033This will include11D105120 PJ14W281c TRL4 Final TSIRS Alternative Position Navigation and Timing  LDACS Analysis  12D105400 PJ14W281c TRL4 TVALR Alternative Position Navigation and Timing  LDACS Analysis 13D105500 PJ14W281c TRL4 CBAT Alternative Position Navigation and Timing  LDACS Analysis",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fda30b5e&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2 - Project Management Plan",
+      "description": "D11 PJ14W2 Project Management Planat T03 is the guideline for the benefit of all PJ14 W2 Integrated CNSS consortium members thatprovides an overview of the projectexplains the project management mechanisms tools and practices for the daily work performed in the projectdetails the project activities during the executionpresents the key contractual rules to be followed by the consortium",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d1e1665b&appId=PPGMS",
+      "date": "2022-09-14"
+    },
+    {
+      "title": "PJ14-W2-84e-TRL6 - Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance -Surveillance Performance Monitoring Tool for Cooperative Sensors",
+      "description": "D125 PJ14W284eTRL6  Data Pack New use and evolution of Cooperative Sensors Surveillance  Surveillance Performance Monitoring Tool for Cooperative Sensors at T034This will includeD125120 PJ14W284e TRL6 Final TSIRSSurveillance Performance Monitoring Tool for Cooperative SensorsD125400 PJ14W284e  TRL6 TVALR Tfor Surveillance Performance Monitoring Tool for Cooperative SensorsD125500 PJ14W284edTRL6 CBAT for Surveillance Performance Monitoring Tool for Cooperative Sensors",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f97ff03d&appId=PPGMS",
+      "date": "2023-06-13"
+    },
+    {
+      "title": "PJ14-W2 Annual Project Report 2020",
+      "description": "D13 PJ14W2 Annual Project Report 2020 will be delivered at T011 Oct 2020 and it will provide the status of the project in terms of progress respect to the plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d9bb4a16&appId=PPGMS",
+      "date": "2022-09-14"
+    },
+    {
+      "title": "Data Pack TRL6 - LDACS A/G datalink using ATN/IPS over L-Band",
+      "description": "Data Pack TRL6  LDACS AG datalink using ATNIPS over LBandThis will includeD31120 Final TSIRS TRL6  LDACS AGD31510 TVALR TRL6  LDACS AGD31600 CBAT  TRL6  LDACS AG",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fda2ef62&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-81d- TRL4 Data Pack Alternative Position, Navigation and Timing - Terrain aided and vision based navigation",
+      "description": "D107 PJ14W281d TRL4 Data Pack Alternative Position Navigation and Timing  Terrain aided and vision based navigation at T034This will include17D107110 PJ14W281d TRL4 Final TSIRS Alternative Position Navigation and Timing  Terrain aided and vision based navigation18D107400 PJ14W281d TRL4 TVALR Alternative Position Navigation and Timing  Terrain aided and vision based navigation19D107520 PJ14W281d TRL4 CBAT Alternative Position Navigation and Timing  Terrain aided and vision based navigation",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fda319ec&appId=PPGMS",
+      "date": "2023-07-09"
+    },
+    {
+      "title": "PJ14-W2-84f-TRL4 - Data Pack New use and evolution of Cooperative and Non-Cooperative Surveillance - Surveillance Performance Monitoring - end-to-end",
+      "description": "D126 PJ14W284fTRL4  Data Pack New use and evolution of Cooperative and NonCooperative Surveillance   Surveillance Performance Monitoring  endtoend at T021This will includeD126120 PJ14W284f TRL4 Final TSIRS Surveillance Performance Monitoring  endtoend D126400 PJ14W284f TRL4 TVALR Surveillance Performance Monitoring  endtoendD126500 PJ14W284f TRL4 CBAT Surveillance Performance Monitoring  endtoend",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e5484c12&appId=PPGMS",
+      "date": "2022-09-14"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 4 - PJ14-W2 I-CNSS (Integrated Communication, Navigation and Surveillance System)",
+      "url": "https://cordis.europa.eu/project/id/874478/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

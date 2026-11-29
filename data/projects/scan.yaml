@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101288550.json.
+id: scan
+draft: true
+acronym: SCAN
+title:
+  en: "SCAN: Reviewing, Adapting and Developing CNS Infrastructure and Services to Ensure the Safe
+    Integration of HAO And STO Vehicles"
+status: ongoing
+period:
+  start: 2026-07-01
+  end: 2029-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Industrial Research (2025)
+    grant_id: "101288550"
+summary:
+  en: In the context of integrating Space and Higher Altitude Operations in European ATM, there is a
+    need to evaluate and mitigate the potential performance gap between current CNS and HAO specific
+    requirements. Moreover, it has been established that altimetry solutions based on...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101288550

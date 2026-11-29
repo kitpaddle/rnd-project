@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101289055.json.
+id: ehra
+draft: true
+acronym: EHRA
+title:
+  en: EVOLUTION OF THE HUMAN ROLE SUPPORTED BY AUTOMATION
+status: ongoing
+period:
+  start: 2026-09-01
+  end: 2029-02-28
+funding:
+  - funder: sesar-ju
+    programme: SESAR 3 – Exploratory Research (2025)
+    grant_id: "101289055"
+summary:
+  en: The evolution toward highly automated Air Traffic Management systems, central to the Digital
+    European Sky vision, presents regulatory, operational, and human-factors challenges that current
+    frameworks cannot adequately address. Critical gaps include the unpredictability of...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/101289055

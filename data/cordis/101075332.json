@@ -1,0 +1,361 @@
+{
+  "grant_id": "101075332",
+  "acronym": "HAIKU",
+  "title": "Human AI teaming Knowledge and Understanding for aviation safety",
+  "teaser": "The aim of the HAIKU Project is to deliver prototypes of AI Digital Assistants for different aviation segments and users: commercial aviation pilots, urban air mobility and sky taxis, remotely piloted drones, remote towers, and air traffic controllers. It is essential both for...",
+  "objective": "The aim of the HAIKU Project is to deliver prototypes of AI Digital Assistants for different aviation segments and users: commercial aviation pilots, urban air mobility and sky taxis, remotely piloted drones, remote towers, and air traffic controllers. It is essential both for safe operations, and for society in general, that the people who currently keep aviation so safe can work with, train and supervise these AI systems, and that future autonomous AI systems make judgements and decisions that would be acceptable to humans. \nHAIKU will pave the way for human-centric-AI by developing guidance and assurance procedures, and by exploring Human-AI Teaming via several interactive prototypes.\nThree main research questions will be addressed:\n•\tWhat is the recommended human-AI relationship for each of the different AI applications in aviation? \n•\tWhat does it mean for AI to be explainable and hence trustworthy in each of these applications? \n•\tHow do we best teach AIs, via human-in-the-loop AI learning for each of the potential aviation applications? \nThe following main outputs are foreseen:\n1.\tNew Human Factors design guidance and methods (‘HF4AI’ Capabilities) on how to develop safe, effective and trustworthy Digital Assistants for Aviation\n2.\tA set of aviation use cases – controlled experiments with high operational relevance – illustrating the tasks, roles, autonomy and team performance of the Digital Assistant in a range of normal and emergency scenarios\n3.\tNew safety and validation assurance methods for Digital Assistants, to facilitate early integration into aviation systems by aviation stakeholders and regulatory authorities \n4.\tContinuous engagement with relevant stakeholders - e.g. policy makers, professional associations, passengers associations and general public – to deliver Guidance on socially acceptable AI in safety critical operations, and for maintaining aviation’s strong safety culture record.",
+  "start": "2022-09-01",
+  "end": "2025-08-31",
+  "status": "SIGNED",
+  "total_cost": 8181688,
+  "ec_max_contribution": 5778939,
+  "call": "HORIZON-CL5-2021-D6-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-CL5-2021-D6-01-13",
+    "title": "Safe automation and human factors in aviation – intelligent integration and assistance"
+  },
+  "programme": "Horizon Europe",
+  "funder": "european-commission",
+  "url": "https://cordis.europa.eu/project/id/101075332",
+  "doi": "10.3030/101075332",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 252692
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 481933
+    },
+    {
+      "cordis_id": "926880106",
+      "name": "CENTRE AQUITAIN DES TECHNOLOGIES DEL'INFORMATION ET ELECTRONIQUES - CATIE",
+      "short": "CATIE",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997770907",
+      "name": "EMBRAER SA",
+      "short": "EMBRAER",
+      "country": "BR",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "917630380",
+      "name": "AIRHOLDING S.A.",
+      "short": null,
+      "country": "PT",
+      "role": "partner",
+      "ec_contribution": 195786
+    },
+    {
+      "cordis_id": "998802502",
+      "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+      "short": "CENTRE FOR RESEARCH AND TECHNOLOGY HELLAS CERTH",
+      "country": "EL",
+      "role": "partner",
+      "ec_contribution": 503750
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "coordinator",
+      "ec_contribution": 594563
+    },
+    {
+      "cordis_id": "910462080",
+      "name": "SUITE5 DATA INTELLIGENCE SOLUTIONS LIMITED",
+      "short": null,
+      "country": "CY",
+      "role": "partner",
+      "ec_contribution": 315656
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999607602",
+      "name": "DEUTSCHES FORSCHUNGSZENTRUM FUR KUNSTLICHE INTELLIGENZ GMBH",
+      "short": "DFKI",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 836355
+    },
+    {
+      "cordis_id": "999984447",
+      "name": "THALES AVS FRANCE SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 669212
+    },
+    {
+      "cordis_id": "927646988",
+      "name": "CHPR CENTER FOR HUMAN PERFORMANCE RESEARCH BV",
+      "short": "CHPR CENTER FOR HUMAN PERFORMANCE RESEARCH",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 310538
+    },
+    {
+      "cordis_id": "991798035",
+      "name": "INSTITUT POLYTECHNIQUE DE BORDEAUX",
+      "short": "Bordeaux INP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 439255
+    },
+    {
+      "cordis_id": "888882878",
+      "name": "LONDON LUTON AIRPORT OPERATIONS LIMITED",
+      "short": "LLAOL",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999960488",
+      "name": "ENGINEERING - INGEGNERIA INFORMATICA SPA",
+      "short": "ENG",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 339500
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 492500
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 252692
+    },
+    {
+      "cordis_id": "926959355",
+      "name": "SKYWAY AIR NAVIGATION SEVICES SA",
+      "short": "Skyway",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 347200
+    },
+    {
+      "cordis_id": "990504055",
+      "name": "TUI AIRWAYS LIMITED",
+      "short": "TOM",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "HAIKU project website",
+      "description": "A project website including private and public areas will be opened",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f505f5f4&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Guidance on socially acceptable AI",
+      "description": "Final outcomes of Tasks 2.3 and 2.4.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52133fb1e&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Guidance on future workforce requirements",
+      "description": "Recommendations for future staffing and team-based safety practices to enhance the safe and successful integration of AI into organisations, for both Step 1 and Step 2 AI integration scenarios. It will include T8.4 outcomes",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5203b6fdc&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Concepts of Intelligent Assistants",
+      "description": "HAIKU concepts, describing the key elements both at the strategic level – i.e. AI purpose, expected benefits, values and design principles, (bidirectional) human-AI training,and workforce issues around implementation",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb25f277&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Updated validation strategy and plan",
+      "description": "Final validation objectives, detailed objectives, corresponding indicators and metrics, and the workplan the second validation. The deliverable will include the updated user and operational requirements (T6.5) for each use case.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e513550ea8&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Development of safety, HF and security approaches for HIAS",
+      "description": "This report will present the Acceptable Means of Compliance to be applied and validated in Haiku Use Cases.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52163c1b0&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "The transformation map",
+      "description": "Recommended training paths, with the aim of “bridging the gap” to the required competencies",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51afc498f&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Data Management Plan 2",
+      "description": "A revised version of the Data Management Plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52051be09&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Low fidelity prototypes",
+      "description": "High level overview of the prototypes produced for low TRL Use Cases, namely Startle effect, Digital Tower, Airport safety watch, describing functionalities, interaction modalities (input-output), and interface mock-up.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51158dd43&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Social, Ethical, Legal, Privacy issues identification and monitoring (final)",
+      "description": "Final report of all the activities done and collected about ethical requirements, to be compliant",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5213e995e&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Case studies and results of validation activities",
+      "description": "Results of T5.3 and 5.4. Communication between Human-AI, testing and results will be part of D5.2.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5214f9f9d&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "The Human Role in future aviation",
+      "description": "This report will document the task analysis of current and future roles and will present the future Personas.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51a3109d1&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Second validation report (VAL2) and demonstrator (DEM2)",
+      "description": "Results of all the validation activities carried out after VAL1, including finalisation of concepts for each use case. The deliverable will include a dissemination-ready section, with the overview of main results.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51dafadff&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Analysis of Societal Impact",
+      "description": "This document will present the results of Tasks 2.3 and 2.4 after the first half of the project.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50925c9fc&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Human-AI Teaming Validation Framework",
+      "description": "Provisional framework for validating use case prototypes, including validation success criteria, constructs, metrics, measurement methods, instruments and protocols.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fe10ebce&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "First validation report (VAL1) and demonstrator (DEM1)",
+      "description": "Results of all the validation activities carried out as part of the first validation (VAL1), including a demonstration of the Digital Assistants prototypes in each use case (DEM1).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50fca58ae&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Project Management Plan",
+      "description": "Project organisation in terms of team structure, roles, responsibilities and work plan. It describes the Quality Assurance procedure and the strategy to keep risks under control and mitigate them.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f30ff9bd&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Validation of the SHS case-based approach in case studies",
+      "description": "This report will present findings from the validation of the SHS case-based approach. To steer the design and development of Intelligent Assistants, interim reports on safety, security and Human Factors will be delivered to Use Case owners at M12 and M24",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5218d1baf&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Human-AI Teaming Framework and Design Document",
+      "description": "Blueprint for incorporating human-AI teaming principles in use case design efforts in WP4. The chief focus is a checklist-driven set of guidelines that can be used to ensure that HAIT principles are adequately addressed in use case design. The report will also incorporate the outcomes of T3.1 and T3.2.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52b861599&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "State of the art in safety, Human Factors, and security (SHS) assurance processes in aviation",
+      "description": "This report will present the state of the art in regulations, consensus-based industry standards and best practices, concerning SHS. The legal frameworks for the Haiku aviation segments will be included.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51159e7da&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Social, Ethical, Legal, Privacy issues identification and monitoring (initial)",
+      "description": "Identification of the guidelines for the project and the required documentations.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f596b82f&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "HAIKU Dissemination, Communication and Exploitation Plan",
+      "description": "This deliverable will define the dissemination and communication strategy to be implemented in the framework of HAIKU.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50fbd11a8&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Interim report: Dissemination, Communication and Exploitantion",
+      "description": "An interim report on all dissemination and communication activities performed",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5094a87f3&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "First validation strategy and plan",
+      "description": "High level validation objectives, detailed objectives, corresponding indicators and metrics, and the workplan for the first validation",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500d2edbe&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "AI Model performance report",
+      "description": "Report on the activities carried out in T4.5 – Point 1, to evaluate the performance of the AI models for each Use Case. Criteria will include the model prediction accuracy, “Human-in-the-loop” intervention and resulting model accuracy, and other metrics. This report will include the contingency strategies for unacceptable AI performances (i.e. human in the loop retraining, new data collection, etc.).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51159a7cd&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Vision and scenarios",
+      "description": "This document presents Haiku Vision, guiding principles, the description of reference scenarios for 2030 and 2050.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f8985f0f&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Final report: Dissemination, Communication and Exploitation",
+      "description": "A final report on all dissemination and communication activities, and conclusions on how these results can be used for further exploitation",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5213b5e3c&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Guidance on safety culture enhancements for future aviation WIA systems",
+      "description": "Guidance on how to create Digital Assistants that will put safety first as well as safeguards to maintain human commitment to safety culture, and will identify WIA approaches that could enhance safety and safety culture",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5207a446f&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "SHS case guidance and ways forward for performance-based and risk-based regulatory frameworks",
+      "description": "The guidance will recommend ways forward for integration into aviation of new AI technologies. The report will include the results of the consultation with policy makers and regulators",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5213c4e0c&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Data Management Plan",
+      "description": "Analysis of the main elements of the data management policy that will be used by the project partners.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f597269e&appId=PPGMS",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "Strategy for XAI in aviation",
+      "description": "Interaction characteristics, sensors (visual, audio, etc.), datasets for training, information exchange between the human and AI, information presentation, adaptability and personalization will be included as proposed strategy.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500b73bb0&appId=PPGMS",
+      "date": "2026-08-24"
+    }
+  ],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

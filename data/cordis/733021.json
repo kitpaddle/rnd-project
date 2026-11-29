@@ -1,0 +1,296 @@
+{
+  "grant_id": "733021",
+  "acronym": "PJ24 NCM",
+  "title": "PJ24 VLD Network Collaborative Management",
+  "teaser": "The Network Collaborative Management (NCM) project is based on a collaborative approach involving the whole spectrum of ATM actors: Airspace Users (AUs), Airports, Air Navigation Service Providers (ANSPs) and Network Manager (NM). In Air Traffic Flow and Capacity Management...",
+  "objective": "The Network Collaborative Management (NCM) project is based on a collaborative approach involving the whole spectrum of ATM actors: Airspace Users (AUs), Airports, Air Navigation Service Providers (ANSPs) and Network Manager (NM). \nIn Air Traffic Flow and Capacity Management (ATFCM), the performance targets and expectations at the network and local level could to be better achieved only through a collaborative synchronised effort of all the involved actors.\nAn important part of improving the performance of network operations is the effective and efficient planning of network resources, by linking local optimization processes (including airport processes) with network optimization processes, taking into account stakeholders’ preferences where possible. This facilitates also the innovative usage and application of fine-tuned tailored measures (including target times) to further enhance of performance.\nNCM is divided into four main focus areas:\n• Network perspective (with local input and support): Scenario Management (including Hotspot Awareness)\n• Local perspective (facilitated by network support): Tactical Capacity Management \n• Airspace User Preferences: feeding both local and network perspectives \n• Local-network integration: Airport Network Integration.\nNM can act as a reliable, dynamic and flexible binder between the building elements (ANSPs, Airports and AUs) of the new improved and highly interactive ATM system, where each element brings its own unique sine qua non contribution to the robustness of the entire structure.\nNCM is a trust building exercise designed to demonstrate the maturity of the integrated network and local concept elements including the interactions between all ATM actors. It will pave the way for the SESAR Deployment activities and the implementation of the future performance driven ATM environment in Europe, while fulfilling in the same time stakeholders’ different operational needs and requirements.",
+  "start": "2016-11-01",
+  "end": "2019-12-31",
+  "status": "CLOSED",
+  "total_cost": 9454085,
+  "ec_max_contribution": 3760702,
+  "call": "H2020-SESAR-2015-2",
+  "topic": {
+    "id": "H2020_SESAR.IR-VLD.Wave1-23-2015",
+    "title": "Network Collaborative Management"
+  },
+  "programme": "SESAR 2020 Wave 1",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/733021",
+  "doi": "10.3030/733021",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 0
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999541545",
+      "name": "INGENIERIA DE SISTEMAS PARA LA DEFENSA DE ESPANA SA-SME MP",
+      "short": "ISDEFE",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998956635",
+      "name": "AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH",
+      "short": "AUSTRO CONTROL GMBH",
+      "country": "AT",
+      "role": "partner",
+      "ec_contribution": 23240
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999594992",
+      "name": "FLUGHAFEN ZURICH AG",
+      "short": "FZAG",
+      "country": "CH",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "984282281",
+      "name": "SWEDAVIA AB",
+      "short": null,
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 245000
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 686057
+    },
+    {
+      "cordis_id": "944977784",
+      "name": "FLUGHAFEN MUNCHEN GMBH",
+      "short": "FMG",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 640816
+    },
+    {
+      "cordis_id": "941846236",
+      "name": "KONTROLA LETENJE SRBIJE I CRNE GORESMATSA DOO BEOGRAD",
+      "short": "SERBIA AND MONTENEGRO AIR TRAFFIC SERVICES SMATSALLC",
+      "country": "RS",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924128216",
+      "name": "HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO",
+      "short": "CROATIA CONTROL, CROATIAN AIR NAVIGATION SERVICES LIMITED",
+      "country": "HR",
+      "role": "partner",
+      "ec_contribution": 71750
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 700000
+    },
+    {
+      "cordis_id": "968723384",
+      "name": "HEATHROW AIRPORT LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 68460
+    },
+    {
+      "cordis_id": "999961555",
+      "name": "THALES LAS FRANCE SAS",
+      "short": "THALES",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 832980
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 469000
+    },
+    {
+      "cordis_id": "999578890",
+      "name": "METEO-FRANCE",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "923671249",
+      "name": "NAVIAIR",
+      "short": null,
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 23398
+    },
+    {
+      "cordis_id": "957048464",
+      "name": "AENA S.M.E. SA",
+      "short": "AENA SME",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 0
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Demonstration Report - Performance chapter",
+      "description": "Chapter in the Demonstration Report describing the results of Performance Assessment.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3d770&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration Report - Scenario Management chapter",
+      "description": "Chapter in the Demonstration report describing the results of the demonstrated scenario management functionality",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3d152&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "NCM Demonstration Brochure",
+      "description": "Description of the NCM demonstration activities and the network performance benefits.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8c6c162&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration Report – NCM Requirements chapter",
+      "description": "The deliverable foreseen for this WP will contribute to and be part of WP1 deliverable D1.2 Demonstration Report.\nD2.1 : Demonstration report - NCM Requirements chapter [36] Chapter in the Demonstration report will will contain a proposal of Requirements/Conclusions/Recommendations for the future deployment phase or evolution of the concept.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3d14f&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration report - TCM chapter",
+      "description": "Chapter in the Demonstration report describing the results of the demonstrated Tactical Capacity Management functionality",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3d354&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration report - Airport/Network Integration",
+      "description": "Chapter in the Demonstration report describing the results of the demonstrated airport - network integration functionality",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3d049&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Availability Note",
+      "description": "Availability Note describes the availability details of the system prototypes involved in the demonstration.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c91b7ed7&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration Report",
+      "description": "Demonstration Report contains the overall conclusions of the demonstration (broken down to sub-demonstration level) performed by all partners",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3f704&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration Report - AU preferences chapter",
+      "description": "Chapter in the Demonstration report describing the results of the demonstrated Airspace Users Preferences functionality",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c8d3d047&appId=PPGMS",
+      "date": "2020-08-07"
+    },
+    {
+      "title": "Demonstration Plan",
+      "description": "Demonstration Plan contains the overall plan of the demonstration (broken down to sub-demonstration level) to be performed by all partners",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9414c93&appId=PPGMS",
+      "date": "2020-08-07"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 3 - PJ24 NCM (PJ24 VLD Network Collaborative Management)",
+      "url": "https://cordis.europa.eu/project/id/733021/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "predev": "node scripts/build-data.mjs",
     "prebuild": "node scripts/build-data.mjs",
-    "validate": "node scripts/build-data.mjs --check"
+    "validate": "node scripts/build-data.mjs --check",
+    "import:cordis": "node scripts/import-cordis.mjs"
   },
   "dependencies": {
     "d3": "^7.9.0",

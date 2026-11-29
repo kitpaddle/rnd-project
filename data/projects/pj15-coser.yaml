@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734160.json.
+id: pj15-coser
+draft: true
+acronym: PJ15 COSER
+title:
+  en: Common Services
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734160"
+summary:
+  en: The legacy of  Air Traffic Management (ATM)  evolution in Europe has resulted in today’s highly
+    fragmented, country-based, services. A consequence of this fragmentation, there is a negative
+    impact on the cost in the provision of ATM service in Europe.  A fundamental goal of...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734160

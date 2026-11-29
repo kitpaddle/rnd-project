@@ -19,3 +19,9 @@
   country: EU
   type: authority
   url: https://www.sesarju.eu
+- id: european-commission
+  name: Europeiska kommissionen (Horizon 2020 / Horizon Europe)
+  short: EU
+  country: EU
+  type: authority
+  url: https://commission.europa.eu

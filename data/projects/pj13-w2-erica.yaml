@@ -1,0 +1,22 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874474.json.
+id: pj13-w2-erica
+draft: true
+acronym: PJ13 - W2 ERICA
+title:
+  en: Enable RPAS Insertion in Controlled Airspace
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-03-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874474"
+summary:
+  en: Remotely Piloted Aircraft Systems (RPAS) have positively impacted civil and military
+    applications. RPAS access to non-segregated airspace is essential to exploit their full
+    capabilities, offering new services to the community and enabling market opportunities with huge
+    economy...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874474

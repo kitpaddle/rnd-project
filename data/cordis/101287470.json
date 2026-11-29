@@ -1,0 +1,158 @@
+{
+  "grant_id": "101287470",
+  "acronym": "IRINA2",
+  "title": "Integration of RPAS In the EuropeaN Airspace",
+  "teaser": "IRINA2's ATM solutions aim to enable safe and efficient integration of Remotely Piloted Aircraft Systems (RPAS) into ATC-separated and non-ATC-separated airspaces with main focus, but not limited to, on airspace classes D, E and G, through a coordinated conflict management...",
+  "objective": "IRINA2's ATM solutions aim to enable safe and efficient integration of Remotely Piloted Aircraft Systems (RPAS) into ATC-separated and non-ATC-separated airspaces with main focus, but not limited to, on airspace classes D, E and G, through a coordinated conflict management approach involving both onboard Detect-and-Avoid (DAA) systems and Air Traffic Control (ATC), when provided. \n\nThese solutions support high and low performance RPAS of all types, including fixed-wing aircraft, rotary-wing platforms (e.g., helicopters), and VTOL-capable aircraft (VCA) and address technical (e.g., DAA function, communication) and operational aspects.\nATC, when provided, and remote pilot procedures related to the use of DAA capabilities (e.g. ACAS Xu, ACAS Xr, EUDAAS) are being defined and validated for both nominal and non-nominal situations.\n\nIn support of the DAA function, low performance (SWaP) surveillance sensors are being developed and validated to detect VFR traffic that may not be transmitting position data, i.e., onboard non-cooperative sensors (e.g., radar, EO/IR).\n\nIRINA2 supports airworthiness validation through RTS and performance modeling, and helps defines the technical specification for RPAS systems.\n\nThe project considers the impact of RPAS integration on flight planning processes and also addresses cross-border RPAS operations and civil-military coordination.\n\nThe project will enhance the implementation of regulations for complex UAS operations supporting regulatory efforts with EASA and ICAO together with standardization bodies (i.e., EUROCAE).",
+  "start": "2026-09-01",
+  "end": "2029-08-31",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 5817729,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA5-2",
+    "title": "Highly automated ATM for all airspace users"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101287470",
+  "doi": "10.3030/101287470",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 213049
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 180992
+    },
+    {
+      "cordis_id": "999959615",
+      "name": "SAAB AKTIEBOLAG",
+      "short": "SAAB",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 598217
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 350033
+    },
+    {
+      "cordis_id": "997834830",
+      "name": "HONEYWELL INTERNATIONAL SRO",
+      "short": "HISRO",
+      "country": "CZ",
+      "role": "partner",
+      "ec_contribution": 622047
+    },
+    {
+      "cordis_id": "999971934",
+      "name": "THALES SIX GTS FRANCE SAS",
+      "short": "THALES SIX GTS France",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 896347
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 524353
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999994438",
+      "name": "OFFICE NATIONAL D'ETUDES ET DE RECHERCHES AEROSPATIALES",
+      "short": "ONERA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 395226
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 406649
+    },
+    {
+      "cordis_id": "958046400",
+      "name": "DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP",
+      "short": "BULGARIAN STATE ENTERPRISE AIR TRAFFIC SERVICES AUTHORITY BULATSA",
+      "country": "BG",
+      "role": "partner",
+      "ec_contribution": 63241
+    },
+    {
+      "cordis_id": "915688828",
+      "name": "DRONAMICS LTD",
+      "short": null,
+      "country": "BG",
+      "role": "partner",
+      "ec_contribution": 697337
+    },
+    {
+      "cordis_id": "999789768",
+      "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
+      "short": "CIRA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 133531
+    },
+    {
+      "cordis_id": "999954668",
+      "name": "SAFRAN ELECTRONICS & DEFENSE",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 736706
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 213049
+    }
+  ],
+  "deliverables": [],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

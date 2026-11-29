@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/872320.json.
+id: pj18-w2-4d-skyways
+draft: true
+acronym: PJ18-W2 4D Skyways
+title:
+  en: 4D Skyways
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "872320"
+summary:
+  en: The PJ18-W2 4D Skyway project aims to continue the research on Trajectory Management (TM) to
+    enable the deployment of the SESAR Trajectory Based Operations (TBO). PJ18-W2 will deliver
+    mature TM operational improvements to accelerate their deployment and to get the associated...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/872320

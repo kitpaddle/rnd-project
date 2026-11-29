@@ -1,0 +1,390 @@
+{
+  "grant_id": "101114732",
+  "acronym": "ENSURE",
+  "title": "atm-uspacE iNterface and airSpace reconfigURation sErvice",
+  "teaser": "This project aims to refine and complete the definition of the common ATM U-space interface by identifying new working areas with impact and providing a consolidated interface with a standardized data model, architecture and an operation method to achieve a minimum TRL7. This...",
+  "objective": "This project aims to refine and complete the definition of the common ATM U-space interface by identifying new working areas with impact and providing a consolidated interface with a standardized data model, architecture and an operation method to achieve a minimum TRL7. \nThis proposal addresses the topic “ATM – U-space Interface and Services” which is composed of the following solutions:\n-\tSolution 1: ATM - U-space Interface:. Achieve full integration of ATM and U-space systems, by refining and completing the definition of the common ATM U-space interface and identifying new working areas with impact on the already started common interface.\n-\tSolution 2: Dynamic Airspace Reconfiguration: Develop the complete service mentioned in U-space regulation and in their respective Guidance Material (GM) and Acceptable Means of Compliance (AMC), necessary to stablish the operating methodology and develop the standard interface to help ATC actors in charge of airspace reconfigurations to maintain traffic segregation and to avoid proximity between manned and unmanned aircraft within the designated U-space airspace.",
+  "start": "2023-06-01",
+  "end": "2026-07-31",
+  "status": "SIGNED",
+  "total_cost": 9896782,
+  "ec_max_contribution": 6353582,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA4-1",
+    "title": "Fast Track Innovation and Uptake U-space and Urban Air Mobility"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114732",
+  "doi": "10.3030/101114732",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 255588
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "950569640",
+      "name": "ROCKWELL COLLINS UK LIMITED",
+      "short": "RCUK",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 151023
+    },
+    {
+      "cordis_id": "924870557",
+      "name": "UNIFLY",
+      "short": "UNIFLY",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 439031
+    },
+    {
+      "cordis_id": "999954959",
+      "name": "SOCIETE ANONYME BELGE DE CONSTRUCTIONS AERONAUTIQUES-S.A.B.C.A.",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 2497
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 272501
+    },
+    {
+      "cordis_id": "887286355",
+      "name": "TERN SYSTEMS EHF",
+      "short": null,
+      "country": "IS",
+      "role": "partner",
+      "ec_contribution": 401238
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 151716
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 839826
+    },
+    {
+      "cordis_id": "919915991",
+      "name": "AKCINE BENDROVE ORO NAVIGACIJA",
+      "short": null,
+      "country": "LT",
+      "role": "partner",
+      "ec_contribution": 122500
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 388850
+    },
+    {
+      "cordis_id": "870665890",
+      "name": "SABENA AEROSPACE ENGINEERING",
+      "short": null,
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 50650
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "coordinator",
+      "ec_contribution": 1914197
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "999944095",
+      "name": "AIRBUS OPERATIONS SL",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 70740
+    },
+    {
+      "cordis_id": "983016237",
+      "name": "DISTRETTO TECNOLOGICO AEROSPAZIALE S.C. A R.L.",
+      "short": "DTA S.C. A R.L.",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 48786
+    },
+    {
+      "cordis_id": "983016237",
+      "name": "DISTRETTO TECNOLOGICO AEROSPAZIALE S.C. A R.L.",
+      "short": "DTA S.C. A R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "881803915",
+      "name": "AVISEQ CRITICAL COMMUNICATION AB",
+      "short": null,
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "927009019",
+      "name": "UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY",
+      "short": "IAA (COOPANS)",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "899914203",
+      "name": "INDRA FACTORIA TECNOLOGICA SL",
+      "short": null,
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "902701983",
+      "name": "D-FLIGHT SPA",
+      "short": null,
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 186375
+    },
+    {
+      "cordis_id": "998627417",
+      "name": "LEONARDO - SOCIETA PER  AZIONI",
+      "short": "LEONARDO",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 729750
+    },
+    {
+      "cordis_id": "881850281",
+      "name": "THE IRISH AIR NAVIGATION SERVICE",
+      "short": "AIRNAV IRELAND",
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 255588
+    },
+    {
+      "cordis_id": "999974844",
+      "name": "UNIVERSIDAD POLITECNICA DE MADRID",
+      "short": "UPM",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "886469227",
+      "name": "AEROCAMARAS SL",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 56858
+    },
+    {
+      "cordis_id": "971136162",
+      "name": "COLLINS AEROSPACE IRELAND, LIMITED",
+      "short": null,
+      "country": "IE",
+      "role": "partner",
+      "ec_contribution": 271457
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "CBA Sol1 Final",
+      "description": "Assesses the economic feasibility of Solution 1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53228e79f&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "\"Communications, Dissemination & Exploitation Plan (CDE) Intermediate #1\"",
+      "description": "Objectives and overall strategy for communication, dissemination and exploitation actions",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e507f6b0c5&appId=PPGMS",
+      "date": "2024-10-16"
+    },
+    {
+      "title": "TS/IRS Sol2 Final",
+      "description": "Technical and interface requirements specification",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53229169d&appId=PPGMS",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "SPR/INTEROP-OSED Sol1 Final",
+      "description": "Operating method of the generation of an ATM-U-space interface. Operational, safety and performance requirements",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53228a29d&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "CBA Sol2 Final",
+      "description": "Assesses the economic feasibility of Solution 2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532291093&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "SPR/INTEROP-OSED Sol2 Final",
+      "description": "Operating method of the generation of an ATM-U-space interface. Operational, safety and performance requirements",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5323c0c2c&appId=PPGMS",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "VALR Sol1 Final",
+      "description": "Results of the validation exercises defined how they have been conducted. Set of relevant conclusions and recommendations",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532290ce2&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "Data Management Plan (DMP)",
+      "description": "Data Management Plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500d44678&appId=PPGMS",
+      "date": "2024-10-16"
+    },
+    {
+      "title": "Communications, Dissemination & Exploitation Plan (CDE) Final",
+      "description": "Objectives and overall strategy for communication, dissemination and exploitation actions",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52ceadee4&appId=PPGMS",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "TS/IRS Sol1 Final",
+      "description": "Technical and interface requirements specification",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53228840d&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "\"Communications, Dissemination & Exploitation Plan (CDE) Intermediate #2\"",
+      "description": "Objectives and overall strategy for communication, dissemination and exploitation actions",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5195641ef&appId=PPGMS",
+      "date": "2025-04-07"
+    },
+    {
+      "title": "Contextual Note Sol1",
+      "description": "Contextual Note Sol1",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5327a46e5&appId=PPGMS",
+      "date": "2026-08-30"
+    },
+    {
+      "title": "Contextual Note Sol2",
+      "description": "Contextual Note Sol2",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5323bb7af&appId=PPGMS",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "Data Management Plan (DMP) Intermediate",
+      "description": "Data Management Plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51559f4c4&appId=PPGMS",
+      "date": "2025-03-17"
+    },
+    {
+      "title": "Data Management Plan (DMP) Final",
+      "description": "Data Management Plan",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53228326e&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "Communications, Dissemination & Exploitation Plan (CDE)",
+      "description": "Objectives and overall strategy for communication, dissemination and exploitation actions",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500c5bc70&appId=PPGMS",
+      "date": "2024-10-16"
+    },
+    {
+      "title": "VALP Sol1 Final",
+      "description": "Plan for validation exercises",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532285167&appId=PPGMS",
+      "date": "2026-08-23"
+    },
+    {
+      "title": "VALR Sol2 Final",
+      "description": "Results of the validation exercises defined how they have been conducted. Set of relevant conclusions and recommendations",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532292a71&appId=PPGMS",
+      "date": "2026-08-30"
+    },
+    {
+      "title": "VALP Sol2 Final",
+      "description": "Plan for validation exercises",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52bf62d18&appId=PPGMS",
+      "date": "2026-08-23"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 1 - ENSURE (atm-uspacE iNterface and airSpace reconfigURation sErvice)",
+      "url": "https://cordis.europa.eu/project/id/101114732/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

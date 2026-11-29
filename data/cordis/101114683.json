@@ -1,0 +1,266 @@
+{
+  "grant_id": "101114683",
+  "acronym": "IFAV3",
+  "title": "INCREASED FLEXIBILITY OF ATCO VALIDATIONS – V3",
+  "teaser": "Growing traffic numbers, environmental aspects and cost effectiveness issues create a huge demand on the Air Traffic Management to continuously optimize its processes and use of resources.One key resource is the availability air traffic controllers of the air navigation...",
+  "objective": "Growing traffic numbers, environmental aspects and cost effectiveness issues create a huge demand on the Air Traffic Management to continuously optimize its processes and use of resources.\nOne key resource is the availability air traffic controllers of the air navigation service providers. Due to current regulations and practices, the deployment of air traffic controllers to a specific airspace or unit is restricted by unit endorsements, as controllers have to be comprehensively trained on local procedures and circumstances.\nThe research proposed in this project aims at enabling a more flexible deployment of ATCOs to sectors. This is a very wanted and eagerly awaited improvement in ATM, because it would improve its cost efficiency by Millions of Euros that could be saved yearly in the European Union. The concept behind increased flexibility of ATCO validations (IFAV) are various flexible endorsement strategies, that are based on technical enablers, like specific controller assistance systems that provide support on sector specific procedures and rules and/or procedural enablers, like for example ATC task standardization.\nBased on prequel SESAR solutions, like PJ.33-01a/b and PJ.10-73 IFAV, this new project will continue the IFAV work done in upper area control, and progress it to V3 / TRL6 maturity. This will be the main part of the project. In addition, about 15% of the project will be spent to transfer the know-how to another beneficial and similar use case: the application of IFAV in a remote tower centre.\nThis project proposes two solutions that correspond to the described activities, and will include eight validation exercises. The consortium will consist of 13 partners: 5 ANSPs, 2 universities, 1 big industrial partner and 5 research organisations. Most of the partners were involved in prequel solutions PJ.33-01a/b and/or PJ.10-73 IFAV. DLR will act as project coordinator.",
+  "start": "2023-07-01",
+  "end": "2026-06-30",
+  "status": "SIGNED",
+  "total_cost": 5442142,
+  "ec_max_contribution": 3809500,
+  "call": "HORIZON-SESAR-2022-DES-IR-01",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2022-DES-IR-01-WA6-3",
+    "title": "Industrial Research & Validation for Master Plan Phase C Capacity-on-Demand and Dynamic Airspace"
+  },
+  "programme": "SESAR 3 – Industrial Research (2022)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101114683",
+  "doi": "10.3030/101114683",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 293991
+  },
+  "participants": [
+    {
+      "cordis_id": "999537568",
+      "name": "INGENIERIA Y ECONOMIA DEL TRANSPORTE SME MP SA",
+      "short": "INECO",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 97808
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 220327
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 291681
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 121800
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 1030607
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "coordinator",
+      "ec_contribution": 1135839
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 433697
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "other",
+      "ec_contribution": null
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 293991
+    },
+    {
+      "cordis_id": "999974844",
+      "name": "UNIVERSIDAD POLITECNICA DE MADRID",
+      "short": "UPM",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 183750
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "V1 STAND (Final)",
+      "description": "Proposed SESAR input to standardisation activities (e.g. EUROCAE).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5285c42ec&appId=PPGMS",
+      "date": "2026-06-01"
+    },
+    {
+      "title": "V1 TS/IRS (Final)",
+      "description": "The TS/IRS document provides the functional, non-functional and interface requirements related to a SESAR Solution. The technical specifications address the “what” and not the “how”, they aim at specifying the functional description and the necessary logical interfaces between the SESAR Solution and other parts of the ATM system.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e524e6a802&appId=PPGMS",
+      "date": "2026-01-05"
+    },
+    {
+      "title": "V1 REG (Final)",
+      "description": "Proposed SESAR acceptable means of compliance to EASA to illustrate means to establish compliance with the SES basic regulation and its implementing rules.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52888b798&appId=PPGMS",
+      "date": "2026-06-01"
+    },
+    {
+      "title": "V3 Contextual Note",
+      "description": "The contextual note provides to any interested reader (external and internal to the SESAR programme) an introduction to the SESAR Solution in terms of scope, main operational and performance benefits, relevant system impacts, etc. When a SESAR Solution is at TRL6 level it contains as well recommendations regarding additional activities to be conducted during the industrialization phase or as part of deployment.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5369830af&appId=PPGMS",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "V1 Contextual Note",
+      "description": "The contextual note provides to any interested reader (external and internal to the SESAR programme) an introduction to the SESAR Solution in terms of scope, main operational and performance benefits, relevant system impacts, etc. When a SESAR Solution is at TRL6 level it contains as well recommendations regarding additional activities to be conducted during the industrialization phase or as part of deployment.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e528cf428d&appId=PPGMS",
+      "date": "2026-06-01"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan (Final)",
+      "description": "The CDE plan describes a detailed communication, dissemination and exploitation strategy, setting the objectives, messaging, target audiences, communication channels, social media plan, planned budget and relevant indicators for monitoring and evaluation.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e531840e40&appId=PPGMS",
+      "date": "2026-08-10"
+    },
+    {
+      "title": "V1 SPR-INTEROP / OSED (Final)",
+      "description": "The SPR-INTEROP/OSED contains the safety and performance requirements and interoperability requirements related to a SESAR Solution that has been defined and validated in the context of the OSED, which describes the applicable environment, assumptions, etc. As appendix, it includes the transversal assessments and the performance assessment report that justify the SPR-INTEROP requirements (e.g. safety, human performance, etc).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e528cf2d4f&appId=PPGMS",
+      "date": "2026-06-01"
+    },
+    {
+      "title": "Data Management Plan (Interim)",
+      "description": "Data Management Plan (DMP) describes the data management life cycle for the data to be collected, processed and/or generated by IFAV3 project.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e516476449&appId=PPGMS",
+      "date": "2025-02-26"
+    },
+    {
+      "title": "V3 REG (Final)",
+      "description": "Proposed SESAR acceptable means of compliance to EASA to illustrate means to establish compliance with the SES basic regulation and its implementing rules.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52cb3cff5&appId=PPGMS",
+      "date": "2026-07-27"
+    },
+    {
+      "title": "V3 CBA (Final)",
+      "description": "The cost-benefit analysis (CBA) documents the potential benefits, when deployed in the applicable environment(s), of a SESAR ATM Solution or a SESAR Technological Solution (CBAT), and whether or not they are expected to exceed the costs over a given time horizon.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e531838b2e&appId=PPGMS",
+      "date": "2026-08-10"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan (Initial)",
+      "description": "The CDE plan describes a detailed communication dissemination and exploitation strategy setting the objectives messaging target audiences communication channels social media plan planned budget and relevant indicators for monitoring and evaluation",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e502a0c8db&appId=PPGMS",
+      "date": "2023-11-21"
+    },
+    {
+      "title": "V1 CBA (Final)",
+      "description": "The cost-benefit analysis (CBA) documents the potential benefits, when deployed in the applicable environment(s), of a SESAR ATM Solution or a SESAR Technological Solution (CBAT), and whether or not they are expected to exceed the costs over a given time horizon.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e531abf1f7&appId=PPGMS",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "V3 STAND (Final)",
+      "description": "Proposed SESAR input to standardisation activities (e.g. EUROCAE).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52cb3c7fe&appId=PPGMS",
+      "date": "2026-07-27"
+    },
+    {
+      "title": "Data Management Plan (Initial)",
+      "description": "Data Management Plan DMP describes the data management life cycle for the data to be collected processed andor generated by IFAV3 project",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5028e65a1&appId=PPGMS",
+      "date": "2023-11-15"
+    },
+    {
+      "title": "V3 TS/IRS (Final)",
+      "description": "The TS/IRS document provides the functional, non-functional and interface requirements related to a SESAR Solution. The technical specifications address the “what” and not the “how”, they aim at specifying the functional description and the necessary logical interfaces between the SESAR Solution and other parts of the ATM system.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52fd585aa&appId=PPGMS",
+      "date": "2026-07-27"
+    },
+    {
+      "title": "Data Management Plan (Final)",
+      "description": "Data Management Plan (DMP) describes the data management life cycle for the data to be collected, processed and/or generated by IFAV3 project.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52d5eaf50&appId=PPGMS",
+      "date": "2026-07-27"
+    },
+    {
+      "title": "White Paper “Large-Scale-Study: Increased Automation to enable GCV”",
+      "description": "In this White Paper Increased Automation to enable GCV is investigated and appropriate solutions are propsed.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e519846&appId=PPGMS",
+      "date": "2026-07-27"
+    },
+    {
+      "title": "Communication, Dissemination and Exploitation Plan (Interim)",
+      "description": "The CDE plan describes a detailed communication, dissemination and exploitation strategy, setting the objectives, messaging, target audiences, communication channels, social media plan, planned budget and relevant indicators for monitoring and evaluation.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5243a3648&appId=PPGMS",
+      "date": "2025-11-10"
+    },
+    {
+      "title": "V3 SPR-INTEROP / OSED (Final)",
+      "description": "The SPR-INTEROP/OSED contains the safety and performance requirements and interoperability requirements related to a SESAR Solution that has been defined and validated in the context of the OSED, which describes the applicable environment, assumptions, etc. As appendix, it includes the transversal assessments and the performance assessment report that justify the SPR-INTEROP requirements (e.g. safety, human performance, etc).",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5354cdf84&appId=PPGMS",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "V3 VALR",
+      "description": "The validation report consolidates the validation results for a SESAR ATM Solution or the SESAR Technological Solution once the validation activities for a given maturity level have been completed.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53183db3a&appId=PPGMS",
+      "date": "2026-08-10"
+    },
+    {
+      "title": "V1 VALR",
+      "description": "The validation report consolidates the validation results for a SESAR ATM Solution or the SESAR Technological Solution once the validation activities for a given maturity level have been completed.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e524e68788&appId=PPGMS",
+      "date": "2026-01-05"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 2 - IFAV3 (INCREASED FLEXIBILITY OF ATCO VALIDATIONS – V3)",
+      "url": "https://cordis.europa.eu/project/id/101114683/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

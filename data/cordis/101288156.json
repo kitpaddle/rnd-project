@@ -1,0 +1,269 @@
+{
+  "grant_id": "101288156",
+  "acronym": "NEURON",
+  "title": "NEw aiRport Operational service Network",
+  "teaser": "NEURON (NEw aiRport Operational service Network) aims to design, develop and validate a next-generation airport platform that enhances operational efficiency, safety, and sustainability through advanced automation and AI. The project delivers four integrated solutions up to...",
+  "objective": "NEURON (NEw aiRport Operational service Network) aims to design, develop and validate a next-generation airport platform that enhances operational efficiency, safety, and sustainability through advanced automation and AI. The project delivers four integrated solutions up to TRL6, each addressing a critical operational gap in airport and network performance.\n\nSolution 1 introduces sustainable taxiing operations via the Tug Fleet Manager and Dynamic Taxi Tool, enabling single-engine and engine-off towing strategies to reduce fuel burn, CO2 emissions, and ATCO workload while improving taxi-time predictability.\nSolution 2 develops the Surface Movement Awareness System (SMAS), a cost-effective, modular and cloud-ready surveillance platform for small and medium airports, integrating GNSS monitoring, fallback modes for degraded A-SMGCS, and AI-based links to the Network Manager.\nSolution 3 delivers AI-enabled visual intelligence for digital towers, combining real-time tracking, trajectory smoothing, video-based weather detection and aerodrome safety monitoring, enhancing human-machine teaming in remote tower operations.\nSolution 4 advances the Airport Operations Plan (AOP) with holistic Demand-Capacity Balancing across landside/airside processes and seamless AOP–NOP integration, including AI-based predictors for flights, passengers, and baggage, plus QUANT data-quality monitoring.\n\nNEURON is industry-led and operator-driven, with strong vendor participation (INDRA, AP-Tech, ENAV/TechnoSky, Airbus, SMEs) and early-adopter airports and ANSPs providing realistic validation environments. Coordinated by INDRA, and supported by EUROCONTROL as network integrator, NEURON ensures that its results are exploitable, standardisation-ready, and aligned with SESAR’s Digital European Sky vision.",
+  "start": "2026-06-01",
+  "end": "2029-05-31",
+  "status": "SIGNED",
+  "total_cost": 0,
+  "ec_max_contribution": 11935813,
+  "call": "HORIZON-SESAR-2025-DES-IR-02",
+  "topic": {
+    "id": "HORIZON_HORIZON-SESAR-2025-DES-IR-02-WA4-1",
+    "title": "Next generation ATS platform for airport operations"
+  },
+  "programme": "SESAR 3 – Industrial Research (2025)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101288156",
+  "doi": "10.3030/101288156",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 320599
+  },
+  "participants": [
+    {
+      "cordis_id": "999963010",
+      "name": "AIRBUS SAS",
+      "short": null,
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 41049
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "995562023",
+      "name": "POLSKA AGENCJA ZEGLUGI POWIETRZNEJ",
+      "short": "PANSA",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 270113
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "885702054",
+      "name": "AP-TECH SP. Z O.O.",
+      "short": null,
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 1132679
+    },
+    {
+      "cordis_id": "941767472",
+      "name": "HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG",
+      "short": "HUNGAROCONTROL HUNGARIANAIR NAVIGATION SERVICES PRIVATE LIM",
+      "country": "HU",
+      "role": "partner",
+      "ec_contribution": 82400
+    },
+    {
+      "cordis_id": "999484994",
+      "name": "ATHENS INTERNATIONAL AIRPORT S.A.",
+      "short": "DIETHNIS AEROLIMENAS ATHINON AE",
+      "country": "EL",
+      "role": "partner",
+      "ec_contribution": 723713
+    },
+    {
+      "cordis_id": "999987066",
+      "name": "STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM",
+      "short": "Royal Netherlands Aerospace Centre",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 456862
+    },
+    {
+      "cordis_id": "998325941",
+      "name": "DEEP BLUE SRL",
+      "short": "DEEP BLUE",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 357000
+    },
+    {
+      "cordis_id": "905290040",
+      "name": "PORT LOTNICZY GDANSK SP ZOO",
+      "short": "LECH WALESA GDANSK AIRPORT",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 123911
+    },
+    {
+      "cordis_id": "991247948",
+      "name": "AIRBUS OPERATIONS SAS",
+      "short": "AIRBUS OPERATIONS",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 53477
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 621027
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 373470
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 159031
+    },
+    {
+      "cordis_id": "950806223",
+      "name": "KOBENHAVNS LUFTHAVNE AS",
+      "short": "CPH",
+      "country": "DK",
+      "role": "partner",
+      "ec_contribution": 74550
+    },
+    {
+      "cordis_id": "996607489",
+      "name": "NEXT INGEGNERIA DEI SISTEMI SPA",
+      "short": "NEXT INGEGNERIA DEI SISTEMI SPA",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 191684
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 432180
+    },
+    {
+      "cordis_id": "952375586",
+      "name": "INDRA NAVIA AS",
+      "short": null,
+      "country": "NO",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 565889
+    },
+    {
+      "cordis_id": "938275375",
+      "name": "AVINOR AS",
+      "short": "AVINOR AS",
+      "country": "NO",
+      "role": "partner",
+      "ec_contribution": 192716
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "coordinator",
+      "ec_contribution": 4529360
+    },
+    {
+      "cordis_id": "998162690",
+      "name": "PILDO CONSULTING SL",
+      "short": "PILDOLABS",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 130025
+    },
+    {
+      "cordis_id": "888386529",
+      "name": "PORT LOTNICZY WROCLAW SA",
+      "short": "PLW",
+      "country": "PL",
+      "role": "partner",
+      "ec_contribution": 123904
+    },
+    {
+      "cordis_id": "904539842",
+      "name": "INDRA SOLUCIONES TECNOLOGIAS DE LA INFORMACION SL",
+      "short": "MINSAIT",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "952207194",
+      "name": "GOLDAIR EXYPIRETISEIS EDAFOUS ANONIMI ETAIREIA",
+      "short": "GOLDAIR HANDLING S.A.",
+      "country": "EL",
+      "role": "partner",
+      "ec_contribution": 179375
+    },
+    {
+      "cordis_id": "996375756",
+      "name": "ECOLE NATIONALE DE L AVIATION CIVILE",
+      "short": "ENAC",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 220325
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 320599
+    },
+    {
+      "cordis_id": "999931388",
+      "name": "SCHIPHOL NEDERLAND BV",
+      "short": "SCHIPHOL",
+      "country": "NL",
+      "role": "partner",
+      "ec_contribution": 580475
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "CDE Plan v1.0",
+      "description": "Initial Communication, Dissemination & Exploitation Plan.",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5356be5c0&appId=PPGMS",
+      "date": "2026-11-10"
+    }
+  ],
+  "periodic_reports": [],
+  "fetched": "2026-11-29"
+}

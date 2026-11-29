@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874470.json.
+id: pj05-w2-dtt
+draft: true
+acronym: PJ05-W2 DTT
+title:
+  en: PJ05-W2 Digital Technologies for Tower
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-03-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874470"
+summary:
+  en: '"PJ.05-W2 Digital technologies for Tower - SESAR-IR-VLD-WAVE2-05-2019 deals with two main
+    technical work packages: WP2: ""Multiple Remote Tower and Remote Tower centre"" and WP3: ""HMI
+    Interaction modes for Airport Tower"". 14 SESAR members (in sum 31 legal beneficiaries)...'
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874470

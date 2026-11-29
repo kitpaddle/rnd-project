@@ -1,0 +1,394 @@
+{
+  "grant_id": "101017682",
+  "acronym": "CORUS-XUAM",
+  "title": "CONCEPT OF OPERATIONS FOR EUROPEAN U-SPACE SERVICES - EXTENSION FOR URBAN AIR MOBILITY",
+  "teaser": "CORUS-XUAM is a 24-month VLD project that will demonstrate how U-space services and solutions could support integrated Urban Air Mobility (UAM) flight operations,  allowing eVTOLs/UAS and other airspace users (unmanned and manned) to operate safely, securely, sustainably and...",
+  "objective": "CORUS-XUAM is a 24-month VLD project that will demonstrate how U-space services and solutions could support integrated Urban Air Mobility (UAM) flight operations,  allowing eVTOLs/UAS and other airspace users (unmanned and manned) to operate safely, securely, sustainably and efficiently in a controlled and fully integrated airspace, without undue impact on operations currently managed by ATM. The project is proposed by the consortium that delivered the SJU CORUS U-space Concept of Operations (ConOps) in 2019, extended by the addition of UAM expertise. \nThe activities will start with the update of the U-space ConOps, addressing the integration of UAM/UAS operations into the airspace, also identifying new U3/U4 services. The project activities will continue with the preparation and execution of six challenging VLD campaigns in six different European locations. \nThese VLD activities will be at the heart of CORUS-XUAM and will support integrated operations of UAS/UAM and manned aircraft, and advanced forms of interaction through digital data exchange supported by integrated and advanced U-space services in urban, sub-urban, and inter-city scenarios as well as in and near ATM-controlled airspaces and airports. The VLDs will focus on different types of mission, such as passenger transport, logistic, delivery, emergency response and surveillance, using different U-space deployment architectures and state-of-the-art technologies. They will consider coordination between ATC and U-space, including interaction with ATCOs and pilots. The VLDs will combine flights by eVTOLs with other traffic and operations in the CTRs of major airports. \nVertiport procedures, separation, and data services will be also demonstrated. \nThe main results will be used to further consolidate the ConOps at the end of the project. The project will also involve extensive consultation and communication initiatives with reference Authorities, U-space stakeholders and end-users.",
+  "start": "2021-01-01",
+  "end": "2023-04-30",
+  "status": "CLOSED",
+  "total_cost": 6621105,
+  "ec_max_contribution": 3999389,
+  "call": "H2020-SESAR-2020-1",
+  "topic": {
+    "id": "H2020_SESAR-VLD2-03-2020",
+    "title": "U-space capabilities and services to enable Urban Air Mobility"
+  },
+  "programme": "SESAR 2020 Very Large Demonstrators (VLD2)",
+  "funder": "sesar-ju",
+  "url": "https://cordis.europa.eu/project/id/101017682",
+  "doi": "10.3030/101017682",
+  "lfv": {
+    "role": "partner",
+    "ec_contribution": 403500
+  },
+  "participants": [
+    {
+      "cordis_id": "999852236",
+      "name": "LINKOPINGS UNIVERSITET",
+      "short": "LIU",
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998156870",
+      "name": "M3 SYSTEMS SAS",
+      "short": "M3S",
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "997605619",
+      "name": "CENTRO DE REFERENCIA INVESTIGACION DESARROLLO E INNOVACION ATM, A.I.E.",
+      "short": "CRIDA",
+      "country": "ES",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "886027780",
+      "name": "UNIFLY APS",
+      "short": null,
+      "country": "DK",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "941608877",
+      "name": "TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT",
+      "short": "TECHNO SKY S.R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "924870557",
+      "name": "UNIFLY",
+      "short": "UNIFLY",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 179483
+    },
+    {
+      "cordis_id": "999954959",
+      "name": "SOCIETE ANONYME BELGE DE CONSTRUCTIONS AERONAUTIQUES-S.A.B.C.A.",
+      "short": null,
+      "country": "BE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "930029502",
+      "name": "THE BRITISH LIGHT AVIATION CENTRE LIMITED",
+      "short": null,
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 66250
+    },
+    {
+      "cordis_id": "928673636",
+      "name": "DIRECTION DES SERVICES DE LA NAVIGATION AERIENNE",
+      "short": "DSNA",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 135125
+    },
+    {
+      "cordis_id": "898210980",
+      "name": "INDEPENDENT BUSINESS GROUP SWEDEN AB",
+      "short": "IBG",
+      "country": "SE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "998197513",
+      "name": "ENAV SPA",
+      "short": "ENAV",
+      "country": "IT",
+      "role": "partner",
+      "ec_contribution": 430337
+    },
+    {
+      "cordis_id": "997701843",
+      "name": "ENAIRE",
+      "short": "ENAIRE",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 252370
+    },
+    {
+      "cordis_id": "893961022",
+      "name": "EHANG HOLDING GMBH",
+      "short": "EH",
+      "country": "AT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "999483733",
+      "name": "EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION",
+      "short": "EUROCONTROL",
+      "country": "BE",
+      "role": "coordinator",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "973988350",
+      "name": "NEXTANT APPLICATIONS & INNOVATIVE SOLUTION SRL",
+      "short": "NAIS",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "894709571",
+      "name": "DRONIQ GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 194612
+    },
+    {
+      "cordis_id": "957080474",
+      "name": "AEROPORTS DE PARIS SA",
+      "short": "ADP",
+      "country": "FR",
+      "role": "partner",
+      "ec_contribution": 486922
+    },
+    {
+      "cordis_id": "999981731",
+      "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
+      "short": "DLR",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 210251
+    },
+    {
+      "cordis_id": "999959130",
+      "name": "INDRA SISTEMAS SA",
+      "short": "INDRA",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 133875
+    },
+    {
+      "cordis_id": "997542763",
+      "name": "NATS (EN ROUTE) PUBLIC LIMITED COMPANY",
+      "short": "NATS",
+      "country": "UK",
+      "role": "partner",
+      "ec_contribution": 173457
+    },
+    {
+      "cordis_id": "999976202",
+      "name": "UNIVERSITAT POLITECNICA DE CATALUNYA",
+      "short": "UPC",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 230343
+    },
+    {
+      "cordis_id": "894797647",
+      "name": "SKEYDRONE",
+      "short": "SKEYDRONE",
+      "country": "BE",
+      "role": "partner",
+      "ec_contribution": 296640
+    },
+    {
+      "cordis_id": "983016237",
+      "name": "DISTRETTO TECNOLOGICO AEROSPAZIALE S.C. A R.L.",
+      "short": "DTA S.C. A R.L.",
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "908596964",
+      "name": "CITYMESH INTEGRATOR",
+      "short": "Citymesh",
+      "country": "BE",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "909090015",
+      "name": "PIPISTREL VERTICAL SOLUTIONS DOO PODJETJE ZA NAPREDNE LETALSKE RESITVE",
+      "short": "PIPISTREL VERTICAL SOLUTIONS d.o.o.",
+      "country": "SI",
+      "role": "partner",
+      "ec_contribution": 127995
+    },
+    {
+      "cordis_id": "902701983",
+      "name": "D-FLIGHT SPA",
+      "short": null,
+      "country": "IT",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "937648755",
+      "name": "ASLOGIC 2011 SL",
+      "short": "ASLOGIC",
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 64269
+    },
+    {
+      "cordis_id": "903885674",
+      "name": "HOLOGARDE",
+      "short": null,
+      "country": "FR",
+      "role": "linked-third-party",
+      "ec_contribution": 0
+    },
+    {
+      "cordis_id": "942346077",
+      "name": "LUFTFARTSVERKET",
+      "short": "LFV",
+      "country": "SE",
+      "role": "partner",
+      "ec_contribution": 403500
+    },
+    {
+      "cordis_id": "999936820",
+      "name": "DFS DEUTSCHE FLUGSICHERUNG GMBH",
+      "short": "DFS",
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 282550
+    },
+    {
+      "cordis_id": "932111801",
+      "name": "VOLOCOPTER GMBH",
+      "short": null,
+      "country": "DE",
+      "role": "partner",
+      "ec_contribution": 201630
+    },
+    {
+      "cordis_id": "898894636",
+      "name": "FUNDACIO HEMAV",
+      "short": null,
+      "country": "ES",
+      "role": "partner",
+      "ec_contribution": 129781
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "VLD report Belgium",
+      "description": "Report of the belgian VLD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2682&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "Interactive exploration/ explanation of the impact of UAM on society",
+      "description": "Analysis of the impact of UAM on society",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fa9a1d4f&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "VLD report Italy",
+      "description": "Report of the Italian VLD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f85d501d&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "2nd Progress report",
+      "description": "Report of the project activities for 2nd term project review",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f53a1bff&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "CDE strategy & action plan",
+      "description": "Description of the strategy to be adopted and action plan to perform the projects communication dissemination and exploitation activities",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5da3a7dac&appId=PPGMS",
+      "date": "2022-06-02"
+    },
+    {
+      "title": "Advanced U-space definition",
+      "description": "Definition of Uspace operational frameworkoperational performance safety and contingency requirements for integrated UAM operationsAlso inclufing an analysis of the social impact of UAM",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f6a49c57&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "VLD report Germany & UK",
+      "description": "Report of the Germn and UK VLD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2683&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "VLD report Sweden",
+      "description": "Report of the Swedish VLD activities",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f527f61c&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "Final U-space ConOps and architecture",
+      "description": "Final version of the Concept of Operation for UAM and related architecture",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2973&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "Project management plan including ethical code of conduct",
+      "description": "Project management plan further describing how the project will be managedEthical code of conduct describing the approach to the Ethical aspects of the project",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ddd3d77b&appId=PPGMS",
+      "date": "2022-06-02"
+    },
+    {
+      "title": "VLD report Spain",
+      "description": "Report of the Spanish VLD",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f4689e8b&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "1st Progress report",
+      "description": "Report of the project activities for 1st term project review",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e4252fb1&appId=PPGMS",
+      "date": "2022-06-02"
+    },
+    {
+      "title": "CDE report (delivered as part of D1.4)",
+      "description": "Report of the activities conducted for the communication dissemination and exploitation activitis",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fab99380&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "Demonstration and validation plan",
+      "description": "Plan for the VLD activities",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e81ecc10&appId=PPGMS",
+      "date": "2022-06-02"
+    },
+    {
+      "title": "Demonstration and validation report (DEMOR)",
+      "description": "Final report of the validation activites Demonstration Report  DEMOR",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2e27&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "VLD report France",
+      "description": "Report of the French VLD activity",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f683874e&appId=PPGMS",
+      "date": "2024-01-04"
+    },
+    {
+      "title": "Management report",
+      "description": "Management report of the project activity and main findings for final project review",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc977370&appId=PPGMS",
+      "date": "2024-01-04"
+    }
+  ],
+  "periodic_reports": [
+    {
+      "title": "Periodic Reporting for period 2 - CORUS-XUAM (CONCEPT OF OPERATIONS FOR EUROPEAN U-SPACE SERVICES - EXTENSION FOR URBAN AIR MOBILITY)",
+      "url": "https://cordis.europa.eu/project/id/101017682/reporting"
+    }
+  ],
+  "fetched": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874475.json.
+id: pj20-w2-ample
+draft: true
+acronym: PJ20-W2 AMPLE
+title:
+  en: PJ.20 W2 Master Planning
+status: completed
+period:
+  start: 2019-12-01
+  end: 2023-06-30
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 2
+    grant_id: "874475"
+summary:
+  en: PJ20 W2 “Master Planning” project is the continuation of the SESAR2020 Wave 1 PJ20 ATM Master
+    Plan Maintenance project (AMPLE). Within the Single European Sky technological pillar, the
+    European ATM Master Plan (ATM MP) is the long-term roadmap to guide and connect ATM...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/874475

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734141.json.
+id: pj16-cwp-hmi
+draft: true
+acronym: PJ16 CWP HMI
+title:
+  en: Controller Working Position / Human Machine Interface - CWP/HMI
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734141"
+summary:
+  en: PJ.16 project aims to reduce development and operating costs of Air Navigation Service Providers
+    (ANSP). These savings will ultimately benefit airlines and their customers. It achieves this by
+    delivering the ATM Master Plan goals (defined by the European Air Traffic Management...
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734141

@@ -1,0 +1,21 @@
+# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734140.json.
+id: pj27-iopvld
+draft: true
+acronym: PJ27 IOPVLD
+title:
+  en: Flight Object Interoperability VLD Demonstration
+status: completed
+period:
+  start: 2016-11-01
+  end: 2019-12-31
+funding:
+  - funder: sesar-ju
+    programme: SESAR 2020 Wave 1
+    grant_id: "734140"
+summary:
+  en: '"One essential goal of the Single European Sky is to improve the Interoperability of the Air
+    Traffic Management (ATM) network. The SESAR approach towards this goal is the introduction of a
+    4D-trajectory, which is common across all ATM stakeholders, called Reference Business...'
+flagships: []
+sources:
+  - https://cordis.europa.eu/project/id/734140
