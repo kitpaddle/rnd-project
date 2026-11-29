@@ -1,0 +1,58 @@
+# Mall för ett projekt. Kopiera till <id>.yaml. Filer som börjar med _ läses inte in.
+# Texter är { sv, en } – fyll i sv nu, en kan komma senare.
+# Fält märkta (valfritt) kan utelämnas.
+
+id: exempel-projekt            # = filnamnet, små bokstäver och bindestreck. Används i URL:en.
+acronym: EXEMPEL               # kortnamn som visas på kort och i grafer
+title:
+  sv: Fullständig projekttitel
+  en: Full project title
+status: completed              # proposal | ongoing | completed
+period:
+  start: 2020-01-01
+  end: 2022-12-31
+
+funding:                       # en eller flera finansiärer
+  - funder: sesar-ju           # id i organisations.yaml (sesar-ju, trafikverket, ...)
+    programme: SESAR 2020 Wave 2   # (valfritt) program/utlysning
+    grant_id: "874464"         # (valfritt) CORDIS-id för EU-projekt, TRV-diarienummer o.d.
+    total_budget: { amount: 1000000, currency: EUR }    # (valfritt)
+    lfv_share:    { amount: 100000,  currency: EUR }    # (valfritt) LFV:s del av bidraget
+
+organisations:                 # alla som bidragit; LFV alltid med
+  - { org: lfv, role: partner }     # role: coordinator | partner | linked-third-party | subcontractor | other
+
+summary:                       # kort ingress, 2–3 meningar (visas på kortet)
+  sv: ...
+description:                   # längre text, Markdown tillåtet
+  sv: |
+    ...
+lfv_role:                      # (valfritt) vad LFV konkret gjorde
+  sv: ...
+results:                       # (valfritt) resultat och vad som hände sen
+  sv: ...
+
+trl: { start: 2, end: 4 }      # (valfritt)
+
+# --- Kopplingar till ATM-planen ---
+flagships: [connected-automated-atm]   # SRIA-flaggskepp, se reference/flagships.yaml (minst ett)
+sesar_solutions:               # (valfritt) lösningar projektet tagit fram/bidragit till
+  - id: PJ.10-W2-93
+    maturity: { start: V2, end: V3 }   # (valfritt)
+sdo_actions: []                # (valfritt) SDO-åtgärder utöver de som följer av sesar_solutions, t.ex. ['4.2']
+cp1: []                        # (valfritt) AF1–AF6
+development_priorities: []     # (valfritt) t.ex. [IR-3-06]
+
+related:                       # (valfritt) kopplingar till andra projekt (id)
+  - { project: annat-projekt, type: predecessor }   # predecessor | successor | related
+
+documents:                     # publika dokument
+  - title: Final Project Results Report
+    type: final-report         # final-report | deliverable | publication | presentation | factsheet | other
+    url: https://...
+    date: 2023-06-30           # (valfritt)
+    language: en               # (valfritt)
+
+sources:                       # var uppgifterna kommer ifrån
+  - https://cordis.europa.eu/project/id/...
+last_verified: 2026-11-29

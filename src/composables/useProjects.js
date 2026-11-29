@@ -1,5 +1,36 @@
 import { ref, computed } from 'vue'
-import { fetchProjects } from '../utils/csvFetcher'
+import data from '../generated/data.json'
+
+export const reference = data.reference
+
+const orgById = Object.fromEntries(reference.organisations.map(o => [o.id, o]))
+const flagshipById = Object.fromEntries(reference.flagships.map(f => [f.id, f]))
+const txt = (t, lang = 'sv') => (t ? t[lang] || t.sv || t.en || '' : '')
+const isoToDmy = (iso) => (iso ? iso.split('-').reverse().join('/') : '')
+
+/**
+ * Maps a project from data/projects/*.yaml to the flat shape the views use.
+ * The full record stays available as `project.data`.
+ */
+function toViewModel(p) {
+  return {
+    id: p.id,
+    name: p.acronym,
+    title: txt(p.title),
+    intro_short: txt(p.summary),
+    intro_long: txt(p.description),
+    project_results: txt(p.results),
+    status: p.status,
+    funding: (p.funding || []).map(f => orgById[f.funder]?.short || f.funder).join(' + '),
+    trl_start: p.trl?.start ?? '',
+    trl_end: p.trl?.end ?? '',
+    category: (p.flagships || []).map(id => txt(flagshipById[id]?.name) || id).join(', '),
+    date_start: isoToDmy(p.period?.start),
+    date_end: isoToDmy(p.period?.end),
+    contact: '',
+    data: p
+  }
+}
 
 const projects = ref([])
 const isLoading = ref(false)
@@ -15,8 +46,7 @@ const allYears = ref([])
 let dataLoadedOnce = false
 
 /**
- * Initialize and load projects from Google Sheet
- * Data is cached during the session - only fetches once
+ * Load projects (bundled at build time from data/projects/*.yaml)
  */
 export async function loadProjects() {
   // If data already loaded, skip fetching
@@ -27,7 +57,7 @@ export async function loadProjects() {
   isLoading.value = true
   error.value = null
   try {
-    projects.value = await fetchProjects()
+    projects.value = data.projects.map(toViewModel)
     
     // Extract unique categories from projects
     const categories = new Set()

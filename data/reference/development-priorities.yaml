@@ -1,0 +1,274 @@
+# Utvecklingsprioriteter för fas D, European ATM Master Plan 2025 (tabell 20)
+# Källa: https://www.sesarju.eu/sites/default/files/documents/reports/European%20ATM%20Master%20Plan%202025.pdf
+# Hämtad 2026-11-29. Uppdatera när en ny Master Plan-utgåva kommer.
+
+- id: IR-1
+  type: industrial-research
+  name:
+    en: Transformation to trajectory-based operations
+  items:
+  - id: IR-1-01
+    text:
+      en: Integrated air–ground trajectory management based on ATS-B2, including the extension for lower
+        airspace and airport surface.
+    flagships:
+    - connected-automated-atm
+    - air-ground-integration
+  - id: IR-1-02
+    text:
+      en: Development of FF-ICE, including FF-ICE pre-departure enhancement and FF-ICE/R2.
+    flagships:
+    - connected-automated-atm
+  - id: IR-1-03
+    text:
+      en: Advanced network trajectory synchronisation in the execution phase.
+    flagships:
+    - connected-automated-atm
+  - id: IR-1-04
+    text:
+      en: Connected and integrated flight management system (FMS), electronic flight bag (EFB) and flight
+        operations centre (FOC) functionalities for trajectory optimisation.
+    flagships:
+    - air-ground-integration
+  - id: IR-1-05
+    text:
+      en: Dynamic route availability document (RAD) towards a RAD by exception environment.
+    flagships:
+    - connected-automated-atm
+- id: IR-2
+  type: industrial-research
+  name:
+    en: Transition towards high performance of air–ground connectivity (multilink)
+  items:
+  - id: IR-2-01
+    text:
+      en: Complete development of successor of VHF data link mode 2 (VDL-M2) (L-band digital aeronautical
+        communications system (LDACS), hyper-connected ATM, satellite communications (SatCom) class A),
+        covering civil–military dual utilisation.
+    flagships:
+    - connected-automated-atm
+    - civil-military
+  - id: IR-2-02
+    text:
+      en: Aircraft as a sensor, including transmission of humidity information to ground.
+    flagships:
+    - air-ground-integration
+- id: IR-3
+  type: industrial-research
+  name:
+    en: Future en-route and TMA ground platforms
+  items:
+  - id: IR-3-01
+    text:
+      en: Addresses next generation ATC platform fully leveraging aircraft capabilities. This includes
+        supporting a data-sharing service delivery model, resilient integrated communication, navigation
+        and surveillance (CNS)/Meteo (MET) as a service and traffic synchronisation, accommodating the
+        specific needs of the military, innovative air mobility (IAM), higher airspace operations (HAO)
+        and U-space, etc.
+    flagships:
+    - connected-automated-atm
+    - virtualisation-cyber
+    - ai
+  - id: IR-3-02
+    text:
+      en: Artificial intelligence (AI) capabilities enabling the next generation platforms.
+    flagships:
+    - ai
+  - id: IR-3-03
+    text:
+      en: Cyber-resilience and cyber-security capabilities enabling the next generation platforms.
+    flagships:
+    - virtualisation-cyber
+    - civil-military
+  - id: IR-3-04
+    text:
+      en: Separation management for high levels of automation.
+    flagships:
+    - connected-automated-atm
+  - id: IR-3-05
+    text:
+      en: Demand–capacity balancing (DCB) and airspace configuration concepts for high levels of automation.
+    flagships:
+    - capacity-dynamic-airspace
+    - civil-military
+  - id: IR-3-06
+    text:
+      en: Future human–machine teaming.
+    flagships:
+    - connected-automated-atm
+    - capacity-dynamic-airspace
+    - ai
+  - id: IR-3-07
+    text:
+      en: Ground capabilities for reducing the ATM environmental footprint. This includes climate-optimised
+        trajectories covering non-CO2 effects (e.g. contrails), environmentally optimised climb and descent
+        operations, advanced required navigation performance green approaches, dynamic allocation of arrival
+        and departure routes considering noise and local air quality, green ATC capacity concept, flexible
+        eco-friendly clearances, wake energy retrieval (WER), integration of sustainable aviation fuel
+        (SAF) and zero-emissions aircraft and environmental performance dashboards.
+    flagships:
+    - connected-automated-atm
+    - green-deal
+  - id: IR-3-08
+    text:
+      en: Geometric altimetry.
+    flagships:
+    - connected-automated-atm
+  - id: IR-3-09
+    text:
+      en: CNS capabilities to increase ATM system robustness (e.g. satellite-based multilateration (MLAT)).
+    flagships:
+    - connected-automated-atm
+- id: IR-4
+  type: industrial-research
+  name:
+    en: Future airport platform
+  items:
+  - id: IR-4-01
+    text:
+      en: Addresses the next generation airport platform fully leveraging aircraft capabilities. This
+        includes supporting the data-sharing service delivery model, interconnected with other airports
+        and their third parties (e.g. ground handlers), ANSPs, NM and CNS/MET as a service. facilitating
+        the accommodation of IAM, the interface with U-space, as well as specific needs from the military.
+    flagships:
+    - connected-automated-atm
+    - virtualisation-cyber
+  - id: IR-4-02
+    text:
+      en: AI capabilities enabling the next generation of airport platforms.
+    flagships:
+    - ai
+  - id: IR-4-03
+    text:
+      en: Cyber-resilience and cybersecurity capabilities enabling the next generation of airport platforms.
+    flagships:
+    - virtualisation-cyber
+    - civil-military
+  - id: IR-4-04
+    text:
+      en: Airport solutions for reducing environmental impact of operations. This includes green-taxiing
+        related concepts and environmental performance dashboards.
+    flagships:
+    - connected-automated-atm
+    - green-deal
+  - id: IR-4-05
+    text:
+      en: Future human–machine teaming.
+    flagships:
+    - connected-automated-atm
+    - capacity-dynamic-airspace
+    - ai
+  - id: IR-4-06
+    text:
+      en: Optimisation of runway throughput.
+    flagships:
+    - connected-automated-atm
+  - id: IR-4-07
+    text:
+      en: Smart airports, airports as multimodal nodes and the passenger experience.
+    flagships:
+    - multimodality-passenger
+- id: IR-5
+  type: industrial-research
+  name:
+    en: Autonomy and digital assistants for the flight deck
+  items:
+  - id: IR-5-01
+    text:
+      en: Single-pilot operations (SiPO). This includes new sensors and aircraft architectures for the
+        evolution towards SiPO/highly automated operations.
+    flagships:
+    - air-ground-integration
+  - id: IR-5-02
+    text:
+      en: Increased automation assistance for the pilot for ATM tasks. This includes improved flight-deck
+        human–machine interface (HMI) and procedures for CPDLC and voice less technology.
+    flagships:
+    - air-ground-integration
+    - ai
+  - id: IR-5-03
+    text:
+      en: Highly automated ATM for all airspace users. This includes performance-based CNS enablers (assured
+        navigation for robust ATM/ CNS environment for all phases of flight, alternative position, navigation
+        and timing (A-PNT), electronic conspicuity, sense and avoid, etc.), to facilitate the integration
+        of advanced airborne automation and future ATC platforms, as well as accommodating IAM and interfacing
+        with U-space.
+    flagships:
+    - air-ground-integration
+  - id: IR-5-04
+    text:
+      en: Airborne capabilities for reducing ATM’s environmental footprint. This includes wake energy
+        retrieval (WER), energy-based operations andenvironment-driven trajectory optimisation.
+    flagships:
+    - air-ground-integration
+    - green-deal
+- id: IR-6
+  type: industrial-research
+  name:
+    en: U3 U-space advanced services, IAM and vertiports
+  items:
+  - id: IR-6-01
+    text:
+      en: U3 U-space advanced services addressing aspects such as common altitude reference, collaborative
+        interface with ATC, tactical conflict detection and resolution and fairness in strategic deconfliction.
+    flagships:
+    - u-space-uam
+  - id: IR-6-02
+    text:
+      en: CNS capabilities for U-space, which includes detect and avoid, collision avoidance for UAS,
+        and the use of mobile networks by U-space (including performance-based communication and surveillance
+        services using mobile network infrastructure).
+    flagships:
+    - u-space-uam
+  - id: IR-6-03
+    text:
+      en: Extending the U-space ecosystem. This includes the use of U-space services by commercial aircraft,
+        general aviation, crewed VCA and the use of U-space services outside U-space airspace.
+    flagships:
+    - u-space-uam
+  - id: IR-6-04
+    text:
+      en: Enabling IAM/VCA (crewed and uncrewed) operations, including in complex environments, congested
+        areas and vertiports. This includes IAM operational procedures enabling access to all types of
+        airspace and vertiports (both VMC and IMC) and IAM automation, including simplified vehicle operations,
+        automatic take-off and landing (TOL), resilient navigation and energy management.
+    flagships:
+    - u-space-uam
+- id: AR-1
+  type: applied-research
+  name:
+    en: Research to help shape the future regulatory framework for a Digital European Sky
+  flagships:
+  - connected-automated-atm
+  - ai
+- id: AR-2
+  type: applied-research
+  name:
+    en: Definition of advanced U4 U-space services
+  flagships:
+  - u-space-uam
+- id: AR-3
+  type: applied-research
+  name:
+    en: Integration of the next generation aircraft for zero-/low-emission aviation
+  flagships:
+  - air-ground-integration
+  - green-deal
+- id: FR-1
+  type: fundamental-research
+  name:
+    en: ATM impact on climate change
+  flagships:
+  - green-deal
+- id: FR-2
+  type: fundamental-research
+  name:
+    en: Digital flight rules
+  flagships:
+  - connected-automated-atm
+- id: FR-3
+  type: fundamental-research
+  name:
+    en: Investigate quantum sensing and computing applied to ATM
+  flagships:
+  - connected-automated-atm

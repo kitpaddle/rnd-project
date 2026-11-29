@@ -1,0 +1,32 @@
+# SRIA-flaggskepp (SESAR Strategic Research and Innovation Agenda, "Digital European Sky").
+# Används som projektens ämnen/kategorier. Fas D-utvecklingsprioriteterna i Master Plan 2025
+# är mappade mot dessa (se development-priorities.yaml).
+# Källa: European ATM Master Plan 2025, tabell 20.
+
+- id: connected-automated-atm
+  name: { sv: Uppkopplad och automatiserad ATM, en: Connected and automated ATM }
+  color: "#1f77b4"
+- id: air-ground-integration
+  name: { sv: Luft–mark-integration och autonomi, en: Air–ground integration and autonomy }
+  color: "#ff7f0e"
+- id: capacity-dynamic-airspace
+  name: { sv: Kapacitet vid behov och dynamiskt luftrum, en: Capacity on-demand and dynamic airspace }
+  color: "#2ca02c"
+- id: u-space-uam
+  name: { sv: U-space och urban luftmobilitet, en: U-space and urban air mobility }
+  color: "#d62728"
+- id: virtualisation-cyber
+  name: { sv: Virtualisering och cybersäker datadelning, en: Virtualisation and cyber-secure data sharing }
+  color: "#9467bd"
+- id: multimodality-passenger
+  name: { sv: Multimodalitet och passagerarupplevelse, en: Multimodality and passenger experience }
+  color: "#8c564b"
+- id: green-deal
+  name: { sv: Grön luftfart, en: Aviation green deal }
+  color: "#17becf"
+- id: ai
+  name: { sv: AI inom luftfart, en: AI for aviation }
+  color: "#e377c2"
+- id: civil-military
+  name: { sv: Civil–militär samverkan, en: Civil–military interoperability and coordination }
+  color: "#7f7f7f"

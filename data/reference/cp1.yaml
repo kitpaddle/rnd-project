@@ -1,0 +1,28 @@
+# Common Project One (CP1) – ATM-funktioner som är lagkrav att införa.
+# Källa: Kommissionens genomförandeförordning (EU) 2021/116.
+# https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj
+
+- id: AF1
+  name:
+    sv: Utökad ankomstplanering (AMAN) och PBN i högtrafikerade TMA
+    en: Extended Arrival Management and Performance Based Navigation in the High Density TMAs
+- id: AF2
+  name:
+    sv: Flygplatsintegration och kapacitet
+    en: Airport Integration and Throughput
+- id: AF3
+  name:
+    sv: Flexibel luftrumshantering och fri ruttplanering (Free Route)
+    en: Flexible Airspace Management and Free Route Airspace
+- id: AF4
+  name:
+    sv: Samverkande nätverkshantering
+    en: Network Collaborative Management
+- id: AF5
+  name:
+    sv: Systemövergripande informationshantering (iSWIM)
+    en: System Wide Information Management (iSWIM)
+- id: AF6
+  name:
+    sv: Initial delning av färdvägsinformation (i4D)
+    en: Initial Trajectory Information Sharing (i4D)

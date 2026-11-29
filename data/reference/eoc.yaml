@@ -1,0 +1,21 @@
+# Essential Operational Changes (EOC) – Master Plan:s övergripande förändringsområden.
+# SDO:erna i sdo.yaml pekar hit. Källa: European ATM Master Plan 2025, tabell 19.
+
+- id: airport-tma
+  name: { sv: Prestanda för flygplats och TMA, en: Airport and TMA performance }
+- id: dynamic-airspace
+  name: { sv: Helt dynamiskt och optimerat luftrum, en: Fully dynamic and optimised airspace }
+- id: virtualisation
+  name: { sv: Virtualisering av tjänsteleveransen, en: Virtualisation of service provision }
+- id: interconnected-network
+  name: { sv: Sammankopplat ATM-nätverk, en: ATM interconnected network }
+- id: tbo
+  name: { sv: Trajectory-based operations, en: Trajectory-based operations }
+- id: cns
+  name: { sv: CNS-infrastruktur och tjänster, en: CNS infrastructure and services }
+- id: digital-aim-met
+  name: { sv: Digital AIM och MET-tjänster, en: Digital AIM and MET services }
+- id: u-space
+  name: { sv: U-space-tjänster, en: U-space services }
+- id: multimodal
+  name: { sv: Multimodal mobilitet och integration av alla luftrumsanvändare, en: Multimodal mobility and integration of all airspace users }
