@@ -34,4 +34,6 @@ data/
 `scripts/build-data.mjs` validates everything (enums, references, required fields) and writes
 `src/generated/data.json`. It runs automatically before `dev` and `build`; run `npm run validate` to check only.
 
-SDO links are derived: a project's `sesar_solutions` are matched against the solutions listed under each SDO action.
+SDO links come in two kinds: **official** (a project's `sesar_solutions` match solutions listed under an SDO action)
+and **assessed** (`sdo_assessed`, with a required rationale – e.g. TRV projects without SESAR solutions).
+Lineage: `builds_on` lists predecessors (in the database or external); "led to" is derived automatically.

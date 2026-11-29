@@ -49,12 +49,12 @@ function normSolution(s) {
 }
 
 const errors = []
+const hints = []
 const err = (file, msg) => errors.push(`${file}: ${msg}`)
 
 const ENUMS = {
   status: ['proposal', 'ongoing', 'completed'],
   orgRole: ['coordinator', 'partner', 'linked-third-party', 'subcontractor', 'other'],
-  relation: ['predecessor', 'successor', 'related'],
   docType: ['final-report', 'deliverable', 'publication', 'presentation', 'factsheet', 'other'],
 }
 
@@ -92,48 +92,82 @@ const projects = files.map((f) => {
   if (!p.flagships?.length) err(file, 'minst ett flaggskepp krävs')
   for (const x of p.flagships ?? []) if (!known.flagship.has(x)) err(file, `okänt flaggskepp "${x}"`)
   for (const x of p.cp1 ?? []) if (!known.cp1.has(x)) err(file, `okänd CP1-funktion "${x}"`)
-  for (const x of p.sdo_actions ?? []) if (!known.sdoAction.has(String(x))) err(file, `okänd SDO-åtgärd "${x}"`)
+  for (const a of p.sdo_assessed ?? []) {
+    if (!known.sdoAction.has(String(a.action))) err(file, `sdo_assessed: okänd SDO-åtgärd "${a.action}"`)
+    if (!hasText(a.rationale)) err(file, `sdo_assessed ${a.action}: rationale { sv } krävs för bedömda kopplingar`)
+  }
   for (const x of p.development_priorities ?? []) if (!known.dp.has(x)) err(file, `okänd utvecklingsprioritet "${x}"`)
 
-  for (const r of p.related ?? []) {
-    if (!ENUMS.relation.includes(r.type)) err(file, `related ${r.project}: ogiltig typ "${r.type}"`)
+  for (const b of p.builds_on ?? []) {
+    if (!b.project && !b.external) err(file, 'builds_on: varje post behöver project (id) eller external (namn)')
+    if (!hasText(b.how)) err(file, `builds_on ${b.project ?? b.external}: how { sv } saknas`)
   }
+  for (const r of p.related ?? []) if (!r.project) err(file, 'related: project (id) saknas')
   for (const d of p.documents ?? []) {
     if (!d.title || !d.url) err(file, 'varje dokument behöver title och url')
     if (d.type && !ENUMS.docType.includes(d.type)) err(file, `dokument "${d.title}": ogiltig typ "${d.type}"`)
   }
 
-  // Härled SDO-åtgärder från lösningar + manuellt angivna
-  const derived = new Set((p.sdo_actions ?? []).map(String))
+  // SDO-kopplingar: officiella (via SESAR-lösning i SDO-tabellerna) + bedömda (sdo_assessed)
+  const links = new Map()
   for (const s of p.sesar_solutions ?? []) {
-    for (const a of solutionToActions.get(normSolution(s.id)) ?? []) derived.add(a)
+    const actions = solutionToActions.get(normSolution(s.id))
+    if (!actions) hints.push(`${file}: lösning ${s.id} finns inte i SDO-tabellerna – överväg sdo_assessed`)
+    for (const a of actions ?? []) {
+      const l = links.get(a) ?? { action: a, basis: 'official', via: [] }
+      l.via.push(s.id)
+      links.set(a, l)
+    }
   }
-  const sdoActions = [...derived].sort((a, b) => a.localeCompare(b, 'sv', { numeric: true }))
-  const sdos = [...new Set(sdoActions.map((a) => `SDO${a.split('.')[0]}`))]
+  for (const a of p.sdo_assessed ?? []) {
+    const id = String(a.action)
+    if (links.has(id)) hints.push(`${file}: SDO ${id} är redan en officiell koppling – sdo_assessed behövs inte`)
+    else links.set(id, { action: id, basis: 'assessed', rationale: a.rationale })
+  }
+  const sdoLinks = [...links.values()].sort((a, b) => a.action.localeCompare(b.action, 'sv', { numeric: true }))
+  const sdos = [...new Set(sdoLinks.map((l) => `SDO${l.action.split('.')[0]}`))]
 
   return {
     ...p,
     period: { start: toDate(p.period?.start), end: toDate(p.period?.end) },
     documents: (p.documents ?? []).map((d) => ({ ...d, date: toDate(d.date) })),
     last_verified: toDate(p.last_verified),
-    derived: { sdo_actions: sdoActions, sdos },
+    derived: { sdo_links: sdoLinks, sdos, led_to: [] },
     _file: file,
   }
 })
 
-// Relationer måste peka på befintliga projekt
-const projectIds = new Set(projects.map((p) => p.id))
+// Projektreferenser måste finnas; "ledde till" räknas fram som omvänd builds_on
+const byId = new Map(projects.map((p) => [p.id, p]))
 for (const p of projects) {
+  for (const b of p.builds_on ?? []) {
+    if (!b.project) continue
+    const parent = byId.get(b.project)
+    if (!parent) err(p._file, `builds_on: projektet "${b.project}" finns inte`)
+    else parent.derived.led_to.push({ project: p.id, how: b.how })
+  }
   for (const r of p.related ?? []) {
-    if (!projectIds.has(r.project)) err(p._file, `related: projektet "${r.project}" finns inte`)
+    if (r.project && !byId.has(r.project)) err(p._file, `related: projektet "${r.project}" finns inte`)
   }
 }
+
+// Arvsföljden får inte gå i cirkel
+const state = new Map()
+const visit = (id, path) => {
+  if (state.get(id) === 'done') return
+  if (state.get(id) === 'active') return err(byId.get(id)._file, `builds_on bildar en cirkel: ${[...path, id].join(' → ')}`)
+  state.set(id, 'active')
+  for (const b of byId.get(id)?.builds_on ?? []) if (byId.has(b.project)) visit(b.project, [...path, id])
+  state.set(id, 'done')
+}
+for (const id of byId.keys()) visit(id, [])
 
 if (errors.length) {
   console.error(`\n✗ ${errors.length} fel i projektdatan:\n  ` + errors.join('\n  ') + '\n')
   process.exit(1)
 }
 
+for (const h of hints) console.log(`  ℹ ${h}`)
 console.log(`✓ ${projects.length} projekt, ${reference.sdo.length} SDO:er, ${reference.organisations.length} organisationer`)
 
 if (!checkOnly) {

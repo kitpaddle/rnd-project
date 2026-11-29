@@ -36,15 +36,27 @@ trl: { start: 2, end: 4 }      # (valfritt)
 
 # --- Kopplingar till ATM-planen ---
 flagships: [connected-automated-atm]   # SRIA-flaggskepp, se reference/flagships.yaml (minst ett)
-sesar_solutions:               # (valfritt) lösningar projektet tagit fram/bidragit till
-  - id: PJ.10-W2-93
+sesar_solutions:               # (valfritt) ENDAST lösningar som LFV faktiskt bidragit till
+  - id: PJ.10-W2-93            # skrivs som i SESAR-katalogen; SESAR 3: t.ex. "ISLAND 0332"
     maturity: { start: V2, end: V3 }   # (valfritt)
-sdo_actions: []                # (valfritt) SDO-åtgärder utöver de som följer av sesar_solutions, t.ex. ['4.2']
+# Officiella SDO-kopplingar räknas fram automatiskt från sesar_solutions (via reference/sdo.yaml).
+# Här anges BEDÖMDA kopplingar – för projekt vars lösningar inte finns i SDO-tabellerna (t.ex. TRV-projekt).
+sdo_assessed:                  # (valfritt)
+  - action: "4.2"
+    rationale: { sv: Varför projektet bidrar till åtgärden. }
 cp1: []                        # (valfritt) AF1–AF6
 development_priorities: []     # (valfritt) t.ex. [IR-3-06]
 
-related:                       # (valfritt) kopplingar till andra projekt (id)
-  - { project: annat-projekt, type: predecessor }   # predecessor | successor | related
+# --- Hur projekten byggt på varandra ---
+builds_on:                     # (valfritt) projekt som detta projekt bygger vidare på
+  - project: annat-projekt     # id i data/projects ...
+    how: { sv: Vad som togs vidare, t.ex. "fortsätter valideringen från V2 till V3". }
+  - external: HAAWAII          # ... eller ett projekt utanför databasen (LFV ej med)
+    url: https://cordis.europa.eu/project/id/884287
+    how: { sv: ... }
+# "Ledde till" (efterföljare) räknas fram automatiskt från andra projekts builds_on.
+related:                       # (valfritt) tematiskt närliggande projekt, utan arvsföljd
+  - { project: tredje-projekt, note: { sv: ... } }
 
 documents:                     # publika dokument
   - title: Final Project Results Report
