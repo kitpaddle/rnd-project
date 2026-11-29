@@ -82,14 +82,14 @@ const projects = files.map((f) => {
 
   if (p.id !== basename(f, '.yaml')) err(file, `id "${p.id}" måste vara samma som filnamnet`)
   if (!p.acronym) err(file, 'acronym saknas')
-  if (!hasText(p.title)) err(file, 'title { sv/en } saknas')
+  if (!hasText(p.title)) err(file, 'title { en } saknas')
   // Texter: description/summary med short + long
   for (const f of ['description', 'summary']) {
-    if (!hasText(p[f]?.short)) err(file, `${f}.short { sv/en } saknas`)
-    if (!p.draft && !hasText(p[f]?.long)) err(file, `${f}.long { sv/en } saknas`)
+    if (!hasText(p[f]?.short)) err(file, `${f}.short { en } saknas`)
+    if (!p.draft && !hasText(p[f]?.long)) err(file, `${f}.long { en } saknas`)
   }
   if (!p.draft) {
-    if (!hasText(p.lfv_role)) err(file, 'lfv_role { sv } saknas')
+    if (!hasText(p.lfv_role)) err(file, 'lfv_role { en } saknas')
     const t = p.trl
     if (!t || !Number.isInteger(t.start) || !Number.isInteger(t.end) || t.start < 1 || t.end > 9 || t.start > t.end)
       err(file, 'trl { start, end } (heltal 1–9, start ≤ end) saknas eller är ogiltigt')
@@ -135,13 +135,13 @@ const projects = files.map((f) => {
   for (const x of p.cp1 ?? []) if (!known.cp1.has(x)) err(file, `okänd CP1-funktion "${x}"`)
   for (const a of p.sdo_assessed ?? []) {
     if (!known.sdoAction.has(String(a.action))) err(file, `sdo_assessed: okänd SDO-åtgärd "${a.action}"`)
-    if (!hasText(a.rationale)) err(file, `sdo_assessed ${a.action}: rationale { sv } krävs för bedömda kopplingar`)
+    if (!hasText(a.rationale)) err(file, `sdo_assessed ${a.action}: rationale { en } krävs för bedömda kopplingar`)
   }
   for (const x of p.development_priorities ?? []) if (!known.dp.has(x)) err(file, `okänd utvecklingsprioritet "${x}"`)
 
   for (const b of p.builds_on ?? []) {
     if (!b.project && !b.external) err(file, 'builds_on: varje post behöver project (id) eller external (namn)')
-    if (!hasText(b.how)) err(file, `builds_on ${b.project ?? b.external}: how { sv } saknas`)
+    if (!hasText(b.how)) err(file, `builds_on ${b.project ?? b.external}: how { en } saknas`)
   }
   for (const r of p.related ?? []) if (!r.project) err(file, 'related: project (id) saknas')
   for (const d of p.documents ?? []) {

@@ -1,9 +1,8 @@
-# Fakta (budget, LFV:s EU-bidrag, partners, alla leverabler) hämtas från data/cordis/874464.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874464.json.
 
 id: pj10-w2-prosa
 acronym: PJ10-W2 PROSA
 title:
-  sv: Separationshantering och verktyg för flygledare
   en: Separation Management and Controller Tools
 status: completed
 period:
@@ -16,107 +15,108 @@ funding:
 
 description:
   short:
-    sv: >-
-      Ett av de stora SESAR 2020 Wave 2-projekten, som utvecklade arbetssätt och verktyg för att göra
-      flygledarens arbete mer flexibelt och mindre bundet till ett visst geografiskt luftrum.
+    en: >-
+      One of the large SESAR 2020 Wave 2 projects, developing working methods and tools that make
+      the air traffic controller's job more flexible and less tied to a specific geographical airspace.
   long:
-    sv: |
-      Dagens flygledning bygger på att varje flygledare är behörig för, och ansvarar för, en viss
-      geografisk sektor. Det gör det svårt att flytta personal och kapacitet dit behovet finns,
-      och att låta flera centraler hjälpa varandra. PJ10-W2 PROSA, med ett trettiotal
-      flygtrafiktjänstleverantörer, industripartner och forskningsinstitut under ledning av DFS,
-      byggde vidare på Wave 1-projektet PJ10 PROSA och arbetade med tre områden:
+    en: |
+      Today's air traffic control is built on each controller being validated for, and responsible
+      for, a specific geographical sector. This makes it hard to move staff and capacity to where
+      they are needed, and to let centres support each other. PJ10-W2 PROSA – some thirty air
+      navigation service providers, industry partners and research institutes led by DFS – built
+      on the Wave 1 project PJ10 PROSA and worked in three areas:
 
-      - **Lösning 73 – flygcentrerad trafikledning (Flight Centric ATC) och samverkande kontroll.**
-        En flygledare ansvarar för ett antal flygplan genom hela deras färd i ett luftrum i stället
-        för för en sektor. Hit hör också *IFAV – Increased Flexibility in ATCO Validations*
-        (tidigare NGCV): att flygledare ska kunna vara behöriga för en *typ* av sektor snarare än
-        en specifik geografisk sektor.
-      - **Lösning 93 – delegering av flygtrafiktjänst mellan flygledningscentraler.** Med en
-        virtual centre-arkitektur, där en ATM-datatjänsteleverantör (ADSP) försörjer flera
-        centraler, ska luftrum kunna lämnas över till en annan central – planerat (t.ex. nattetid),
-        dynamiskt vid hög eller låg trafik, eller vid en kontingenssituation.
-      - **Lösning 96 – automatiserat stöd i flygledarpositionen:** taligenkänning (ASR),
-        uppmärksamhetsstyrning och användarprofiler.
+      - **Solution 73 – Flight Centric ATC and collaborative control.** A controller is responsible
+        for a number of aircraft throughout their flight within an airspace, rather than for a
+        sector. This also includes *IFAV – Increased Flexibility in ATCO Validations* (formerly
+        NGCV): letting controllers hold validations for a *type* of sector rather than a specific
+        geographical sector.
+      - **Solution 93 – delegation of air traffic services between air traffic service units.**
+        With a virtual centre architecture, where an ATM data service provider (ADSP) serves several
+        centres, airspace can be handed over to another centre – on a schedule (e.g. at night),
+        dynamically when traffic is high or low, or in a contingency.
+      - **Solution 96 – automation support at the controller working position:** automatic speech
+        recognition (ASR), attention guidance and user profile management.
 
 summary:
   short:
-    sv: >-
-      PROSA visade att luftrum kan delegeras mellan flygledningscentraler med en virtual
-      centre-arkitektur (mognadsnivå V3) och tog konceptet med flexibla behörigheter för
-      flygledare till V2. LFV deltog inom COOPANS med en delegeringsövning mellan Köpenhamn och
-      Malmö och i arbetet med flexibla behörigheter.
+    en: >-
+      PROSA showed that airspace can be delegated between air traffic control centres using a
+      virtual centre architecture (maturity V3) and took flexible controller validations to V2.
+      LFV took part within COOPANS through a delegation exercise between Copenhagen and Malmö and
+      in the work on flexible validations.
   long:
-    sv: |
-      Projektet genomförde valideringar i realtidssimuleringar och workshops runt om i Europa.
-      Delegeringen av luftrum (lösning 93) validerades i fem övningar på helt olika plattformar
-      – i Madrid, Genève m.fl., Rom, Köpenhamn/Malmö och Warszawa/Vilnius – och nådde ändå
-      samstämmiga resultat. Lösningen bedömdes mogen på nivå V3 och den tekniska
-      Y-arkitekturen (93A) nådde TRL6. Den finns i dag med i Master Plan 2025 (SDO 6.1 och 8.1)
-      och i förslaget till CP2, det vill säga på väg mot införande i Europa.
+    en: |
+      The project ran real-time simulations and workshops across Europe. Airspace delegation
+      (Solution 93) was validated in five exercises on completely different platforms – in Madrid,
+      Geneva and others, Rome, Copenhagen/Malmö and Warsaw/Vilnius – and still reached consistent
+      results. The solution was judged mature at V3, and the technical Y architecture (93A) reached
+      TRL6. It is now part of the ATM Master Plan 2025 (SDO 6.1 and 8.1) and the CP2 proposal,
+      i.e. on its way to deployment in Europe.
 
-      Flexibla behörigheter (lösning 73 IFAV) nådde V2. Flygledarna såg nyttan med att
-      gruppera sektorer i typer, men simuleringen visade också tydligt vad som saknas – verktyg,
-      förenklad luftrumsdesign och standardiserade procedurer – innan konceptet kan användas.
-      Arbetet fortsatte i PJ33-W3 FALCO och i SESAR 3-projektet IFAV3.
+      Flexible validations (Solution 73 IFAV) reached V2. Controllers saw the benefit of grouping
+      sectors into types, but the simulation also clearly showed what is missing – tools, simplified
+      airspace design and standardised procedures – before the concept can be used. The work
+      continued in PJ33-W3 FALCO and the SESAR 3 project IFAV3.
 
-      Projektet tog även fram taligenkänning och uppmärksamhetsstyrning (lösning 96) till TRL6,
-      men där deltog inte LFV.
+      The project also took speech recognition and attention guidance (Solution 96) to TRL6, but
+      LFV was not involved in that part.
 
 lfv_role:
-  sv: |
-    LFV deltog som partner (EU-bidrag ca 175 000 €) och arbetade i två av lösningarna:
+  en: |
+    LFV was a partner (EU contribution approx. €175,000) and worked on two of the solutions:
 
-    - **Delegering av luftrum, Köpenhamn ↔ Malmö (lösning 93).** I COOPANS valideringsövning
-      (EXE-005, oktober 2022) validerades ATS-delegering mellan Köpenhamn ACC och **Malmö ACC**
-      i realtidssimuleringar på en distribuerad Thales TopSky-plattform, där ATM-datatjänsten
-      låg i Paris och flygledarpositionerna i Köpenhamn och Malmö. Flygledare och
-      supervisorer från Malmö deltog. Övre sektorer i Köpenhamn delegerades till Malmö när
-      trafiken ökade och lämnades tillbaka när den minskade, med åtta luftrumsvolymer som
-      kunde kombineras över gränsen. Övningen leddes av Naviair tillsammans med Thales.
-    - **Flexibla behörigheter för flygledare (lösning 73 IFAV/NGCV).** LFV var en av partnerna
-      i delen tillsammans med NATS och Indra och granskade koncept- och valideringsdokumenten.
-      Inom COOPANS var målet att förstå konceptet och ta fram krav till Thales, så att
-      flygledare kan få behörighet snabbare och arbeta mer flexibelt mellan COOPANS-
-      medlemmarna – en förutsättning för framtida virtual centre-samarbete. Valideringen
-      (realtidssimulering) genomfördes av NATS i Storbritannien.
+    - **Airspace delegation, Copenhagen ↔ Malmö (Solution 93).** In the COOPANS validation
+      exercise (EXE-005, October 2022), delegation of air traffic services between Copenhagen ACC
+      and **Malmö ACC** was validated in real-time simulations on a distributed Thales TopSky
+      platform, with the ATM data service hosted in Paris and the controller working positions in
+      Copenhagen and Malmö. Controllers and supervisors from Malmö took part. Upper sectors in
+      Copenhagen were delegated to Malmö as traffic increased and handed back as it decreased,
+      using eight airspace volumes that could be combined across the border. The exercise was led
+      by Naviair together with Thales.
+    - **Flexible controller validations (Solution 73 IFAV/NGCV).** LFV was one of the partners in
+      this part together with NATS and Indra and reviewed the concept and validation documents.
+      Within COOPANS the aim was to understand the concept and derive requirements for Thales, so
+      that controllers can be validated faster and work more flexibly across COOPANS members – a
+      prerequisite for future virtual centre cooperation. The validation (real-time simulation)
+      was carried out by NATS in the UK.
 
 conclusions:
   overall:
-    sv: >-
-      Delegering av luftrum mellan centraler visade sig fungera och accepteras av flygledarna och
-      är nu på väg mot införande. Flexibla behörigheter är en lovande idé men kräver betydligt mer
-      verktygsstöd och harmonisering innan den går att använda.
+    en: >-
+      Delegating airspace between centres proved to work and to be accepted by controllers, and is
+      now on its way to deployment. Flexible controller validations are a promising idea but need
+      considerably more tool support and harmonisation before they can be used.
   worked:
-    - point: { sv: "Delegeringsprocedurerna för luftrum (lösning 93) accepterades av flygledare och supervisorer." }
-      why: { sv: "Procedurerna – inklusive förhandsvisning och överlämning – var tydligt definierade och övades i realistiska scenarier. I Köpenhamn–Malmö-övningen bedömdes arbetsbelastningen före, under och efter delegering som acceptabel." }
-    - point: { sv: "Samma resultat nåddes på fem helt olika valideringsplattformar." }
-      why: { sv: "Konceptet bygger på standardiserade tjänstegränssnitt mellan ATM-datatjänst och flygledarposition, vilket gör det oberoende av leverantör. Det stärker att lösningen går att införa brett." }
-    - point: { sv: "Köpenhamn–Malmö-övningen gick längre än planerat." }
-      why: { sv: "I stället för att delegera en sektor delades luftrummet upp i åtta volymer (Köpenhamn A, C, UA, UC; Malmö 2, 3, 8, 9) som kunde kombineras fritt över gränsen – en mer flexibel användning av personal på båda sidor." }
-    - point: { sv: "Flygledarna accepterade idén att gruppera sektorer i typer (lösning 73 IFAV)." }
-      why: { sv: "Färdigheter från en sektor av en viss typ, t.ex. en sektor med inflygningsflöden, gick att använda i en okänd sektor av samma typ – särskilt i angränsande sektorer där gränser och flöden delvis var kända." }
+    - point: { en: "The airspace delegation procedures (Solution 93) were accepted by controllers and supervisors." }
+      why: { en: "The procedures – including preview mode and handover – were clearly defined and exercised in realistic scenarios. In the Copenhagen–Malmö exercise, workload before, during and after delegation was rated acceptable." }
+    - point: { en: "The same results were reached on five completely different validation platforms." }
+      why: { en: "The concept is built on standardised service interfaces between the ATM data service and the controller working position, making it vendor-independent. This strengthens the case for broad deployment." }
+    - point: { en: "The Copenhagen–Malmö exercise went further than planned." }
+      why: { en: "Instead of delegating one sector, the airspace was split into eight volumes (Copenhagen A, C, UA, UC; Malmö 2, 3, 8, 9) that could be combined freely across the border – a more flexible use of staff on both sides." }
+    - point: { en: "Controllers accepted the idea of grouping sectors into types (Solution 73 IFAV)." }
+      why: { en: "Skills from a sector of a given type, e.g. a streaming sector, could be applied in an unfamiliar sector of the same type – especially in adjacent sectors where boundaries and flows were partly known." }
   did_not_work:
-    - point: { sv: "Flygledare i okända sektorer saknade överblick (lösning 73 IFAV)." }
-      why: { sv: "Mängden sektorspecifik information – gränser, överenskommelser, nivåer – var för stor för att hämtas fram under arbete. Flygplan kom in i angränsande sektorer okoordinerat och störningar blev ett säkerhetsproblem. Säkerhetsmålet uppfylldes inte." }
-    - point: { sv: "Simuleringsplattformens prestanda påverkade bedömningen av arbetsbelastning." }
-      why: { sv: "I Köpenhamn–Malmö-övningen var fördröjningar på 3–5 sekunder i systemet den främsta orsaken till högre arbetsbelastning än väntat, inte själva delegeringen." }
-    - point: { sv: "Flera praktiska frågor kring delegering lämnades öppna." }
-      why: { sv: "Hur enhetens anropssignal ska hanteras efter en delegering (t.ex. om Köpenhamns flygledare svarar som \"Malmö control\"), CPDLC-hantering och supervisorns verktyg var inte färdigutvecklade. I vissa övningar spelades supervisorn av en planerande flygledare på grund av personalbrist." }
+    - point: { en: "Controllers working unfamiliar sectors lacked situational awareness (Solution 73 IFAV)." }
+      why: { en: "The amount of sector-specific information – boundaries, agreements, levels – was too large to retrieve while working. Aircraft entered adjacent sectors uncoordinated and non-nominal events became a safety issue. The safety objective was not met." }
+    - point: { en: "Simulator performance affected the workload assessment." }
+      why: { en: "In the Copenhagen–Malmö exercise, system lags of 3–5 seconds were the main cause of higher-than-expected workload, not the delegation itself." }
+    - point: { en: "Several practical delegation issues were left open." }
+      why: { en: "How to handle the unit call sign after a delegation (e.g. Copenhagen controllers answering as \"Malmö control\"), CPDLC management and supervisor tools were not fully developed. In some exercises the supervisor role was played by a planner controller due to limited staff." }
   recommendations:
-    - { sv: "Validera delegering med riktiga supervisorroller och ge dem stödverktyg för övervakning och kommunikation." }
-    - { sv: "Utveckla ett koncept för enhetens anropssignal vid delegering, i ett SESAR 3-projekt." }
-    - { sv: "För flexibla behörigheter: förenklad luftrumsdesign, standardiserade procedurer, nya verktyg för flygledaren och reservlösningar om verktygen fallerar." }
+    - { en: "Validate delegation with dedicated supervisor roles and provide them with supervision and monitoring tools." }
+    - { en: "Develop a \"unit call\" concept for delegated flights in a SESAR 3 project." }
+    - { en: "For flexible validations: simplified airspace design, standardised procedures, new controller tools and fallback options if tools fail." }
 
 trl:
   start: 2
   end: 6
-  note: { sv: "V1 → V3 för lösning 93 och TRL4 → TRL6 för 93A (Y-arkitekturen); V1 → V2 för lösning 73 IFAV." }
+  note: { en: "V1 → V3 for Solution 93 and TRL4 → TRL6 for 93A (Y architecture); V1 → V2 for Solution 73 IFAV." }
 
 flagships: [virtualisation-cyber, capacity-dynamic-airspace]
 
 sesar_solutions:
-  # Endast lösningar som LFV bidragit till.
+  # Only solutions LFV contributed to.
   - id: PJ.10-W2-93
     maturity: { start: V1, end: V3 }
   - id: PJ.10-W2-93A
@@ -128,10 +128,10 @@ sdo_assessed:
   - action: "6.1"
     solution: PJ.10-W2-73
     rationale:
-      sv: >-
-        Lösning 73 IFAV finns inte själv i SDO-tabellerna, men flexibla behörigheter för
-        flygledare är en förutsättning för att kunna delegera luftrum mellan centraler i en
-        virtual centre. Uppföljaren IFAV3 (lösning 0377) är uttryckligen listad under SDO 6.1.
+      en: >-
+        Solution 73 IFAV is not itself listed in the SDO tables, but flexible controller validations
+        are a prerequisite for delegating airspace between centres in a virtual centre. Its
+        successor IFAV3 (solution 0377) is explicitly listed under SDO 6.1.
 
 cp1: []
 development_priorities: [IR-3-01]
@@ -139,44 +139,44 @@ development_priorities: [IR-3-01]
 builds_on:
   - project: pj10-prosa
     how:
-      sv: >-
-        Lösning 73 IFAV fortsätter PJ10.06 (Wave 1), där LFV, NATS och Skyguide validerade
-        konceptet med generiska behörigheter till V1 i en klassrumsövning.
+      en: >-
+        Solution 73 IFAV continues PJ10.06 (Wave 1), where LFV, NATS and Skyguide validated generic
+        controller validations to V1 in a classroom exercise.
   - project: pj15-coser
     how:
-      sv: >-
-        Lösning 93 bygger på PJ15.09 "Delegation of airspace and contingency", som tog fram de
-        första användningsfallen för delegering mellan centraler (operativ del).
+      en: >-
+        Solution 93 builds on PJ15.09 "Delegation of airspace and contingency", which defined the
+        first use cases for delegation between centres (operational side).
   - project: pj16-cwp-hmi
     how:
-      sv: >-
-        Lösning 93 bygger på PJ16.03 om virtual centre-teknik och tjänstegränssnitt mellan
-        ATM-datatjänst och flygledarposition (teknisk del).
+      en: >-
+        Solution 93 builds on PJ16.03 on virtual centre technology and service interfaces between the
+        ATM data service and the controller working position (technical side).
 
 related:
   - project: pj32-w3-vc
-    note: { sv: Wave 3-projektet om virtual centre bidrog med valideringsplattformar och tekniskt underlag till lösning 93. }
+    note: { en: The Wave 3 virtual centre project contributed validation platforms and technical input to Solution 93. }
   - project: pj33-w3-falco
-    note: { sv: Tog över delar av IFAV-konceptet (PJ.33-W3-01a) med fokus på verktygsstöd. }
+    note: { en: Took over parts of the IFAV concept (PJ.33-W3-01a) with a focus on tool support. }
 
 documents:
-  # Urval – alla publika leverabler från CORDIS visas automatiskt.
-  - title: PJ.10-W2-93 Solution pack V3 (delegering av luftrum, inkl. Köpenhamn–Malmö-övningen)
+  # Selection – all public CORDIS deliverables are shown automatically.
+  - title: PJ.10-W2-93 Solution pack V3 (airspace delegation, incl. the Copenhagen–Malmö exercise)
     type: deliverable
     url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ccc09&appId=PPGMS
     language: en
-  - title: PJ.10-W2-93A Solution pack TRL6 (Y-arkitektur)
+  - title: PJ.10-W2-93A Solution pack TRL6 (Y architecture)
     type: deliverable
     url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd8ced19&appId=PPGMS
     language: en
-  - title: PJ.10-W2-73 NGCV/IFAV Solution pack V2 (flexibla behörigheter)
+  - title: PJ.10-W2-73 NGCV/IFAV Solution pack V2 (flexible controller validations)
     type: deliverable
     url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd3a3418&appId=PPGMS
     language: en
 
 sources:
   - https://cordis.europa.eu/project/id/874464
-  - "PJ.10-W2-93 Final VALR V3 (D3.2.150), bilaga D: EXE-PJ.10-W2-93-V3-VALP-005 (COOPANS)"
-  - "PJ.10-W2-73 IFAV V2 Final VALR (D2.2.110) och OSED Part I (D2.2.030)"
-  - "Tidigare LFV-intern projektbeskrivning (Google Sheet, rader PJ10-73 och PJ10-93)"
+  - "PJ.10-W2-93 Final VALR V3 (D3.2.150), Appendix D: EXE-PJ.10-W2-93-V3-VALP-005 (COOPANS)"
+  - "PJ.10-W2-73 IFAV V2 Final VALR (D2.2.110) and OSED Part I (D2.2.030)"
+  - "Earlier LFV-internal project description (Google Sheet, rows PJ10-73 and PJ10-93)"
 last_verified: 2026-11-29

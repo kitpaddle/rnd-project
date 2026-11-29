@@ -1,11 +1,10 @@
 # Mall för ett projekt. Kopiera till <id>.yaml. Filer som börjar med _ läses inte in.
-# Texter är { sv, en } – fyll i sv nu, en kan komma senare.
+# Texter är { en, sv } – ENGELSKA är huvudspråk (källorna är på engelska); sv läggs till senare.
 # Fält märkta (valfritt) kan utelämnas.
 
 id: exempel-projekt            # = filnamnet, små bokstäver och bindestreck. Används i URL:en.
 acronym: EXEMPEL               # kortnamn som visas på kort och i grafer
 title:
-  sv: Fullständig projekttitel
   en: Full project title
 status: completed              # proposal | ongoing | completed
 period:
@@ -24,34 +23,34 @@ organisations:                 # alla som bidragit; LFV alltid med
 
 # --- Texter (Markdown tillåtet i long) ---
 description:                   # VAD projektet handlade om: bakgrund, problem, syfte, upplägg
-  short: { sv: 1–2 meningar. }
+  short: { en: 1–2 meningar. }
   long:
-    sv: |
+    en: |
       ...
 summary:                       # VAD projektet gjorde och kom fram till, som helhet
-  short: { sv: 2–3 meningar – visas på projektkortet. }
+  short: { en: 2–3 meningar – visas på projektkortet. }
   long:
-    sv: |
+    en: |
       ...
 lfv_role:                      # vad LFV konkret gjorde och bidrog med
-  sv: ...
+  en: ...
 
 conclusions:                   # obligatoriskt för completed; för ongoing/proposal: pending: true
-  overall: { sv: Helhetsbedömning i några meningar. }
+  overall: { en: Helhetsbedömning i några meningar. }
   worked:                      # vad som blev bra – och varför
-    - point: { sv: ... }
-      why: { sv: ... }
+    - point: { en: ... }
+      why: { en: ... }
   did_not_work:                # vad som inte blev bra / inte nåddes – och varför
-    - point: { sv: ... }
-      why: { sv: ... }
+    - point: { en: ... }
+      why: { en: ... }
   recommendations:             # (valfritt) vad projektet rekommenderar härnäst
-    - { sv: ... }
+    - { en: ... }
   # pending: true              # för pågående projekt utan slutsatser än
 
 trl:                           # obligatoriskt (utom utkast); mognad per lösning anges under sesar_solutions
   start: 2
   end: 4
-  note: { sv: (valfritt) t.ex. "V1 → V3 för lösning 93; V1 → V2 för lösning 73". }
+  note: { en: (valfritt) t.ex. "V1 → V3 för lösning 93; V1 → V2 för lösning 73". }
 
 # --- Kopplingar till ATM-planen ---
 flagships: [connected-automated-atm]   # SRIA-flaggskepp, se reference/flagships.yaml (minst ett)
@@ -63,20 +62,20 @@ sesar_solutions:               # (valfritt) ENDAST lösningar som LFV faktiskt b
 sdo_assessed:                  # (valfritt)
   - action: "4.2"
     solution: PJ.xx            # (valfritt) vilken av projektets lösningar bedömningen gäller
-    rationale: { sv: Varför projektet bidrar till åtgärden. }
+    rationale: { en: Varför projektet bidrar till åtgärden. }
 cp1: []                        # (valfritt) AF1–AF6. CP2 (förslag) räknas fram automatiskt från SDO-kopplingarna.
 development_priorities: []     # (valfritt) t.ex. [IR-3-06]
 
 # --- Hur projekten byggt på varandra ---
 builds_on:                     # (valfritt) projekt som detta projekt bygger vidare på
   - project: annat-projekt     # id i data/projects ...
-    how: { sv: Vad som togs vidare, t.ex. "fortsätter valideringen från V2 till V3". }
+    how: { en: Vad som togs vidare, t.ex. "fortsätter valideringen från V2 till V3". }
   - external: HAAWAII          # ... eller ett projekt utanför databasen (LFV ej med)
     url: https://cordis.europa.eu/project/id/884287
-    how: { sv: ... }
+    how: { en: ... }
 # "Ledde till" (efterföljare) räknas fram automatiskt från andra projekts builds_on.
 related:                       # (valfritt) tematiskt närliggande projekt, utan arvsföljd
-  - { project: tredje-projekt, note: { sv: ... } }
+  - { project: tredje-projekt, note: { en: ... } }
 
 documents:                     # publika dokument
   - title: Final Project Results Report

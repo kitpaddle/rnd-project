@@ -5,7 +5,8 @@ export const reference = data.reference
 
 const orgById = Object.fromEntries(reference.organisations.map(o => [o.id, o]))
 const flagshipById = Object.fromEntries(reference.flagships.map(f => [f.id, f]))
-const txt = (t, lang = 'sv') => (t ? t[lang] || t.sv || t.en || '' : '')
+// Primary language is English for now; Swedish (sv) will be added later.
+const txt = (t, lang = 'en') => (t ? t[lang] || t.en || t.sv || '' : '')
 const isoToDmy = (iso) => (iso ? iso.split('-').reverse().join('/') : '')
 
 /**

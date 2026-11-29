@@ -2,13 +2,13 @@
 # type: ansp | airport | industry | research | university | authority | airline | network-manager | other
 
 - id: lfv
-  name: Luftfartsverket
+  name: Luftfartsverket (Swedish ANSP)
   short: LFV
   country: SE
   type: ansp
   url: https://www.lfv.se
 - id: trafikverket
-  name: Trafikverket
+  name: Trafikverket (Swedish Transport Administration)
   short: TRV
   country: SE
   type: authority
@@ -20,7 +20,7 @@
   type: authority
   url: https://www.sesarju.eu
 - id: european-commission
-  name: Europeiska kommissionen (Horizon 2020 / Horizon Europe)
+  name: European Commission (Horizon 2020 / Horizon Europe)
   short: EU
   country: EU
   type: authority

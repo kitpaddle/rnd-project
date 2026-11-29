@@ -45,3 +45,7 @@ Lineage: `builds_on` lists predecessors (in the database or external); "led to" 
 `npm run import:cordis` finds every CORDIS project where Luftfartsverket is a participant, refreshes
 `data/cordis/<grant-id>.json` (dates, budget, LFV contribution, participants, public deliverables) and
 creates a `draft: true` project file for any project not yet in `data/projects/`. Existing project files are never touched.
+
+### Language
+
+English is the primary language (all SESAR/CORDIS sources are in English). Every text field is `{ en, sv }`; Swedish will be added in a later dedicated translation pass.
