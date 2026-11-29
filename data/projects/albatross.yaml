@@ -12,10 +12,44 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Very Large Demonstrators (VLD2)
     grant_id: "101017678"
+description:
+  short:
+    en: Mobility and transportation are at the heart of our society which facilitate access to jobs,
+      goods and services. And because air travel is one of the fastest and most progressive branches
+      of the transportation sector it is also exposed to large visibility and strong European...
+  long:
+    en: >-
+      Mobility and transportation are at the heart of our society which facilitate access to jobs,
+      goods and services. And because air travel is one of the fastest and most progressive branches
+      of the transportation sector it is also exposed to large visibility and strong European and
+      worldwide pressure on sustainability. 
+
+      ALBATROSS is a wide scale initiative of major European aviation stakeholder groups to
+      demonstrate how the technical and operational R&D achievements of the past years can transform
+      the current fuel intensive aviation to an environment-friendly industry sector.
+
+      To reach this goal ALBATROSS follows a holistic approach by covering all flight phases,
+      directly involving all relevant stakeholder groups (such as Airlines, ANSPs, Network Manager,
+      Airports and Industries) and addressing both operational and technological aspects of aviation
+      and Air Traffic Management (ATM). The project will demonstrate the complementary of some
+      solutions, from alternative aircraft fuel to enhanced ATM and Airspace Users operations on the
+      ground, TMA and en-route. To foster increased flexibility and scalability the demonstrated
+      approaches will also leverage cutting-edge technologies, such modern as air-ground
+      connectivity means, and novel highly collaborative ATM procedures.
+
+      The possibilities of implementing a “Flight with Zero waste of Fuel and CO2 emissions” will be
+      explored and extensively demonstrated in real conditions, through a series of live trials in
+      various European operating environments. The demonstrations will span through a period of
+      several months and will utilize over 1000 demonstration flights, which will be supported by
+      Air France, Novair, Lufthansa, Wizz Air and Swiss on Airbus and Boeing aircraft, 2 Airports
+      and major ANSPs. During this effort a strong pressure will be put on objective measurability
+      and representativeness of the results, built on systematic data collection, utilizing Big Data
+      Analytics, Machine Learning and Artificial Intelligence.
 summary:
-  en: Mobility and transportation are at the heart of our society which facilitate access to jobs,
-    goods and services. And because air travel is one of the fastest and most progressive branches
-    of the transportation sector it is also exposed to large visibility and strong European...
+  short:
+    en: Mobility and transportation are at the heart of our society which facilitate access to jobs,
+      goods and services. And because air travel is one of the fastest and most progressive branches
+      of the transportation sector it is also exposed to large visibility and strong European...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/101017678

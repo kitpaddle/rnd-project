@@ -12,10 +12,49 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "734141"
+description:
+  short:
+    en: PJ.16 project aims to reduce development and operating costs of Air Navigation Service Providers
+      (ANSP). These savings will ultimately benefit airlines and their customers. It achieves this
+      by delivering the ATM Master Plan goals (defined by the European Air Traffic Management...
+  long:
+    en: >-
+      PJ.16 project aims to reduce development and operating costs of Air Navigation Service
+      Providers (ANSP). These savings will ultimately benefit airlines and their customers. It
+      achieves this by delivering the ATM Master Plan goals (defined by the European Air Traffic
+      Management (ATM) community) for a more efficient deployment of human resources,  a progressive
+      increase in automation support, the implementation of virtualisation technologies and  the use
+      of standardised and interoperable systems whilst increasing the safety level. 
+
+
+      Within the PJ16 proposal, there are two innovative solutions:
+
+      The first solution develops a concept for separating the Controller Working Position (CWP)
+      from the datacentre where the data is produced. This lean and efficient use of ANSP
+      infrastructure tackles the issues presented by fragmented European ATM systems and
+      country-specific architectures, enabling Europe to move to an interoperable, cost-effective
+      and flexible service provision infrastructure. Decoupling of the CWPs should enable a more
+      efficient use of the most valuable and expensive resource, the human. By enabling increased
+      flexibility the ANSPs should better manage staffing for prevailing traffic conditions and
+      assure service continuity. 
+
+
+      The second solution deals with new methods of controller interaction with the Human Machine
+      Interface (HMI), applying mature technologies from other domains to ATM. This will increase
+      controller productivity, reduce workload, stress level and enable the use of SESAR advanced
+      tools, safely facilitating performance based operations. Furthermore, the use of modern thin
+      client technology and the processes for developing HMI solutions are investigated, aiming at
+      more efficient CWP development and operation.
+
+
+      PJ16 has expertise from most of the ANSPs in Europe, the major European industrial partners,
+      the leaders of research domains in the previous ATM R&D phase and has an expanded knowledge
+      pool including new participants from Eastern Europe.
 summary:
-  en: PJ.16 project aims to reduce development and operating costs of Air Navigation Service Providers
-    (ANSP). These savings will ultimately benefit airlines and their customers. It achieves this by
-    delivering the ATM Master Plan goals (defined by the European Air Traffic Management...
+  short:
+    en: PJ.16 project aims to reduce development and operating costs of Air Navigation Service Providers
+      (ANSP). These savings will ultimately benefit airlines and their customers. It achieves this
+      by delivering the ATM Master Plan goals (defined by the European Air Traffic Management...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/734141

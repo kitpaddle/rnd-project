@@ -12,11 +12,41 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874463"
+description:
+  short:
+    en: Project PJ09, Digital Network Management Services is focusing on improvement of the network
+      traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace
+      configurations, integrated network management and ATC planning (INAP) and collaborative
+      network...
+  long:
+    en: >-
+      Project PJ09, Digital Network Management Services is focusing on improvement of the network
+      traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace
+      configurations, integrated network management and ATC planning (INAP) and collaborative
+      network performance management.  
+
+      This project is structured along 3 solutions:  
+
+
+      Solution 44 Dynamic Airspace Configurations (DAC) will address the user acceptability and
+      operational feasibility of the proposed DAC solutions and it will focus on integration of the
+      DAC with DCB. 
+
+
+      Solution 45 Enhanced Network Traffic Prediction and shared complexity representation aims to
+      develop the multi-layer traffic prediction model improving the forecast in pre-tactical, early
+      D day, tactical and execution time horizons. 
+
+
+      Solution 49 will validate an operational states prediction algorithm to anticipate the
+      performance degradation in identified areas within the network. It will also validate the
+      transition from local to regional measures in critical state.
 summary:
-  en: Project PJ09, Digital Network Management Services is focusing on improvement of the network
-    traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace
-    configurations, integrated network management and ATC planning (INAP) and collaborative
-    network...
+  short:
+    en: Project PJ09, Digital Network Management Services is focusing on improvement of the network
+      traffic prediction for all DCB (Demand Capacity Balancing) actors, dynamic airspace
+      configurations, integrated network management and ATC planning (INAP) and collaborative
+      network...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/874463

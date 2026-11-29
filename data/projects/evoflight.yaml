@@ -13,10 +13,47 @@ funding:
   - funder: sesar-ju
     programme: SESAR 3 – Industrial Research (2025)
     grant_id: "101290769"
+description:
+  short:
+    en: "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
+      enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
+      workload for pilots and air traffic controllers (ATCOs). This transition demands new..."
+  long:
+    en: >-
+      The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
+      enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
+      workload for pilots and air traffic controllers (ATCOs). This transition demands new avionics,
+      advanced HMIs, AI-based assistants, and redesigned air/ground procedures to safeguard human
+      oversight, particularly during critical phases such as Terminal Manoeuvring Areas (TMAs) and
+      taxiing. EvoFLIGHT responds to this challenge by delivering an evolutionary framework for
+      cockpit automation, human–AI teaming, and integration with ATM systems.
+
+
+      EvoFLIGHT aims to develop load-aware, certifiable in-cockpit guidance and assistance that:
+
+      • maintain or enhance safety in multi-crew and SiPO settings;
+
+      • reduce cognitive workload and improve response times, even in emergencies;
+
+      • ensure transparent, explainable automation aligned with EASA’s AI Roadmap;
+
+      • scale across commuter, business, and mainline aircraft.
+
+
+      The project will advance AI-based pilot state monitoring, trajectory prediction,
+      fault-tolerant flight control, and automated take-off/landing to address SiPO risks such as
+      missing cross-checks or incapacitation. Adaptive AI assistants will dynamically allocate
+      ATM-related tasks using physiological and contextual cues. A Flight-Deck ATM Assistant (FDAA)
+      will provide multimodal CPDLC/voice interfaces, tactical trajectory management, “what-if”
+      clearance analysis, and digital support for sustainable taxiing, wake-vortex avoidance, and
+      low-visibility operations. EvoFLIGHT will also extend ATS B2 CPDLC to tactical taxi/departure
+      clearances with push-to-load functionality and automate QNH transmission to eliminate a
+      persistent source of error.
 summary:
-  en: "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
-    enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
-    workload for pilots and air traffic controllers (ATCOs). This transition demands new..."
+  short:
+    en: "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
+      enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
+      workload for pilots and air traffic controllers (ATCOs). This transition demands new..."
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/101290769

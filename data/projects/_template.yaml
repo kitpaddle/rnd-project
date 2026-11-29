@@ -22,17 +22,36 @@ funding:                       # en eller flera finansiärer
 organisations:                 # alla som bidragit; LFV alltid med
   - { org: lfv, role: partner }     # role: coordinator | partner | linked-third-party | subcontractor | other
 
-summary:                       # kort ingress, 2–3 meningar (visas på kortet)
-  sv: ...
-description:                   # längre text, Markdown tillåtet
-  sv: |
-    ...
-lfv_role:                      # (valfritt) vad LFV konkret gjorde
-  sv: ...
-results:                       # (valfritt) resultat och vad som hände sen
+# --- Texter (Markdown tillåtet i long) ---
+description:                   # VAD projektet handlade om: bakgrund, problem, syfte, upplägg
+  short: { sv: 1–2 meningar. }
+  long:
+    sv: |
+      ...
+summary:                       # VAD projektet gjorde och kom fram till, som helhet
+  short: { sv: 2–3 meningar – visas på projektkortet. }
+  long:
+    sv: |
+      ...
+lfv_role:                      # vad LFV konkret gjorde och bidrog med
   sv: ...
 
-trl: { start: 2, end: 4 }      # (valfritt)
+conclusions:                   # obligatoriskt för completed; för ongoing/proposal: pending: true
+  overall: { sv: Helhetsbedömning i några meningar. }
+  worked:                      # vad som blev bra – och varför
+    - point: { sv: ... }
+      why: { sv: ... }
+  did_not_work:                # vad som inte blev bra / inte nåddes – och varför
+    - point: { sv: ... }
+      why: { sv: ... }
+  recommendations:             # (valfritt) vad projektet rekommenderar härnäst
+    - { sv: ... }
+  # pending: true              # för pågående projekt utan slutsatser än
+
+trl:                           # obligatoriskt (utom utkast); mognad per lösning anges under sesar_solutions
+  start: 2
+  end: 4
+  note: { sv: (valfritt) t.ex. "V1 → V3 för lösning 93; V1 → V2 för lösning 73". }
 
 # --- Kopplingar till ATM-planen ---
 flagships: [connected-automated-atm]   # SRIA-flaggskepp, se reference/flagships.yaml (minst ett)

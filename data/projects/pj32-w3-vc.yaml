@@ -12,10 +12,27 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 3
     grant_id: "101017587"
+description:
+  short:
+    en: PJ32-W3-01 Virtual Centre - Complement of PJ10-W2-93 Delegation of airspace amongst Air Traffic
+      Service Units (ATSUs). While PJ10 W2-93 addresses the ATC aspects of airspace delegation
+      amongst ATSUs, this solution will further investigate the Air Traffic Flow and Capacity...
+  long:
+    en: >-
+      PJ32-W3-01 Virtual Centre - Complement of PJ10-W2-93 Delegation of airspace amongst Air
+      Traffic Service Units (ATSUs). While PJ10 W2-93 addresses the ATC aspects of airspace
+      delegation amongst ATSUs, this solution will further investigate the Air Traffic Flow and
+      Capacity Management (ATFCM) aspects of such airspace delegation amongst ATSUs. 
+
+      This proposal addresses also the need to develop the technical infrastructure to support the
+      validation activities planned by SESAR2020 Wave 2 solution PJ10-W2-93 on the ATC aspects of
+      airspace delegation amongst ATSUs and the validation activities required on the ATFCM aspects
+      of airspace delegation amongst ATSUs.
 summary:
-  en: PJ32-W3-01 Virtual Centre - Complement of PJ10-W2-93 Delegation of airspace amongst Air Traffic
-    Service Units (ATSUs). While PJ10 W2-93 addresses the ATC aspects of airspace delegation amongst
-    ATSUs, this solution will further investigate the Air Traffic Flow and Capacity...
+  short:
+    en: PJ32-W3-01 Virtual Centre - Complement of PJ10-W2-93 Delegation of airspace amongst Air Traffic
+      Service Units (ATSUs). While PJ10 W2-93 addresses the ATC aspects of airspace delegation
+      amongst ATSUs, this solution will further investigate the Air Traffic Flow and Capacity...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/101017587

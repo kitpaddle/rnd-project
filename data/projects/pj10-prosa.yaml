@@ -12,10 +12,48 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "734143"
+description:
+  short:
+    en: Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the goals
+      for the European Airspace is only possible with focused technical developments on European
+      level.The air traffic controller is the main player in the traffic management at...
+  long:
+    en: >-
+      Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the
+      goals for the European Airspace is only possible with focused technical developments on
+      European level.
+
+      The air traffic controller is the main player in the traffic management at tactical level.
+      This project aims at providing the air traffic controller with more automated tools, thus
+      freeing capacity for situations where human intervention is crucial. This provides even safer
+      service for an increasing amount of traffic and with lower costs, as required by airspace
+      users.
+
+      This project is a part of the SESAR programme and addresses separation management. It will not
+      only improve current conflict detection tools, but also develop new tools aiding the air
+      traffic controller with resolution advisory and monitoring of flight trajectory. 
+
+      The project also addresses new ways of working together.  Air traffic controllers
+      traditionally work in pairs and in specific airspace. Could we change this to multi-planner
+      setup, sector less airspace and seamless cross-border operations? Our project will ensure the
+      research is developed to a stage where it can be used in operational air traffic management
+      systems in Europe. This ensures that anyone can fly safer, cheaper and quicker in Europe in 10
+      years. 
+
+      Another really important issue is the integration of “Remotely Piloted Aircraft Systems” –
+      drones.  Drones are new to European Air Traffic Management, and it is urgent to address
+      concepts and technological developments needed to handle this kind of traffic safely.
+
+      The companies involved in this project are the only ones that can deliver this kind of result.
+      Not on their own – but as the unique cooperation between air navigation service providers and
+      air and ground industry. The capabilities to provide sustainable results usable throughout
+      Europe by fast-time, real-time simulations and live trials ensures that developed prototypes
+      are working in the context of future traffic and ATM systems.
 summary:
-  en: Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the goals
-    for the European Airspace is only possible with focused technical developments on European
-    level.The air traffic controller is the main player in the traffic management at...
+  short:
+    en: Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the goals
+      for the European Airspace is only possible with focused technical developments on European
+      level.The air traffic controller is the main player in the traffic management at...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/734143

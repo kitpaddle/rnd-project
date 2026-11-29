@@ -14,33 +14,54 @@ funding:
     programme: SESAR 2020 Wave 2
     grant_id: "874464"
 
-summary:
-  sv: >-
-    PROSA utvecklade nya arbetssätt och verktyg för flygledare i en-route och TMA, bland annat
-    flygcentrerad trafikledning, delegering av luftrum mellan flygledningscentraler (virtual centre),
-    mer flexibla behörigheter för flygledare och taligenkänning. LFV deltog inom COOPANS i
-    delegeringen av luftrum mellan Köpenhamn och Malmö samt i arbetet med flexibla behörigheter.
-
 description:
-  sv: |
-    PJ10-W2 PROSA var ett av de stora projekten i SESAR 2020 Wave 2, med ett trettiotal
-    flygtrafiktjänstleverantörer, industripartner och forskningsinstitut under ledning av DFS.
-    Projektet byggde vidare på Wave 1-projektet PJ10 PROSA och arbetade med flera
-    SESAR-lösningar som ska göra flygledarens arbete mer flexibelt och mindre bundet till ett
-    visst geografiskt luftrum:
+  short:
+    sv: >-
+      Ett av de stora SESAR 2020 Wave 2-projekten, som utvecklade arbetssätt och verktyg för att göra
+      flygledarens arbete mer flexibelt och mindre bundet till ett visst geografiskt luftrum.
+  long:
+    sv: |
+      Dagens flygledning bygger på att varje flygledare är behörig för, och ansvarar för, en viss
+      geografisk sektor. Det gör det svårt att flytta personal och kapacitet dit behovet finns,
+      och att låta flera centraler hjälpa varandra. PJ10-W2 PROSA, med ett trettiotal
+      flygtrafiktjänstleverantörer, industripartner och forskningsinstitut under ledning av DFS,
+      byggde vidare på Wave 1-projektet PJ10 PROSA och arbetade med tre områden:
 
-    - **Lösning 73 – flygcentrerad trafikledning (Flight Centric ATC) och samverkande kontroll.**
-      En flygledare ansvarar för ett antal flygplan genom hela deras färd i ett luftrum, i stället
-      för för en sektor. Dit hör också *IFAV – Increased Flexibility in ATCO Validations*
-      (tidigare NGCV): att flygledare ska kunna hålla behörighet för en *typ* av sektor snarare än
-      en specifik geografisk sektor.
-    - **Lösning 93 – delegering av flygtrafiktjänst mellan flygledningscentraler.** Med en
-      virtual centre-arkitektur, där en ATM-datatjänsteleverantör (ADSP) försörjer flera
-      centraler, kan luftrum lämnas över till en annan central – planerat (t.ex. nattetid),
-      dynamiskt vid hög eller låg trafik, eller vid en kontingenssituation. Lösningen nådde
-      mognadsnivå V3, och den tekniska delen 93a (Y-arkitekturen) TRL6.
-    - **Lösning 96 – automatiserat stöd i flygledarpositionen:** taligenkänning (ASR),
-      uppmärksamhetsstyrning och användarprofiler.
+      - **Lösning 73 – flygcentrerad trafikledning (Flight Centric ATC) och samverkande kontroll.**
+        En flygledare ansvarar för ett antal flygplan genom hela deras färd i ett luftrum i stället
+        för för en sektor. Hit hör också *IFAV – Increased Flexibility in ATCO Validations*
+        (tidigare NGCV): att flygledare ska kunna vara behöriga för en *typ* av sektor snarare än
+        en specifik geografisk sektor.
+      - **Lösning 93 – delegering av flygtrafiktjänst mellan flygledningscentraler.** Med en
+        virtual centre-arkitektur, där en ATM-datatjänsteleverantör (ADSP) försörjer flera
+        centraler, ska luftrum kunna lämnas över till en annan central – planerat (t.ex. nattetid),
+        dynamiskt vid hög eller låg trafik, eller vid en kontingenssituation.
+      - **Lösning 96 – automatiserat stöd i flygledarpositionen:** taligenkänning (ASR),
+        uppmärksamhetsstyrning och användarprofiler.
+
+summary:
+  short:
+    sv: >-
+      PROSA visade att luftrum kan delegeras mellan flygledningscentraler med en virtual
+      centre-arkitektur (mognadsnivå V3) och tog konceptet med flexibla behörigheter för
+      flygledare till V2. LFV deltog inom COOPANS med en delegeringsövning mellan Köpenhamn och
+      Malmö och i arbetet med flexibla behörigheter.
+  long:
+    sv: |
+      Projektet genomförde valideringar i realtidssimuleringar och workshops runt om i Europa.
+      Delegeringen av luftrum (lösning 93) validerades i fem övningar på helt olika plattformar
+      – i Madrid, Genève m.fl., Rom, Köpenhamn/Malmö och Warszawa/Vilnius – och nådde ändå
+      samstämmiga resultat. Lösningen bedömdes mogen på nivå V3 och den tekniska
+      Y-arkitekturen (93A) nådde TRL6. Den finns i dag med i Master Plan 2025 (SDO 6.1 och 8.1)
+      och i förslaget till CP2, det vill säga på väg mot införande i Europa.
+
+      Flexibla behörigheter (lösning 73 IFAV) nådde V2. Flygledarna såg nyttan med att
+      gruppera sektorer i typer, men simuleringen visade också tydligt vad som saknas – verktyg,
+      förenklad luftrumsdesign och standardiserade procedurer – innan konceptet kan användas.
+      Arbetet fortsatte i PJ33-W3 FALCO och i SESAR 3-projektet IFAV3.
+
+      Projektet tog även fram taligenkänning och uppmärksamhetsstyrning (lösning 96) till TRL6,
+      men där deltog inte LFV.
 
 lfv_role:
   sv: |
@@ -60,22 +81,37 @@ lfv_role:
       medlemmarna – en förutsättning för framtida virtual centre-samarbete. Valideringen
       (realtidssimulering) genomfördes av NATS i Storbritannien.
 
-results:
-  sv: |
-    - **Delegering av luftrum (93):** Konceptet bedömdes moget på nivå V3. Flygledarna
-      accepterade delegeringsprocedurerna, och en stor majoritet av valideringsmålen uppfylldes
-      i alla fem övningar trots olika plattformar. I Köpenhamn–Malmö-övningen bedömdes
-      arbetsbelastningen före, under och efter delegering som acceptabel. Öppna frågor gäller
-      bl.a. hur anropssignalen för enheten ska hanteras efter en delegering, CPDLC och
-      supervisorns verktyg. Lösningen finns nu med i SDO 6.1 (virtual centre) i Master Plan
-      2025 och i CP2-förslaget.
-    - **Flexibla behörigheter (73 IFAV):** Konceptet nådde V2. Flygledarna accepterade idén om
-      sektortyper, och det var lättast att arbeta i angränsande sektorer. Men utan sektorkunskap
-      saknade flygledarna överblick över gränser och överenskommelser, och störningar blev ett
-      säkerhetsproblem. Rekommendationen var förenklad luftrumsdesign, standardiserade
-      procedurer och nya verktyg, vilket arbetet fortsatte med i PJ33-W3 FALCO och IFAV3.
+conclusions:
+  overall:
+    sv: >-
+      Delegering av luftrum mellan centraler visade sig fungera och accepteras av flygledarna och
+      är nu på väg mot införande. Flexibla behörigheter är en lovande idé men kräver betydligt mer
+      verktygsstöd och harmonisering innan den går att använda.
+  worked:
+    - point: { sv: "Delegeringsprocedurerna för luftrum (lösning 93) accepterades av flygledare och supervisorer." }
+      why: { sv: "Procedurerna – inklusive förhandsvisning och överlämning – var tydligt definierade och övades i realistiska scenarier. I Köpenhamn–Malmö-övningen bedömdes arbetsbelastningen före, under och efter delegering som acceptabel." }
+    - point: { sv: "Samma resultat nåddes på fem helt olika valideringsplattformar." }
+      why: { sv: "Konceptet bygger på standardiserade tjänstegränssnitt mellan ATM-datatjänst och flygledarposition, vilket gör det oberoende av leverantör. Det stärker att lösningen går att införa brett." }
+    - point: { sv: "Köpenhamn–Malmö-övningen gick längre än planerat." }
+      why: { sv: "I stället för att delegera en sektor delades luftrummet upp i åtta volymer (Köpenhamn A, C, UA, UC; Malmö 2, 3, 8, 9) som kunde kombineras fritt över gränsen – en mer flexibel användning av personal på båda sidor." }
+    - point: { sv: "Flygledarna accepterade idén att gruppera sektorer i typer (lösning 73 IFAV)." }
+      why: { sv: "Färdigheter från en sektor av en viss typ, t.ex. en sektor med inflygningsflöden, gick att använda i en okänd sektor av samma typ – särskilt i angränsande sektorer där gränser och flöden delvis var kända." }
+  did_not_work:
+    - point: { sv: "Flygledare i okända sektorer saknade överblick (lösning 73 IFAV)." }
+      why: { sv: "Mängden sektorspecifik information – gränser, överenskommelser, nivåer – var för stor för att hämtas fram under arbete. Flygplan kom in i angränsande sektorer okoordinerat och störningar blev ett säkerhetsproblem. Säkerhetsmålet uppfylldes inte." }
+    - point: { sv: "Simuleringsplattformens prestanda påverkade bedömningen av arbetsbelastning." }
+      why: { sv: "I Köpenhamn–Malmö-övningen var fördröjningar på 3–5 sekunder i systemet den främsta orsaken till högre arbetsbelastning än väntat, inte själva delegeringen." }
+    - point: { sv: "Flera praktiska frågor kring delegering lämnades öppna." }
+      why: { sv: "Hur enhetens anropssignal ska hanteras efter en delegering (t.ex. om Köpenhamns flygledare svarar som \"Malmö control\"), CPDLC-hantering och supervisorns verktyg var inte färdigutvecklade. I vissa övningar spelades supervisorn av en planerande flygledare på grund av personalbrist." }
+  recommendations:
+    - { sv: "Validera delegering med riktiga supervisorroller och ge dem stödverktyg för övervakning och kommunikation." }
+    - { sv: "Utveckla ett koncept för enhetens anropssignal vid delegering, i ett SESAR 3-projekt." }
+    - { sv: "För flexibla behörigheter: förenklad luftrumsdesign, standardiserade procedurer, nya verktyg för flygledaren och reservlösningar om verktygen fallerar." }
 
-trl: { start: 2, end: 6 }
+trl:
+  start: 2
+  end: 6
+  note: { sv: "V1 → V3 för lösning 93 och TRL4 → TRL6 för 93A (Y-arkitekturen); V1 → V2 för lösning 73 IFAV." }
 
 flagships: [virtualisation-cyber, capacity-dynamic-airspace]
 

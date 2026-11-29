@@ -156,7 +156,8 @@ for (const id of ids) {
     status: c.start > today ? 'proposal' : c.end < today ? 'completed' : 'ongoing',
     period: { start: c.start, end: c.end },
     funding: [{ funder: c.funder, programme: c.programme, grant_id: id }],
-    summary: { en: c.teaser },
+    description: { short: { en: c.teaser }, long: { en: c.objective } },
+    summary: { short: { en: c.teaser } },
     flagships: [],
     sources: [c.url],
   }

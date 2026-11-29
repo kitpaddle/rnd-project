@@ -12,11 +12,57 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874477"
+description:
+  short:
+    en: "To improve the efficiency and resilience of arrival and departure operations at capacity
+      constrained airports and access to secondary airports, the project will addresses human,
+      technical, procedural and performance aspects of the following proposed improvements:
+      •\tAdvanced..."
+  long:
+    en: >-
+      To improve the efficiency and resilience of arrival and departure operations at capacity
+      constrained airports and access to secondary airports, the project will addresses human,
+      technical, procedural and performance aspects of the following proposed improvements: 
+
+      •	Advanced geometric GNSS based procedures in the TMA
+
+      The project will enhance TMA efficiency using more GNSS and advanced PBN curved for arrival
+      and departure operations. Development of new support tools for ATC and airspace design
+      concepts will enable greater usage of CDO.
+
+      •	Evolution of separation minima for increased runway throughput
+
+      The project will refine separation minima as a function of the operational conditions. The
+      most constraining minima (wake, runway occupancy,...) to be applied will be determined and
+      ATCO support tool further developed for better separations delivery including separation
+      delegation to the flight crew.
+
+      •	Improved access to secondary airports
+
+      The project will enhance availability and accessibility of airports with limited
+      infrastructure in low visibility conditions. Alternative Ground Surveillance will increase
+      runway safety and will include both ATC and A-FIS requirements as a more cost-efficient and
+      flexible ATS provision. From an airborne perspective, Enhanced Flight Vision System and
+      Synthetic Vision Guidance System, Combined Vision System and LPV-100 capability will enable
+      approach and landing.
+
+      •	Digital evolution of integrated surface management
+
+      The extension of the A-SMGCS routing functions will improve tactical conflict management in
+      the taxi phase. Optimised Routing and planning will deliver more accurate taxi times, improve
+      predictability, minimize delays and ATCO's workload. Automation, A-CDM and Datalink will
+      support conflict management.
+
+      •	Safety support tools for avoiding runway excursions
+
+      The project will aim to detect, prevent and alert on risks of runway excursions by
+      synchronising air-ground information exchange about runway surface condition.
 summary:
-  en: "To improve the efficiency and resilience of arrival and departure operations at capacity
-    constrained airports and access to secondary airports, the project will addresses human,
-    technical, procedural and performance aspects of the following proposed improvements:
-    •\tAdvanced..."
+  short:
+    en: "To improve the efficiency and resilience of arrival and departure operations at capacity
+      constrained airports and access to secondary airports, the project will addresses human,
+      technical, procedural and performance aspects of the following proposed improvements:
+      •\tAdvanced..."
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/874477

@@ -83,7 +83,28 @@ const projects = files.map((f) => {
   if (p.id !== basename(f, '.yaml')) err(file, `id "${p.id}" måste vara samma som filnamnet`)
   if (!p.acronym) err(file, 'acronym saknas')
   if (!hasText(p.title)) err(file, 'title { sv/en } saknas')
-  if (!hasText(p.summary)) err(file, 'summary { sv/en } saknas')
+  // Texter: description/summary med short + long
+  for (const f of ['description', 'summary']) {
+    if (!hasText(p[f]?.short)) err(file, `${f}.short { sv/en } saknas`)
+    if (!p.draft && !hasText(p[f]?.long)) err(file, `${f}.long { sv/en } saknas`)
+  }
+  if (!p.draft) {
+    if (!hasText(p.lfv_role)) err(file, 'lfv_role { sv } saknas')
+    const t = p.trl
+    if (!t || !Number.isInteger(t.start) || !Number.isInteger(t.end) || t.start < 1 || t.end > 9 || t.start > t.end)
+      err(file, 'trl { start, end } (heltal 1–9, start ≤ end) saknas eller är ogiltigt')
+    const c = p.conclusions
+    if (p.status === 'completed') {
+      if (!c || c.pending) err(file, 'conclusions krävs för avslutade projekt')
+      else {
+        if (!hasText(c.overall)) err(file, 'conclusions.overall saknas')
+        for (const k of ['worked', 'did_not_work']) {
+          if (!c[k]?.length) err(file, `conclusions.${k} behöver minst en punkt`)
+          for (const x of c[k] ?? []) if (!hasText(x.point) || !hasText(x.why)) err(file, `conclusions.${k}: varje punkt behöver point och why`)
+        }
+      }
+    } else if (!c) err(file, 'conclusions saknas – ange pending: true för pågående projekt')
+  }
   if (!ENUMS.status.includes(p.status)) err(file, `status måste vara en av ${ENUMS.status.join(', ')}`)
   if (!p.period || !isDate(p.period.start)) err(file, 'period.start (ÅÅÅÅ-MM-DD) saknas')
   if (p.period?.end != null && !isDate(p.period.end)) err(file, 'period.end måste vara ÅÅÅÅ-MM-DD')

@@ -12,10 +12,43 @@ funding:
   - funder: sesar-ju
     programme: SESAR 3 – Exploratory Research (2025)
     grant_id: "101289055"
+description:
+  short:
+    en: The evolution toward highly automated Air Traffic Management systems, central to the Digital
+      European Sky vision, presents regulatory, operational, and human-factors challenges that
+      current frameworks cannot adequately address. Critical gaps include the unpredictability of...
+  long:
+    en: >-
+      The evolution toward highly automated Air Traffic Management systems, central to the Digital
+      European Sky vision, presents regulatory, operational, and human-factors challenges that
+      current frameworks cannot adequately address. Critical gaps include the unpredictability of
+      automation behavior, regulatory uncertainty for Levels 3–4 autonomy, weak integration of
+      military aviation needs, and the absence of standardized human performance and safety metrics.
+      These deficiencies risk eroding operator trust, weakening safety assurance, and creating legal
+      ambiguity—ultimately jeopardizing the safe and acceptable deployment of higher automation.
+
+
+      The EHRA project aims to deliver a validated, regulator-ready methodology for assessing the
+      human–automation interface in both civil and military ATM contexts. By combining regulatory
+      and interoperability analysis with model-based, simulation-validated use-case experimentation,
+      EHRA will provide a robust evidence base to support higher levels of automation. The
+      methodology will systematically integrate legal, operational, human factors, and technical
+      perspectives to: (i) identify regulatory enablers and gaps in areas such as liability,
+      licensing, certification, and insurance; (ii) quantify the effects of advanced automation on
+      vigilance, fatigue, workload, situational awareness, and cognitive skills; and (iii) develop
+      hazard identification and mitigation strategies for supervisory human–machine teaming roles.
+      The ambition is to establish a repeatable, multidisciplinary framework that bridges research
+      and regulation, enables evidence-based decision-making, ensures civil–military
+      interoperability, and prepares regulation for both deterministic and AI-based automation
+      technologies. By providing actionable insights, standardized validation methods, and
+      regulatory recommendations, EHRA will directly contribute to harmonised European airspace
+      integration and the safe, efficient, and human-centric introduction of advanced ATM
+      automation.
 summary:
-  en: The evolution toward highly automated Air Traffic Management systems, central to the Digital
-    European Sky vision, presents regulatory, operational, and human-factors challenges that current
-    frameworks cannot adequately address. Critical gaps include the unpredictability of...
+  short:
+    en: The evolution toward highly automated Air Traffic Management systems, central to the Digital
+      European Sky vision, presents regulatory, operational, and human-factors challenges that
+      current frameworks cannot adequately address. Critical gaps include the unpredictability of...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/101289055

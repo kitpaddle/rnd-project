@@ -13,10 +13,25 @@ funding:
   - funder: sesar-ju
     programme: SESAR 3 – Exploratory Research (2022)
     grant_id: "101114635"
+description:
+  short:
+    en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
+      of virtualization and increased data-sharing between all components of the ATM infrastructure
+      and the relevant stakeholders. The project will enhance the state-of-the-art security...
+  long:
+    en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
+      of virtualization and increased data-sharing between all components of the ATM infrastructure
+      and the relevant stakeholders. The project will enhance the state-of-the-art security risk
+      assessment methodology(ies) currently adopted in ATM with prominent cyber security components.
+      Further, the project will investigate the potential of applying the concept of People
+      Analytics (PA) to increase cyber security awareness in ATM organizations. The project results
+      will be validated and demonstrated through two realistic use cases, involving relevant
+      stakeholders.
 summary:
-  en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
-    of virtualization and increased data-sharing between all components of the ATM infrastructure
-    and the relevant stakeholders. The project will enhance the state-of-the-art security...
+  short:
+    en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
+      of virtualization and increased data-sharing between all components of the ATM infrastructure
+      and the relevant stakeholders. The project will enhance the state-of-the-art security...
 flagships: []
 sources:
   - https://cordis.europa.eu/project/id/101114635
