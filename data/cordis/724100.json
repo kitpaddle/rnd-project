@@ -148,7 +148,7 @@
     {
       "title": "Information representation",
       "description": "Reporting on Task 3.2 activities which aims at answering the following research questions:\n•\tCan the amount of data be reduced, without compromising subsequent analyses? For instance, reducing records (data sampling), variables (dimensionality reduction), values (data discretization)?  \n•\tShould new variables and/or better data types be created?\nThe mathematical structure for modelling the data will be chosen.",
-      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb21030a&appId=PPGMS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb21030a&appId=PPGMS",
       "date": "2019-05-31"
     },
     {
@@ -160,7 +160,7 @@
     {
       "title": "Large Scale Infrastructure v0 development",
       "description": "Reporting on Task 5.1, including:\n- Defining interfaces for the automated data collection system, thus linking the users with the data storage infrastructure. These interfaces can be internal (i.e. between open data) and external, the latter needs to address privacy concerns of projects partners. The privacy concerns could be addressed by providing part of the data or anonymised or aggregated data.\n- Implementing interfaces: in the case of external interfaces these need to be implemented within the LSI and by the partners providing external data.\n- Testing interface to the automated data collection system\n- Starting to integrate workflows provided by WP4 (see Tasks T4.2 and T4.3) into the GPI-Space environment (see Section 3.1.2), and validate high performance, real-time analytics implementations and automatic safety data monitoring.",
-      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bc219e2d&appId=PPGMS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bc219e2d&appId=PPGMS",
       "date": "2019-05-31"
     },
     {
@@ -190,7 +190,7 @@
     {
       "title": "Supporting techniques for knowledge discovery",
       "description": "Reporting on Task 4.1 findings, including:\n•\tSelection of a set of training/testing data sets for each problem to be solved.\n•\tDefinition and first implementation of algorithms for predictive analysis, taking into account the low frequency of the events of interest\n•\tPerformance evaluation of the algorithms, in terms of accuracy and speed, for the training/testing datasets\n•\tDefinition and implementation of algorithms for causality analysis between sets of multivariate data, both static and time evolving (i.e. time series) and definition and implementation of advanced ways of representing causality relationships, e.g. by means of complex networks of relations.\n•\tDevelopment of ways for including causality analysis in standard data mining algorithms.\n•\tIdentification of suitable SMC primitives and protocols for performing secure computations.\n•\tAssessment of the computational cost of each devised solution (both for predictive analytics, causality and secure computation), and development of parallelisation strategies.\n•\tDefinition of security test plans.",
-      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb39278e&appId=PPGMS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bb39278e&appId=PPGMS",
       "date": "2019-05-31"
     },
     {
@@ -214,13 +214,13 @@
     {
       "title": "Project website",
       "description": "An initial version of the project website, including its private domain (www.SafeClouds.eu), will be developed and launched within the first months of the project. The website content (including its blog, see Task 7.3) will be developed and updated according to the communication strategy defined in the Dissemination Policy Plan and in line with the visual identity defined. It will be regularly updated as part of Task 7.3.",
-      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ae90adb0&appId=PPGMS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ae90adb0&appId=PPGMS",
       "date": "2019-05-31"
     },
     {
       "title": "Data preparation",
       "description": "Reporting on Task 3.1. The communication interfaces developed to link with the SafeClouds Large Scale Infrastructure (WP 5) will be reported, and guidance will be given to the Consortium partners in the process of inputting available data into the system. Additionally, a first data preparation process will be defined.",
-      "url": "https://www.ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b7a60385&appId=PPGMS",
+      "url": "https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b7a60385&appId=PPGMS",
       "date": "2019-05-31"
     }
   ],

@@ -1,63 +1,69 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874475.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874475.json.
+
 id: pj20-w2-ample
-draft: true
 acronym: PJ20-W2 AMPLE
 title:
-  en: PJ.20 W2 Master Planning
+  en: AMPLE – Master Planning (Wave 2)
 status: completed
 period:
-  start: 2019-12-01
-  end: 2023-06-30
+  start: '2019-12-01'
+  end: '2023-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 2
-    grant_id: "874475"
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 2
+  grant_id: '874475'
 description:
   short:
-    en: PJ20 W2 “Master Planning” project is the continuation of the SESAR2020 Wave 1 PJ20 ATM Master
-      Plan Maintenance project (AMPLE). Within the Single European Sky technological pillar, the
-      European ATM Master Plan (ATM MP) is the long-term roadmap to guide and connect ATM...
+    en: SESAR 2020 Wave 2 transversal project maintaining the European ATM Master Plan, including the yearly Level
+      3 implementation plans and reports 2020–2023 and the preparation of the Master Plan update.
   long:
-    en: >-
-      PJ20 W2 “Master Planning” project is the continuation of the SESAR2020 Wave 1 PJ20 ATM Master
-      Plan Maintenance project (AMPLE). 
-
-      Within the Single European Sky technological pillar, the European ATM Master Plan (ATM MP) is
-      the long-term roadmap to guide and connect ATM Research and Innovation and Deployment in
-      building the future European ATM System. The ATM MP Editions are approved by the SESAR Joint
-      Undertaking (SJU) Administrative Board and the European Commission.  They set out Performance
-      Ambitions and a Vision for European ATM, aligned with ICAO GANP.
-
-
-      The ATM MP is composed of three Levels; it can be consulted in the ATM MP Public Portal
-      www.atmmasterplan.eu.
-
-
-      By EU Regulation 409/2013, the ATM MP is the essential instrument allowing all European ATM
-      civil and military stakeholders - Airspace users, Air Navigation Service providers, Airports,
-      Network Manager, Airborne and Ground industry, SESAR Deployment Manager, Standardisation
-      bodies and Professional Staff organisations - to share and further develop this common Vision
-      for the future European ATM and setting forth the SESAR solutions which after successful
-      research may be elicited to compose future Common Projects for operationally seamless and cost
-      effective deployment.
-
-
-      The ATM MP needs to be a living plan, kept abreast of evolutions of the European ATM
-      performance, progresses of the SESAR solutions research results and of deployment. The duty of
-      SESAR2020 PJ20 W2 Master Planning like its predecessor in SESAR2020 Wave 1, is to ensure the
-      maintenance, update and alignment of the ATM MP three Levels as a Common Support Activity of
-      the SESAR2020 Programme.
-
-
-      Under the leadership of EUROCONTROL, through facilitated access to information rich
-      performance based civil-military ATM data, PJ20 will bring together contributions of 24
-      SESAR2020 members, ensuring the broad ATM representativeness required from air navigation
-      service providers, airports, airborne and ground industry and Network Manager.
+    en: PJ20-W2, led by EUROCONTROL, produced the Level 3 implementation plans and reports – mapping SESAR solutions
+      to implementation objectives, deployment scenarios and progress – and supported the Airspace Architecture
+      Study transition plan and the update that led to the ATM Master Plan 2025.
 summary:
   short:
-    en: PJ20 W2 “Master Planning” project is the continuation of the SESAR2020 Wave 1 PJ20 ATM Master
-      Plan Maintenance project (AMPLE). Within the Single European Sky technological pillar, the
-      European ATM Master Plan (ATM MP) is the long-term roadmap to guide and connect ATM...
-flagships: []
+    en: PJ20-W2 kept the Master Plan's implementation view up to date during Wave 2. LFV contributed as an ANSP
+      reporting Sweden's implementation progress.
+  long:
+    en: Yearly Level 3 plans and reports from 2020 to 2023 tracked deployment of SESAR solutions across Europe,
+      including Swedish airports and ACCs, and fed the Master Plan 2025 and its strategic deployment objectives.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €114,000), contributing Swedish implementation status to the Level
+    3 plans and reports. The public documents do not describe further LFV-specific tasks.
+conclusions:
+  overall:
+    en: PJ20-W2 provided the implementation monitoring that underpins the Master Plan 2025.
+  worked:
+  - point:
+      en: Continuous implementation monitoring 2020–2023.
+    why:
+      en: ANSPs, including LFV, reported progress each year.
+  did_not_work:
+  - point:
+      en: No operational solutions of its own.
+    why:
+      en: Transversal planning project.
+  recommendations:
+  - en: Continue strategic deployment planning and monitoring (now APOLLO).
+trl:
+  start: 1
+  end: 1
+  note:
+    en: Transversal project.
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- AR-1
+builds_on:
+- project: pj20-ample
+  how:
+    en: Continues Master Plan maintenance from Wave 1.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/874475
+- https://cordis.europa.eu/project/id/874475
+- European ATM Master Plan Level 3 Implementation Plans/Reports 2020–2023
+last_verified: '2026-11-30'

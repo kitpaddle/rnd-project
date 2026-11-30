@@ -1,43 +1,75 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/890599.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/890599.json.
+
 id: safeland
-draft: true
 acronym: SAFELAND
 title:
-  en: SAFE LANDing through enhanced ground support
+  en: SAFELAND – Safe landing through enhanced ground support
 status: completed
 period:
-  start: 2020-07-01
-  end: 2022-12-31
+  start: '2020-07-01'
+  end: '2022-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Exploratory Research (ER4)
-    grant_id: "890599"
+- funder: sesar-ju
+  programme: SESAR 2020 Exploratory Research (ER4)
+  grant_id: '890599'
 description:
   short:
-    en: The SAFELAND project aims at supporting flight and landing of aircraft operated by a single
-      pilot, in case of partial or total incapacitation of the pilot. SAFELAND will focus on the
-      ground side and in particular on the role ATM could have in managing the transition from a...
+    en: 'SESAR exploratory research project on single-pilot operations: if the only pilot becomes incapacitated,
+      a remote pilot on the ground takes over and lands the aircraft – what does that mean for ATC?'
   long:
-    en: The SAFELAND project aims at supporting flight and landing of aircraft operated by a single
-      pilot, in case of partial or total incapacitation of the pilot. SAFELAND will focus on the
-      ground side and in particular on the role ATM could have in managing the transition from a
-      single pilot operated flight to a status with reduced or absent contribution of the onboard
-      pilot to landing. SAFELAND will investigate the interaction of the air traffic controller with
-      onboard automation and/or a ground based pilot operating through a remote cockpit position to
-      manage the flight. The concept will be evaluated at main phases of its development with
-      different evaluation techniques including a real time simulation integrating a cockpit
-      simulator, a control work position, a ground cockpit simulator and a simulated Airline
-      Operation Control Centre. Evaluation will investigate different aspects including human
-      factor, safety, security and cybersecurity, legal, economic and regulatory. SAFELAND results
-      will be communicated and disseminated ensuring scientific links and exchange of information,
-      data and results with research initiatives in different framework programme and in particular
-      with the single pilot studies of CleanSky. The project will last 24 months followed by other 6
-      months exclusively dedicated to Communication, Dissemination and Exploitation.
+    en: SAFELAND developed a concept of operations where ground station operators monitor single-pilot aircraft
+      and take control if the pilot is incapacitated, after which the aircraft is treated like an RPAS. Using human-centred
+      design, it evaluated the concept from the ATM perspective with real-time simulations combining a controller
+      working position and a cockpit simulator.
 summary:
   short:
-    en: The SAFELAND project aims at supporting flight and landing of aircraft operated by a single
-      pilot, in case of partial or total incapacitation of the pilot. SAFELAND will focus on the
-      ground side and in particular on the role ATM could have in managing the transition from a...
-flagships: []
+    en: SAFELAND assessed what single-pilot operations with ground take-over would mean for air traffic control.
+      LFV adapted the controller working position simulator and provided the controllers for the real-time simulation.
+  long:
+    en: The real-time simulation at DLR in May 2022 involved five LFV controllers and five SWISS pilots acting as
+      ground station operators, in incapacitation scenarios during approach and cruise. The results informed the
+      final concept and the evaluation of new systems.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €229,000). The **controller working position simulator was operated
+    by LFV controllers**, and **five LFV air traffic controllers** took part in the real-time simulation (DLR, May
+    2022); LFV also reviewed the final results report as ATM expert.
+conclusions:
+  overall:
+    en: Ground take-over of an incapacitated single-pilot aircraft is conceivable from an ATC perspective but needs
+      clear procedures and roles before single-pilot operations can be considered.
+  worked:
+  - point:
+      en: An integrated simulation of controllers, cockpit and ground station was achieved.
+    why:
+      en: LFV controllers and SWISS pilots worked through incapacitation scenarios in approach and cruise.
+  did_not_work:
+  - point:
+      en: Exploratory scope only.
+    why:
+      en: The concept was evaluated in simulation with few participants; regulation and certification remain open.
+  recommendations:
+  - en: Continue research on single-pilot operations and ground support (e.g. EvoFLIGHT).
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Exploratory research.
+flagships:
+- air-ground-integration
+- u-space-uam
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- IR-5-01
+builds_on: []
+related: []
+documents:
+- title: Final Project result report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f68d7bd0&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/890599
+- https://cordis.europa.eu/project/id/890599
+- SAFELAND Final Project Results Report
+last_verified: '2026-11-30'

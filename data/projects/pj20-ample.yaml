@@ -1,64 +1,78 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/733018.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/733018.json.
+
 id: pj20-ample
-draft: true
 acronym: PJ20 AMPLE
 title:
-  en: Master Plan Maintenance
+  en: AMPLE – Master Plan Maintenance
 status: completed
 period:
-  start: 2016-11-01
-  end: 2019-12-31
+  start: '2016-11-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "733018"
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '733018'
 description:
   short:
-    en: Within the Single European Sky technological pillar, the European ATM Master Plan (ATM MP) is
-      the roadmap to the horizon 2035+ to guide and connect ATM Research and Innovation and
-      Deployment in building the future European ATM System.  The European ATM Master Plan Edition
-      2015...
+    en: SESAR 2020 Wave 1 transversal project maintaining the European ATM Master Plan – its R&D view (Level 2)
+      and the implementation plan and report (Level 3) – and the regulatory roadmap.
   long:
-    en: >-
-      Within the Single European Sky technological pillar, the European ATM Master Plan (ATM MP) is
-      the roadmap to the horizon 2035+ to guide and connect ATM Research and Innovation and
-      Deployment in building the future European ATM System.  The European ATM Master Plan Edition
-      2015 approved by the SESAR Joint Undertaking (SJU) Administrative Board and the European
-      Commission and recently published, sets out Performance Ambitions and a Vision for European
-      ATM, in full alignment with ICAO Global Air Navigation Plan.
-
-
-      The ATM MP is composed of three Levels; it can be consulted in the ATM MP Public Portal
-      www.atmmasterplan.eu.
-
-
-      By EU Regulation 409/2013, the ATM MP is the essential instrument allowing all European ATM
-      key civil and military stakeholders - Airspace users, Air Navigation Service providers,
-      Airports, Network Manager, Airborne and Ground industry, Standardisation bodies and
-      Professional Staff organisations - to share and further develop this common vision for the
-      future European ATM and setting forth the SESAR solutions which following successful research
-      are likely to be elicited to compose future Common Projects for operationally seamless and
-      cost effective deployment.
-
-
-      The ATM MP needs to be a living plan, kept abreast of evolutions of the European ATM
-      performance, progresses of the SESAR solutions research results and of deployment.  The duty
-      of SESAR PJ20 AMPLE (ATM Master PLan for Europe) is to ensure the maintenance, update and
-      alignment of the ATM MP three Levels and its associated Portal as a Common Support Activity of
-      the SESAR 2020 Programme.
-
-
-      Under the leadership of EUROCONTROL through facilitated access to information rich performance
-      based civil-military ATM data, PJ20 will bring together contributions of 15 (of 19) SESAR2020
-      members, ensuring the broad ATM representativeness required from air navigation service
-      providers, airports, airborne and ground industry and network manager; all having a keen
-      interest in future ATM evolution.
+    en: 'PJ20, led by EUROCONTROL, kept the European ATM Master Plan up to date: the Level 2 planning view reflecting
+      SESAR 2020 R&D, the yearly Level 3 implementation plan and report tracking deployment progress per ANSP and
+      airport, and updates to the regulatory roadmap.'
 summary:
   short:
-    en: Within the Single European Sky technological pillar, the European ATM Master Plan (ATM MP) is
-      the roadmap to the horizon 2035+ to guide and connect ATM Research and Innovation and
-      Deployment in building the future European ATM System.  The European ATM Master Plan Edition
-      2015...
-flagships: []
+    en: PJ20 maintained the ATM Master Plan during Wave 1. LFV/COOPANS was a lead contributor to the Level 3 implementation
+      reports, and the Master Plan Level 2 highlighted the LFV–Saab remote tower partnership as a deployment example.
+  long:
+    en: Yearly Level 3 plans and reports (2017–2019) documented implementation objectives and progress across Europe,
+      including Swedish ANSP and airport progress. The Level 2 2017 edition showcased the LFV–Saab joint venture
+      for remote towers as an example of industrialisation and deployment.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €99,000) as LFV/COOPANS and a **PJ20 lead contributor** to the
+    ATM Master Plan Level 3 reports, providing Sweden's implementation reporting. The Master Plan Level 2 (2017)
+    described the **LFV–Saab remote tower partnership** as a deployment case.
+conclusions:
+  overall:
+    en: PJ20 kept the Master Plan aligned with research and deployment; LFV contributed Sweden's implementation
+      picture and a showcase for remote towers.
+  worked:
+  - point:
+      en: Yearly, consistent Master Plan planning and reporting.
+    why:
+      en: Lead contributors from ANSPs and industry, including LFV/COOPANS, fed implementation data each year.
+  did_not_work:
+  - point:
+      en: No operational solutions of its own.
+    why:
+      en: Its value lies in planning and monitoring.
+  recommendations:
+  - en: Continue Master Plan maintenance in Wave 2 (PJ20-W2).
+trl:
+  start: 1
+  end: 1
+  note:
+    en: Transversal project.
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- AR-1
+builds_on: []
+related: []
+documents:
+- title: ATM Master Plan Level 3 – Report (2018)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bbe6ff71&appId=PPGMS
+  language: en
+- title: ATM Master Plan Level 2 (2017) – incl. the LFV–Saab remote tower case
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b8c1baf4&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/733018
+- https://cordis.europa.eu/project/id/733018
+- PJ20 ATM Master Plan Level 3 Report 2018
+- PJ20 ATM Master Plan Level 2 (2017)
+last_verified: '2026-11-30'

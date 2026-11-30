@@ -1,65 +1,72 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/733021.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/733021.json.
+
 id: pj24-ncm
-draft: true
 acronym: PJ24 NCM
 title:
-  en: PJ24 VLD Network Collaborative Management
+  en: NCM – Network Collaborative Management VLD
 status: completed
 period:
-  start: 2016-11-01
-  end: 2019-12-31
+  start: '2016-11-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "733021"
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '733021'
 description:
   short:
-    en: "The Network Collaborative Management (NCM) project is based on a collaborative approach
-      involving the whole spectrum of ATM actors: Airspace Users (AUs), Airports, Air Navigation
-      Service Providers (ANSPs) and Network Manager (NM). In Air Traffic Flow and Capacity
-      Management..."
+    en: SESAR very large demonstration of network collaborative management – coordinated, targeted flow measures
+      between the Network Manager, ANSPs, airports and airlines.
   long:
-    en: >-
-      The Network Collaborative Management (NCM) project is based on a collaborative approach
-      involving the whole spectrum of ATM actors: Airspace Users (AUs), Airports, Air Navigation
-      Service Providers (ANSPs) and Network Manager (NM). 
-
-      In Air Traffic Flow and Capacity Management (ATFCM), the performance targets and expectations
-      at the network and local level could to be better achieved only through a collaborative
-      synchronised effort of all the involved actors.
-
-      An important part of improving the performance of network operations is the effective and
-      efficient planning of network resources, by linking local optimization processes (including
-      airport processes) with network optimization processes, taking into account stakeholders’
-      preferences where possible. This facilitates also the innovative usage and application of
-      fine-tuned tailored measures (including target times) to further enhance of performance.
-
-      NCM is divided into four main focus areas:
-
-      • Network perspective (with local input and support): Scenario Management (including Hotspot
-      Awareness)
-
-      • Local perspective (facilitated by network support): Tactical Capacity Management 
-
-      • Airspace User Preferences: feeding both local and network perspectives 
-
-      • Local-network integration: Airport Network Integration.
-
-      NM can act as a reliable, dynamic and flexible binder between the building elements (ANSPs,
-      Airports and AUs) of the new improved and highly interactive ATM system, where each element
-      brings its own unique sine qua non contribution to the robustness of the entire structure.
-
-      NCM is a trust building exercise designed to demonstrate the maturity of the integrated
-      network and local concept elements including the interactions between all ATM actors. It will
-      pave the way for the SESAR Deployment activities and the implementation of the future
-      performance driven ATM environment in Europe, while fulfilling in the same time stakeholders’
-      different operational needs and requirements.
+    en: PJ24 demonstrated network collaborative management processes such as sub-regional coordination of targeted
+      measures through B2B data exchange, enhanced coordination of short-term ATFCM measures (STAMs) and airspace
+      user collaboration, supporting the Pilot Common Project network functionality.
 summary:
   short:
-    en: "The Network Collaborative Management (NCM) project is based on a collaborative approach
-      involving the whole spectrum of ATM actors: Airspace Users (AUs), Airports, Air Navigation
-      Service Providers (ANSPs) and Network Manager (NM). In Air Traffic Flow and Capacity
-      Management..."
-flagships: []
+    en: PJ24 demonstrated collaborative network management in live operations. COOPANS took part in a sub-regional
+      coordination exercise; LFV participated formally with no EU funding of its own.
+  long:
+    en: Exercises with NM, ANSPs, airports and airlines demonstrated benefits of coordinated targeted measures,
+      including a sub-regional exercise with Austro Control, COOPANS and SMATSA.
+lfv_role:
+  en: LFV appears in CORDIS as a participant with no EU contribution of its own (€0). COOPANS took part in the sub-regional
+    coordination exercise (EXE-VLD-24-005); LFV-specific tasks are not described.
+conclusions:
+  overall:
+    en: Collaborative network management with targeted measures was demonstrated; LFV's involvement was formal.
+  worked:
+  - point:
+      en: Sub-regional coordination of targeted measures was demonstrated.
+    why:
+      en: B2B data exchange supported collaborative workflows between NM and ANSPs.
+  did_not_work:
+  - point:
+      en: No documented LFV contribution.
+    why:
+      en: Formal participation without budget.
+  recommendations:
+  - en: Continue network collaborative management (CP1 AF4).
+trl:
+  start: 6
+  end: 7
+  note:
+    en: Very large demonstration.
+flagships:
+- capacity-dynamic-airspace
+sesar_solutions: []
+sdo_assessed: []
+cp1:
+- AF4
+development_priorities:
+- IR-3-05
+builds_on: []
+related: []
+documents: []
+review:
+  status: needs-review
+  questions:
+  - en: LFV had little or no EU contribution here and no specific tasks in public documents. Show with a "formal
+      participation" marker?
 sources:
-  - https://cordis.europa.eu/project/id/733021
+- https://cordis.europa.eu/project/id/733021
+- PJ24 Demonstration Report
+last_verified: '2026-11-30'

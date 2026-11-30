@@ -1,61 +1,79 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/892970.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/892970.json.
+
 id: mahalo
-draft: true
 acronym: MAHALO
 title:
-  en: Modern ATM via Human/Automation Learning Optimisation
+  en: MAHALO – Modern ATM via Human/Automation Learning Optimisation
 status: completed
 period:
-  start: 2020-06-01
-  end: 2022-11-30
+  start: '2020-06-01'
+  end: '2022-11-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Exploratory Research (ER4)
-    grant_id: "892970"
+- funder: sesar-ju
+  programme: SESAR 2020 Exploratory Research (ER4)
+  grant_id: '892970'
 description:
   short:
-    en: "MAHALO asks a simple but profound question: in the emerging age of Machine Learning (ML),
-      should we be developing automation that matches human behavior (i.e., conformal), or
-      automation that is understandable to the human (i.e., transparent)? Further, what tradeoffs
-      exist, in..."
+    en: SESAR exploratory research project on machine-learning conflict resolution advisories for controllers –
+      how conformance with the controller's own style, transparency and complexity affect trust, acceptance and
+      performance.
   long:
-    en: >-
-      MAHALO asks a simple but profound question: in the emerging age of Machine Learning (ML),
-      should we be developing automation that matches human behavior (i.e., conformal), or
-      automation that is understandable to the human (i.e., transparent)? Further, what tradeoffs
-      exist, in terms of controller trust, acceptance, and performance? To answer these questions,
-      MAHALO will:
-
-      • Develop an individually-tuned ML system comprised of layered deep learning and reinforcement
-      models, trained on controller performance (context-specific solutions), strategies (eye
-      tracking), and physiological data, which learns to solve ATC conflicts;
-
-      • Couple this to an enhanced en-route CD&R prototype display to present machine rationale with
-      regards to ML output;
-
-      • Evaluate in realtime simulations the relative impact of ML conformance, transparency, and
-      traffic complexity, on controller understanding, trust, acceptance, workload, and performance;
-      and
-
-      • Define a framework to guide design of future AI systems, including guidance on the effects
-      of conformance, transparency, complexity, and non-nominal conditions.
-
-      Building on the collective experience within the team, past research, and recent advances in
-      the areas of ML and ecological interface design (EID), MAHALO will take a bold step forward:
-      to create a system that learns from the individual operator, but also provides the operator
-      insight into what the machine has learnt. Several models will be trained and evaluated to
-      reflect a continuum from individually-matched to group-average. Most recent work in areas of
-      automation transparency, Explainable AI (XAI) and ML interpretability will be explored to
-      afford understanding of ML advisories. The user interface will present ML outputs, in terms
-      of: current and future (what-if) traffic patterns; intended resolution maneuvers; and
-      rule-based rationale. The project’s output will add knowledge and design principles on how AI
-      and transparency can be used to improve ATM performance, capacity, and safety.
+    en: MAHALO, coordinated by Deep Blue with TU Delft, LiU, LFV and others, built a personalised ML system (supervised
+      and reinforcement learning) coupled to an ecological user interface showing the machine's rationale for en-route
+      conflict resolution. Real-time simulations with Italian and Swedish controllers evaluated the effects of conformance,
+      transparency and traffic complexity, and the project produced a framework to guide future AI design.
 summary:
   short:
-    en: "MAHALO asks a simple but profound question: in the emerging age of Machine Learning (ML),
-      should we be developing automation that matches human behavior (i.e., conformal), or
-      automation that is understandable to the human (i.e., transparent)? Further, what tradeoffs
-      exist, in..."
-flagships: []
+    en: MAHALO showed how personalised and transparent AI advisories affect controller trust. LFV hosted the Swedish
+      simulations with LFV controllers in spring 2022, including eye-tracking with LiU.
+  long:
+    en: 'The project achieved all four objectives: a personalised ML resolution advisory system, an enhanced CD&R
+      display explaining the machine rationale, real-time simulations measuring understanding, trust, acceptance,
+      workload and performance (36 participants in Italy and Sweden, December 2021–April 2022), and design guidance
+      on conformance, transparency, complexity and non-nominal conditions.'
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €151,000). **LFV hosted the Swedish simulation campaign** (pre-test
+    in March 2022, main experiment in April 2022) with **active LFV air traffic controllers**, with eye-tracking
+    by Linköping University, authored the 2nd workshop report and took part in the project team.
+conclusions:
+  overall:
+    en: AI advisories are better accepted when they resemble the controller's own way of solving conflicts and when
+      their reasoning is visible – insights now feeding later AI projects.
+  worked:
+  - point:
+      en: All objectives were met, including Swedish and Italian simulations.
+    why:
+      en: The ML system, transparent display and experiment design were delivered and tested with 36 controllers.
+  did_not_work:
+  - point:
+      en: Results are limited to simulated en-route conflict resolution.
+    why:
+      en: Exploratory research at low TRL; operational use needs further work.
+  recommendations:
+  - en: Apply the framework on conformance and transparency when designing future AI assistants for controllers.
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Exploratory research.
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- IR-3-02
+- IR-3-06
+builds_on: []
+related: []
+documents:
+- title: Final Project Results Report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f73e3801&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/892970
+- https://cordis.europa.eu/project/id/892970
+- MAHALO Final Project Results Report
+- MAHALO 2nd Workshop report (LFV)
+last_verified: '2026-11-30'

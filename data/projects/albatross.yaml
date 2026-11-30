@@ -1,55 +1,90 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017678.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101017678.json.
+
 id: albatross
-draft: true
 acronym: ALBATROSS
 title:
-  en: "ALBATROSS: The most energy efficient flying bird"
+  en: ALBATROSS – The most energy-efficient flying bird
 status: completed
 period:
-  start: 2020-12-01
-  end: 2023-05-31
+  start: '2020-12-01'
+  end: '2023-05-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Very Large Demonstrators (VLD2)
-    grant_id: "101017678"
+- funder: sesar-ju
+  programme: SESAR 2020 Very Large Demonstrators (VLD2)
+  grant_id: '101017678'
 description:
   short:
-    en: Mobility and transportation are at the heart of our society which facilitate access to jobs,
-      goods and services. And because air travel is one of the fastest and most progressive branches
-      of the transportation sector it is also exposed to large visibility and strong European...
+    en: SESAR very large demonstration of "greener flights" – showing how ATC and airlines can cut fuel waste and
+      CO2 today through smarter use of existing processes, with live trials across Europe including Stockholm-Arlanda.
   long:
-    en: >-
-      Mobility and transportation are at the heart of our society which facilitate access to jobs,
-      goods and services. And because air travel is one of the fastest and most progressive branches
-      of the transportation sector it is also exposed to large visibility and strong European and
-      worldwide pressure on sustainability. 
-
-      ALBATROSS is a wide scale initiative of major European aviation stakeholder groups to
-      demonstrate how the technical and operational R&D achievements of the past years can transform
-      the current fuel intensive aviation to an environment-friendly industry sector.
-
-      To reach this goal ALBATROSS follows a holistic approach by covering all flight phases,
-      directly involving all relevant stakeholder groups (such as Airlines, ANSPs, Network Manager,
-      Airports and Industries) and addressing both operational and technological aspects of aviation
-      and Air Traffic Management (ATM). The project will demonstrate the complementary of some
-      solutions, from alternative aircraft fuel to enhanced ATM and Airspace Users operations on the
-      ground, TMA and en-route. To foster increased flexibility and scalability the demonstrated
-      approaches will also leverage cutting-edge technologies, such modern as air-ground
-      connectivity means, and novel highly collaborative ATM procedures.
-
-      The possibilities of implementing a “Flight with Zero waste of Fuel and CO2 emissions” will be
-      explored and extensively demonstrated in real conditions, through a series of live trials in
-      various European operating environments. The demonstrations will span through a period of
-      several months and will utilize over 1000 demonstration flights, which will be supported by
-      Air France, Novair, Lufthansa, Wizz Air and Swiss on Airbus and Boeing aircraft, 2 Airports
-      and major ANSPs. During this effort a strong pressure will be put on objective measurability
-      and representativeness of the results, built on systematic data collection, utilizing Big Data
-      Analytics, Machine Learning and Artificial Intelligence.
+    en: 'ALBATROSS, coordinated by Airbus with airlines, ANSPs, airports and research partners, ran eight groups
+      of demonstrations of "smart innovation": gate-to-gate optimised flights, dynamic route availability, energy-optimised
+      descents (LNAS), AI/ML TMA optimisation, PBN-to-ILS approaches, and more. The Swedish cluster combined Novair
+      flight data with LFV operations at Arlanda and Gothenburg.'
 summary:
   short:
-    en: Mobility and transportation are at the heart of our society which facilitate access to jobs,
-      goods and services. And because air travel is one of the fastest and most progressive branches
-      of the transportation sector it is also exposed to large visibility and strong European...
-flagships: []
+    en: ALBATROSS showed measurable CO2 savings from optimised operations. In the Swedish cluster, Novair and LFV
+      analysed about 1,000 flights into Arlanda and Gothenburg against an "ideal minimum" fuel burn, quantifying
+      how ATC clearances and closed-loop arrivals affect efficiency.
+  long:
+    en: Across Europe, the demonstrations defined and executed "greener flights" in different environments. In Sweden
+      (EXE-02A/B), a large dataset correlating fuel burn, airport conditions and actual ATC clearances allowed detailed
+      measurement of arrival inefficiencies – e.g. for closed-loop arrivals into Stockholm-Arlanda the average excess
+      fuel due to vertical inefficiency fell by 24 kg, and the vertical inefficiency could more than double between
+      the best and worst number of clearances. The work was generalised into a method for assessing arrival efficiency.
+lfv_role:
+  en: 'LFV was a partner (EU contribution approx. €61,000) and co-author of the demonstration report. LFV and Novair
+    ran the **Swedish cluster (EXE-02A "Novair/LFV TMA optimisation, Stockholm Arlanda")**: post-operations analysis
+    of TMA descents and fuel burn, referenced to each flight''s ideal minimum, together with Novair''s analysis
+    of fuel efficiency related to ATC constraints and clearances (about 1,000 flights to Stockholm and Gothenburg,
+    2022).'
+conclusions:
+  overall:
+    en: Significant fuel and CO2 savings are available with today's technology through better use of existing processes
+      – and precise data on ATC clearances makes them measurable.
+  worked:
+  - point:
+      en: Arrival inefficiencies at Arlanda were quantified precisely.
+    why:
+      en: Correlating airline fuel data with actual ATC clearances showed, for example, 24 kg less excess fuel for
+        closed-loop arrivals.
+  - point:
+      en: A reusable method for assessing arrival efficiency was produced.
+    why:
+      en: The Swedish analysis was generalised to other terrains and airports.
+  did_not_work:
+  - point:
+      en: The Swedish exercise changed scope significantly from the plan.
+    why:
+      en: It became a post-operations analysis rather than the originally planned set-up.
+  recommendations:
+  - en: Use clearance-level fuel analysis to target ATC procedures that waste fuel, e.g. by favouring closed-loop
+      arrivals.
+trl:
+  start: 6
+  end: 7
+  note:
+    en: Very large demonstration with live trials.
+flagships:
+- green-deal
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '2.5'
+  rationale:
+    en: SDO 2.5 targets optimised descent operations to reduce environmental impact; the Arlanda analysis quantifies
+      the descent inefficiencies this addresses.
+cp1: []
+development_priorities:
+- IR-3-07
+builds_on: []
+related: []
+documents:
+- title: Demo Report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50231e0bf&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101017678
+- https://cordis.europa.eu/project/id/101017678
+- ALBATROSS Demo Report Part I
+last_verified: '2026-11-30'

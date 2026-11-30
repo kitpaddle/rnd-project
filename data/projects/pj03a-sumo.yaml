@@ -1,56 +1,73 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734153.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/734153.json.
+
 id: pj03a-sumo
-draft: true
 acronym: PJ03a SUMO
 title:
-  en: Integrated Surface Management
+  en: SUMO – Integrated Surface Management
 status: completed
 period:
-  start: 2016-12-01
-  end: 2019-12-31
+  start: '2016-12-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "734153"
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '734153'
 description:
   short:
-    en: The project PJ.03a is part of the SESAR 2020 Multi Annual Program for the period 2016-2019. It
-      is allocated to the Industrial Research & Validation phase, developed under the SJU Private
-      Public Partnership and will contribute to the key feature High Performing Airport...
+    en: 'SESAR 2020 Wave 1 project on airport surface management: routing and guidance with A-SMGCS, navigation
+      in low visibility, enhanced visual operations and RPAS surface operations.'
   long:
-    en: >-
-      The project PJ.03a is part of the SESAR 2020 Multi Annual Program for the period 2016-2019. It
-      is allocated to the Industrial Research & Validation phase, developed under the SJU Private
-      Public Partnership and will contribute to the key feature High Performing Airport Operations.
-      The future European ATM system relies on full integration of airports as nodes into the
-      network. In this context, PJ.03a is intended to identify and validate operational and
-      technological solutions aiming at enhancing airport operations. 
-
-      One of the main objectives is to improve the predictability of ground operations in all
-      weather conditions. The implementation of collaborative decision making process involving all
-      relevant stakeholders will ensure an optimization of airport resources allocation. This
-      feature will rely on enhanced integration between aircraft and ground systems which is
-      expected to be achieved through the full implementation of the SWIM concept. 
-
-      It is also important to increase the efficiency and safety of airport operations by improving
-      the current infrastructures and CNS systems. The availability of more accurate navigation
-      information through the use of GNSS (augmented) systems, an automated switching of taxiway
-      lights and (virtual) stop bars according to the AGL service, data link information exchange
-      between controllers and pilots/vehicle and the on-board availability of advanced vision
-      systems will result in an increased situational awareness with an impact on safety. 
-
-      PJ.03a will also focus on the integration of RPAS surface operations into airport operations
-      to ensure, to the maximum extent possible, their compliance with the existing rules and
-      regulations defined for an environment dominated by manned aviation. 
-
-      All those aspects will be assessed through ad hoc validation activities (both FTS and RTS) in
-      different airport environments with different validation platforms to increase the
-      significance of the results based on a broad range of representative layouts.
+    en: 'PJ03a, led by ENAV, addressed four solutions: enhanced guidance assistance to aircraft and vehicles combined
+      with routing (03a-01), enhanced navigation accuracy in low visibility (03a-03), enhanced visual operations
+      with EVS/SVS (03a-04), and surface operations by RPAS (03a-09).'
 summary:
   short:
-    en: The project PJ.03a is part of the SESAR 2020 Multi Annual Program for the period 2016-2019. It
-      is allocated to the Industrial Research & Validation phase, developed under the SJU Private
-      Public Partnership and will contribute to the key feature High Performing Airport...
-flagships: []
+    en: PJ03a advanced airport surface management solutions. LFV participated formally within COOPANS with no EU
+      funding of its own.
+  long:
+    en: The solutions progressed A-SMGCS routing and planning, low-visibility navigation, enhanced vision systems
+      and RPAS integration on the airport surface; Stockholm-Arlanda appears only as reference data in the cost-benefit
+      analysis.
+lfv_role:
+  en: LFV appears in CORDIS as a participant with no EU contribution of its own (€0); the public documents do not
+    describe LFV tasks.
+conclusions:
+  overall:
+    en: PJ03a matured airport surface solutions; LFV's involvement was formal.
+  worked:
+  - point:
+      en: Surface routing and guidance concepts were matured.
+    why:
+      en: A-SMGCS routing and planning functions were validated.
+  did_not_work:
+  - point:
+      en: No documented LFV contribution.
+    why:
+      en: Formal participation without budget.
+  recommendations:
+  - en: Continue surface management and runway safety work (PJ02-W2, SDO 1).
+trl:
+  start: 2
+  end: 6
+  note:
+    en: Various solutions V1–V3.
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1:
+- AF2
+development_priorities:
+- IR-4-01
+builds_on: []
+related: []
+documents: []
+review:
+  status: needs-review
+  questions:
+  - en: LFV had little or no EU contribution here and no specific tasks in public documents. Show with a "formal
+      participation" marker?
 sources:
-  - https://cordis.europa.eu/project/id/734153
+- https://cordis.europa.eu/project/id/734153
+- PJ03a Final Project Report
+last_verified: '2026-11-30'

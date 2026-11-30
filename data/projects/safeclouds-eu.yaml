@@ -1,63 +1,78 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/724100.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/724100.json.
+
 id: safeclouds-eu
-draft: true
 acronym: SafeClouds.eu
 title:
-  en: Data-driven research addressing aviation safety intelligence
+  en: SafeClouds.eu – Data-driven research addressing aviation safety intelligence
 status: completed
 period:
-  start: 2016-10-01
-  end: 2019-09-30
+  start: '2016-10-01'
+  end: '2019-09-30'
 funding:
-  - funder: european-commission
-    programme: Horizon 2020
-    grant_id: "724100"
+- funder: sesar-ju
+  programme: Horizon 2020
+  grant_id: '724100'
 description:
   short:
-    en: SafeClouds is a research project supported by EASA and powered by a full spectrum of aviation
-      stakeholders (Airlines, Airports, ANSPs, Eurocontrol, Research Entities, Safety Agencies) that
-      develops cutting-edge technologies for aviation safety assurance in a cost-effective...
+    en: Horizon 2020 research project using big data and machine learning on airline, ANSP and authority data to
+      find safety risks and unknown hazards in aviation.
   long:
-    en: >-
-      SafeClouds is a research project supported by EASA and powered by a full spectrum of aviation
-      stakeholders (Airlines, Airports, ANSPs, Eurocontrol, Research Entities, Safety Agencies) that
-      develops cutting-edge technologies for aviation safety assurance in a cost-effective manner.
-      SafeClouds proposes a data-driven approach to achieve a deeper understanding of the dynamics
-      of the system, where risks are pro-actively identified and mitigated in a continuous effort to
-      enhance the already excellent European aviation safety records.
-
-
-      SafeClouds develops an innovative aviation safety data analysis approach. Currently each
-      stakeholder owns different isolated datasets and data-sharing paradigms are rare. However, the
-      combination of those datasets is critical in discovering unknown safety hazards and in
-      understanding and defining a performance-based system safety concept. The new data-driven
-      paradigm, capable of extracting safety intelligence in a fast, connected and inexpensive way
-      requires the collaboration of aviation and IT entities sharing their raw datasets, tools,
-      techniques and information.
-
-
-      SafeClouds high level objectives are:
-
-
-      - To define a user-requirement driven approach for data mining in aviation safety, covering
-      several current safety challenges within airlines and runway operations.
-
-      - To develop novel data structures and safety intelligence representation. Given the
-      complexity of the datasets, SafeClouds aims to solve their current challenges in data handling
-      and knowledge discovery.
-
-      - To develop the proof of concept and validate in a laboratory the safety data analysis
-      paradigms, at different levels: historical analysis, predictive analytics, automatic safety
-      data monitoring and unknown hazards identification.
-
-      - To assemble a group of entities that encompasses the entire data-cycle for a unified,
-      achievable vision for the future of safety analytics in Europe, including: users, data
-      providers, data infrastructure researchers, operators and data scientists.
+    en: SafeClouds.eu, coordinated by Innaxis with airlines, ANSPs, universities, EUROCONTROL and AESA, built a
+      secure large-scale data infrastructure combining flight data, ATM data and other sources, and applied descriptive
+      and predictive analytics to safety issues such as unstable approaches and loss of separation, with techniques
+      for knowledge discovery and information representation.
 summary:
   short:
-    en: SafeClouds is a research project supported by EASA and powered by a full spectrum of aviation
-      stakeholders (Airlines, Airports, ANSPs, Eurocontrol, Research Entities, Safety Agencies) that
-      develops cutting-edge technologies for aviation safety assurance in a cost-effective...
-flagships: []
+    en: SafeClouds.eu showed how pooled operational data and machine learning can strengthen aviation safety intelligence.
+      LFV was a data-providing ANSP partner, with Stockholm-Arlanda used in analyses.
+  long:
+    en: The project prepared and integrated heterogeneous data sources, developed historical and predictive analytics
+      and visual information representations, and identified potential unknown hazards, demonstrating the value
+      of data-driven safety analysis across organisations.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €358,000) as one of the ANSPs providing operational data; Swedish
+    data (including Stockholm-Arlanda) appear in the data preparation, analytics and information representation
+    work. The public documents do not detail LFV's specific analyses.
+conclusions:
+  overall:
+    en: Data sharing between airlines, ANSPs and authorities enables new safety insights, but requires secure infrastructure
+      and careful data preparation.
+  worked:
+  - point:
+      en: A secure, large-scale data infrastructure for safety analytics was built.
+    why:
+      en: Partners pooled operational data under strict governance.
+  did_not_work:
+  - point:
+      en: LFV's specific analyses are not documented publicly.
+    why:
+      en: LFV appears mainly as a data-providing partner.
+  recommendations:
+  - en: Continue data-driven safety intelligence across organisations.
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Research.
+flagships:
+- ai
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- IR-3-02
+builds_on: []
+related: []
+documents:
+- title: Data preparation
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b7a60385&appId=PPGMS
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: What did LFV contribute to SafeClouds.eu beyond data (~€358k EU contribution)?
 sources:
-  - https://cordis.europa.eu/project/id/724100
+- https://cordis.europa.eu/project/id/724100
+- SafeClouds.eu D3.1 Data preparation
+last_verified: '2026-11-30'

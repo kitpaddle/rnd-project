@@ -86,7 +86,7 @@ function trim(d) {
     .map((r) => ({
       title: r.title,
       description: r.description || null,
-      url: r.relations?.associations?.find((x) => x.physUrl)?.physUrl ?? null,
+      url: r.relations?.associations?.find((x) => x.physUrl)?.physUrl?.replace('//www.ec.europa.eu', '//ec.europa.eu') ?? null,
       date: r.contentUpdateDate?.slice(0, 10) ?? null,
     }))
     .filter((r) => r.url)

@@ -1,52 +1,95 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101006601.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101006601.json.
+
 id: airmour
-draft: true
 acronym: AiRMOUR
 title:
-  en: Enabling sustainable AiR MObility in URrban contexts via emergency and medical services
+  en: AiRMOUR – Enabling sustainable air mobility in urban contexts via emergency and medical services
 status: completed
 period:
-  start: 2021-01-01
-  end: 2023-12-31
+  start: '2021-01-01'
+  end: '2023-12-31'
 funding:
-  - funder: european-commission
-    programme: Horizon 2020
-    grant_id: "101006601"
+- funder: sesar-ju
+  programme: Horizon 2020
+  grant_id: '101006601'
 description:
   short:
-    en: AiRMOUR focuses on research and validating novel concepts and solutions to make urban air
-      mobility safe, secure, quiet and green but also more accessible, faster, affordable and
-      publicly accepted. In response to the call, AiRMOUR presents an approach that takes on one of
-      the...
+    en: Horizon 2020 project preparing cities, regions and emergency services for drone and eVTOL-based emergency
+      medical services (EMS) – research, guidebooks, risk assessment and public acceptance, with demonstrations
+      in partner cities.
   long:
-    en: AiRMOUR focuses on research and validating novel concepts and solutions to make urban air
-      mobility safe, secure, quiet and green but also more accessible, faster, affordable and
-      publicly accepted. In response to the call, AiRMOUR presents an approach that takes on one of
-      the most critical and challenging early real life applications of UAM in Emergency Medical
-      Services (EMS). EMS provides a versatile scenario pool that facilitates thoroughly
-      investigating the urgent challenges at hand applying a result driven quadruple helix approach.
-      AiRMOUR fills in the excellence gaps and drastically advances the understanding of needed
-      near-future actions by urban communities, operators, regulators, academia and businesses. The
-      approach and the outcomes will massively benefit the entire UAM development in EMS, but also
-      widely within e.g. the vision of true airborne mobility genuinely supplementing traditional
-      transport modes. AiRMOUR concept centers on thorough research of safety, regulation, user
-      acceptance, sustainability; leveraging them into practical and real-life tangible UAM tools
-      after TRL6 live validations. A strong consortium of research, national aviation, regional and
-      local urban authorities, UAM operators and EMS can guide cities making sure that the impacts
-      are replicated widely. Main outputs are UAM toolbox with a UAM GIS tool for authorities, a UAM
-      guidebook (for cities, operators and other stakeholders) and a UAM training programme together
-      with Eurocontrol, all tested by cities and replicators. The crucial impact of AiRMOUR will be
-      increased UAM competence of city and regional staff and their partners in public transport,
-      energy, innovation and funding. Participation in AiRMOUR allows hands-on testing of the UAM
-      toolbox as well as take-up of future UAM scenarios. Each European local cluster of aviation
-      and urban actors will be able to set-up their own UAM realisation. European policy making and
-      investments will be reinforced with AiRMOUR findings and knowledge.
+    en: 'AiRMOUR, coordinated by VTT with partners including Linköping University, LFV and Trafikverket, studied
+      how urban air mobility can serve emergency and medical services: use cases and requirements, integration with
+      other EMS modes, air risk and safety, legal environment, and public and stakeholder acceptance. It produced
+      a multilingual guidebook (including Swedish) on managing UAM integration and held demonstration events.'
 summary:
   short:
-    en: AiRMOUR focuses on research and validating novel concepts and solutions to make urban air
-      mobility safe, secure, quiet and green but also more accessible, faster, affordable and
-      publicly accepted. In response to the call, AiRMOUR presents an approach that takes on one of
-      the...
-flagships: []
+    en: AiRMOUR delivered guidance for introducing drone-based emergency medical services in cities. LFV led the
+      work on perceived UAM risk and safety, contributed an air-risk method illustrated for the Stockholm area,
+      and co-authored the final report and legal overview.
+  long:
+    en: The project found public acceptability of UAM for emergency services increasing as people learn about it,
+      but a live demonstration surprisingly raised rather than lowered perceived risk. It recommends ongoing community
+      engagement, public demonstrations and clear, accessible information for all stakeholders. An air-risk methodology
+      quantified risk from commercial traffic for EMS UAM missions, with a Stockholm case covering Arlanda and Bromma
+      CTRs.
+lfv_role:
+  en: LFV was a partner with a substantial share (EU contribution approx. €456,000). LFV **led deliverable D4.2
+    on perceived UAM risks and safety mitigation strategies**, contributed to the **air-risk class assessment for
+    SORA** with a **Stockholm case study** (Arlanda and Bromma CTRs, heliports), co-authored the overview of the
+    legal environment for EMS scenarios and the public final report, and helped produce the Swedish version of the
+    UAM guidebook.
+conclusions:
+  overall:
+    en: Drone-based emergency medical services are gaining acceptance, but trust must be built carefully through
+      engagement and clear information – demonstrations alone do not automatically reduce perceived risk.
+  worked:
+  - point:
+      en: Public acceptance of UAM for emergency services is growing.
+    why:
+      en: Engagement strategies tested at demonstration events showed opinions evolving quickly with trust and technology
+        advances.
+  - point:
+      en: A practical method quantified air risk around cities.
+    why:
+      en: Using public historical flight data, risk maps and expected fatality rates were computed for EMS missions,
+        illustrated for Stockholm.
+  did_not_work:
+  - point:
+      en: A live demonstration increased perceived risk instead of lowering it.
+    why:
+      en: Seeing the technology first-hand did not automatically reassure participants, contrary to the project
+        hypothesis.
+  recommendations:
+  - en: Run ongoing community engagement and public demonstrations, and communicate clearly with all stakeholders
+      when introducing EMS UAM.
+trl:
+  start: 2
+  end: 5
+  note:
+    en: Research and demonstrations of UAM for EMS.
+flagships:
+- u-space-uam
+- multimodality-passenger
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- IR-6-04
+builds_on: []
+related: []
+documents:
+- title: Public final report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e514cc4dea&appId=PPGMS
+  language: en
+- title: Public perceived risk and safety mitigation strategies (LFV)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5049118c9&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101006601
+- https://cordis.europa.eu/project/id/101006601
+- AiRMOUR D1.3 Public Final Report
+- AiRMOUR D4.2 (LFV)
+- AiRMOUR air risk class assessment
+last_verified: '2026-11-30'

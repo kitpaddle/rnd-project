@@ -1,37 +1,83 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114635.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101114635.json.
+
 id: sec-airspace
-draft: true
 acronym: SEC-AIRSPACE
 title:
-  en: Cyber SECurity Risk Assessment in virtualized AIRSPACE scenarios and stakeholders’ awareness of
-    building resilient ATM
+  en: SEC-AIRSPACE – Cyber security risk assessment in virtualised airspace scenarios
 status: completed
 period:
-  start: 2023-09-01
-  end: 2026-02-28
+  start: '2023-09-01'
+  end: '2026-02-28'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Exploratory Research (2022)
-    grant_id: "101114635"
+- funder: sesar-ju
+  programme: SESAR 3 – Exploratory Research (2022)
+  grant_id: '101114635'
 description:
   short:
-    en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
-      of virtualization and increased data-sharing between all components of the ATM infrastructure
-      and the relevant stakeholders. The project will enhance the state-of-the-art security...
+    en: 'SESAR 3 exploratory research project on cybersecurity for future, virtualised ATM: updated risk assessment
+      methods and people-analytics-based training, including training controllers to handle cyberattacks.'
   long:
-    en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
-      of virtualization and increased data-sharing between all components of the ATM infrastructure
-      and the relevant stakeholders. The project will enhance the state-of-the-art security risk
-      assessment methodology(ies) currently adopted in ATM with prominent cyber security components.
-      Further, the project will investigate the potential of applying the concept of People
-      Analytics (PA) to increase cyber security awareness in ATM organizations. The project results
-      will be validated and demonstrated through two realistic use cases, involving relevant
-      stakeholders.
+    en: 'SEC-AIRSPACE developed two solutions: SOL-A, updating cybersecurity risk assessment methodologies for future
+      aviation (e.g. virtualised services and remote towers), and SOL-B (0427), using people analytics to identify
+      training needs, including an attack simulator to train air traffic controllers to recognise and respond to
+      cyberattacks such as ADS-B spoofing.'
 summary:
   short:
-    en: The SEC-AIRSPACE project aims to enable a more resilient ATM, by focusing on reducing the risks
-      of virtualization and increased data-sharing between all components of the ATM infrastructure
-      and the relevant stakeholders. The project will enhance the state-of-the-art security...
-flagships: []
+    en: SEC-AIRSPACE brought cybersecurity risk assessment and cyber training for controllers to TRL1. The controller
+      training validation was held at LFV – a pilot at Östgöta Kontrollcentral in Norrköping and the main exercise
+      at Malmö ATCC.
+  long:
+    en: Four TRL1 exercises ran in late 2024 and early 2025. For controller cyber-training, a pilot study with four
+      controllers at LFV Östgöta Kontrollcentral (Norrköping, October 2024) refined the set-up, and the main validation
+      with eight controllers took place at LFV ATCC Malmö (February 2025) using an attack simulator; none of the
+      participants had prior training on cyberattacks in ATM.
+lfv_role:
+  en: 'LFV was a partner (EU contribution approx. €63,000) and co-author of the exploratory research report. The
+    **controller cyber-attack training validation was hosted by LFV**: a pilot study at **Östgöta Kontrollcentral,
+    Norrköping** (22–23 October 2024, four controllers) and the main exercise at **ATCC Malmö** (3–7 February 2025,
+    eight controllers), coordinated by Linköping University.'
+conclusions:
+  overall:
+    en: Controllers can be trained to handle cyberattacks with simulator-based exercises, and risk assessment methods
+      must be updated for virtualised ATM – both at an early stage of maturity.
+  worked:
+  - point:
+      en: The cyber-attack simulator training worked in an operational setting.
+    why:
+      en: Lessons from the Norrköping pilot (data loss, Wi-Fi, simulator commands) were fixed before the main Malmö
+        exercise.
+  did_not_work:
+  - point:
+      en: Early maturity only (TRL1).
+    why:
+      en: Results are exploratory; operational training programmes need further development.
+  recommendations:
+  - en: Develop cyber-resilience training for controllers and update risk assessment for virtual centres and remote
+      towers.
+trl:
+  start: 1
+  end: 1
+  note:
+    en: TRL0 → TRL1.
+flagships:
+- virtualisation-cyber
+sesar_solutions: []
+sdo_assessed:
+- action: '9.2'
+  rationale:
+    en: SDO 9.2 covers secured surveillance able to detect threats; training controllers to recognise surveillance
+      attacks such as ADS-B spoofing complements it.
+cp1: []
+development_priorities:
+- IR-3-03
+builds_on: []
+related: []
+documents:
+- title: Exploratory Research Report (ERR)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e525018a06&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101114635
+- https://cordis.europa.eu/project/id/101114635
+- SEC-AIRSPACE Exploratory Research Report (ed. 02.00)
+last_verified: '2026-11-30'
