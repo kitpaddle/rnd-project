@@ -144,6 +144,7 @@ const projects = files.map((f) => {
     if (!hasText(b.how)) err(file, `builds_on ${b.project ?? b.external}: how { en } saknas`)
   }
   for (const r of p.related ?? []) if (!r.project) err(file, 'related: project (id) saknas')
+  if (p.review && !['needs-review', 'reviewed'].includes(p.review.status)) err(file, 'review.status måste vara needs-review eller reviewed')
   for (const d of p.documents ?? []) {
     if (!d.title || !d.url) err(file, 'varje dokument behöver title och url')
     if (d.type && !ENUMS.docType.includes(d.type)) err(file, `dokument "${d.title}": ogiltig typ "${d.type}"`)

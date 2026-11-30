@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734160.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/734160.json.
+
 id: pj15-coser
-draft: true
 acronym: PJ15 COSER
 title:
   en: Common Services
@@ -12,48 +12,130 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "734160"
+
 description:
   short:
-    en: The legacy of  Air Traffic Management (ATM)  evolution in Europe has resulted in today’s highly
-      fragmented, country-based, services. A consequence of this fragmentation, there is a negative
-      impact on the cost in the provision of ATM service in Europe.  A fundamental goal of...
-  long:
     en: >-
-      The legacy of  Air Traffic Management (ATM)  evolution in Europe has resulted in today’s
-      highly fragmented, country-based, services. A consequence of this fragmentation, there is a
-      negative impact on the cost in the provision of ATM service in Europe.  
+      SESAR 2020 Wave 1 project that defined and validated six "common services" – ATM functions that
+      several air navigation service providers can buy from one supplier instead of each building
+      their own – to cut the cost of air navigation services in Europe.
+  long:
+    en: |
+      European ATM has grown country by country, and each provider maintains its own systems for
+      functions that are largely the same everywhere. A Single European Sky goal is to provide ATM
+      services at substantially lower cost. PJ15 COSER, led by Indra, took six common services
+      identified in SESAR 1 and developed each with the SESAR "common service method" – business model,
+      high-level architecture and service definition – followed by technical validations and a
+      cost-benefit analysis:
 
-      A fundamental goal of the Single European Sky initiative is to “provide ATM services to
-      airspace users at a cost of at least 50 % less”. 
+      - **15-01 Sub-regional demand–capacity balancing service**
+      - **15-02 Extended arrival management (E-AMAN) service** for cross-border arrival management
+      - **15-08 Trajectory prediction service**
+      - **15-09 Data centre service for virtual centres** – operational requirements for delegating air
+        traffic services between centres and for contingency, together with PJ16-03
+      - **15-10 Static aeronautical data service**
+      - **15-11 Aeronautical digital map service**
 
-      The notion of Common Service aims to contribute to this goal. Common Services, defined as “a
-      service that provides capability to consumers in the same way that they would otherwise need
-      to provide themselves”, aims to mitigate this issue. Common Service approach follows a general
-      principle within the Single European Sky initiative that encourages the harmonisation on the
-      provision of common air navigation services wherever it is possible.
-
-      The main benefit of this approach is to deliver enhanced cost effectiveness to both the
-      providing and consuming organisations and this could in turn potentially benefit the whole
-      chain in the European air transportation business, making it more attractive as means of
-      transport. Additionally, there could be a positive impact on other ATM performance areas as
-      well, such as capacity, safety, flight efficiency, etc.
-
-      The providing organisations would benefit from economy of scale, while the consumers would not
-      need to maintain and update proprietary solutions anymore. Overall, a better rationalisation
-      of deployment should be expected.
-
-      Therefore this Common Service approach, if it is proved to be successful, could be viewed as
-      an essential means to improve the overall cost effectiveness of the ATM business in Europe. 
-
-      PJ15 encompasses air navigation service providers and ground industry covering both provider
-      and consumer perspectives. Thanks to its unique combination of operational and technical
-      knowledge and experience, the group is in an excellent position to deliver high-quality
-      results.
 summary:
   short:
-    en: The legacy of  Air Traffic Management (ATM)  evolution in Europe has resulted in today’s highly
-      fragmented, country-based, services. A consequence of this fragmentation, there is a negative
-      impact on the cost in the provision of ATM service in Europe.  A fundamental goal of...
-flagships: []
+    en: >-
+      PJ15 showed that common services are technically feasible and cost-effective: four of the six
+      services reached TRL6, while the virtual-centre delegation concept (15-09) reached V1 and was
+      taken forward as PJ10-W2-93. LFV took part as a COOPANS member.
+  long:
+    en: |
+      The project demonstrated the technical feasibility of externalising ATM functions as common
+      services through technical validations, and showed cost-effectiveness with cost-benefit analyses
+      that fed the SESAR performance framework. The services were integrated in the European ATM
+      architecture.
+
+      The sub-regional DCB, E-AMAN, static aeronautical data and digital map services reached TRL6 and
+      were recommended for integration in Wave 2 very large demonstrations and for standardisation.
+      Trajectory prediction (15-08) remained below TRL2 and continued as PJ18 solution 88. Delegation
+      of air traffic services between centres (15-09) reached V1 – it defined the first use cases for
+      static, dynamic and contingency delegation – and continued as PJ10-W2-93 in PJ10-W2 PROSA.
+
+lfv_role:
+  en: |
+    LFV was a partner with a small EU contribution (approx. €34,000) and participated through
+    COOPANS. The public documents do not describe LFV-specific tasks: LFV is listed among the
+    COOPANS members (with Austro Control, Croatia Control, IAA and Naviair) that approved the final
+    project report, and COOPANS was a contributor to and copyright holder of the 15-09 documents on
+    delegation of airspace and contingency for virtual centres.
+
+conclusions:
+  overall:
+    en: >-
+      Common services proved technically feasible and able to reduce costs, and four reached TRL6. The
+      virtual-centre and trajectory-prediction services were less mature and needed further work in
+      Wave 2.
+  worked:
+    - point: { en: "Four common services (sub-regional DCB, E-AMAN, static aeronautical data, digital map) reached TRL6." }
+      why: { en: "Each followed the SESAR 1 common service method end to end – business model, architecture, service definition – and passed technical validations, e.g. 100% message integrity in the sub-regional DCB TRL6 validation." }
+    - point: { en: "Cost-effectiveness was demonstrated with detailed evidence." }
+      why: { en: "Cost-benefit analyses were produced for each service and integrated in the SESAR performance framework, supporting the Master Plan's cost-efficiency ambition." }
+  did_not_work:
+    - point: { en: "Trajectory prediction (15-08) and virtual-centre delegation (15-09) were not validated." }
+      why: { en: "They only reached TRL2 (not completed) and V1 respectively; the services needed further definition before a validation was possible." }
+  recommendations:
+    - { en: "Set up a central body to harmonise the common service view in a service-based architecture." }
+    - { en: "Integrate the TRL6 services in Wave 2 very large demonstrations and pass them to standardisation bodies." }
+    - { en: "Continue 15-09 towards V3 in Wave 2 (became PJ10-W2-93) and 15-08 towards TRL4 (became PJ18 solution 88)." }
+
+trl:
+  start: 1
+  end: 6
+  note: { en: "15-01, 15-02, 15-10, 15-11 to TRL6; 15-08 to TRL2 (not completed); 15-09 to V1." }
+
+flagships: [virtualisation-cyber, connected-automated-atm]
+
+sesar_solutions:
+  # LFV involvement only indirectly evidenced (via COOPANS) – see review questions.
+  - id: PJ.15-09
+    maturity: { start: V0, end: V1 }
+
+sdo_assessed:
+  - action: "6.1"
+    solution: PJ.15-09
+    rationale:
+      en: >-
+        15-09 defined the first operational use cases for delegating air traffic services between
+        centres in a virtual centre. It was continued as PJ.10-W2-93, which is listed under SDO 6.1.
+
+cp1: []
+development_priorities: [IR-3-01]
+
+builds_on:
+  - external: SESAR 1 common services
+    how:
+      en: >-
+        The six common services and the common service method used to develop them were defined in
+        SESAR 1.
+
+related:
+  - project: pj16-cwp-hmi
+    note: { en: "15-09 was developed in close cooperation with PJ16-03, which addressed the technical side of the virtual centre." }
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca859ab5&appId=PPGMS
+    language: en
+  - title: Solution PJ.15-09 V1 Data Pack (delegation of airspace and contingency)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6f3583&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        Public documents only show LFV as a COOPANS member (final report approval; COOPANS contributed to
+        15-09). Did LFV work on a specific solution – e.g. 15-09 delegation, or the E-AMAN service, where
+        Stockholm-Arlanda is one of the listed airports?
+
 sources:
   - https://cordis.europa.eu/project/id/734160
+  - "PJ.15 Final Project Report v1.0.0"
+  - "PJ15-09 OSED V3.1.4"
+last_verified: 2026-11-30

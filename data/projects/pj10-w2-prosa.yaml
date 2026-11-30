@@ -75,11 +75,9 @@ lfv_role:
       using eight airspace volumes that could be combined across the border. The exercise was led
       by Naviair together with Thales.
     - **Flexible controller validations (Solution 73 IFAV/NGCV).** LFV was one of the partners in
-      this part together with NATS and Indra and reviewed the concept and validation documents.
-      Within COOPANS the aim was to understand the concept and derive requirements for Thales, so
-      that controllers can be validated faster and work more flexibly across COOPANS members – a
-      prerequisite for future virtual centre cooperation. The validation (real-time simulation)
-      was carried out by NATS in the UK.
+      this part together with NATS and Indra (after Skyguide withdrew in 2020) and reviewed the
+      concept (OSED) and validation report. The V2 validation itself – a seven-day real-time
+      simulation – was carried out by NATS in the UK.
 
 conclusions:
   overall:
@@ -153,11 +151,7 @@ builds_on:
         Solution 93 builds on PJ16.03 on virtual centre technology and service interfaces between the
         ATM data service and the controller working position (technical side).
 
-related:
-  - project: pj32-w3-vc
-    note: { en: The Wave 3 virtual centre project contributed validation platforms and technical input to Solution 93. }
-  - project: pj33-w3-falco
-    note: { en: Took over parts of the IFAV concept (PJ.33-W3-01a) with a focus on tool support. }
+related: []
 
 documents:
   # Selection – all public CORDIS deliverables are shown automatically.
@@ -174,9 +168,16 @@ documents:
     url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd3a3418&appId=PPGMS
     language: en
 
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        PJ.10-W2-93A (technical Y architecture, TRL6) is included because the COOPANS exercise is
+        traced to both 93 and 93a – it gives the official link to SDO 8.1. Did LFV also contribute to
+        the technical part, or only the operational one?
+
 sources:
   - https://cordis.europa.eu/project/id/874464
   - "PJ.10-W2-93 Final VALR V3 (D3.2.150), Appendix D: EXE-PJ.10-W2-93-V3-VALP-005 (COOPANS)"
   - "PJ.10-W2-73 IFAV V2 Final VALR (D2.2.110) and OSED Part I (D2.2.030)"
-  - "Earlier LFV-internal project description (Google Sheet, rows PJ10-73 and PJ10-93)"
 last_verified: 2026-11-29

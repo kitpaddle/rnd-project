@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734143.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/734143.json.
+
 id: pj10-prosa
-draft: true
 acronym: PJ10 PROSA
 title:
   en: Controller Tools and Team Organisation for the Provision of Separation in Air Traffic Management
@@ -12,48 +12,195 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "734143"
+
 description:
   short:
-    en: Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the goals
-      for the European Airspace is only possible with focused technical developments on European
-      level.The air traffic controller is the main player in the traffic management at...
-  long:
     en: >-
-      Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the
-      goals for the European Airspace is only possible with focused technical developments on
-      European level.
+      SESAR 2020 Wave 1 project on separation management – better conflict detection and
+      resolution tools for controllers, new ways of organising controller teams, controller
+      validations not tied to geography, and integration of IFR drones (RPAS) into controlled airspace.
+  long:
+    en: |
+      The air traffic controller is the key actor in tactical traffic management. PJ10 PROSA, led
+      by DFS with more than fifty partners, aimed to give controllers more automated support so that
+      their capacity is freed for the situations where human judgement is crucial, and to question
+      long-standing ways of working: controllers working in fixed pairs and in specific airspace.
+      The project covered several SESAR solutions:
 
-      The air traffic controller is the main player in the traffic management at tactical level.
-      This project aims at providing the air traffic controller with more automated tools, thus
-      freeing capacity for situations where human intervention is crucial. This provides even safer
-      service for an increasing amount of traffic and with lower costs, as required by airspace
-      users.
+      - **10-01a/b/c – team organisation:** multi-sector planning (one planner supporting two or three
+        executive controllers), Flight Centric ATC and collaborative control without coordination at
+        every sector boundary.
+      - **10-02a – improved conflict detection and resolution (CD&R) tools**, such as tactical
+        controller tools (TCT), medium-term conflict detection (MTCD) and conformance monitoring.
+      - **10-02b – advanced separation management:** system-generated resolution advisories, moving
+        CD&R tools from information towards decision support.
+      - **10-05 – IFR RPAS integration:** procedures and technology for remotely piloted aircraft
+        flying IFR in non-segregated controlled airspace.
+      - **10-06 – generic (non-geographical) controller validations (NGCV):** what controllers would
+        need to work any sector of a given type rather than one specific sector.
 
-      This project is a part of the SESAR programme and addresses separation management. It will not
-      only improve current conflict detection tools, but also develop new tools aiding the air
-      traffic controller with resolution advisory and monitoring of flight trajectory. 
-
-      The project also addresses new ways of working together.  Air traffic controllers
-      traditionally work in pairs and in specific airspace. Could we change this to multi-planner
-      setup, sector less airspace and seamless cross-border operations? Our project will ensure the
-      research is developed to a stage where it can be used in operational air traffic management
-      systems in Europe. This ensures that anyone can fly safer, cheaper and quicker in Europe in 10
-      years. 
-
-      Another really important issue is the integration of “Remotely Piloted Aircraft Systems” –
-      drones.  Drones are new to European Air Traffic Management, and it is urgent to address
-      concepts and technological developments needed to handle this kind of traffic safely.
-
-      The companies involved in this project are the only ones that can deliver this kind of result.
-      Not on their own – but as the unique cooperation between air navigation service providers and
-      air and ground industry. The capabilities to provide sustainable results usable throughout
-      Europe by fast-time, real-time simulations and live trials ensures that developed prototypes
-      are working in the context of future traffic and ATM systems.
 summary:
   short:
-    en: Single European Sky – the vision is clearly described in the ATM Masterplan. Reaching the goals
-      for the European Airspace is only possible with focused technical developments on European
-      level.The air traffic controller is the main player in the traffic management at...
-flagships: []
+    en: >-
+      PROSA matured conflict detection and resolution tools to V3, validated multi-sector planning
+      and collaborative control, and explored IFR drone integration and non-geographical controller
+      validations. LFV contributed to four solutions, including an RPAS simulation at LFV's facility
+      in Malmö-Sturup and the first NGCV validation together with NATS and Skyguide.
+  long:
+    en: |
+      Across dozens of real-time and fast-time simulations, the project brought the improved
+      separation management tools of 10-02a1 (TCT, MTCD, conformance monitoring) to V3 maturity, with
+      the caveat that tool parameters must be tuned to each operational setting. Multi-sector planning
+      with one planner and two executive controllers reached V3 in en-route/extended TMA, while
+      Flight Centric ATC and collaborative control reached V2 and continued in Wave 2.
+
+      The more exploratory solutions completed V1: advanced separation management (10-02b) showed
+      potential benefits across human performance, safety and capacity, and the NGCV workshop (10-06)
+      showed that controllers in unfamiliar sectors struggle without additional support. IFR RPAS
+      integration (10-05) was judged feasible in medium-complexity en-route and TMA airspace, but
+      did not fully complete V2 – contingency procedures and communication latency remained open – and
+      the work moved to PJ13 ERICA in Wave 2.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €662,000), largely working within COOPANS, and is
+    named in the public validation reports for four solutions:
+
+    - **IFR RPAS integration (10-05).** The COOPANS V2 real-time simulation (EXE-10.05-V2-004,
+      March 2019) was executed at LFV's premises in **Malmö-Sturup** on a NARSIM simulator connected
+      to a real remote pilot station. LFV tower/TMA controllers controlled a Skeldar V-200 RPAS
+      (flown by a Saab/NATMIG remote pilot) in non-segregated TMA airspace in south-east Sweden
+      (Östergötland), including detect-and-avoid and loss-of-link scenarios.
+    - **Non-geographical controller validations (10-06).** LFV ran the V1 joint validation together
+      with NATS and Skyguide (Geneva, October 2018): a two-day workshop with en-route and TMA
+      controllers using real-time simulation, paper-based gaming and radar replay. LFV staff were
+      solution members and approved the validation report.
+    - **Advanced separation management (10-02b).** LFV was one of the COOPANS partners (with IAA,
+      Croatia Control and Naviair) in Thales' V1 real-time simulation of system-generated conflict
+      resolution advisories for upper area control, and provided a human factors expert from
+      Linköping University.
+    - **Improved CD&R tools (10-02a1).** The COOPANS/Thales V3 exercise (EXE-10.02a-V3-VALP-002b,
+      May 2019) evaluated the Thales tactical controller tool (TCT) in a model of **Stockholm TMA**
+      (Arlanda and Bromma, 2018 and 2024 traffic).
+
+    LFV controllers also took part in debriefings of the multi-sector planning validation (10-01a),
+    where Stockholm TMA was cited as an example of multi-sector planning already in 24-hour operation.
+
+conclusions:
+  overall:
+    en: >-
+      PROSA delivered mature, deployable controller tools for conflict detection (V3) and validated new
+      team structures, while showing that the more radical ideas – drones in controlled airspace and
+      controllers without sector-specific knowledge – need more procedures and tool support. Several of
+      these threads continued directly into Wave 2.
+  worked:
+    - point: { en: "Improved separation management tools (10-02a1) reached V3." }
+      why: { en: "TCT, MTCD and conformance monitoring were shown to work coherently together and deliver the expected benefits, building on SESAR 1 work. In the Stockholm TMA exercise, the TCT conflict detection function was judged operationally feasible and controllers rated it beneficial." }
+    - point: { en: "IFR RPAS integration in a TMA was judged feasible by controllers and remote pilots." }
+      why: { en: "In the Malmö-Sturup simulation, all collision-avoidance warnings and manoeuvres during close encounters were deemed safe and appropriate by controllers, the remote pilot and the technical analysis, using a DAA system based on the MIDCAS project." }
+    - point: { en: "Multi-sector planning (1 planner – 2 executives) reached V3 in en-route/extended TMA." }
+      why: { en: "Validations showed it to be feasible and acceptable without degrading the ATC service; the concept is already proven in operation, e.g. in Stockholm TMA." }
+    - point: { en: "The conflict-resolution advisory algorithm (10-02b) needed very few changes." }
+      why: { en: "Parameters were agreed in workshops with COOPANS controllers before the simulation, so the algorithm behaved as intended in the tested upper-airspace environment." }
+  did_not_work:
+    - point: { en: "RPAS contingency procedures were not mature, and 10-05 did not fully reach V2." }
+      why: { en: "Non-nominal situations (e.g. loss of command-and-control link) added controller workload with possible capacity impact, communication latency requirements were undefined, and the low-performance Skeldar V-200 made detect-and-avoid particularly demanding." }
+    - point: { en: "The TCT \"what-else probe\" was not operationally acceptable (Stockholm TMA exercise)." }
+      why: { en: "Controllers lacked trust in its outputs because of low stability; all six exercise objectives were only partially met due to the difference in performance between the two TCT functions." }
+    - point: { en: "Generic controllers struggled in unfamiliar sectors (10-06)." }
+      why: { en: "Visual scanning and task prioritisation differ per sector, making situational awareness hard to maintain without additional support – with a trade-off between more flexible rostering and individual controller efficiency." }
+  recommendations:
+    - { en: "Tune separation-tool parameters to each operational setting before deployment." }
+    - { en: "For RPAS: handle DAA-equipped RPAS like manned traffic, mature contingency procedures, include realistic communication latency and test more platforms and airspace classes (continued in PJ13 ERICA)." }
+    - { en: "Continue Flight Centric ATC, collaborative control and NGCV in Wave 2 (PJ10-W2 PROSA)." }
+
+trl:
+  start: 2
+  end: 6
+  note: { en: "LFV-related solutions: 10-02a1 V2 → V3; 10-05 V1 → V2 (partial); 10-02b and 10-06 to V1." }
+
+flagships: [connected-automated-atm, capacity-dynamic-airspace, air-ground-integration]
+
+sesar_solutions:
+  # Only solutions where public documents show LFV involvement.
+  - id: PJ.10-02a1
+    maturity: { start: V2, end: V3 }
+  - id: PJ.10-02b
+    maturity: { start: V0, end: V1 }
+  - id: PJ.10-05
+    maturity: { start: V1, end: V2 }
+  - id: PJ.10-06
+    maturity: { start: V0, end: V1 }
+
+sdo_assessed:
+  - action: "10.1"
+    solution: PJ.10-05
+    rationale:
+      en: >-
+        SDO 10.1 covers system support and procedures for integrating IFR RPAS in airspace A–C with
+        DAA systems. PJ.10-05 is the Wave 1 origin of this work; its direct successor PJ.13-W2-115
+        (PJ13 ERICA) is listed under 10.1.
+  - action: "6.1"
+    solution: PJ.10-06
+    rationale:
+      en: >-
+        Non-geographical controller validations are a prerequisite for flexible use of staff across
+        centres in a virtual centre. The concept continued as PJ.10-W2-73 IFAV and IFAV3 (solution
+        0377), which is listed under SDO 6.1.
+
+cp1: []
+development_priorities: [IR-3-04, IR-3-06]
+
+builds_on:
+  - external: SESAR 1 (P04.07.02, P05.07.02)
+    how:
+      en: >-
+        The CD&R tools of 10-02a extend SESAR 1 work on tactical controller tools and MTCD in
+        en-route (P04.07.02) and TMA (P05.07.02).
+  - external: MIDCAS
+    how:
+      en: >-
+        The detect-and-avoid system used in the Malmö-Sturup RPAS simulation was based on the results
+        of the MIDCAS project.
+
+related: []
+
+documents:
+  # Selection – all public CORDIS deliverables are shown automatically.
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca919573&appId=PPGMS
+    language: en
+  - title: 10-05 V2 Data Pack (IFR RPAS integration, incl. the Malmö-Sturup simulation)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c971a50c&appId=PPGMS
+    language: en
+  - title: 10-06 V1 Data Pack (non-geographical controller validations)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c83c78f8&appId=PPGMS
+    language: en
+  - title: 10-02a V3 Data Pack (CD&R tools, incl. the Stockholm TMA exercise)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c971b7ad&appId=PPGMS
+    language: en
+  - title: 10-02b V1 Data Pack (advanced separation management)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca5fa89c&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        10-02a1: the V3 exercise in Stockholm TMA is credited to "COOPANS and Thales". Was LFV the
+        COOPANS member that ran it (Stockholm airspace suggests so)?
+
 sources:
   - https://cordis.europa.eu/project/id/734143
+  - "PJ10 PROSA Final Project Report"
+  - "10-05 V2 VALR (D6.2.080), EXE 10.5-V2-004 (COOPANS, Malmö-Sturup)"
+  - "10-06 V1 VALR (D7.1.030)"
+  - "10-02b V1 VALR (D5.1.030), EXE-10.02b-V1-VALP-005"
+  - "10-02a V3 VALR (D4.2.110), EXE-10.02a-V3-VALP-002b"
+  - "10-01a VALR V2-V3 (D1.1.050)"
+last_verified: 2026-11-29

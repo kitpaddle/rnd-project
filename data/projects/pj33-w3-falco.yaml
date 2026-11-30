@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017479.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101017479.json.
+
 id: pj33-w3-falco
-draft: true
 acronym: PJ33-W3 FALCO
 title:
   en: Flexible ATCO Endorsement and LDACS Complement
@@ -12,40 +12,149 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 3
     grant_id: "101017479"
+
 description:
   short:
-    en: The overall objective of PJ.33 is to increase (cost) efficiency of the air traffic management
-      (ATM) in two different ways:On one hand, the goal is to increase air traffic control (ATC)
-      capacity by investigating and validating technical and procedural means based on the...
-  long:
     en: >-
-      The overall objective of PJ.33 is to increase (cost) efficiency of the air traffic management
-      (ATM) in two different ways:
+      SESAR 2020 Wave 3 project that developed more flexible endorsements for air traffic controllers,
+      supported by tools that compensate for missing local knowledge, and a roadmap towards fully
+      generic controller validations – plus complementary work on the LDACS digital datalink and voice.
+  long:
+    en: |
+      Today a controller must be trained and endorsed for each specific sector, which makes rostering
+      rigid and training expensive. PJ33-W3 FALCO, led by DLR, continued the IFAV work from PJ10-W2-73
+      with two solutions:
 
+      - **Solution 01a/b – Increased Flexibility of ATCO Endorsements / Generic Controller Validations.**
+        01a developed and validated a V2 concept for more flexible endorsements in upper area control,
+        combining procedural enablers (standardised, simplified procedures; sector types) and technical
+        enablers (assistance tools for unfamiliar airspace). 01b explored the longer-term step to generic
+        controller validations without any geographical reference, including Flight Centric ATC, and
+        produced a roadmap as a white paper.
+      - **Solution 02 – LDACS complements:** flight tests of the L-band digital aeronautical
+        communication system (LDACS) datalink and development of LDACS digital voice, intended in the
+        long term to replace analogue VHF voice.
 
-      On one hand, the goal is to increase air traffic control (ATC) capacity by investigating and
-      validating technical and procedural means based on the previous work done in PJ.10, enabling
-      the re-organization of the endorsement of air traffic controllers working in lower and upper
-      area control service (explicitly excluding approach control service), which will also lead to
-      a reduction in personnel costs and an increase in ATC cost efficiency. This will be achieved
-      by introducing new endorsement rules which are more based on traffic complexity, sector
-      classes and the level of skills, experience and training a controller has received on a
-      specific class of working environment and supporting system.
-
-
-      On the other hand, the efficiency of air-ground communication will be increased (e.g. maximum
-      information throughput per minute) by investigating the technical enabler to broadly introduce
-      the voice capability supported by L-Band Digital Aeronautical Communication System (LDACS)
-      with the ultimate goal to replace analogue voice communication. Furthermore, the future
-      air-ground terrestrial datalink (LDACS) will increase connectivity between air and ground that
-      is essentially to support the future concepts, according to the Master Plan principles of
-      service-orientation and scalability, and it will support also the resilience of aircraft
-      navigation.
 summary:
   short:
-    en: The overall objective of PJ.33 is to increase (cost) efficiency of the air traffic management
-      (ATM) in two different ways:On one hand, the goal is to increase air traffic control (ATC)
-      capacity by investigating and validating technical and procedural means based on the...
-flagships: []
+    en: >-
+      FALCO passed the V2 maturity gate for flexible controller endorsements, validated in five
+      simulation campaigns, and produced a roadmap towards generic controller validations. LFV airspace
+      and controllers were used in DLR's tool-support simulation, and LFV with Linköping University
+      contributed its own generic controller display, ATL-Viz, to the generic validations work.
+  long:
+    en: |
+      Solution 01a described and validated five flexible-endorsement strategies – controller assistance
+      tools for local procedures (DLR, Stockholm and Maastricht airspace), hotspot attention guidance
+      (NLR), new rating endorsements with simplified procedures (ENAIRE), new enablers in London airspace
+      with a live trial (NATS) and an inter-ANSP case (Skyguide). Safety was maintained throughout, and
+      the concept passed the V2 (TRL4) maturity gate, with the aim of shorter on-the-job training and
+      less effort to maintain more unit endorsements.
+
+      Solution 01b confirmed V1 (ongoing) maturity for generic controller validations and set out a
+      roadmap, informed by a Delphi process with the partners, an exercise with LFV's ATL-Viz display and
+      a Flight Centric ATC workshop held at LFV.
+
+      On LDACS, flight tests in July 2022 took the ground equipment to TRL6 and fed ICAO standardisation,
+      and digital voice over LDACS was demonstrated at TRL4.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €111,000), participating as COOPANS/LFV, and co-signed
+    the final project report. LFV contributed to Solution 01a/b:
+
+    - **Flexible endorsements with controller assistance tools (01a, EXE-FLEX.0001).** DLR's real-time
+      simulation (September–October 2022, DLR's ATM validation centre in Braunschweig) used LFV en-route
+      sectors 6, 7 and Y of **Stockholm ACC** and Maastricht UAC sectors, with controllers from MUAC and
+      LFV. It tested a pre-briefing tool, a local operations summary, a boundary task manager (BATMAN)
+      and a dynamic heatmap to compensate for missing local knowledge.
+    - **ATL-Viz generic controller display (01b, exercise TVAL.06.1).** A display concept developed by
+      **LFV and its linked third party Linköping University (LiU)**, based on ecological interface
+      design: a polar time–altitude display with glyphs showing conflict solution spaces (what-if and
+      what-else). DLR evaluated it in strong collaboration with LFV/LiU with the same MUAC and LFV
+      controllers.
+    - **Flight Centric ATC workshop (01b).** A two-day DLR–LFV workshop at LFV's premises on how
+      controller training and licensing would change under Flight Centric ATC, using DLR's ECAC-wide
+      Flight Centric demonstrator.
+
+conclusions:
+  overall:
+    en: >-
+      Flexible endorsements supported by tools and simplified procedures are feasible and safe at V2, but
+      the productivity gains measured so far are small. Fully generic validations and radically new
+      displays such as ATL-Viz are long-term ideas that need much more work and may suit future rather
+      than current controllers.
+  worked:
+    - point: { en: "Safety was maintained when controllers worked unfamiliar sectors with tool support." }
+      why: { en: "In DLR's Stockholm/Maastricht simulation no ATC-induced tactical conflicts occurred and controllers felt confident; the safety objective was met across the exercises and the concept passed the V2 maturity gate." }
+    - point: { en: "Controllers saw clear potential for holding more endorsements." }
+      why: { en: "Participants said IFAV would allow them to almost double the number of sectors they hold a unit endorsement for, with less training and currency effort." }
+    - point: { en: "LDACS ground equipment reached TRL6 and fed ICAO standardisation." }
+      why: { en: "Flight tests with LDACS radio prototypes in July 2022 were successful and their results were included in the validation report for the LDACS SARPs." }
+  did_not_work:
+    - point: { en: "Measured productivity gains were very small." }
+      why: { en: "Rostering modelling showed only a 0.29% increase in controller productivity for Stockholm (0.79% for MUAC) – not evidence of better performance or higher capacity, so it should be read with caution." }
+    - point: { en: "ATL-Viz was rated low on usability and usefulness by current controllers." }
+      why: { en: "The display is a completely different way of working from today's radar picture; only four controllers took part, and a coordinate-transformation error meant conflicts were not displayed reliably, so technical feasibility could not be assessed." }
+    - point: { en: "Flight Centric ATC makes a full mental picture of the airspace impossible." }
+      why: { en: "In the LFV workshop controllers noted that across an ECAC-wide area they must rely on the system and its tools for what they can no longer hold in their own mental model – which requires a high effort to understand and trust the tools." }
+    - point: { en: "Airborne LDACS and digital voice were not fully matured." }
+      why: { en: "Ground radios were used in place of real avionics, so the airborne enabler could not reach TRL6, and no operational concept for digital voice existed, which prevented a safety assessment." }
+  recommendations:
+    - { en: "Improve ATL-Viz in usability, visualisation and technical robustness, add sector-specific information (exit levels, agreements, restrictions), and consider it for future rather than current controllers." }
+    - { en: "Explore safety impacts on adjacent sectors; preferably let flexible controllers be fully endorsed in neighbouring sectors." }
+    - { en: "Involve avionics manufacturers in future LDACS validations and test larger deployments with multiple ground stations." }
+
+trl:
+  start: 2
+  end: 6
+  note: { en: "01a V1 → V2 (TRL4); 01b V1 ongoing; LDACS ground TRL6, digital voice TRL4 (LFV not involved in LDACS)." }
+
+flagships: [capacity-dynamic-airspace, connected-automated-atm]
+
+sesar_solutions:
+  - id: PJ.33-W3-01a
+    maturity: { start: V1, end: V2 }
+  - id: PJ.33-W3-01b
+    maturity: { start: V0, end: V1 }
+
+sdo_assessed:
+  - action: "6.1"
+    solution: PJ.33-W3-01a
+    rationale:
+      en: >-
+        Flexible endorsements let controllers work across sectors and centres, a prerequisite for
+        delegation in a virtual centre. The successor IFAV3 (solution 0377) is listed under SDO 6.1.
+
+cp1: []
+development_priorities: [IR-3-06]
+
+builds_on:
+  - project: pj10-w2-prosa
+    how:
+      en: >-
+        Solution 01a supplements and extends PJ.10-W2-73 IFAV, which itself continued the Wave 1 NGCV
+        validation in which LFV took part.
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e50266c654&appId=PPGMS
+    language: en
+  - title: PJ.33-01a V2 Data Pack (flexible endorsements, incl. the Stockholm/MUAC simulation)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fee0407f&appId=PPGMS
+    language: en
+  - title: PJ.33-01b V1 ongoing Data Pack (generic controller validations white paper, incl. ATL-Viz and the LFV workshop)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb5b0b41&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/101017479
+  - "PJ.33 FALCO Final Project Report"
+  - "PJ.33-W3-01a Final VALR for V2 (D2.1.005)"
+  - "PJ.33-W3-01b White Paper – Generic Controller Validations (D2.10), Appendices B and C"
+last_verified: 2026-11-30

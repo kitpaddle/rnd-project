@@ -84,6 +84,11 @@ documents:                     # publika dokument
     date: 2023-06-30           # (valfritt)
     language: en               # (valfritt)
 
+review:                        # (valfritt) granskning: needs-review | reviewed
+  status: needs-review
+  questions:                   # frågor till granskaren
+    - { en: ... }
+
 sources:                       # var uppgifterna kommer ifrån
   - https://cordis.europa.eu/project/id/...
 last_verified: 2026-11-29
