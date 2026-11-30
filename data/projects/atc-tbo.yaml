@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114808.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101114808.json.
+
 id: atc-tbo
-draft: true
 acronym: ATC-TBO
 title:
   en: Air Traffic Control Trajectory Based Operations
@@ -12,53 +12,131 @@ funding:
   - funder: sesar-ju
     programme: SESAR 3 – Industrial Research (2022)
     grant_id: "101114808"
+
 description:
   short:
-    en: '"The Air Traffic Control - Trajectory Based Operations (ATC-TBO) project proposes to validate
-      TBO SESAR Solutions for flights in the tactical execution phase for en-route and TMA
-      operations, thus contributing to the finalisation of the SESAR Phase C developed in SESAR 2020
-      and...'
-  long:
     en: >-
-      "The Air Traffic Control - Trajectory Based Operations (ATC-TBO) project proposes to validate
-      TBO SESAR Solutions for flights in the tactical execution phase for en-route and TMA
-      operations, thus contributing to the finalisation of the SESAR Phase C developed in SESAR 2020
-      and the realisation of the Digital European Sky vision in SESAR Phase D. The results are
-      expected to contribute to capacity, operational efficiency, safety, environment and cost
-      efficiency.
+      SESAR 3 project validating trajectory-based operations in the tactical phase of en-route and TMA
+      control: better conflict tools using downlinked aircraft trajectories, CPDLC clearances that keep air
+      and ground trajectories aligned, and higher automation for separation management.
+  long:
+    en: |
+      Downlinked aircraft trajectories, combined with enhanced conflict detection and resolution tools
+      and lateral and vertical CPDLC clearances, should let controllers anticipate each aircraft's plan,
+      support continuous climb and descent with fewer level-offs and tactical interventions, and reduce
+      workload. ATC-TBO, led by EUROCONTROL with 14 ANSPs, an airline, industry and research partners,
+      continued 4D Skyways with three solutions:
 
+      - **Solution 0468 (#4)** – improved separation management via enhanced trajectory prediction,
+        automation support and integrated adverse weather areas (from PJ18-W2-53A; target TRL6/V3).
+      - **Solution 0469 (#5)** – improved air/ground trajectory synchronisation via lateral and vertical
+        CPDLC clearances with automation support (from PJ18-W2-56; target TRL6/V3).
+      - **Solution 0470 (#6)** – advanced separation management and air/ground synchronisation with
+        conditional and high automation (target TRL4/V2).
 
-      The SESAR Solutions, with the TRL/EOCVM levels at the start and end of the project are:
-
-
-      •	Solution #4: Improved automation in sector planning and separation management via enhanced
-      trajectory predictions and controller tools, including the completion of Solution 53A from
-      SESAR 2020 to V3 (Initial = TRL4/V2; Target = TRL6/V3)
-
-
-      •	Solution #5: Improved air/ground trajectory synchronisation via lateral and vertical complex
-      CPDLC clearances to support TBO, including completion of Solution 56 from SESAR 2020 to V3
-      (Initial = TRL4/V2; Target = TRL6 /V3)
-
-
-      •	Solution #6: Advanced separation management function concepts and tools, making use of more
-      reliable trajectory information and advanced use of datalink/CPDLC (Initial = TRL1/2 (V0/V1);
-      Target = TRL4/V2)
-
-
-      The ATC TBO project consortium - with EUROCONTROL as the project coordinator, and steering
-      from the PMB and the SJU - brings together 14 ANSPs, 1 airspace user, 10 airborne and ground
-      industry partners, 5 research establishments, and 1 university.  14 EU member states,
-      Switzerland and the UK are represented.  The proposal describes 21 validation exercises
-      including real-time simulations, fast-time simulations, and expert groups.  The  'design',
-      'development & validation', and 'data pack & maturity gate' phases are planned for the second
-      half of 2023, 2024, 2025 and the first half of 2026."
 summary:
   short:
-    en: '"The Air Traffic Control - Trajectory Based Operations (ATC-TBO) project proposes to validate
-      TBO SESAR Solutions for flights in the tactical execution phase for en-route and TMA
-      operations, thus contributing to the finalisation of the SESAR Phase C developed in SESAR 2020
-      and...'
-flagships: []
+    en: >-
+      ATC-TBO took the 4D Skyways tools towards industrialisation: solutions 0468 and 0469 are now part of
+      SDO 5.2 in the ATM Master Plan and of the CP2 proposal. LFV co-coordinated, within COOPANS, the
+      validation of enhanced conflict resolution with adverse weather areas, with Swedish controllers among
+      the participants.
+  long:
+    en: |
+      Twenty-one validation exercises were planned, including several real-time simulations. Solutions
+      0468 and 0469 – enhanced CD&R and CPDLC trajectory synchronisation – are listed in the ATM Master
+      Plan 2025 under SDO 5.2 (multi-element CPDLC clearances with ground automation) and therefore in the
+      CP2 proposal's TBO functionality. Their final validation reports were not yet published on CORDIS at
+      the time of writing.
+
+      For the high-automation Solution 0470, a fast-time simulation found small capacity (+0.81% in high
+      complexity airspace) and cost-efficiency (+2.36% in low/medium complexity airspace) gains and 19–24%
+      fewer tactical actions per conflict, but showed that the benefits depend heavily on controllers'
+      trust in automation.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €236,000) and a member point of contact in the project. In
+    **Solution 0468**, the COOPANS partners – Austro Control, AirNav Ireland, Croatia Control, **LFV**,
+    Naviair and NAV Portugal – are named as validation coordinators of exercise
+    **TVAL.05.0-ATC-TBO-0468-TRL6**: a real-time simulation at Thales in Rungis of an enhanced CD&R tool
+    with automated conflict resolution proposals and integrated 3D adverse weather areas, with controllers
+    from Denmark, Austria, Ireland, Portugal, Croatia and **Sweden** taking part. The validation plan also
+    names LFV as a source of human performance and safety experts for the exercise. LFV approved the
+    validation plans and other deliverables of all three solutions.
+
+conclusions:
+  overall:
+    en: >-
+      ATC-TBO's main solutions are on the path to deployment through SDO 5.2 and CP2. The public results
+      for the high-automation solution show that technical capability is not enough: the benefits of
+      automation depend on controllers trusting and using the tools.
+  worked:
+    - point: { en: "Solutions 0468 and 0469 are recognised for deployment in the ATM Master Plan 2025 (SDO 5.2) and the CP2 proposal." }
+      why: { en: "They build on tools and procedures already matured to V2 in 4D Skyways and target TRL6, closing the gap to industrialisation." }
+    - point: { en: "High automation (0470) reduced tactical actions by 19–24% per conflict in fast-time simulation." }
+      why: { en: "Closed-loop clearances from conflict resolution tools, uplinked via ATS-B2 to aircraft with FMS autoload, replaced manual interventions." }
+  did_not_work:
+    - point: { en: "Fuel, environmental and time-efficiency benefits of high automation were effectively zero." }
+      why: { en: "Differences between reference and solution scenarios were within the uncertainty of the models used." }
+    - point: { en: "Controllers' mistrust in automation limited the benefits." }
+      why: { en: "Across exercises, many conflicts were still solved manually rather than with tool support – and the benefits scale directly with how often the tools are used." }
+  recommendations:
+    - { en: "Use human-in-the-loop simulations to find ways – e.g. more exposure to the tools – to build controllers' trust in automation." }
+    - { en: "Simulate abnormal and emergency situations over large, multi-ACC airspaces to demonstrate automation performance." }
+    - { en: "Continue the TBO solutions in ATC-TBO 2." }
+
+trl:
+  start: 2
+  end: 6
+  note: { en: "0468 and 0469 TRL4/V2 → target TRL6/V3; 0470 TRL2/V1 → target TRL4/V2. Final 0468/0469 results not yet public." }
+
+flagships: [connected-automated-atm, air-ground-integration, ai]
+
+sesar_solutions:
+  - id: ATC-TBO 0468
+    maturity: { start: TRL4, end: TRL6 }
+
+sdo_assessed: []
+
+cp1: [AF6]
+development_priorities: [IR-1-01, IR-3-04]
+
+builds_on:
+  - project: pj18-w2-4d-skyways
+    how:
+      en: >-
+        Solution 0468 completes PJ18-W2-53A and Solution 0469 completes PJ18-W2-56, both to V3/TRL6.
+
+related:
+  - project: network-tbo
+    note: { en: "Sister SESAR 3 project covering trajectory management at network level; the two share an advisory board." }
+
+documents:
+  - title: Sol 4 (0468) VALP – incl. the COOPANS exercise
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51ac391c8&appId=PPGMS
+    language: en
+  - title: Sol 6 (0470) VALR
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5368d7205&appId=PPGMS
+    language: en
+  - title: Trajectory Management Document (TMD)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e512d2d0e9&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        The project ended in September 2026, but the final validation reports for 0468 and 0469 are not yet
+        on CORDIS – the conclusions above rely on 0470 only. Re-check when they are published. Did the COOPANS
+        0468 exercise take place as planned, and what did LFV's controllers and experts conclude?
+
 sources:
   - https://cordis.europa.eu/project/id/101114808
+  - "ATC-TBO Solution 0468 Final VALP for TRL6 – Part I (ed. 02.00)"
+  - "ATC-TBO Solution 0470 VALR for TRL4 – Annex 2 (EXE-017)"
+  - "CORDIS periodic report (period 1)"
+last_verified: 2026-11-30

@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734161.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/734161.json.
+
 id: pj18-4dtm
-draft: true
 acronym: PJ18 4DTM
 title:
   en: 4D Trajectory Management
@@ -12,51 +12,125 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "734161"
+
 description:
   short:
-    en: One of the main obstacles of reaching Single European Sky’s objectives is management of flight
-      trajectories. Inaccuracies are difficult to spot and information given to stakeholders about
-      the trajectory is limited, arriving late, and full of inconsistencies and wrong...
-  long:
     en: >-
-      One of the main obstacles of reaching Single European Sky’s objectives is management of flight
-      trajectories. Inaccuracies are difficult to spot and information given to stakeholders about
-      the trajectory is limited, arriving late, and full of inconsistencies and wrong assumptions.
-      Military Flights are currently not integrated in the ATM-system, so demanding special
-      treatment.
+      SESAR 2020 Wave 1 project laying the groundwork for trajectory-based operations (TBO): a single,
+      shared and up-to-date view of every flight's planned 4D trajectory – civil and military – supported
+      by better aeronautical and meteorological information.
+  long:
+    en: |
+      Trajectory information shared between airlines, the Network Manager and air traffic control is
+      often late, incomplete and inconsistent, and military flights are not integrated in the system.
+      This limits prediction accuracy and makes it hard to detect problems early. PJ18 4DTM, led by Indra
+      with nearly fifty partners, addressed this with several solutions:
 
+      - **18-01a/b – mission trajectory:** integrating military flights through the improved OAT flight
+        plan (iOAT FPL) and a military datalink capability for TBO.
+      - **18-02a – trajectory-based operations (TBO):** principles for managing the reference business
+        trajectory (RBT) once the flight plan is filed, and new air–ground working methods and procedures
+        using CPDLC and ATS B1/B2 – European input to ICAO's FF-ICE/2.
+      - **18-02b – flight object interoperability** between ATC centres and with the Network Manager.
+      - **18-02c – extended flight plan (eFPL) distribution to ATC.**
+      - **18-04 and 18-06 – AIM and MET services** and improved trajectory prediction using aircraft
+        data.
 
-      Additionally, there is a lack of complete, updated, unique and coherent aeronautical and
-      meteorological information at European level, which again limits the accuracy of the predicted
-      trajectory and so difficult detecting incoming issues and designing optimum solutions.
-
-
-      This project addresses solutions for the above limitations. Harmonized and global trajectory
-      information sharing, including improved negotiation mechanisms, will enable significant
-      operational benefits on flight management. The aim is to enable a unique and integrated view
-      of all flights trajectories (including military ones) among the stakeholders. This is improved
-      thanks to new tools and capabilities ensuring all stakeholders are managing a single, updated
-      and complete view of the forecasted meteorology and airspace configuration.
-
-
-      Both solutions above will increase safety and efficiency - a very important step towards
-      ensuring that anyone can fly safer, cheaper and quicker in Europe in 10 years.
-
-
-      As so many stakeholders are involved, this issue cannot be solved at national level. All
-      stakeholders (mainly air navigation service providers, as well as air and ground industry
-      partners) need to be involved as all will need to perform changes to ensure successful
-      implementation. The SESAR 2020 Programme is the only place where this can happen.
-
-
-      In this project we have ensured participation of the major ATM stakeholders which ensures
-      having the knowledge and expertise to come up with the concepts, prototypes and platforms to
-      provide sustainable results usable throughout Europe.
 summary:
   short:
-    en: One of the main obstacles of reaching Single European Sky’s objectives is management of flight
-      trajectories. Inaccuracies are difficult to spot and information given to stakeholders about
-      the trajectory is limited, arriving late, and full of inconsistencies and wrong...
-flagships: []
+    en: >-
+      PJ18 defined the principles of trajectory-based operations at V1 and delivered several AIM, MET
+      and flight-plan services at TRL6. LFV, within COOPANS, was a point of contact for the TBO solution
+      18-02a, whose air–ground trajectory synchronisation work continued in PJ18-W2 4D Skyways.
+  long:
+    en: |
+      Solution 18-02a reached V1, defining reference business trajectory management and new air–ground
+      exchanges. Because of the very wide scope, it recommended breaking trajectory management into
+      manageable packages; air–ground trajectory synchronisation of horizontal and vertical revisions was
+      started with expert groups and real-time simulations and handed to Wave 2 (Solution PJ18-W2-56).
+
+      Other solutions matured further: flight object interoperability was validated for improved
+      ATC–ATC coordination at FIR boundaries; extended flight plan distribution was shown to be feasible
+      and to reduce false conflicts; the aeronautical dataset service and the ground weather management
+      and Cb-global services reached TRL6. Using aircraft-derived data in trajectory prediction was shown
+      to be technically feasible, though it did not reach TRL6.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €121,000) within COOPANS and co-owner of the final
+    project report. The public documents name LFV (as COOPANS/LFV) as a point of contact for
+    **Solution 18-02a, trajectory-based operations**, approving its V1 TBO concept document (OSED),
+    validation report and cost-benefit analysis. The 18-02a V1 validation was carried out as expert-group
+    workshops bringing together controllers, technical experts, system providers, airspace users, test
+    pilots and manufacturers. COOPANS also took part in a trajectory prediction exercise (18-06a) with
+    ENAV, Leonardo and DSNA; the documents do not say which COOPANS member was involved.
+
+conclusions:
+  overall:
+    en: >-
+      PJ18 established the TBO principles and several supporting information services, but showed that
+      trajectory management is too large to mature in one step. Splitting it into packages – starting with
+      air–ground trajectory synchronisation – shaped the TBO research that followed in Wave 2 and SESAR 3.
+  worked:
+    - point: { en: "TBO principles reached V1 and became European input to ICAO FF-ICE/2." }
+      why: { en: "Expert groups combined ground (ATC, NM, system providers) and air (airlines, test pilots, manufacturers) expertise to define reference business trajectory management and air–ground exchanges." }
+    - point: { en: "Several services reached TRL6 – aeronautical dataset, ground weather management, Cb-global and eFPL distribution." }
+      why: { en: "They were developed as SWIM services with prototypes and validated technically; eFPL data improved ATC predictions and reduced false conflicts." }
+  did_not_work:
+    - point: { en: "The TBO solution could not be matured as a whole." }
+      why: { en: "The scope of trajectory management was too wide; the project recommended breaking it into manageable packages, and only the air–ground synchronisation part progressed towards V2." }
+    - point: { en: "Using aircraft-derived data in trajectory prediction did not reach TRL6." }
+      why: { en: "Despite working prototypes, limitations identified at the maturity gate prevented TRL6; further industrialisation was needed." }
+  recommendations:
+    - { en: "Continue trajectory management in packages, starting with air–ground trajectory synchronisation via CPDLC (became PJ18-W2-56)." }
+    - { en: "Feed the TBO concept into ICAO FF-ICE/2 development." }
+
+trl:
+  start: 1
+  end: 2
+  note: { en: "LFV-related Solution 18-02a: V1 (other PJ18 services reached TRL6 without documented LFV involvement)." }
+
+flagships: [connected-automated-atm, air-ground-integration]
+
+sesar_solutions:
+  - id: PJ.18-02a
+    maturity: { start: V0, end: V1 }
+
+sdo_assessed:
+  - action: "5.2"
+    solution: PJ.18-02a
+    rationale:
+      en: >-
+        18-02a started the air–ground trajectory synchronisation via CPDLC clearances that became
+        PJ18-W2-56 and then ATC-TBO solution 0469, which is listed under SDO 5.2.
+
+cp1: [AF6]
+development_priorities: [IR-1-01]
+
+builds_on: []
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5dcac1dbd&appId=PPGMS
+    language: en
+  - title: 18-02a V1 Data Pack (trajectory-based operations)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c93960a7&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        LFV is only documented as COOPANS point of contact for 18-02a (TBO concept, expert groups). Did LFV
+        contribute more concretely – e.g. controllers in the expert groups or the 18-06a trajectory
+        prediction exercise?
+
 sources:
   - https://cordis.europa.eu/project/id/734161
+  - "PJ18 Final Project Report; CORDIS periodic report (period 4)"
+  - "18-02a V1 TBO VALR (D3.1.035), OSED (D3.1.010) and CBA (D3.1.070)"
+last_verified: 2026-11-30
