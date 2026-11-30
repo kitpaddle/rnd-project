@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874520.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874520.json.
+
 id: vld3-w2-sort
-draft: true
 acronym: VLD3-W2 SORT
 title:
   en: Safely Optimized Runway Throughput
@@ -12,48 +12,115 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874520"
+
 description:
   short:
-    en: The expected rapid growth in air traffic will lead to an increasing number of capacity
-      constrained airports. Therefore airports have to improve significantly the runway and airport
-      throughput while maintaining or increasing runway safety levels. In SESAR 2020 WAVE-1 this
-      was...
-  long:
     en: >-
-      The expected rapid growth in air traffic will lead to an increasing number of capacity
-      constrained airports. Therefore airports have to improve significantly the runway and airport
-      throughput while maintaining or increasing runway safety levels. In SESAR 2020 WAVE-1 this was
-      mainly addressed by PJ02 with the four solutions:
-         
-         PJ.02-01: Wake turbulence separation optimisation 
-         PJ.02-02: Enhanced arrival procedures
-         PJ.02-03: Minimum Pair Separations based on required surveillance performance   
-         PJ.02-08: Traffic optimisation on single and multiple runway airports
+      SESAR very large demonstration bridging runway-throughput solutions from Wave 1 towards deployment, with
+      demonstrations at London Heathrow, Vienna, Zurich and Stockholm-Arlanda – where an integrated arrival
+      and departure runway sequencer was run in shadow mode with live traffic.
+  long:
+    en: |
+      Capacity-constrained airports must increase runway throughput while maintaining or improving runway
+      safety. SORT, led by NLR, took four Wave 1 PJ02 concepts closer to deployment through demonstrations:
 
-      This VLD covers four solutions:
+      - **Heathrow:** aircraft type-specific pairwise separation focusing on runway occupancy time within
+        time-based separation;
+      - **Vienna:** a wake decay enhancing device;
+      - **Zurich:** ROCAT – reduced surveillance separation for in-trail pairs on final approach with a revised
+        runway occupancy time classification;
+      - **Stockholm-Arlanda:** an Integrated Runway Sequence Function (IRSF) combining arrival and departure
+        management, demonstrated in shadow mode with live traffic.
 
-
-      The use of aircraft type-specific pairwise separation will be used at Heathrow Airport,
-      focusing on the runway occupancy time part of the overall TBS concept. At Vienna, the use of a
-      wake decay enhancing device is intended to be demonstrated. There will be a demonstration at
-      Zurich Airport of a concept known as ROCAT, which enables a reduction in the surveillance
-      separation minimum for in-trail pairs on final approach, including a revised runway occupancy
-      time aircraft classification. The benefits of an integrated AMAN-DMAN runway sequencer will be
-      demonstrated at Stockholm Arlanda in shadow mode. 
-
-
-      Together these demonstrations will collect evidence of the concept(s) within the overall
-      time-based separation concept. As such the proposed large scale demo VLD3-W2 SORT closes the
-      gap between the actual concept development and the deployment (or pre-industrialization)
-      phases by demonstrating the operational and technical readiness. And by doing so de-risking
-      the later deployment phases of  these four solutions, either in real life trials and/or shadow
-      modes trials at major European airports, this will ensure trust in the SESAR results.
 summary:
   short:
-    en: The expected rapid growth in air traffic will lead to an increasing number of capacity
-      constrained airports. Therefore airports have to improve significantly the runway and airport
-      throughput while maintaining or increasing runway safety levels. In SESAR 2020 WAVE-1 this
-      was...
-flagships: []
+    en: >-
+      SORT demonstrated runway-throughput solutions at four major airports. At Stockholm-Arlanda, LFV ran the
+      integrated arrival–departure sequencer in shadow mode with live traffic over long periods without failures;
+      it showed a potential capacity gain of 12.5% – from 40 to 45 landings per hour.
+  long:
+    en: |
+      At Arlanda (WP5), the IRSF optimised the combined sequence of arrivals and departures for each runway and
+      balanced flights between runways, both on parallel runways in mixed mode and on runway configurations used
+      in daily operations. Under Arlanda's environmental permit, the airport handles around forty arrivals per hour
+      plus up to five landings per hour on the departure runway – which is hard to use without early sequence
+      planning. In semi-automatic or automatic mode, the IRSF plans those five landings into departure gaps,
+      giving a calculated capacity increase of 12.5% (compared with 5.1% in the earlier V3 simulation). It also
+      improved predictability, including for en-route controllers, and proposed no hazardous solutions. Taxi-time
+      benefits could not be measured because no ground radar was used.
+
+      Other SORT demonstrations covered pairwise separations at Heathrow, a wake decay enhancing device in
+      Vienna and reduced separation (ROCAT) in Zurich.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €490,000) and co-author of the demonstration report. LFV, with
+    Swedavia and SINTEF, ran the **Stockholm-Arlanda Integrated Runway Sequence Function demonstration (WP5)**
+    as a live trial in shadow mode with live traffic and recorded data, building on its V3 validation in PJ02
+    EARTH. Results were shared at an open day in **Malmö on 9 June 2022**, in a video with feedback from LFV,
+    Swedavia and SINTEF, in a scientific paper on Integrated Runway Sequence Management for Arlanda, and at the
+    SESAR Innovation Days 2022 in Budapest.
+
+conclusions:
+  overall:
+    en: >-
+      The Arlanda demonstration confirmed in live conditions what the V3 simulation had shown: integrated runway
+      sequencing is stable, safe and brings capacity, efficiency and predictability benefits – with even larger
+      potential if operating constraints were relaxed.
+  worked:
+    - point: { en: "The IRSF ran without problems or crashes over long demonstration periods with live data." }
+      why: { en: "The system was stable and confirmed the results previously obtained in the V3 real-time simulation." }
+    - point: { en: "Potential runway capacity at Arlanda rose by 12.5% (40 → 45 landings per hour)." }
+      why: { en: "The IRSF plans the five permitted landings on the departure runway into departure gaps early, which is hard to do manually." }
+    - point: { en: "Predictability improved, also for en-route controllers." }
+      why: { en: "The integrated sequence was set early, and variable taxi times based on visibility, surface and traffic conditions were added." }
+  did_not_work:
+    - point: { en: "Taxi-time benefits could not be demonstrated." }
+      why: { en: "No ground radar was used in the demonstration set-up, so taxi times were uncertain and the objective was not met." }
+    - point: { en: "Flight-time benefits in live traffic could not be measured reliably." }
+      why: { en: "In shadow mode the IRSF's proposals were not applied to real flights, so actual landing times did not follow its plan." }
+  recommendations:
+    - { en: "Show the runway sequence in the radar label and provide TSAT including planned de-icing." }
+    - { en: "Allowing mixed-mode operations on Arlanda's parallel runways (e.g. via the environmental permit) would let the IRSF increase capacity and cut arrival flight time further." }
+
+trl:
+  start: 6
+  end: 7
+  note: { en: "Pre-industrialisation demonstration of V3 solutions (PJ.02-08-01/02) in shadow mode." }
+
+flagships: [connected-automated-atm, green-deal]
+
+sesar_solutions:
+  - id: PJ.02-08-01
+    maturity: { start: V3, end: V3 }
+  - id: PJ.02-08-02
+    maturity: { start: V3, end: V3 }
+
+sdo_assessed:
+  - action: "2.6"
+    solution: PJ.02-08-01
+    rationale:
+      en: >-
+        SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures; the Arlanda
+        demonstration showed a potential 12.5% gain from integrated arrival–departure sequencing.
+
+cp1: [AF1, AF2]
+development_priorities: [IR-4-06]
+
+builds_on:
+  - project: pj02-earth
+    how:
+      en: Demonstrates in live traffic at Arlanda the Integrated Runway Sequence Function that LFV-COOPANS validated to V3 in PJ02-08.
+
+related: []
+
+documents:
+  - title: DEMOR-VLD3-W2 (demonstration report, incl. the Stockholm-Arlanda IRSF demonstration)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fce963df&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/874520
+  - "VLD3-W2-SORT DEMO Report Part I (D1.4) incl. Appendix C (WP5 IRSF)"
+last_verified: 2026-11-30

@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/731781.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/731781.json.
+
 id: pj02-earth
-draft: true
 acronym: PJ02 EARTH
 title:
   en: Increased Runway and Airport Throughput
@@ -12,49 +12,143 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "731781"
+
 description:
   short:
-    en: EUROCONTROL’s 2013 Challenges of Growth Report “by 2035 more than 20 airports are operating at
-      80% or more of capacity for 6 or more hours per day … drives ATFCM airport delay up from
-      around 1 minute/flight in 2012 to 5-6 minutes in 2035.”Whereas social, economic and...
-  long:
     en: >-
-      EUROCONTROL’s 2013 Challenges of Growth Report “by 2035 more than 20 airports are operating at
-      80% or more of capacity for 6 or more hours per day … drives ATFCM airport delay up from
-      around 1 minute/flight in 2012 to 5-6 minutes in 2035.”
+      SESAR 2020 Wave 1 project on increasing runway and airport throughput – optimised wake separations,
+      runway sequencing, new approach procedures and better access to secondary airports – without new
+      runways and while preserving safety and the environment.
+  long:
+    en: |
+      More than twenty European airports were expected to operate at 80% or more of capacity for many hours a
+      day by 2035, while building new runways is often impossible. EARTH, led by EUROCONTROL with more than
+      fifty partners, addressed separations and procedures to increase runway and airport throughput, taking
+      into account wake vortex, weather, environment and noise. Its solutions included:
 
-      Whereas social, economic and environmental constraints impede building new runways, secondary
-      airports are hindered by technical, infrastructure and meteorological limitations from
-      absorbing additional traffic.
+      - **PJ02-01/03 – wake turbulence separation optimisation** and minimum separations based on
+        surveillance performance;
+      - **PJ02-02/05 – enhanced arrival procedures** and independent rotorcraft operations;
+      - **PJ02-06 – access to secondary airports** in low visibility;
+      - **PJ02-08 – traffic optimisation on single and multiple runway airports:** an Integrated Runway
+        Sequence Function (IRSF) combining arrival and departure management, its integration with a runway
+        manager (RMAN), and runway occupancy time optimisation;
+      - **PJ02-11 – enhanced terminal area for efficient curved operations** using GNSS and RF legs.
 
-      EARTH unites key European aviation partners combining the right expertise and investment to
-      address issues and drive deployment of operational and technical improvements to enhance
-      infrastructure, increase traffic throughput whilst preserving safety and environment.
-
-      Aligned with the ATM-Masterplan, EARTH focuses on separation and procedures to improve runway
-      and airport throughput considering wake-vortex, weather, environment and noise whilst taking
-      account of different traffic demand, future aircraft capability and airport configurations.
-
-      Partners validate reduction of arrival/departure separations delivered through optimised
-      runway delivery support tools and study new procedures designed to reduce environmental and
-      noise impact whilst confirming increased runway throughput enabled by ground and on-board
-      space-based augmented navigation systems including GBAS and SBAS.
-
-      Partners investigate independent rotorcraft operations, fixed-wing and helicopter
-      non-interfering simultaneous approaches, on-board and low-cost ground technology improving
-      access to secondary airports in low visibility, optimising single and multi-runway operations
-      in mixed-mode and dependent runway configurations and enhanced terminal airspace operations
-      through curved approaches.
-
-      EARTH supports the SESAR Deployment regulation and addresses European concerns on
-      environmental sustainability, reduction of noise and fuel consumption and brings low cost
-      improved access to regional airports making regions economically attractive with potential for
-      new jobs.
 summary:
   short:
-    en: EUROCONTROL’s 2013 Challenges of Growth Report “by 2035 more than 20 airports are operating at
-      80% or more of capacity for 6 or more hours per day … drives ATFCM airport delay up from
-      around 1 minute/flight in 2012 to 5-6 minutes in 2035.”Whereas social, economic and...
-flagships: []
+    en: >-
+      EARTH matured several runway throughput solutions to V3. LFV/COOPANS led Solution PJ02-08, whose
+      Integrated Runway Sequence Function was validated at Stockholm-Arlanda and showed a 5.1% capacity gain,
+      reaching V3 and readiness for industrialisation.
+  long:
+    en: |
+      PJ02-08's integrated arrival–departure sequencing reached V3 both for single-runway and multiple-runway
+      airports. In LFV-COOPANS's real-time simulation of Stockholm-Arlanda with independent parallel runways,
+      capacity rose by 5.1% to around 90 flights per hour – above the validation target – with positive
+      controller feedback. Integration with a runway manager (RMAN) was shown to be feasible with a stable
+      sequence, and runway occupancy time characterisation (ROCAT) reached V3; dynamic ROT prediction for
+      medium airports did not. The Arlanda work continued as a live shadow-mode demonstration in VLD3-W2 SORT.
+
+      In PJ02-11, where LFV-COOPANS was a point of contact, a V1 validation of curved GNSS approaches with a
+      smooth baro-to-GNSS vertical transition showed lower pilot workload, better situational awareness and
+      improved safety.
+
+lfv_role:
+  en: |
+    LFV was a partner with one of its largest EU contributions (approx. €1.75 million), as LFV-COOPANS.
+
+    - **Solution lead for PJ02-08** (traffic optimisation on single and multiple runway airports).
+    - **Stockholm-Arlanda V3 real-time simulation (EXE.02-08.V3.002)**, coordinated and planned by
+      LFV-COOPANS with SINTEF (NATMIG) and Thales: an Integrated Runway Sequence Function on two parallel
+      runways in mixed mode for tower and approach, assessing capacity, environment, predictability and
+      punctuality, human performance and safety. LFV-COOPANS also ran Arlanda simulations in the V2 phase.
+    - **Point of contact for PJ02-11** (curved GNSS approaches) and co-author of its V1 documents, alongside
+      Swedavia and Avinor.
+
+conclusions:
+  overall:
+    en: >-
+      Integrating arrival and departure sequencing is mature and brings real capacity, efficiency and
+      human-performance benefits at busy airports such as Arlanda – but benefits for all performance areas
+      cannot be obtained at once, and each airport must choose its trade-offs.
+  worked:
+    - point: { en: "The Integrated Runway Sequence Function reached V3 and was judged ready for industrialisation." }
+      why: { en: "Fast- and real-time validations at several airports showed positive results for all performance areas and positive controller feedback, in nominal and non-nominal situations including failure modes." }
+    - point: { en: "Arlanda capacity increased by 5.1% to about 90 flights per hour." }
+      why: { en: "Optimising the combined arrival–departure sequence on independent parallel runways exceeded the validation target in LFV-COOPANS's simulation." }
+    - point: { en: "Controllers' situational awareness improved and workload and stress fell." }
+      why: { en: "A shared, accurate integrated sequence gave the team a common plan." }
+  did_not_work:
+    - point: { en: "Benefits for all performance areas cannot be achieved simultaneously." }
+      why: { en: "Building the integrated sequence always involves trade-offs – e.g. capacity versus punctuality or environment – so one area must be prioritised." }
+    - point: { en: "Dynamic runway-occupancy-time prediction for medium airports did not reach V3." }
+      why: { en: "The concept (AO-0338) did not meet the V3 criteria in the validation." }
+    - point: { en: "One planned real-time simulation (ENAV, Rome) was cancelled." }
+      why: { en: "Results for that environment had to rely on fast-time simulation instead." }
+  recommendations:
+    - { en: "Move the Integrated Runway Sequence Function to industrialisation and demonstrate it with live traffic (done at Arlanda in VLD3-W2 SORT)." }
+    - { en: "For curved GNSS approaches, investigate impact on ATC (separation, mixed fleets), costs/benefits and airspace design in V2." }
+
+trl:
+  start: 2
+  end: 6
+  note: { en: "PJ02-08-01/02 V2 → V3; PJ02-11 to V1." }
+
+flagships: [connected-automated-atm, green-deal]
+
+sesar_solutions:
+  - id: PJ.02-08-01
+    maturity: { start: V2, end: V3 }
+  - id: PJ.02-08-02
+    maturity: { start: V2, end: V3 }
+  - id: PJ.02-11
+    maturity: { start: V0, end: V1 }
+
+sdo_assessed:
+  - action: "2.6"
+    solution: PJ.02-08-01
+    rationale:
+      en: >-
+        SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures. PJ02-08's
+        integrated arrival–departure sequencing increased Arlanda runway capacity by 5.1% in simulation; the
+        related PJ.02-08-03 (ROT-based throughput) is listed under 2.6.
+  - action: "2.5"
+    solution: PJ.02-11
+    rationale:
+      en: >-
+        SDO 2.5 covers optimised descent and advanced approach procedures to reduce environmental impact;
+        PJ02-11's curved GNSS approaches with continuous descent continued as PJ.02-W2-14.x solutions listed
+        under 2.5.
+
+cp1: [AF1, AF2]
+development_priorities: [IR-4-06]
+
+builds_on: []
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d5dd2d0e&appId=PPGMS
+    language: en
+  - title: Solution PJ02-08 V3 Data Pack (incl. the LFV-COOPANS Arlanda simulation)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cd81d16b&appId=PPGMS
+    language: en
+  - title: Solution PJ02-08 V2 Data Pack
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bf1643a5&appId=PPGMS
+    language: en
+  - title: Solution PJ02-11 V1 Data Pack (curved GNSS approaches)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7673246&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/731781
+  - "PJ02 Final Project Report"
+  - "PJ02-08 V3 VALR (D6.1.23) and V2 VALR (D6.1.13)"
+  - "PJ02-11 V1 SPR-INTEROP/OSED Parts I and V"
+last_verified: 2026-11-30

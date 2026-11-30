@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/730195.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/730195.json.
+
 id: pj05-remote-tower
-draft: true
 acronym: PJ05 Remote Tower
 title:
   en: Remote Tower for Multiple Airports
@@ -12,44 +12,141 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "730195"
+
 description:
   short:
-    en: '"Cost-effectiveness, clearly described in the topic SESAR.IR-VLD.Wave1-08-2015 as the main key
-      performance area (KPA), is the principal KPA addressed by “PJ05 Remote Tower” project. It
-      proposes the development of a remotely provided aerodrome air traffic service by a...'
-  long:
     en: >-
-      "Cost-effectiveness, clearly described in the topic SESAR.IR-VLD.Wave1-08-2015 as the main key
-      performance area (KPA), is the principal KPA addressed by “PJ05 Remote Tower” project. It
-      proposes the development of a remotely provided aerodrome air traffic service by a
-      ""multiple"" and/or ""center"" setting. Those settings help to combine ATS services from
-      various aerodromes in a centralized control room  independent on airport location in order to
-      make use of the valuable resource ATS provider more efficiently. “Single” remote tower
-      settings have already been deployed in former project, but most significant impacts in
-      cost-effectiveness are to be expected with multiple and/or center settings that was only
-      partly covered so far and needs immediate development effort to deploy it short term. PJ05
-      will bring the multiple/center concept to a higher matured level. In the end, the passengers
-      will benefit from: More cost-effective aerodrome ATS would allow rural, less frequented
-      airports to work cost-effective and to keep them in operations or even to increase the service
-      levels for more day hours operations or even to upgrade non-controlled to controlled airports.
-      All this would contribute to a better passenger comfort in terms of shorter travel times and
-      better point to point connections.
+      SESAR 2020 Wave 1 project taking remote tower from single airports to "multiple" and "centre"
+      settings, where one controller serves several small airports at once from a remote tower centre.
+  long:
+    en: |
+      Single remote towers – one airport controlled from a distant room – had already been deployed, with
+      LFV's Sundsvall remote tower centre among the first in the world. The biggest cost-efficiency gains,
+      however, are expected when several aerodromes are combined in one centralised control room. PJ05,
+      led by DLR, matured this concept:
 
-      The PJ05 aim attracted plenty of European organisations to participate: ANSPs, industries, R&D
-      and airport stakeholder intends to provide their specific competences to broaden the
-      operational needs and technological expertises. The PJ05 variety of partners and validation
-      activities will help to adequately reflect the variety of operational needs and technical
-      solutions which in the end of the project will consolidate into a harmonized and widely
-      accepted SESAR2020 PJ05 solution. The complete work is structured in a very collaborative way
-      throughout all work packages and will ensure the transfer of knowledge and know-how between
-      all participants and external to SESAR2020 projects.
+      - **PJ.05-02 – Multiple Remote Tower Module (MRTM):** one controller providing air traffic services
+        to two or three aerodromes simultaneously from one working position.
+      - **PJ.05-03 – Remote Tower Centre:** several MRTMs in a centre, with a supervisor allocating
+        aerodromes to modules, supported by a planning tool, and harmonised systems and procedures so
+        controllers can hold endorsements for more airports.
+      - **PJ.05-05 – advanced automated MET system** for remote towers.
 
-      "
+      Cost-effective aerodrome services can keep small and rural airports open, extend opening hours or
+      upgrade uncontrolled airports to controlled ones.
+
 summary:
   short:
-    en: '"Cost-effectiveness, clearly described in the topic SESAR.IR-VLD.Wave1-08-2015 as the main key
-      performance area (KPA), is the principal KPA addressed by “PJ05 Remote Tower” project. It
-      proposes the development of a remotely provided aerodrome air traffic service by a...'
-flagships: []
+    en: >-
+      PJ05 showed that one controller can safely serve two or three small airports simultaneously
+      (multiple remote tower, V3) and took the remote tower centre concept to V2. LFV/COOPANS validated
+      multiple remote tower with Swedish airports – Kiruna, Visby and Linköping – and LFV contributed traffic
+      scenarios, supervisor validation and Sundsvall remote tower video to the centre concept.
+  long:
+    en: |
+      Real-time simulations by COOPANS, DFS and Austro Control (ON/B4) showed that controllers can provide
+      services to three small aerodromes simultaneously with up to 25 movements per hour and up to six
+      simultaneous movements, with safety and human performance at an acceptable level – compared with about
+      six movements per hour validated in SESAR 1. Workload and situational awareness depend on complexity
+      (traffic load, VFR/IFR mix, aerodrome layout), and controllers reported a strong training effect after
+      about two days. Multiple remote tower (PJ.05-02) reached V3; the remote tower centre (PJ.05-03) reached
+      V2, and continued in Wave 2 as PJ05-W2 Solution 35. Both lines are listed under SDO 6.2 in the ATM
+      Master Plan 2025.
+
+lfv_role:
+  en: |
+    LFV was a partner with one of its largest EU contributions (approx. €1.99 million), participating as
+    LFV/COOPANS:
+
+    - **Multiple remote tower (PJ.05-02).** The COOPANS V3 real-time simulation (EXE-05.02-V3-002) combined
+      **Kiruna (ESNQ), Visby (ESSV) and Linköping/Saab (ESSL)** – airports of similar size but different
+      layouts – on Saab's industrial platform in Växjö, building on an earlier V2 validation on the COOPANS
+      NARSIM R&D platform. Controllers from Sweden, Austria and Croatia took part. Experience from LFV's
+      Sundsvall remote tower centre – three connected aerodromes in operation – informed the assumptions on
+      how many endorsements a controller can hold.
+    - **Remote tower centre (PJ.05-03).** A supervisor planning tool for allocating aerodromes to modules was
+      tested with a cluster of Kiruna, Linköping, Visby and Malmö-Sturup, with full-day traffic scenarios set
+      up by experienced LFV controllers and supervisor feedback from LFV. SINTEF demonstrated computer-vision
+      technologies for remote towers using camera video from **Sundsvall-Timrå (ESNN)** provided by Saab,
+      courtesy of LFV.
+
+conclusions:
+  overall:
+    en: >-
+      Multiple remote tower works: one controller can safely handle two or three small airports at realistic
+      traffic levels, provided workload is managed through planning and system design. The remote tower centre
+      concept is promising but needed further maturing of tools, system design and endorsement rules.
+  worked:
+    - point: { en: "One controller safely served three small aerodromes simultaneously." }
+      why: { en: "Three real-time validations (COOPANS, DFS, Austro Control) showed acceptable safety and human performance with up to 25 movements per hour and six simultaneous movements." }
+    - point: { en: "Controllers quickly adapted to multiple remote tower." }
+      why: { en: "All controllers reported a large training effect after about two days of simulation and felt much more confident by the end." }
+    - point: { en: "LFV supervisors found the planning tool clear and easy to use." }
+      why: { en: "It gave a good overview of expected demand, aerodrome information and weather for allocating aerodromes to modules." }
+  did_not_work:
+    - point: { en: "Workload could reach its limit in specific situations." }
+      why: { en: "Complexity factors – traffic peaks, VFR/IFR mix, aerodrome layout – drive workload; when it is too high, aerodromes cannot be split quickly enough, so traffic levels may need to be reduced." }
+    - point: { en: "The visual presentation in the LFV setup was only partly satisfactory." }
+      why: { en: "Controllers appreciated the integrated presentation but criticised the placement of aerodrome views and air situation displays." }
+    - point: { en: "The supervisor planning study was not representative." }
+      why: { en: "It eventually relied on the replies of only two specialists and should be seen as exploratory." }
+  recommendations:
+    - { en: "At V3, investigate situations where workload rises quickly and ensure controllers have mitigation means." }
+    - { en: "Improve system design to support situational awareness across aerodromes, e.g. aerodrome-specific call signs for ground vehicles." }
+    - { en: "Continue the remote tower centre with flexible allocation of aerodromes in Wave 2 (PJ05-W2 Solution 35)." }
+
+trl:
+  start: 3
+  end: 6
+  note: { en: "PJ.05-02 V2 → V3; PJ.05-03 V1 → V2." }
+
+flagships: [virtualisation-cyber, capacity-dynamic-airspace]
+
+sesar_solutions:
+  - id: PJ.05-02
+    maturity: { start: V2, end: V3 }
+  - id: PJ.05-03
+    maturity: { start: V1, end: V2 }
+
+sdo_assessed:
+  - action: "6.2"
+    solution: PJ.05-03
+    rationale:
+      en: >-
+        SDO 6.2 covers flexible allocation of multiple remote tower modules within a remote tower centre.
+        PJ.05-03 is the Wave 1 origin of this concept, continued as PJ.05-W2-35 which is listed under 6.2.
+
+cp1: []
+development_priorities: [IR-4-01]
+
+builds_on:
+  - external: SESAR 1 remote tower (incl. LFV's Sundsvall remote tower centre)
+    how:
+      en: >-
+        Builds on SESAR 1 single remote tower solutions and the multiple remote tower validated at about six
+        movements per hour (SDM-0205), and on operational experience from Sundsvall RTC.
+
+related: []
+
+documents:
+  - title: Solution PJ.05-02 V3 Data Pack (multiple remote tower, incl. the COOPANS Kiruna/Visby/Linköping simulation)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d2b1bcd5&appId=PPGMS
+    language: en
+  - title: Solution PJ.05-03 V2 Data Pack (remote tower centre)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9cad79a&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        LFV's EU contribution (~€1.99M) is among its largest, but the public documents describe the work as
+        COOPANS. Which exercises did LFV itself run (e.g. the V2 validation on the COOPANS NARSIM platform)?
+
 sources:
   - https://cordis.europa.eu/project/id/730195
+  - "PJ05-02 V3 VALR (3.15), EXE-05.02-V3-002"
+  - "PJ05-03 V2 VALR (D3.1.007)"
+last_verified: 2026-11-30

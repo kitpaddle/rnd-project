@@ -1,9 +1,9 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874470.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874470.json.
+
 id: pj05-w2-dtt
-draft: true
 acronym: PJ05-W2 DTT
 title:
-  en: PJ05-W2 Digital Technologies for Tower
+  en: Digital Technologies for Tower
 status: completed
 period:
   start: 2019-12-01
@@ -12,43 +12,101 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874470"
+
 description:
   short:
-    en: '"PJ.05-W2 Digital technologies for Tower - SESAR-IR-VLD-WAVE2-05-2019 deals with two main
-      technical work packages: WP2: ""Multiple Remote Tower and Remote Tower centre"" and WP3: ""HMI
-      Interaction modes for Airport Tower"". 14 SESAR members (in sum 31 legal beneficiaries)...'
-  long:
     en: >-
-      "PJ.05-W2 Digital technologies for Tower - SESAR-IR-VLD-WAVE2-05-2019 deals with two main
-      technical work packages: WP2: ""Multiple Remote Tower and Remote Tower centre"" and WP3: ""HMI
-      Interaction modes for Airport Tower"". 14 SESAR members (in sum 31 legal beneficiaries) showed
-      interest in this project. For WP2 cost-effectiveness is the principal key performance area
-      (KPA). It proposes the development of a remotely provided aerodrome air traffic service by a
-      ""multiple"" and/or ""center"" setting. Those settings help to combine ATS services from
-      various aerodromes in a centralized control room  independent on airport location in order to
-      make use of the valuable resource ATS provider more efficiently. In the end, the passengers
-      will benefit from by a better passenger comfort in terms of shorter travel times and better
-      point to point connections. PJ.05-W2 will bring the multiple/center concept to such a matured
-      level ready for industrialization. 
+      SESAR 2020 Wave 2 project bringing the remote tower centre – with flexible allocation of aerodromes to
+      remote tower modules – to a level ready for industrialisation, and validating new HMI interaction modes
+      for airport towers.
+  long:
+    en: |
+      PJ05-W2, led by DLR, had two technical work packages:
 
-      PJ.05-W2 WP3 aims to validate, in different Airport operating environments, innovative HMI
-      modes and associated technologies. Those solutions are expected to positively contribute to
-      the Safety and HP KPAs with reduced Controllers’ head down time and workload, as well as
-      increased situation awareness and controllers' productivity.
+      - **Solution 35 – Multiple Remote Tower and Remote Tower Centre** (SDM-0210, highly flexible allocation
+        of aerodromes to remote tower modules): the service for each remote aerodrome can be assigned
+        dynamically to any module in the centre, with a supervisor and planning tools balancing workload
+        across modules and staff.
+      - **Solution 97 – HMI interaction modes for the airport tower**, such as speech recognition and other
+        new interaction technologies, aiming to reduce head-down time and workload.
 
-      The PJ05-W2 DTT attracted plenty of European organisations to participate: ANSPs, industries,
-      R&D and airport stakeholder intends to provide their specific competences to broaden the
-      operational needs and technological expertises. The PJ.05-W2 variety of partners and
-      validation activities will help to adequately reflect the variety of operational needs and
-      technical solutions which in the end of the project will consolidate into a harmonized and
-      widely accepted SESAR2020 PJ05 solution. The complete work is structured in a very
-      collaborative way throughout all work packages and will ensure the transfer of knowledge and
-      know-how between all participants and external to SESAR2020 projects."
 summary:
   short:
-    en: '"PJ.05-W2 Digital technologies for Tower - SESAR-IR-VLD-WAVE2-05-2019 deals with two main
-      technical work packages: WP2: ""Multiple Remote Tower and Remote Tower centre"" and WP3: ""HMI
-      Interaction modes for Airport Tower"". 14 SESAR members (in sum 31 legal beneficiaries)...'
-flagships: []
+    en: >-
+      PJ05-W2 took the remote tower centre with flexible allocation of aerodromes to V3 – ready for
+      industrialisation and listed under SDO 6.2. LFV/COOPANS validated it with four Swedish airports –
+      Kiruna, Visby, Linköping and Malmö – and co-authored the final project report.
+  long:
+    en: |
+      Five exercises – real-time simulations and passive shadow-mode trials by COOPANS, Austro Control/PANSA,
+      Avinor, Hungarocontrol, ENAV and DFS – showed that controllers could work with flexible allocation of
+      aerodromes, whether by handing an aerodrome over to another module or by switching its position within
+      a module, and always knew which aerodrome was shown where. Balancing workload in this way allows high
+      traffic levels without reducing aerodrome capacity. Solution 35 reached V3 and is listed under SDO 6.2
+      in the ATM Master Plan 2025.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €476,000) as LFV/COOPANS and co-authored the final project
+    report. In Solution 35, the COOPANS real-time simulation (EXE-PJ05-W2-35-V3-2.2, on Saab/NATMIG's
+    platform) covered four Swedish aerodromes – **Kiruna (ESNQ), Visby (ESSV), Linköping/Saab (ESSL) and
+    Malmö/Sturup (ESMS)** – with coastal, inland and mountain characteristics, combined three at a time.
+    During transfers between modules the controllers confirmed control explicitly by aerodrome name (e.g.
+    "My control at Malmö airport").
+
+conclusions:
+  overall:
+    en: >-
+      Flexible allocation of aerodromes within a remote tower centre is mature and ready for
+      industrialisation; transfers still need more automation and clearer procedures.
+  worked:
+    - point: { en: "Controllers always knew which aerodrome they were controlling, even when positions changed." }
+      why: { en: "Explicit transfer phraseology using the aerodrome name (in the COOPANS exercise) and pilots opening calls with the aerodrome name (DFS) helped maintain situational awareness." }
+    - point: { en: "Flexible allocation balanced workload without reducing aerodrome capacity." }
+      why: { en: "Aerodromes could be moved between modules or another module opened when traffic increased." }
+  did_not_work:
+    - point: { en: "Transfers of aerodromes were too manual on some platforms." }
+      why: { en: "Controllers trusted the transfer functions but asked for more automation or clearer procedures." }
+    - point: { en: "Abnormal situations were not covered in all exercises." }
+      why: { en: "In the COOPANS and DLR exercises abnormal situations were not part of the validation." }
+  recommendations:
+    - { en: "Automate aerodrome transfers further and clarify transfer procedures before deployment." }
+
+trl:
+  start: 4
+  end: 6
+  note: { en: "Solution 35 V2 → V3." }
+
+flagships: [virtualisation-cyber, capacity-dynamic-airspace]
+
+sesar_solutions:
+  - id: PJ.05-W2-35
+    maturity: { start: V2, end: V3 }
+
+sdo_assessed: []
+
+cp1: []
+development_priorities: [IR-4-01]
+
+builds_on:
+  - project: pj05-remote-tower
+    how:
+      en: Solution 35 continues PJ.05-03 (remote tower centre) from V2 to V3, with dynamic allocation of aerodromes.
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fcfea05b&appId=PPGMS
+    language: en
+  - title: PJ.05-35-V3 Data Pack (incl. the COOPANS Swedish-aerodrome simulation)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fcff4aa9&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/874470
+  - "PJ05-W2-35 V3 VALR (D2.1.060)"
+  - "PJ.05-W2 DTT Final Project Report (D1.4)"
+last_verified: 2026-11-30
