@@ -1,52 +1,102 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101167442.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101167442.json.
+
 id: aware
-draft: true
 acronym: AWARE
 title:
-  en: ACHIEVING HUMAN-MACHINE COLLABORATION WITH ARTIFICIAL SITUATIONAL AWARENESS
-status: ongoing
+  en: AWARE – Achieving Human–Machine Collaboration with Artificial Situational Awareness
+status: completed
 period:
-  start: 2024-06-01
-  end: 2026-11-30
+  start: '2024-06-01'
+  end: '2026-11-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Exploratory Research (2023)
-    grant_id: "101167442"
+- funder: sesar-ju
+  programme: SESAR 3 – Exploratory Research (2023)
+  grant_id: '101167442'
 description:
   short:
-    en: The goal of the project is to enable human-machine collaboration by using an artificial
-      situational awareness system which is enabling AI to anticipate and respond to human needs by
-      understanding human intent and goals. While humans are extensively trained to understand
-      the...
+    en: SESAR 3 exploratory research project developing an AI assistant with "artificial situational awareness"
+      that recognises the controller's intent and supports them adaptively, from advice to executing actions.
   long:
-    en: The goal of the project is to enable human-machine collaboration by using an artificial
-      situational awareness system which is enabling AI to anticipate and respond to human needs by
-      understanding human intent and goals. While humans are extensively trained to understand the
-      capabilities, limitations, and functionality of the machines they are using, further
-      improvements in human-machine collaboration are currently hindered by lack of awareness of
-      human's intent on the side of machines. The project will develop and test an AI Assistant
-      Application providing adaptable human-centric support to enhance air traffic controller's
-      (ATCO) performance and to reduce ATCO’s workload despite high task complexity. This will be
-      achieved by development of human-machine collaboration environment that relies on recognition
-      of ATCO intent, ATCO situation awareness (compared to machine situation awareness) and ATCO
-      mental load. ATCO's intent will be analysed by tracking their attention and human-machine
-      interactions and comparing them to the tasks that need solving as assessed by the artificial
-      situational awareness system. Adaptable support will then be provided either in solving the
-      task they are currently focused on or solving an unrelated task autonomously. This will allow
-      ATCOs to maintain their skills and expertise while preventing a shift towards supervisory
-      control that has been demonstrated to undermine human capability to take-over in situations
-      with degraded automation. A goal of the adaptable and human-aware system is to maintain ATCOs
-      in an active role, to train their skills and expertise on the job while selectively using
-      higher levels of automation to augment capacity. ATCOs are supported in their tasks rather
-      than substituted by automation. It is expected that ATCOs can handle high-complexity scenarios
-      when assisted by an attention-aware support system. ATCO workload is expected to decrease with
-      the use of support functions.
+    en: AWARE, coordinated by FTTS, aimed to let AI anticipate controllers' needs by understanding their intent
+      and situation awareness (including eye-tracking). The artificial situational awareness (ASA) system was integrated
+      with Tern's Polaris ATM system and tested in advisory, execution and always-execution modes against unassisted
+      control, in en-route traffic up to very high complexity.
 summary:
   short:
-    en: The goal of the project is to enable human-machine collaboration by using an artificial
-      situational awareness system which is enabling AI to anticipate and respond to human needs by
-      understanding human intent and goals. While humans are extensively trained to understand
-      the...
-flagships: []
+    en: AWARE showed that an AI assistant can support controllers in very complex en-route traffic without loss
+      of throughput and with some fuel savings. The validations were held at LFV's research centre in Malmö with
+      Swedish airspace scenarios.
+  long:
+    en: Four exercises – a concept workshop and human-in-the-loop simulations – ran on the Polaris platform at LFV.
+      The ASA system was stable and integrated reliably; controllers kept the same throughput in all support modes
+      under very high complexity, and all assisted modes reduced average CO2 and fuel burn compared with no support,
+      most in always-execution mode. Effects differed by mode and performance area without a uniform trend towards
+      more automation being better.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €218,000). **The validation exercises were conducted at LFV**,
+    with the ASA system integrated with the ATC simulator at **LFV's R&D centre in Malmö in February 2026**, using
+    Swedish airspace (Malmö ACC/ESMM) scenarios. LFV controllers took part (e.g. in the concept workshop with IFATCA
+    and UkSATSE controllers), and LFV contributed to the intent-to-task mapping and dissemination.
+conclusions:
+  overall:
+    en: AI with artificial situational awareness can be integrated without harming capacity and with environmental
+      gains, but more automation is not automatically better – each support mode has different effects.
+  worked:
+  - point:
+      en: No loss of throughput even in very high complexity.
+    why:
+      en: All ASA support modes kept traffic handling identical to the unassisted baseline.
+  - point:
+      en: Fuel burn and CO2 decreased with AI support.
+    why:
+      en: All assisted groups reduced average emissions, most in always-execution mode.
+  - point:
+      en: Integration at LFV in Malmö went smoothly.
+    why:
+      en: Remote integration sessions before the on-site setup meant smoke tests passed immediately.
+  did_not_work:
+  - point:
+      en: No clear trend that more automation gives more benefit.
+    why:
+      en: Results differed between support modes and performance areas.
+  - point:
+      en: Cost-efficiency gains could not be measured.
+    why:
+      en: The fixed traffic sample and run length did not allow differences in flights per controller-hour.
+  recommendations:
+  - en: Further investigate which support mode suits which task and traffic situation, and how to avoid out-of-the-loop
+      effects.
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Exploratory research towards TRL2.
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '4.2'
+  rationale:
+    en: SDO 4.2 covers automation support such as attention guidance for controllers; AWARE's intent-aware AI assistant
+      is a next step of this.
+cp1: []
+development_priorities:
+- IR-3-06
+- IR-3-02
+builds_on: []
+related: []
+documents:
+- title: Exploratory Research Report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52fbfc201&appId=PPGMS
+  language: en
+- title: Report on Integration of the Improved ASA System with ATC Simulator (Malmö)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52c70ae34&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101167442
+- https://cordis.europa.eu/project/id/101167442
+- AWARE Exploratory Research Report (ed. 01.00)
+- AWARE Report on Integration of the Improved ASA System with ATC Simulator
+last_verified: '2026-11-30'

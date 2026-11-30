@@ -1,42 +1,84 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114820.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101114820.json.
+
 id: hypersolver
-draft: true
 acronym: HYPERSOLVER
 title:
-  en: Artificial Intelligence controller able to manage Air traffic Control (ATC) and Air Traffic Flow
-    Management (ATFM) within a single framework
+  en: HYPERSOLVER – an AI controller for ATC and ATFM in one framework
 status: completed
 period:
-  start: 2023-06-01
-  end: 2025-11-30
+  start: '2023-06-01'
+  end: '2025-11-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Exploratory Research (2022)
-    grant_id: "101114820"
+- funder: sesar-ju
+  programme: SESAR 3 – Exploratory Research (2022)
+  grant_id: '101114820'
 description:
   short:
-    en: Air Traffic Flow Management (ATFM) is the problem of adjusting the traffic demand in each
-      traffic volume using ATFM measures so that aircraft can be safely separated during the
-      subsequent Air Traffic Control (ATC) process. On the other hand, ATC officers (ATCOs) give
-      different...
+    en: SESAR 3 exploratory research project testing an AI (deep reinforcement learning) "HyperSolver" that handles
+      air traffic flow management and air traffic control together, from density management to conflict resolution.
   long:
-    en: Air Traffic Flow Management (ATFM) is the problem of adjusting the traffic demand in each
-      traffic volume using ATFM measures so that aircraft can be safely separated during the
-      subsequent Air Traffic Control (ATC) process. On the other hand, ATC officers (ATCOs) give
-      different aircraft heading, speed, and flight level change instructions to separate them in
-      flight. Both ATFM and ATC problems have been subject of research during decades, however, all
-      previous works addressed the ATFM and ATC problems independently. The project aims to develop
-      an HyperSolver based on advanced Artificial Intelligent Reinforcement Learning method with
-      continuous reassessment and dynamic updates, i.e. an holistic solver from end-to-end, covering
-      the whole process to manage, density of aircraft, complexity of trajectories, interactions
-      (potential conflict in Dynamic Capacity Balancing timeframe) of trajectories, conflict of
-      trajectories at medium-term and conflict of trajectories at short-term.
+    en: ATFM and ATC have traditionally been treated separately. HYPERSOLVER, coordinated by NeoMetSys, developed
+      an end-to-end AI solver based on deep reinforcement learning that continuously reassesses traffic – managing
+      density and complexity, potential conflicts in the DCB timeframe, and tactical separation – together with
+      a human–AI teaming model and a "Hypersolver Playbook" for controllers and supervisors.
 summary:
   short:
-    en: Air Traffic Flow Management (ATFM) is the problem of adjusting the traffic demand in each
-      traffic volume using ATFM measures so that aircraft can be safely separated during the
-      subsequent Air Traffic Control (ATC) process. On the other hand, ATC officers (ATCOs) give
-      different...
-flagships: []
+    en: HYPERSOLVER showed that a combined AI for flow management and control is viable in low to medium complexity,
+      but not yet in dense traffic. LFV led the exploratory research report and provided controllers for the real-time
+      simulation.
+  long:
+    en: A real-time simulation of en-route airspace over Germany, Benelux, Denmark, part of Sweden and France, with
+      LFV and EUROCONTROL controllers and supervisors, found the concept well structured and operationally viable
+      in low to medium complexity, with clear roles between humans and AI. Performance, robustness and scalability
+      degraded markedly in high traffic, the AI's action space was limited and transparency insufficient, and controllers
+      rated acceptability as moderate.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €275,000), **lead author of the Exploratory Research Report**,
+    and provided **air traffic controllers for the real-time simulation**, together with EUROCONTROL.
+conclusions:
+  overall:
+    en: 'An integrated AI for flow management and control is a promising concept but far from operational: it needs
+      better scalability, robustness and transparency before controllers can trust it.'
+  worked:
+  - point:
+      en: The concept was viable in low to medium complexity.
+    why:
+      en: Roles, responsibilities and interfaces between controllers and AI were clearly documented and operational
+        acceptability was demonstrated in less complex scenarios.
+  did_not_work:
+  - point:
+      en: Performance degraded significantly in dense, complex traffic.
+    why:
+      en: The deep reinforcement learning modules had a restricted action space and limited robustness at scale.
+  - point:
+      en: Controllers' acceptance was moderate.
+    why:
+      en: They asked for more transparency, workload balancing and ergonomic improvements; the Playbook and teaming
+        model were not mature enough to recommend.
+  recommendations:
+  - en: Improve AI transparency, scalability and robustness before higher-density testing.
+trl:
+  start: 1
+  end: 2
+  note:
+    en: TRL2 ongoing (exploratory research).
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- IR-3-02
+- IR-3-04
+builds_on: []
+related: []
+documents:
+- title: HYPERSOLVER Exploratory Research Report (ERR)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e667f8c&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101114820
+- https://cordis.europa.eu/project/id/101114820
+- HYPERSOLVER Exploratory Research Report (ed. 01.00)
+last_verified: '2026-11-30'

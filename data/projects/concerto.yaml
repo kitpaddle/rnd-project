@@ -1,56 +1,102 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114785.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101114785.json.
+
 id: concerto
-draft: true
 acronym: CONCERTO
 title:
-  en: dynamicC cOllaboration to geNeralize eCo-friEndly tRajecTOries
+  en: CONCERTO – Dynamic Collaboration to Generalise Eco-friendly Trajectories
 status: completed
 period:
-  start: 2023-07-01
-  end: 2026-06-30
+  start: '2023-07-01'
+  end: '2026-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2022)
-    grant_id: "101114785"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2022)
+  grant_id: '101114785'
 description:
   short:
-    en: '"CONCERTO aims to provide the means to maximize the opportunities for CO2 reduction and to
-      introduce non-CO2 impact management in daily operations. The goal is to reach TRL6 processes
-      and tools that allow the ecosystem to achieve more eco-friendly trajectories and thus
-      higher...'
+    en: SESAR 3 industrial research project on reducing aviation's climate impact in daily operations – both CO2
+      and non-CO2 effects such as contrails – without major changes to legacy ATM and airline systems.
   long:
-    en: >-
-      "CONCERTO aims to provide the means to maximize the opportunities for CO2 reduction and to
-      introduce non-CO2 impact management in daily operations. The goal is to reach TRL6 processes
-      and tools that allow the ecosystem to achieve more eco-friendly trajectories and thus higher
-      climate impact reduction without requiring major changes on legacy ATM and airlines systems.  
-
-      To do so, two specific objectives are declined for CONCERTO. The first one focuses on CO2
-      emissions reduction when the second one introduces non-CO2 climate impact reduction mitigation
-      means. Finally, as CONCERTO is a data driven project, generating data on CO2 and non-CO2
-      effects and opportunities at TMA, ATSU and possibly network level, the project presents the
-      opportunity to contribute to the improvement of european environmental performances
-      dashboards.
-
-      Ambition #1- Keep the pace on CO2 emissions reduction, integrate Green ATC capacity in ATM
-      processes, with the appropriate level of automation, and support ATM actors in balancing
-      permanently regularity and environmental performance at local and network level. 
-
-      Ambition #2- By leveraging state-of-the-art climate science, allow ATM actors to take their
-      “eco-responsibility” to the next level 
-
-      Ambition #3- Strengthen cooperation, anticipation and exchange of information between NM, Air
-      Traffic Control, Airlines and Flight Planning Service providers. 
-
-      Ambition #4- Demonstrate that mitigation measures such as the eco-friendly orchestrator and
-      ECHO area avoidance concepts can be deployed progressively at network level, in close
-      connection with scientific progress"
+    en: 'CONCERTO, led by Thales, pursued two ambitions: keep reducing CO2 emissions, and introduce management of
+      non-CO2 climate effects (contrails, NOx) in daily operations, generating data for European environmental dashboards.
+      Solution 2 (SESAR solution 405), "Traffic Flow Optimizer based on Total Climate Effect", optimises flight
+      trajectories for CO2 and non-CO2 effects with weather forecasts and climate models, while respecting sector
+      capacities and complexity, in a pre-tactical collaborative process between airspace users and ANSP flow management
+      positions.'
 summary:
   short:
-    en: '"CONCERTO aims to provide the means to maximize the opportunities for CO2 reduction and to
-      introduce non-CO2 impact management in daily operations. The goal is to reach TRL6 processes
-      and tools that allow the ecosystem to achieve more eco-friendly trajectories and thus
-      higher...'
-flagships: []
+    en: CONCERTO showed that climate-optimised re-routing can cut total climate impact by about 22% per rerouted
+      flight with a fuel penalty of under 1%. LFV took part, with a shadow-mode exercise covering Malmö ACC among
+      the north-European ANSPs.
+  long:
+    en: Five exercises – fast-time simulations, shadow-mode trials at flight plan providers and ANSPs, and a live
+      trial – took Solution 2 to TRL4 (target was TRL6). Fuel burn per rerouted flight rose by only about 0.75%,
+      while non-CO2 CO2-equivalent fell by 25% and total CO2-equivalent by 22% per rerouted flight (2.2% fleet-wide),
+      with negligible effects on flight time, cost, capacity and complexity; flow managers saw no workload increase.
+      A live trial failed because requested flight-level changes were refused due to airspace constraints.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €129,000) and co-author of the Solution 2 validation report, within
+    a group of north-European ANSPs (Borealis alliance members). A shadow-mode exercise covered **Malmö ACC (ESMM)**
+    together with Estonian airspace with two flow management positions, and capacity checks confirmed that climate-optimised
+    flows stayed within declared capacity for Malmö and Copenhagen.
+conclusions:
+  overall:
+    en: Climate-optimised trajectories are technically feasible and fit ANSP and airline workflows, with large non-CO2
+      benefits at small fuel cost – but real operations need airspace flexibility to accept the changes.
+  worked:
+  - point:
+      en: Total climate impact fell substantially at a small fuel cost.
+    why:
+      en: About –22% total CO2-equivalent per rerouted flight with +0.75% fuel, using contrail and climate-change-function
+        models with weather forecasts.
+  - point:
+      en: No impact on capacity or controller/FMP workload.
+    why:
+      en: Optimised flows remained within declared sector capacity (e.g. Malmö, Copenhagen) and FMPs reported clear
+        roles and adequate support.
+  did_not_work:
+  - point:
+      en: The live airline trial was unsuccessful.
+    why:
+      en: Requested flight-level changes were not accepted because of airspace constraints.
+  - point:
+      en: Target TRL6 was not reached (TRL4).
+    why:
+      en: Exercises were limited in scope – few FMPs, standard sectorisation, few eligible flights and contrail
+        conditions.
+  recommendations:
+  - en: Continue towards TRL6 with wider geographical scope and operational acceptance of climate-driven level changes.
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Solution 2 (405) TRL2 → TRL4 (target TRL6 not reached).
+flagships:
+- green-deal
+- capacity-dynamic-airspace
+sesar_solutions:
+- id: CONCERTO 0405
+  maturity:
+    start: TRL2
+    end: TRL4
+sdo_assessed:
+- action: '5.3'
+  solution: CONCERTO 0405
+  rationale:
+    en: SDO 5.3 targets optimising the environmental performance of the network through dynamic flow constraints;
+      climate-optimised flow management directly serves this.
+cp1: []
+development_priorities:
+- IR-3-07
+- FR-1
+builds_on: []
+related: []
+documents:
+- title: VALR (Solution 2) – climate-optimised traffic flows
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e532745cd9&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101114785
+- https://cordis.europa.eu/project/id/101114785
+- CONCERTO Solution 2 VALR (ed. 3.0)
+last_verified: '2026-11-30'

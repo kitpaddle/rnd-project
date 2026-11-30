@@ -1,53 +1,82 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101166935.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101166935.json.
+
 id: deepflow
-draft: true
 acronym: DeepFlow
 title:
-  en: enabled Dynamic Air Traffic Flow Configuration for Flow-Centric Airspace Management
+  en: DeepFlow – Dynamic Air Traffic Flow Configuration for Flow-Centric Airspace Management
 status: ongoing
 period:
-  start: 2024-09-01
-  end: 2027-02-28
+  start: '2024-09-01'
+  end: '2027-02-28'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Exploratory Research (2023)
-    grant_id: "101166935"
+- funder: sesar-ju
+  programme: SESAR 3 – Exploratory Research (2023)
+  grant_id: '101166935'
 description:
   short:
-    en: Facing the air traffic growth and the challenges in balancing air traffic between geographical
-      sectors, the air traffic control paradigm is shifting from local sector-based solutions to
-      cross-border flow-based approaches. Such flow-centric approaches can be promising to...
+    en: SESAR 3 exploratory research project shifting flow and capacity management from sector hotspots to cross-border
+      traffic flows, with flow detection, monitoring, prediction and dynamic reconfiguration.
   long:
-    en: >-
-      Facing the air traffic growth and the challenges in balancing air traffic between geographical
-      sectors, the air traffic control paradigm is shifting from local sector-based solutions to
-      cross-border flow-based approaches. Such flow-centric approaches can be promising to overcome
-      the scalability limits of geographical sectors and optimize the traffic at a regional level.
-      Under this paradigm, this project proposes to develop a dynamic air traffic flow configuration
-      method to assess, predict, manage, and optimize the evolving air traffic flows to enable more
-      efficient flow-centric ATFCM and airspace management. 
-
-
-      To realize this, first, a flow-pattern extraction module will be developed to identify the
-      major air traffic flows and to characterize the traffic flow structure. Second, with the
-      identified traffic flow pattern, a flow monitor module will be developed to observe the
-      evolution of major traffic flows, such as flow density, flow rate, and flow interactions,
-      integrating as well weather and environmental impact key performance indicators. Third, with
-      the monitored traffic flow data, a traffic flow assessment module will be designed to measure
-      the congestion and flow/capacity imbalance in the airspace, followed by a flow prediction
-      module to provide forecasts of the future air traffic flow features. The fifth module, traffic
-      flow configuration, will investigate the dynamic flow management strategies, such as flow
-      merge and split and flow regulation, based on the flow assessment/prediction outcome. This
-      last module will allow for installation of Flow Regulation Gates to monitor flow interactions
-      and to regulate flights according to flow capacity. An integration of these modules into a
-      flow-centric airspace management framework can pave the way to the dynamic airspace
-      management. Finally, all the developments will be integrated into an innovative platform to
-      validate the concept and methods proposed by the project.
+    en: DeepFlow, coordinated by CRIDA, develops modules to extract major traffic flows, monitor and predict their
+      evolution, and configure airspace and regulations around flows rather than geographic sectors, giving the
+      Network Manager and local traffic managers network-wide "flow objects" and an HMI using ground delay and dynamic
+      rerouting.
 summary:
   short:
-    en: Facing the air traffic growth and the challenges in balancing air traffic between geographical
-      sectors, the air traffic control paradigm is shifting from local sector-based solutions to
-      cross-border flow-based approaches. Such flow-centric approaches can be promising to...
-flagships: []
+    en: DeepFlow reached TRL1 for flow-centric flow management in a South-West European validation. LFV is a partner;
+      its specific tasks are not described in the public documents.
+  long:
+    en: A human-in-the-loop laboratory simulation with Network Manager and local traffic manager participants for
+      Madrid, Bordeaux and Paris ACCs, combined with fast-time comparison against current hotspot-based practice
+      on summer 2023 traffic, confirmed the operational feasibility of the concept at TRL1. The project runs until
+      February 2027.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €107,000). The public documents do not describe LFV-specific tasks;
+    the validation focused on South-West European airspace.
+conclusions:
+  overall:
+    en: Early evidence suggests flow-centric management is feasible; the project is still running.
+  worked:
+  - point:
+      en: Flow-centric management was operationally feasible at TRL1.
+    why:
+      en: Operators could detect, monitor and regulate flows in the prototype, and fast-time results supported network-wide
+        effects.
+  did_not_work:
+  - point:
+      en: No documented LFV contribution yet.
+    why:
+      en: The validation scope was South-West Europe.
+  recommendations:
+  - en: Mature flow detection and dynamic reconfiguration towards higher TRL.
+trl:
+  start: 1
+  end: 1
+  note:
+    en: TRL0 → TRL1.
+flagships:
+- capacity-dynamic-airspace
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '3.1'
+  rationale:
+    en: Dynamic, flow-centric airspace configuration is a future evolution of SDO 3.1 dynamic airspace configuration.
+cp1: []
+development_priorities:
+- IR-3-05
+builds_on: []
+related: []
+documents:
+- title: DeepFlow exploratory research report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53320fd8d&appId=PPGMS
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: LFV has a share (~€107k) but no visible role in the public documents. What is LFV doing in DeepFlow?
 sources:
-  - https://cordis.europa.eu/project/id/101166935
+- https://cordis.europa.eu/project/id/101166935
+- DeepFlow Exploratory Research Report
+last_verified: '2026-11-30'
