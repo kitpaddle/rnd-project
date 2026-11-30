@@ -1,9 +1,9 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874477.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874477.json.
+
 id: pj02-w2-aart
-draft: true
 acronym: PJ02-W2 AART
 title:
-  en: Airport airside and runway throughput
+  en: Airport Airside and Runway Throughput
 status: completed
 period:
   start: 2019-12-01
@@ -12,57 +12,128 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874477"
+
 description:
   short:
-    en: "To improve the efficiency and resilience of arrival and departure operations at capacity
-      constrained airports and access to secondary airports, the project will addresses human,
-      technical, procedural and performance aspects of the following proposed improvements:
-      •\tAdvanced..."
-  long:
     en: >-
-      To improve the efficiency and resilience of arrival and departure operations at capacity
-      constrained airports and access to secondary airports, the project will addresses human,
-      technical, procedural and performance aspects of the following proposed improvements: 
+      SESAR 2020 Wave 2 project improving the efficiency and resilience of arrivals and departures at busy
+      airports and access to secondary airports – advanced curved GNSS procedures, refined separation minima,
+      low-visibility access and digital surface management.
+  long:
+    en: |
+      AART, led by EUROCONTROL with some fifty-five partners, continued PJ02 EARTH across many solutions in
+      four areas:
 
-      •	Advanced geometric GNSS based procedures in the TMA
+      - **Advanced geometric GNSS-based procedures in the TMA** – including **Solutions PJ.02-W2-04.1/2/3**:
+        advanced curved approaches using barometric altitude with an ATC spacing support tool (04.1), advanced
+        curved departures with fixed-radius turns right after take-off (04.2), and curved approaches using
+        geometric (GNSS) altitude (04.3) – aiming at continuous descents, less fuel, emissions and noise while
+        keeping runway throughput.
+      - **Evolution of separation minima** for increased runway throughput (wake, runway occupancy), with
+        controller support tools.
+      - **Improved access to secondary airports** in low visibility (alternative ground surveillance, enhanced
+        and synthetic vision, LPV-200).
+      - **Digital evolution of integrated surface management** (A-SMGCS routing and guidance, runway safety nets).
 
-      The project will enhance TMA efficiency using more GNSS and advanced PBN curved for arrival
-      and departure operations. Development of new support tools for ATC and airspace design
-      concepts will enable greater usage of CDO.
-
-      •	Evolution of separation minima for increased runway throughput
-
-      The project will refine separation minima as a function of the operational conditions. The
-      most constraining minima (wake, runway occupancy,...) to be applied will be determined and
-      ATCO support tool further developed for better separations delivery including separation
-      delegation to the flight crew.
-
-      •	Improved access to secondary airports
-
-      The project will enhance availability and accessibility of airports with limited
-      infrastructure in low visibility conditions. Alternative Ground Surveillance will increase
-      runway safety and will include both ATC and A-FIS requirements as a more cost-efficient and
-      flexible ATS provision. From an airborne perspective, Enhanced Flight Vision System and
-      Synthetic Vision Guidance System, Combined Vision System and LPV-100 capability will enable
-      approach and landing.
-
-      •	Digital evolution of integrated surface management
-
-      The extension of the A-SMGCS routing functions will improve tactical conflict management in
-      the taxi phase. Optimised Routing and planning will deliver more accurate taxi times, improve
-      predictability, minimize delays and ATCO's workload. Automation, A-CDM and Datalink will
-      support conflict management.
-
-      •	Safety support tools for avoiding runway excursions
-
-      The project will aim to detect, prevent and alert on risks of runway excursions by
-      synchronising air-ground information exchange about runway surface condition.
 summary:
   short:
-    en: "To improve the efficiency and resilience of arrival and departure operations at capacity
-      constrained airports and access to secondary airports, the project will addresses human,
-      technical, procedural and performance aspects of the following proposed improvements:
-      •\tAdvanced..."
-flagships: []
+    en: >-
+      AART matured a broad set of airport and TMA solutions, several of which are now in the ATM Master Plan's
+      SDO 1 and 2. LFV/COOPANS led the controller real-time simulation in Malmö for advanced curved approaches
+      and departures (Solutions 04.1–04.3), which reached V2 maturity.
+  long:
+    en: |
+      Solutions 04.1, 04.2 and 04.3 moved from V1 to full V2 through four exercises: an ATC real-time
+      simulation led by LFV/COOPANS, cockpit simulations by EUROCONTROL (Lufthansa training centre) and Thales
+      Avionics (ATR-72 with real avionics), and a fast-time simulation of curved departures by Swedavia. Geometric
+      (GNSS) altitude approaches were judged useful – independent of temperature, unambiguous for coordination,
+      predictable and supportive of continuous descent – and technically feasible, though cockpit display of
+      geometric versus barometric altitude remained to be settled.
+
+      Across the project, other solutions such as runway safety nets for controllers (21.1) and advanced RNP
+      approaches (14.2, 14.3, 14.5) reached V3 and are listed under SDO 1.1 and 2.5 respectively.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €590,000) as LFV/COOPANS.
+
+    - **Lead of EXE-02.04-V2-VALP-RTS1** (May 2022, **Malmö**, COOPANS/LFV–Thales industrial platform), with
+      Thales and Swedavia: a controller real-time simulation of mixed curved and straight-in approaches with an
+      ATC spacing support tool (04.1), new curved SID designs (04.2) and approaches with geometric vertical
+      guidance from the ATC perspective (04.3), assessing operational feasibility, safety and human
+      performance, with associated workshops.
+    - Contributing partner in the EUROCONTROL cockpit simulation (RTS2) and the Swedavia fast-time simulation of
+      curved departures (FTS3); co-author of the solutions' concept, safety and human performance documents.
+
+conclusions:
+  overall:
+    en: >-
+      Advanced curved and geometric-altitude procedures in the TMA are useful and feasible and reached V2, with
+      benefits for continuous descent, fuel and noise. Before V3, the cockpit presentation and controller
+      interaction with geometric altitude need to be settled, and regulatory acceptance obtained.
+  worked:
+    - point: { en: "Geometric (GNSS) altitude approaches were judged useful by pilots and controllers." }
+      why: { en: "They do not depend on temperature, remove ambiguity in coordination, give a repeatable and predictable profile, reduce workload and support continuous descent and greener operations." }
+    - point: { en: "The baro-to-geometric transition worked smoothly and was technically feasible." }
+      why: { en: "Guidance, sensors and transition functioned as planned, and abnormal situations and failures were handled without extra workload." }
+    - point: { en: "All three curved-procedure solutions reached full V2." }
+      why: { en: "Ground (LFV/COOPANS), cockpit (EUROCONTROL, Thales) and airport (Swedavia) aspects were validated in complementary exercises." }
+  did_not_work:
+    - point: { en: "The proposed new cockpit concept found no consensus." }
+      why: { en: "The Thales cockpit display was judged too disruptive; pilots preferred to keep barometric altitude on the main altimeter with geometric vertical guidance." }
+    - point: { en: "Controller interaction must still use barometric altitude." }
+      why: { en: "For safe situational awareness in congestion or abnormal situations, clearances (e.g. level-offs, go-arounds) remain barometric, which limits how far the geometric concept can go today." }
+  recommendations:
+    - { en: "Explore HMI options for indicating geometric vertical guidance to controllers, and re-evaluate airspace and procedure design with the Wave 2 learnings." }
+    - { en: "Simulate abnormal and faulted conditions and a higher share of geometric approaches; seek regulatory acceptance." }
+    - { en: "Design a new cockpit prototype showing barometric altitude with geometric vertical guidance for V3." }
+
+trl:
+  start: 2
+  end: 4
+  note: { en: "Solutions 04.1, 04.2, 04.3: V1 → V2." }
+
+flagships: [connected-automated-atm, green-deal, air-ground-integration]
+
+sesar_solutions:
+  - id: PJ.02-W2-04.1
+    maturity: { start: V1, end: V2 }
+  - id: PJ.02-W2-04.2
+    maturity: { start: V1, end: V2 }
+  - id: PJ.02-W2-04.3
+    maturity: { start: V1, end: V2 }
+
+sdo_assessed:
+  - action: "2.5"
+    solution: PJ.02-W2-04.1
+    rationale:
+      en: >-
+        SDO 2.5 covers optimised descent and advanced approach procedures to reduce environmental impact around
+        airports. Curved GNSS approaches with continuous descent and a controller spacing tool are part of this
+        family of procedures (cf. PJ.02-W2-14.2/14.3/14.5 listed under 2.5).
+
+cp1: [AF1]
+development_priorities: [IR-3-07, IR-3-08]
+
+builds_on:
+  - project: pj02-earth
+    how:
+      en: Solutions 04.1–04.3 split and mature the curved-approach concept (OI AOM-0607) brought to V1 by PJ02-11 in Wave 1.
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc7b21c3&appId=PPGMS
+    language: en
+  - title: Solutions PJ.02-W2-04.1, 04.2 and 04.3 V2 Data Pack (incl. the LFV/COOPANS Malmö simulation)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fb887ef7&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/874477
+  - "PJ.02-W2-04.1/2/3 VALR (01.00.00)"
+  - "PJ.02-W2-04.1/3 SPR-INTEROP/OSED Parts I–V"
+last_verified: 2026-11-30
