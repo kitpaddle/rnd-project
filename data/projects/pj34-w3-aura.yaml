@@ -1,50 +1,95 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101017521.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101017521.json.
+
 id: pj34-w3-aura
-draft: true
 acronym: PJ34-W3 AURA
 title:
-  en: PJ34-W3 AURA “ATM U-SPACE INTERFACE”
+  en: AURA – ATM U-space Interface
 status: completed
 period:
-  start: 2021-01-01
-  end: 2023-06-30
+  start: '2021-01-01'
+  end: '2023-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 3
-    grant_id: "101017521"
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 3
+  grant_id: '101017521'
 description:
   short:
-    en: The global objective of AURA is to lay the foundations for the integration of the new entrants
-      in current and future air traffic environment, developing the required concept of operations
-      and validating U-space services information exchanges with ATM systems. In order to...
+    en: 'SESAR 2020 Wave 3 project laying the foundations for integrating drones and other new entrants with ATM:
+      the concept of operations and SWIM-based information exchange between U-space services and ATM.'
   long:
-    en: >-
-      The global objective of AURA is to lay the foundations for the integration of the new entrants
-      in current and future air traffic environment, developing the required concept of operations
-      and validating U-space services information exchanges with ATM systems. In order to achieve
-      this objective, all relevant stakeholders (drone operators, U-space service providers, data
-      services providers, ATM providers and authorities) will be included during the project
-      development and throughout its lifetime.
-
-
-      AURA project will identify the requirements for U-space information exchange with ATM through
-      SWIM and will validate a set of selected U-space services, developing the service definition
-      for the SWIM candidate services. Secondly, it will  define a novel Collaborative ATM-U-space
-      Concept of Operations (ConOps) for drones in a fully collaborative environment with ATM that
-      go beyond the existing concepts developed for a U-space and will validate these new concepts. 
-
-
-      AURA project will contribute to enable the development of Very Low Level (VLL) markets,
-      allowing the introduction of new actors in a safe, harmonized, sustainable and efficient way
-      and compatible with current ATM environment. Also, the project will contribute to avoid the
-      segregation of the airspace and increase the interoperability. AURA will provide inputs for
-      the current regulatory and standardization initiatives regarding U-space with a high
-      involvement of external stakeholders through an Advisory Board.
+    en: AURA, led by Indra, involved drone operators, U-space service providers, data service providers, ATM providers
+      and authorities. It identified requirements for U-space–ATM information exchange through SWIM and validated
+      selected U-space services. Solution 2 addressed collaborative interfaces between ATM and U-space, including
+      dynamic airspace reconfiguration (DAR) and handling of manned aircraft in urgency, VFR incursions and intrusions
+      into U-space airspace.
 summary:
   short:
-    en: The global objective of AURA is to lay the foundations for the integration of the new entrants
-      in current and future air traffic environment, developing the required concept of operations
-      and validating U-space services information exchanges with ATM systems. In order to...
-flagships: []
+    en: AURA took the ATM–U-space interface concept to its first maturity steps, later continued in ENSURE. LFV
+      contributed with Linköping University's and LFV's "UTM City" platform and operational controllers in an exercise
+      on urgent and intruding manned traffic.
+  long:
+    en: Exercise 6 of Solution 2, led by SINTEF with LFV, used the UTM City real-time visualisation platform with
+      three operative controllers and a UAM safety expert to explore urgent corridors for manned flights (e.g. HEMS),
+      VFR incursions and manned aircraft intruding U-space airspace near an airfield in an urban control zone. Experts
+      highlighted increased workload and need for easy, automated HMI for urgent DAR requests, and the need for
+      clearer responsibilities for the DAR manager. The concept continued to TRL7 in ENSURE.
+lfv_role:
+  en: LFV was a partner (EU contribution approx. €174,000). In Solution 2, **exercise 6 (led by SINTEF, with LFV)**
+    used **UTM City, a simulation platform developed by Linköping University and LFV**, with three operational controllers
+    and a UAM safety expert assessing urgent manned flights, VFR incursions and intrusions into U-space airspace
+    in a control zone – referencing today's HEMS load at Bromma.
+conclusions:
+  overall:
+    en: AURA showed that ATM and U-space must be tightly linked through automated interfaces, especially for urgent
+      situations; it set the concept that ENSURE later took to TRL7.
+  worked:
+  - point:
+      en: UTM City made future mixed traffic tangible for controllers.
+    why:
+      en: Interactive visualisation on touch tables let controllers and experts explore U-space scenarios and their
+        resilience quickly.
+  did_not_work:
+  - point:
+      en: Workload and responsibilities in urgent situations were unresolved.
+    why:
+      en: Controllers expected higher workload and data-entry needs; the "grey area" taken by the DAR manager needed
+        clearer definition, and how to automate urgent DARs was not answered.
+  recommendations:
+  - en: Provide an automated, easy-to-use HMI for urgent DAR requests and consider predetermined volumes on commonly
+      flown routes.
+  - en: Plan migration to high U-space traffic gradually, considering timing and economics.
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Solution 2 to V1.
+flagships:
+- u-space-uam
+sesar_solutions:
+- id: PJ34-W3-02
+  maturity:
+    start: V0
+    end: V1
+sdo_assessed:
+- action: '10.3'
+  rationale:
+    en: AURA defined the ATM–U-space interface and DAR that ENSURE matured to TRL7 (ENSURE 0394/0395, listed under
+      SDO 10.3).
+cp1: []
+development_priorities:
+- IR-6-01
+builds_on: []
+related: []
+documents:
+- title: Final Project Report
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd70b8dc&appId=PPGMS
+  language: en
+- title: PJ34 Solution 2 V1 Data Pack
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fde6a1ca&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101017521
+- https://cordis.europa.eu/project/id/101017521
+- 'AURA Solution 2 VALR (D3.2.090), Appendix F: Exercise 6'
+last_verified: '2026-11-30'

@@ -1,62 +1,64 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114697.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101114697.json.
+
 id: echo-2
-draft: true
 acronym: ECHO 2
 title:
-  en: "European Concept for Higher Altitude Operations Phase 2: Towards the integration between Air
-    Traffic Management and Higher Altitude Operations"
+  en: ECHO 2 – European Concept for Higher Altitude Operations, Phase 2
 status: ongoing
 period:
-  start: 2023-09-01
-  end: 2026-12-31
+  start: '2023-09-01'
+  end: '2026-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2022)
-    grant_id: "101114697"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2022)
+  grant_id: '101114697'
 description:
   short:
-    en: The European airspace above FL550 is expected to become an area where operations will
-      significantly expand as a result of increased new entrants presence representing both aviation
-      and space domains, with estimated business values in the order of  billions of euros per
-      year...
+    en: SESAR 3 exploratory project (2023–2026) integrating higher altitude operations above FL550 – stratospheric
+      platforms, supersonic aircraft and space launches – with European ATM.
   long:
-    en: >-
-      The European airspace above FL550 is expected to become an area where operations will
-      significantly expand as a result of increased new entrants presence representing both aviation
-      and space domains, with estimated business values in the order of  billions of euros per
-      year. 
-
-      The European Air Traffic Management (ATM) system, including ATC’s operational procedures and
-      systems, needs  modernization and adaptation to allow seamless integration of Higher Altitude
-      Operations (HAO) because of vastly different characteristics of vehicles and associated
-      operational, safety and performance requirements.
-
-      ECHO-2 will build on the deliverables of the ECHO (European Concept of Higher airspace
-      Operations) project, starting from the Concept of Operations, to propose validated solutions
-      paving the way towards the operational integration of HAO in ATM, on three directions:
-
-      - Space Launch Real Time Monitoring Module and associated working station for the European ATM
-      Network Manager for increased situational awareness at Network level, supporting Air Traffic
-      Flow Management as well as crisis and contingency management. 
-
-      - Procedural Package covering specific ground and air-ground operational integration issues
-      (including for communications, navigation and surveillance means) associated with the
-      integration of High-Altitude Platform Systems (HAPS) operations into ATM
-
-      - Procedural Package covering specific ground and air-ground operational integration issues
-      (including for communications, navigation and surveillance means) associated with the
-      integration of supersonic, hypersonic and suborbital vehicles operations into ATM.
-
-      These solutions will propose all the elements needed by the European ATM Network operational
-      stakeholders for a rapid, harmonized and cost-effective implementation of a European approach
-      towards the integration between ATM and HAO, at TRL6 maturity. They will also include
-      assessments of potential specific related standardization and regulatory activities.
+    en: Airspace above FL550 is expected to see significant new activity from aviation and space actors. ECHO 2,
+      coordinated by EUROCONTROL, builds on the first ECHO concept of operations for higher airspace, adding real-time
+      monitoring of space launches and packages for ground and air–ground operational integration, including CNS
+      studies and flight trials, and integration with the Network Manager.
 summary:
   short:
-    en: The European airspace above FL550 is expected to become an area where operations will
-      significantly expand as a result of increased new entrants presence representing both aviation
-      and space domains, with estimated business values in the order of  billions of euros per
-      year...
-flagships: []
+    en: Ongoing follow-up of ECHO on integrating higher-airspace operations with ATM. LFV is a partner; public results
+      are not yet available.
+  long:
+    en: The project runs until December 2026; its CNS studies and flight trials are the basis for SCAN.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €328,000). The public material (project website) lists LFV among
+    the partners but does not yet describe LFV-specific tasks.
+conclusions:
+  pending: true
+trl:
+  start: 1
+  end: 3
+  note:
+    en: Exploratory research; targets to be confirmed.
+flagships:
+- air-ground-integration
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- AR-1
+- IR-3-09
+builds_on: []
+related: []
+documents:
+- title: External website (higherairspace.eu)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51d2baa1f&appId=PPGMS
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: LFV has a substantial share (~€328k) but no public description of its tasks. What does LFV do in ECHO 2
+      (e.g. Esrange/Kiruna space launches)?
 sources:
-  - https://cordis.europa.eu/project/id/101114697
+- https://cordis.europa.eu/project/id/101114697
+- https://higherairspace.eu/
+last_verified: '2026-11-30'

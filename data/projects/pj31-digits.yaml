@@ -1,65 +1,105 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/731818.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/731818.json.
+
 id: pj31-digits
-draft: true
 acronym: PJ31 DIGITS
 title:
-  en: Initial Trajectory Information Sharing
+  en: DIGITS – Initial Trajectory Information Sharing
 status: completed
 period:
-  start: 2016-09-01
-  end: 2020-12-31
+  start: '2016-09-01'
+  end: '2020-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "731818"
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '731818'
 description:
   short:
-    en: '"DIGITS will contribute to reinforce the “Enabling Aviation infrastructure” key feature of
-      SESAR 2020 by demonstrating the ATM benefits that can be realized through the use of
-      downlinked 4D trajectory data in ground systems.The project proposes, in a close to
-      operational...'
+    en: SESAR 2020 very large demonstration of downlinked 4D trajectory data (ADS-C EPP, ATS-B2) from 91 commercial
+      aircraft to ground ATM systems – the first certified airborne units supporting CP1/PCP AF6.
   long:
-    en: >-
-      "DIGITS will contribute to reinforce the “Enabling Aviation infrastructure” key feature of
-      SESAR 2020 by demonstrating the ATM benefits that can be realized through the use of
-      downlinked 4D trajectory data in ground systems.
-
-      The project proposes, in a close to operational environment and in fully representative
-      operational conditions, a set of tightly coordinated development and demonstration actions of
-      key airborne and ground stakeholders in Europe.
-
-      The airborne industry will develop up to certification the worldwide first airborne unit
-      capable of downlinking ADS-C data according to ATN Baseline 2 standard in compliance with PCP
-      AF#6 (Initial Trajectory Information Sharing).
-
-      The ANSPs and ground industry will build up pre-operational system platforms capable of
-      receiving and processing ADS-C data including the Extended Projected Profile (EPP). These
-      platforms will e.g. display the shared trajectory data to controllers on their working
-      positions and integrate it in the Flight data Processing systems for the enhancement of the
-      ground Trajectory Prediction.
-
-      DIGITS plans to have revenue flights becoming available gradually as from mid 2018. These
-      commercial flights will downlink ADS-C data to be processed in ATM ground systems of four
-      participating ANSPs, covering together a substantial part of European airspace and air traffic
-      under a variety of operational conditions. 
-
-      Demonstrations will be done in a shadow mode system set-up, supported by further offline
-      analysis and post-processing. Project partners will make significant efforts to assess
-      together with operational experts the benefits of initial trajectory sharing, its system
-      impacts, potential human performance impacts and opportunities for further ATM performance
-      improvements.
-
-      DIGITS will bridge the gap between the early validation of the Trajectory Based Operations
-      concept achieved in SESAR 1, also known as “initial 4D”, with successful flight trials in 2012
-      and 2014, and the deployment of PCP AF#6.
-
-      "
+    en: DIGITS, coordinated by Airbus, demonstrated the ATM benefits of using aircraft-downlinked 4D trajectory
+      data in ground systems under fully operational conditions. Airbus, Honeywell and Thales built the world's
+      first certified avionics able to downlink ADS-C extended projected profile (EPP) data according to ATN Baseline
+      2, in line with the Pilot Common Project AF6 (initial trajectory information sharing). Airlines – Air France,
+      British Airways, easyJet, Iberia, Novair and Wizz Air – equipped 91 A320-family aircraft flying normal commercial
+      schedules, while ANSPs, MUAC and EUROCONTROL connected ground systems in shadow mode or pre-operational use.
 summary:
   short:
-    en: '"DIGITS will contribute to reinforce the “Enabling Aviation infrastructure” key feature of
-      SESAR 2020 by demonstrating the ATM benefits that can be realized through the use of
-      downlinked 4D trajectory data in ground systems.The project proposes, in a close to
-      operational...'
-flagships: []
+    en: DIGITS proved that certified aircraft can downlink their planned trajectories to ATC in daily operations,
+      laying the ground for CP1 AF6 deployment and the TBO projects that followed. LFV was one of the COOPANS ANSPs
+      controlling the DIGITS airspace.
+  long:
+    en: From 2019 to 2020, 91 forward- and retro-fitted aircraft flew normal commercial schedules with ATS-B2 avionics.
+      DFS, ENAV and NATS connected shadow-mode systems via a DFS log-on server, EUROCONTROL connected gate-to-gate,
+      and MUAC trained about 10% of its controllers to use the data in a pre-operational demonstration (TRL8). The
+      data showed how downlinked EPP compares with flown trajectories, including flights to Stockholm-Arlanda, and
+      fed the TBO solutions of 4D Skyways.
+lfv_role:
+  en: LFV participated as COOPANS/LFV (EU contribution approx. €67,000), with COOPANS represented in the project
+    team. The demonstration report lists LFV among the five COOPANS ANSPs (LFV, Naviair, Austro Control, Croatia
+    Control, IAA) in the operational stakeholder group "controlling DIGITS airspace". The public documents do not
+    describe an LFV ground-system demonstration.
+conclusions:
+  overall:
+    en: DIGITS turned trajectory downlink from prototype to certified, in-service capability – a key step towards
+      trajectory-based operations.
+  worked:
+  - point:
+      en: Certified ATS-B2 avionics were developed and flown on 91 commercial aircraft.
+    why:
+      en: Airbus, Honeywell and Thales built equipment to the released standards, and six airlines flew it on normal
+        schedules, giving representative data.
+  - point:
+      en: MUAC used downlinked trajectories in pre-operational service.
+    why:
+      en: Its SESAR 1 i4D platform was evolved to operational use, reaching TRL8.
+  did_not_work:
+  - point:
+      en: Most ground systems ran only in shadow mode.
+    why:
+      en: Only MUAC used the data live, with about 10% of its controllers trained.
+  - point:
+      en: No documented LFV ground demonstration.
+    why:
+      en: LFV took part via COOPANS as an ANSP in the DIGITS airspace; specific tasks are not described publicly.
+  recommendations:
+  - en: Use downlinked EPP data in ground tools (conflict detection, trajectory prediction) – continued in 4D Skyways
+      and ATC-TBO.
+trl:
+  start: 6
+  end: 8
+  note:
+    en: Pre-operational demonstration (MUAC TRL8).
+flagships:
+- air-ground-integration
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '5.1'
+  rationale:
+    en: Downlinked EPP data are the basis of the CD&R tools in SDO 5.1 (PJ.18-W2-53B).
+cp1:
+- AF6
+development_priorities:
+- IR-1-01
+builds_on: []
+related: []
+documents:
+- title: Demonstration Report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d2eddbe9&appId=PPGMS
+  language: en
+- title: Demonstration Report – Data Analysis Summary
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d5e1c936&appId=PPGMS
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: LFV appears only as one of the COOPANS ANSPs in DIGITS. Did LFV connect any ground system or receive EPP
+      data in Swedish airspace?
 sources:
-  - https://cordis.europa.eu/project/id/731818
+- https://cordis.europa.eu/project/id/731818
+- DIGITS Demonstration Report V2.1
+- DIGITS Demonstration Plan
+last_verified: '2026-11-30'

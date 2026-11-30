@@ -1,59 +1,123 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114683.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/101114683.json.
+
 id: ifav3
-draft: true
 acronym: IFAV3
 title:
-  en: INCREASED FLEXIBILITY OF ATCO VALIDATIONS – V3
+  en: IFAV3 – Increased Flexibility of ATCO Validations (V3)
 status: completed
 period:
-  start: 2023-07-01
-  end: 2026-06-30
+  start: '2023-07-01'
+  end: '2026-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2022)
-    grant_id: "101114683"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2022)
+  grant_id: '101114683'
 description:
   short:
-    en: Growing traffic numbers, environmental aspects and cost effectiveness issues create a huge
-      demand on the Air Traffic Management to continuously optimize its processes and use of
-      resources.One key resource is the availability air traffic controllers of the air
-      navigation...
+    en: 'SESAR 3 industrial research project making controller deployment more flexible: tools, smart sector grouping,
+      competence estimation and a common competence scheme for en-route, plus flexible endorsements for remote tower
+      centres.'
   long:
-    en: >-
-      Growing traffic numbers, environmental aspects and cost effectiveness issues create a huge
-      demand on the Air Traffic Management to continuously optimize its processes and use of
-      resources.
-
-      One key resource is the availability air traffic controllers of the air navigation service
-      providers. Due to current regulations and practices, the deployment of air traffic controllers
-      to a specific airspace or unit is restricted by unit endorsements, as controllers have to be
-      comprehensively trained on local procedures and circumstances.
-
-      The research proposed in this project aims at enabling a more flexible deployment of ATCOs to
-      sectors. This is a very wanted and eagerly awaited improvement in ATM, because it would
-      improve its cost efficiency by Millions of Euros that could be saved yearly in the European
-      Union. The concept behind increased flexibility of ATCO validations (IFAV) are various
-      flexible endorsement strategies, that are based on technical enablers, like specific
-      controller assistance systems that provide support on sector specific procedures and rules
-      and/or procedural enablers, like for example ATC task standardization.
-
-      Based on prequel SESAR solutions, like PJ.33-01a/b and PJ.10-73 IFAV, this new project will
-      continue the IFAV work done in upper area control, and progress it to V3 / TRL6 maturity. This
-      will be the main part of the project. In addition, about 15% of the project will be spent to
-      transfer the know-how to another beneficial and similar use case: the application of IFAV in a
-      remote tower centre.
-
-      This project proposes two solutions that correspond to the described activities, and will
-      include eight validation exercises. The consortium will consist of 13 partners: 5 ANSPs, 2
-      universities, 1 big industrial partner and 5 research organisations. Most of the partners were
-      involved in prequel solutions PJ.33-01a/b and/or PJ.10-73 IFAV. DLR will act as project
-      coordinator.
+    en: Controllers are bound to specific sectors by unit endorsements and local training. IFAV3, led by DLR, continued
+      IFAV from PJ10-W2 and PJ33 with solutions to TRL6 – IFAV tool support (0541), smart controller experience
+      assessment (0542), smart sector grouping (0543) and a Common Unit Competence Scheme (0544) – and a second
+      solution (0378) applying IFAV in remote tower centres, including aerodrome "cluster endorsements".
 summary:
   short:
-    en: Growing traffic numbers, environmental aspects and cost effectiveness issues create a huge
-      demand on the Air Traffic Management to continuously optimize its processes and use of
-      resources.One key resource is the availability air traffic controllers of the air
-      navigation...
-flagships: []
+    en: IFAV3 brought four flexible-endorsement solutions to TRL6 and took IFAV for remote tower centres to V1.
+      LFV led the remote tower solution, with workshops in Malmö-Sturup, and supplied real Stockholm and Malmö ACC
+      traffic data for smart sector grouping.
+  long:
+    en: Tool support was feasible in low-complexity/night conditions with safety maintained; competence estimation
+      was demonstrated at MUAC; automated sector grouping improved controller productivity and rostering options;
+      and the common competence scheme was judged applicable by ANSPs, training organisations and regulators. For
+      remote tower centres (0378), workshops showed that harmonised technology and methods can shorten on-the-job
+      training, and that endorsing controllers for a cluster of aerodromes could cut recurrent training and increase
+      job satisfaction.
+lfv_role:
+  en: 'LFV was a partner (EU contribution approx. €294,000) and:
+
+
+    - **Led Solution 2 (0378) – IFAV applied in a Remote Tower Centre**, writing its V1 validation report; the validation
+    (TVAL.06.1) was a series of workshops with controllers held in **Malmö-Sturup** and Braunschweig from April
+    to July 2025 with NLR and DLR, validating eight technical and procedural enablers and the concept of aerodrome
+    cluster endorsements.
+
+    - **Provided real traffic data for ATCC Stockholm and Malmö** (11–12 October 2022) used by Linköping University
+    to demonstrate optimised controller rostering with smart sector grouping (0543), with Stockholm and Malmö sector
+    combinations as a feasible scenario.
+
+    - Co-authored the V3 validation report and other solution documents.'
+conclusions:
+  overall:
+    en: Flexible controller validations are now supported by mature tools and methods at TRL6, and the idea extends
+      naturally to remote tower centres through cluster endorsements – but higher-complexity traffic and regulatory
+      adoption remain to be addressed.
+  worked:
+  - point:
+      en: Four IFAV solutions reached TRL6.
+    why:
+      en: They were validated in representative environments – real-time simulations at ENAIRE and MUAC, optimisation
+        trials and expert workshops.
+  - point:
+      en: Smart sector grouping improved productivity and rostering.
+    why:
+      en: Automated support complemented today's expert-driven sector grouping, shown with real Stockholm/Malmö
+        traffic data.
+  - point:
+      en: Aerodrome cluster endorsements were well received for remote tower centres.
+    why:
+      en: Re-validating controllers on all aerodromes in a cluster at once reduces annual check time and can increase
+        job satisfaction.
+  did_not_work:
+  - point:
+      en: Tool support was only validated in low-complexity and night conditions.
+    why:
+      en: Higher-complexity traffic and degraded modes still need procedures and validation.
+  - point:
+      en: Competence estimation needs higher prediction accuracy.
+    why:
+      en: The method supports targeted deployment but needs better indicators and a clearer acceptance strategy.
+  recommendations:
+  - en: Extend IFAV tool validation to higher-complexity traffic and Virtual Centre/DAC contexts.
+  - en: Integrate smart sector grouping into pre-tactical rostering and promote the common competence scheme with
+      national authorities.
+trl:
+  start: 2
+  end: 6
+  note:
+    en: 0541–0544 → TRL6; 0378 (remote tower centre) → V1.
+flagships:
+- capacity-dynamic-airspace
+- virtualisation-cyber
+sesar_solutions:
+- id: IFAV3 0378
+  maturity:
+    start: V0
+    end: V1
+sdo_assessed:
+- action: '6.1'
+  rationale:
+    en: IFAV3's flexible-endorsement work is listed under SDO 6.1 (IFAV3 0377) as an enabler of virtual centres;
+      LFV contributed to the remote tower solution and the sector-grouping data.
+cp1: []
+development_priorities:
+- IR-3-06
+builds_on:
+- project: pj33-w3-falco
+  how:
+    en: Continues the IFAV / generic controller validation work from PJ33 FALCO.
+- project: pj05-w2-dtt
+  how:
+    en: Applies IFAV to remote tower centres, building on the multiple remote tower work.
+related: []
+documents:
+- title: V3 Contextual Note (IFAV solutions 0541–0544)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5369830af&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101114683
+- https://cordis.europa.eu/project/id/101114683
+- IFAV3 V3 VALR
+- IFAV3 Sol.2 V1 VALR (LFV)
+last_verified: '2026-11-30'
