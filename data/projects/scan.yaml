@@ -1,49 +1,62 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101288550.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101288550.json.
+# Project started 2026-07 - no public deliverables yet; based on the CORDIS project description.
+
 id: scan
-draft: true
 acronym: SCAN
 title:
-  en: "SCAN: Reviewing, Adapting and Developing CNS Infrastructure and Services to Ensure the Safe
-    Integration of HAO And STO Vehicles"
+  en: SCAN – CNS infrastructure and services for higher-airspace and space transport operations
 status: ongoing
 period:
-  start: 2026-07-01
-  end: 2029-06-30
+  start: '2026-07-01'
+  end: '2029-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101288550"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101288550'
 description:
   short:
-    en: In the context of integrating Space and Higher Altitude Operations in European ATM, there is a
-      need to evaluate and mitigate the potential performance gap between current CNS and HAO
-      specific requirements. Moreover, it has been established that altimetry solutions based on...
+    en: SESAR 3 industrial research project (2026–2029) assessing and adapting CNS infrastructure and services,
+      including non-barometric altimetry, for higher airspace operations above FL600 and space transport vehicles.
   long:
-    en: >-
-      In the context of integrating Space and Higher Altitude Operations in European ATM, there is a
-      need to evaluate and mitigate the potential performance gap between current CNS and HAO
-      specific requirements. Moreover, it has been established that altimetry solutions based on
-      barometric measurements are not reliable for safe operations above FL 600. It is therefore
-      needed to identify non-barometric altimetry solutions compatible with HAO.
-
-
-      SCAN will build on the outcome of CNS infrastructure studies and flight trials currently
-      ongoing in the ECHO2 project and will move forward with the ambition to:
-
-      a.	Propose a set of feasible technical components and services to serve the CNS needs for
-      diverse vehicles operating in the higher airspace within Europe and beyond;
-
-      b.	Engage with airspace users (conventional aviation and HAO operators), ANSPs, industry and
-      aviation authorities to align expectations on benefits and operational acceptability of the
-      proposed CNS solutions or new paradigms for air traffic management.
-
-      c.	Support a clear path forward for future CNS developments, including standardisation and
-      regulatory framework evolution to support the European pioneer initiatives on HAO.
+    en: SCAN, coordinated by EUROCONTROL with 22 partners, builds on CNS studies and flight trials in ECHO 2 to
+      propose technical components and services for diverse vehicles in higher airspace, engage airspace users,
+      ANSPs, industry and authorities on benefits and acceptability, and set out a path for standardisation and
+      regulation for European higher-airspace operations – including non-barometric altimetry, since barometric
+      altitude is unreliable above FL600.
 summary:
   short:
-    en: In the context of integrating Space and Higher Altitude Operations in European ATM, there is a
-      need to evaluate and mitigate the potential performance gap between current CNS and HAO
-      specific requirements. Moreover, it has been established that altimetry solutions based on...
-flagships: []
+    en: Ongoing follow-up of ECHO 2 on CNS for higher airspace operations. LFV is a partner; no public results yet.
+  long:
+    en: The project started in 2026-07 and runs until 2029-06. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €254,710). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- air-ground-integration
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '9.4'
+  rationale:
+    en: Addresses surveillance and CNS needs for higher airspace, related to SDO 9 CNS optimisation.
+cp1: []
+development_priorities:
+- IR-3-08
+- IR-3-09
+builds_on:
+- project: echo-2
+  how:
+    en: Builds on the CNS infrastructure studies and flight trials of ECHO 2.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101288550
+- https://cordis.europa.eu/project/id/101288550
+last_verified: '2026-11-30'

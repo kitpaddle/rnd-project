@@ -1,66 +1,65 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101288411.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101288411.json.
+# Project started 2026-09 - no public deliverables yet; based on the CORDIS project description.
+
 id: euphoria
-draft: true
 acronym: EUPHORIA
 title:
-  en: Environmental, User-driven Prioritisation with the Heart in the centralised lite Operation
-    centre of Regional airports supported by Integration of Artificial Intelligence
+  en: EUPHORIA – user-driven prioritisation and a lite operations centre for regional airports, supported by AI
 status: ongoing
 period:
-  start: 2026-09-01
-  end: 2029-08-31
+  start: '2026-09-01'
+  end: '2029-08-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101288411"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101288411'
 description:
   short:
-    en: The EUPHORIA project addresses the SESAR 2025 call HORIZON-SESAR-2025-DES-IR-02-WA4-2 by
-      developing and validating four airport-focused solutions that strengthen operational
-      efficiency, environmental sustainability, and passenger experience at European airports.The
-      first...
+    en: 'SESAR 3 industrial research project (2026–2029) on smart regional airports: a centralised lite airport
+      operations centre, passenger-aware prioritisation, noise management and AI-based air-quality prediction.'
   long:
-    en: >-
-      The EUPHORIA project addresses the SESAR 2025 call HORIZON-SESAR-2025-DES-IR-02-WA4-2 by
-      developing and validating four airport-focused solutions that strengthen operational
-      efficiency, environmental sustainability, and passenger experience at European airports.
-
-
-      The first solution advances the concept of a Centralised Lite Airport Operations Centre (APOC)
-      to provide collaborative management and performance monitoring across single or multiple
-      regional airports, leveraging enhanced connectivity with the Network Manager and applying
-      automation up to Level 4 within bounded scopes.
-
-
-      The second solution integrates the User-Driven Prioritisation Process (UDPP) concept into
-      airport-driven local DCB, introducing a multi-criteria prioritisation engine that accounts for
-      passenger connectivity, readiness, delay propagation, and special handling needs, thereby
-      aligning local demand-capacity balancing with network-wide objectives.
-
-
-      The third solution develops an Environmental noise performance management framework, enabling
-      airports to monitor and assess community impact through dynamic noise contour modelling.
-
-
-      The fourth solution introduces an air quality dispersion tool that combines modelling,
-      measurement data, and machine learning to provide predictive assessments of pollutant
-      concentrations, supporting proactive measures to mitigate local air quality impacts.
-
-
-      Collectively, these solutions are designed to reach TRL6 maturity, building on previous SESAR
-      research while ensuring modularity, scalability, and regulatory alignment.
-
-
-      The consortium, composed of airports, airlines, air navigation service providers, technology
-      firms, and advisory partners, will validate the solutions in operational contexts, ensuring
-      transferability and readiness for integration into the future airport platform defined by the
-      European ATM Master Plan.
+    en: 'EUPHORIA, coordinated by Airport Gurus, develops four airport solutions targeting TRL6: a Centralised Lite
+      Airport Operations Centre (APOC) for one or several regional airports connected to the Network Manager, with
+      automation up to level 4; integration of the user-driven prioritisation process (UDPP) into airport local
+      DCB with a multi-criteria engine considering passenger connectivity and special needs; environmental noise
+      performance management with dynamic noise contours; and an air-quality dispersion tool combining modelling,
+      measurements and machine learning.'
 summary:
   short:
-    en: The EUPHORIA project addresses the SESAR 2025 call HORIZON-SESAR-2025-DES-IR-02-WA4-2 by
-      developing and validating four airport-focused solutions that strengthen operational
-      efficiency, environmental sustainability, and passenger experience at European airports.The
-      first...
-flagships: []
+    en: Ongoing follow-up of the regional-airport work in PJ04-W2, adding AI, passenger-aware prioritisation and
+      environmental monitoring. LFV is a partner; no public results yet.
+  long:
+    en: The project started in 2026-09 and runs until 2029-08. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €43,304). LFV's specific tasks are not yet described in public documents.
+conclusions:
+  pending: true
+trl:
+  start: 4
+  end: 6
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- multimodality-passenger
+- green-deal
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '2.1'
+  rationale:
+    en: Extends connected regional airports and the lite APOC (PJ.04-W2-28.x, SDO 2.1) to centralised operations
+      for several regional airports.
+cp1: []
+development_priorities:
+- IR-4-07
+- IR-4-04
+builds_on:
+- project: pj04-w2-tam
+  how:
+    en: Builds on the Connected regional airports (28.1) and Lite APOC (28.2) solutions.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101288411
+- https://cordis.europa.eu/project/id/101288411
+last_verified: '2026-11-30'

@@ -1,60 +1,65 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101288156.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101288156.json.
+# Project started 2026-06 - no public deliverables yet; based on the CORDIS project description.
+
 id: neuron
-draft: true
 acronym: NEURON
 title:
-  en: NEw aiRport Operational service Network
+  en: NEURON – New Airport Operational Service Network
 status: ongoing
 period:
-  start: 2026-06-01
-  end: 2029-05-31
+  start: '2026-06-01'
+  end: '2029-05-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101288156"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101288156'
 description:
   short:
-    en: NEURON (NEw aiRport Operational service Network) aims to design, develop and validate a
-      next-generation airport platform that enhances operational efficiency, safety, and
-      sustainability through advanced automation and AI. The project delivers four integrated
-      solutions up to...
+    en: 'SESAR 3 industrial research project (2026–2029) on a next-generation airport platform: sustainable taxiing,
+      low-cost surface surveillance, AI for digital towers and holistic airport DCB.'
   long:
-    en: >-
-      NEURON (NEw aiRport Operational service Network) aims to design, develop and validate a
-      next-generation airport platform that enhances operational efficiency, safety, and
-      sustainability through advanced automation and AI. The project delivers four integrated
-      solutions up to TRL6, each addressing a critical operational gap in airport and network
-      performance.
-
-
-      Solution 1 introduces sustainable taxiing operations via the Tug Fleet Manager and Dynamic
-      Taxi Tool, enabling single-engine and engine-off towing strategies to reduce fuel burn, CO2
-      emissions, and ATCO workload while improving taxi-time predictability.
-
-      Solution 2 develops the Surface Movement Awareness System (SMAS), a cost-effective, modular
-      and cloud-ready surveillance platform for small and medium airports, integrating GNSS
-      monitoring, fallback modes for degraded A-SMGCS, and AI-based links to the Network Manager.
-
-      Solution 3 delivers AI-enabled visual intelligence for digital towers, combining real-time
-      tracking, trajectory smoothing, video-based weather detection and aerodrome safety monitoring,
-      enhancing human-machine teaming in remote tower operations.
-
-      Solution 4 advances the Airport Operations Plan (AOP) with holistic Demand-Capacity Balancing
-      across landside/airside processes and seamless AOP–NOP integration, including AI-based
-      predictors for flights, passengers, and baggage, plus QUANT data-quality monitoring.
-
-
-      NEURON is industry-led and operator-driven, with strong vendor participation (INDRA, AP-Tech,
-      ENAV/TechnoSky, Airbus, SMEs) and early-adopter airports and ANSPs providing realistic
-      validation environments. Coordinated by INDRA, and supported by EUROCONTROL as network
-      integrator, NEURON ensures that its results are exploitable, standardisation-ready, and
-      aligned with SESAR’s Digital European Sky vision.
+    en: 'NEURON, coordinated by Indra with 29 partners, develops four solutions up to TRL6: sustainable taxiing
+      with a tug fleet manager and dynamic taxi tool; a modular, cloud-ready Surface Movement Awareness System for
+      small and medium airports; AI-enabled visual intelligence for digital and remote towers (tracking, weather
+      detection, aerodrome safety monitoring); and an advanced Airport Operations Plan with landside/airside DCB,
+      AOP–NOP integration and AI predictors.'
 summary:
   short:
-    en: NEURON (NEw aiRport Operational service Network) aims to design, develop and validate a
-      next-generation airport platform that enhances operational efficiency, safety, and
-      sustainability through advanced automation and AI. The project delivers four integrated
-      solutions up to...
-flagships: []
+    en: Ongoing airport-platform project including AI for remote and digital towers. LFV is a partner; no public
+      results yet.
+  long:
+    en: The project started in 2026-06 and runs until 2029-05. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €320,599). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 4
+  end: 6
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- connected-automated-atm
+- ai
+- green-deal
+sesar_solutions: []
+sdo_assessed:
+- action: '2.3'
+  rationale:
+    en: Sustainable taxiing and environmental airport management are covered by SDO 2.3.
+cp1: []
+development_priorities:
+- IR-4-01
+- IR-4-02
+- IR-4-04
+builds_on:
+- project: pj05-w2-dtt
+  how:
+    en: AI visual intelligence for digital towers builds on the remote tower line where LFV has been active.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101288156
+- https://cordis.europa.eu/project/id/101288156
+last_verified: '2026-11-30'

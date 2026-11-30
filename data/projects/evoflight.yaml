@@ -1,59 +1,60 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101290769.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101290769.json.
+# Project started 2026-10 - no public deliverables yet; based on the CORDIS project description.
+
 id: evoflight
-draft: true
 acronym: EvoFLIGHT
 title:
-  en: EVOLUTIONARY FRAMEWORK FOR LOAD-AWARE IN-COCKPIT GUIDANCE TOWARDS HIGHLY-AUTOMATED ATC
-    OPERATIONS IN TMAS AND ON THE AIRPORT SURFACE
+  en: EvoFLIGHT – load-aware in-cockpit guidance towards highly automated ATC in TMAs and on the airport surface
 status: ongoing
 period:
-  start: 2026-10-01
-  end: 2029-09-30
+  start: '2026-10-01'
+  end: '2029-09-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101290769"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101290769'
 description:
   short:
-    en: "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
-      enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
-      workload for pilots and air traffic controllers (ATCOs). This transition demands new..."
+    en: SESAR 3 industrial research project (2026–2029) on cockpit automation and AI assistants enabling single-pilot
+      operations, integrated with ATC through advanced CPDLC.
   long:
-    en: >-
-      The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
-      enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
-      workload for pilots and air traffic controllers (ATCOs). This transition demands new avionics,
-      advanced HMIs, AI-based assistants, and redesigned air/ground procedures to safeguard human
-      oversight, particularly during critical phases such as Terminal Manoeuvring Areas (TMAs) and
-      taxiing. EvoFLIGHT responds to this challenge by delivering an evolutionary framework for
-      cockpit automation, human–AI teaming, and integration with ATM systems.
-
-
-      EvoFLIGHT aims to develop load-aware, certifiable in-cockpit guidance and assistance that:
-
-      • maintain or enhance safety in multi-crew and SiPO settings;
-
-      • reduce cognitive workload and improve response times, even in emergencies;
-
-      • ensure transparent, explainable automation aligned with EASA’s AI Roadmap;
-
-      • scale across commuter, business, and mainline aircraft.
-
-
-      The project will advance AI-based pilot state monitoring, trajectory prediction,
-      fault-tolerant flight control, and automated take-off/landing to address SiPO risks such as
-      missing cross-checks or incapacitation. Adaptive AI assistants will dynamically allocate
-      ATM-related tasks using physiological and contextual cues. A Flight-Deck ATM Assistant (FDAA)
-      will provide multimodal CPDLC/voice interfaces, tactical trajectory management, “what-if”
-      clearance analysis, and digital support for sustainable taxiing, wake-vortex avoidance, and
-      low-visibility operations. EvoFLIGHT will also extend ATS B2 CPDLC to tactical taxi/departure
-      clearances with push-to-load functionality and automate QNH transmission to eliminate a
-      persistent source of error.
+    en: 'EvoFLIGHT, led by DLR, develops certifiable, load-aware in-cockpit guidance for multi-crew and single-pilot
+      operations: AI-based pilot state monitoring, trajectory prediction, fault-tolerant control and automated take-off
+      and landing; adaptive assistants allocating ATM tasks; and a Flight-Deck ATM Assistant with multimodal CPDLC/voice,
+      tactical trajectory management and what-if clearance analysis. It also extends ATS B2 CPDLC to tactical taxi
+      and departure clearances with push-to-load and automates QNH transmission.'
 summary:
   short:
-    en: "The aviation sector faces a pivotal challenge: transitioning to higher cockpit automation and
-      enabling Single-Pilot Operations (SiPO) while ensuring safety, efficiency, and manageable
-      workload for pilots and air traffic controllers (ATCOs). This transition demands new..."
-flagships: []
+    en: Ongoing research on AI-assisted cockpits and their interaction with ATC in TMAs and on the ground. LFV is
+      a partner; no public results yet.
+  long:
+    en: The project started in 2026-10 and runs until 2029-09. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €380,144). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- air-ground-integration
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '5.2'
+  rationale:
+    en: Extends CPDLC-based air–ground synchronisation (SDO 5.2) to tactical taxi and departure clearances.
+cp1: []
+development_priorities:
+- IR-5-01
+- IR-5-02
+builds_on: []
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101290769
+- https://cordis.europa.eu/project/id/101290769
+last_verified: '2026-11-30'

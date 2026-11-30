@@ -1,59 +1,64 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101286541.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101286541.json.
+# Project started 2026-09 - no public deliverables yet; based on the CORDIS project description.
+
 id: haven
-draft: true
 acronym: HAVEN
 title:
-  en: Highly Automated and Virtualised ATS Platform for EN-route and TMA Operations
+  en: HAVEN – Highly Automated and Virtualised ATS Platform for En-route and TMA Operations
 status: ongoing
 period:
-  start: 2026-09-01
-  end: 2029-08-31
+  start: '2026-09-01'
+  end: '2029-08-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101286541"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101286541'
 description:
   short:
-    en: The HAVEN project aims to demonstrate the next generation of Air Traffic Services (ATS) platform
-      for EN-ROUTE and Terminal Manoeuvring Area (TMA) operations. It involves key industry partners
-      and major European Air Navigation Service Providers (ANSPs), addressing several...
+    en: 'SESAR 3 industrial research project (2026–2029) demonstrating the next-generation ATS platform for en-route
+      and TMA: AI, open architecture, cloud deployment and support for TBO, DCB and civil–military concepts.'
   long:
-    en: >-
-      The HAVEN project aims to demonstrate the next generation of Air Traffic Services (ATS)
-      platform for EN-ROUTE and Terminal Manoeuvring Area (TMA) operations. It involves key industry
-      partners and major European Air Navigation Service Providers (ANSPs), addressing several
-      topics including Artificial Intelligence, open architecture, flexible deployment, and Air
-      Traffic Management (ATM) in the cloud. The project supports concepts like trajectory-based
-      operations, demand capacity balancing, and environmentally friendly operations. It will also
-      consider safety, cyber-security, standardisation, and certification with EASA support.
-
-
-      The project is organized into two technological solutions:
-
-      TS-1 “ATS platform support to advanced operational concepts in EN-ROUTE and TMA” focuses on
-      supporting the operational concepts defined for EN-ROUTE and TMA. 
-
-      These will be defined in other WAs of the SESAR3 IR2 call, such as TBO, DCB, Civil/Military
-      coordination etc. This solution will cover the way that the platform supports these different
-      concepts and they will be prototyped and validated through real time simulations, with human
-      in the loop (with ATC controllers involved).
-
-      TS-2 “Next generation architecture and deployment architecture for ATS platform” is more
-      technical and  linked to the architecture, infrastructure and deployment patterns and intends
-      to cover the impacts of the new service delivery model in the architecture.
-
-      Transition aspects, as per the new service delivery model recommendation task force, will be
-      studied to clarify how these services can be packaged to allow a smooth transition.
-
-      Moreover, third parties services interchangability will be validated through a cross-project
-      experimentation, and the benefit from the Cloud-ready platform, going one step further to
-      implement different ways of deployment, taking advantage of the flexibility it offers, will be
-      demonstrated.
+    en: 'HAVEN, led by Thales with major ANSPs, has two technological solutions: TS-1, ATS platform support to advanced
+      operational concepts (TBO, DCB, civil–military coordination) validated in real-time simulations with controllers;
+      and TS-2, next-generation and deployment architecture for the new service delivery model, including transition
+      packaging, interchangeability of third-party services and cloud-ready deployment.'
 summary:
   short:
-    en: The HAVEN project aims to demonstrate the next generation of Air Traffic Services (ATS) platform
-      for EN-ROUTE and Terminal Manoeuvring Area (TMA) operations. It involves key industry partners
-      and major European Air Navigation Service Providers (ANSPs), addressing several...
-flagships: []
+    en: Ongoing work on the future en-route/TMA ATS platform and the new service delivery model. LFV has its largest
+      2026 share here; no public results yet.
+  long:
+    en: The project started in 2026-09 and runs until 2029-08. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €536,633). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 4
+  end: 6
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- virtualisation-cyber
+- connected-automated-atm
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '8.1'
+  rationale:
+    en: Develops the service-oriented, cloud-ready ATS platform that SDO 8.1 aims to deploy.
+cp1: []
+development_priorities:
+- IR-3-01
+- IR-3-02
+builds_on:
+- project: pj10-w2-prosa
+  how:
+    en: Continues the virtual-centre and service-based architecture line (PJ16-03, PJ.10-W2-93) towards a next-generation
+      ATS platform.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101286541
+- https://cordis.europa.eu/project/id/101286541
+last_verified: '2026-11-30'

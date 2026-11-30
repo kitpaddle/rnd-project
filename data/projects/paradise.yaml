@@ -1,63 +1,66 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101287174.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101287174.json.
+# Project started 2026-09 - no public deliverables yet; based on the CORDIS project description.
+
 id: paradise
-draft: true
 acronym: PARADISE
 title:
   en: PARADISE – the Airport Platform of the Future
 status: ongoing
 period:
-  start: 2026-09-01
-  end: 2029-08-31
+  start: '2026-09-01'
+  end: '2029-08-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101287174"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101287174'
 description:
   short:
-    en: The PARADISE project (Precise and Automated Runway and Airport Decision-making for Intelligent
-      and Safe Execution) aims to develop a next-generation ATS platform that supports safe,
-      efficient, and scalable airport operations. It introduces four integrated solutions, each...
+    en: 'SESAR 3 industrial research project (2026–2029) on a next-generation airport ATS platform: AI-calibrated
+      capacity, runway throughput optimisation, intelligent surface management and adverse-weather operations.'
   long:
-    en: >-
-      The PARADISE project (Precise and Automated Runway and Airport Decision-making for Intelligent
-      and Safe Execution) aims to develop a next-generation ATS platform that supports safe,
-      efficient, and scalable airport operations. It introduces four integrated solutions, each
-      addressing a critical aspect of airport performance, supported by two transversal threads for
-      cybersecurity and architectural harmonisation.
-
-
-      1. Dynamic Calibration of Airport Capacity: This solution applies AI-driven analytics to
-      dynamically calibrate airport capacity based on real-time and historical data. It enhances
-      strategic, tactical, and post-operational planning, enabling more accurate demand forecasting,
-      improved resource allocation, and reduced delays, while maintaining safety and resilience.
-
-
-      2. Optimisation of Runway Throughput: Combining machine learning and aircraft-derived data,
-      this solution improves arrival and departure spacing and sequencing. It integrates enhanced
-      tools to increase runway capacity, reduce fuel burn and emissions, and improve punctuality
-      without requiring additional infrastructure.
-
-
-      3. Intelligent Surface Management: This solution leverages automation, digital ATCO
-      assistants, and enhanced connectivity to optimise surface operations. It supports SESAR
-      Automation Level 4, enabling safer taxiing, reduced controller workload, and improved
-      situational awareness through integrated surveillance and communication systems.
-
-
-      4. Prediction and Optimisation in Adverse Weather: This solution uses sensor fusion, AI, and
-      improved data exchange to optimise planning and operations during severe weather. It enhances
-      turnaround monitoring, de-icing coordination, and dynamic routing, reducing delays and fuel
-      consumption.
-
-
-      The transversal threads, Secure Exchange of Data and a New Service Delivery Model, ensure
-      cyber-resilience and interoperability across all solutions. The PARADISE platform contributes
-      to nine SESAR capabilities and advances automation towards Level 4.
+    en: 'PARADISE, coordinated by SINTEF with 37 partners, develops four solutions with cross-cutting cybersecurity
+      and new service delivery threads: dynamic AI-based calibration of airport capacity; optimisation of runway
+      throughput with machine learning and aircraft-derived data; intelligent surface management with digital controller
+      assistants towards automation level 4; and prediction and optimisation in adverse weather, including de-icing
+      coordination.'
 summary:
   short:
-    en: The PARADISE project (Precise and Automated Runway and Airport Decision-making for Intelligent
-      and Safe Execution) aims to develop a next-generation ATS platform that supports safe,
-      efficient, and scalable airport operations. It introduces four integrated solutions, each...
-flagships: []
+    en: Ongoing airport-platform project continuing runway-throughput and surface work. LFV is a partner; no public
+      results yet.
+  long:
+    en: The project started in 2026-09 and runs until 2029-08. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €508,234). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 4
+  end: 6
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- connected-automated-atm
+- ai
+- capacity-dynamic-airspace
+sesar_solutions: []
+sdo_assessed:
+- action: '2.6'
+  rationale:
+    en: Runway throughput optimisation continues the SDO 2.6 line, building on the integrated runway sequencing
+      LFV validated at Arlanda.
+cp1: []
+development_priorities:
+- IR-4-01
+- IR-4-02
+- IR-4-06
+builds_on:
+- project: vld3-w2-sort
+  how:
+    en: Runway-throughput optimisation continues the integrated runway sequencing that LFV demonstrated at Arlanda.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101287174
+- https://cordis.europa.eu/project/id/101287174
+last_verified: '2026-11-30'

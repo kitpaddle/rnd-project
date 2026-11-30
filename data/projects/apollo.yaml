@@ -1,50 +1,58 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101286328.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101286328.json.
+# Project started 2026-07 - no public deliverables yet; based on the CORDIS project description.
+
 id: apollo
-draft: true
 acronym: APOLLO
 title:
-  en: APOLLO - Architecture, Planning, mOnitoring and LifecycLe Oversight
+  en: APOLLO – Architecture, Planning, Monitoring and Lifecycle Oversight
 status: ongoing
 period:
-  start: 2026-07-01
-  end: 2029-06-30
+  start: '2026-07-01'
+  end: '2029-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101286328"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101286328'
 description:
   short:
-    en: The Architecture, Planning, mOnitoring and LifecycLe Oversight (APOLLO) project supports the
-      SESAR 3 JU by producing and maintaining the SESAR Architecture. It provides top-down guidance,
-      consolidates programme-level results, and ensures alignment with international standards...
+    en: SESAR 3 support project (2026–2029) maintaining the SESAR architecture and helping the SESAR 3 JU plan and
+      monitor deployment of the ATM Master Plan.
   long:
-    en: >-
-      The Architecture, Planning, mOnitoring and LifecycLe Oversight (APOLLO) project supports the
-      SESAR 3 JU by producing and maintaining the SESAR Architecture. It provides top-down guidance,
-      consolidates programme-level results, and ensures alignment with international standards and
-      regulatory needs, while delivering reports to monitor solution maturity and progress on key
-      Master Plan dimensions. In addition, APOLLO assists SESAR 3 JU with strategic deployment
-      planning and monitoring, and remains flexible to perform ad-hoc activities such as airspace
-      architecture studies, future Common Project proposals, and SRIA updates.
-
-
-      The success of the APOLLO project relies on contributions from a broad and representative set
-      of ATM stakeholders, covering all aspects of the European ATM system. The project brings
-      together stakeholders from airborne and ground systems, air navigation service providers,
-      airport operators, and EUROCONTROL. The consortium includes 14 organisations from 7 EU member
-      states and 2 from non-EU countries (the UK and Switzerland), carefully selected for their
-      relevant skills and experience. Work is structured collaboratively across all work packages,
-      enabling effective knowledge transfer and exchange of expertise among participants
-       
-      EUROCONTROL will coordinate the project without requesting funding (100% of EUROCONTROL’s
-      costs will be considered IKOP). However, EUROCONTROL fully engages in the project and is
-      committed to contributing effort, deliverables and to other activities as set out in this
-      tender and the accompanying administrative forms.
+    en: APOLLO, coordinated by EUROCONTROL with 14 organisations, produces and maintains the SESAR architecture,
+      consolidates programme-level results, ensures alignment with international standards and regulation, and reports
+      on solution maturity and progress on the Master Plan. It also supports strategic deployment planning and monitoring
+      and can take on ad-hoc tasks such as airspace architecture studies, future Common Project proposals and updates
+      of the SRIA.
 summary:
   short:
-    en: The Architecture, Planning, mOnitoring and LifecycLe Oversight (APOLLO) project supports the
-      SESAR 3 JU by producing and maintaining the SESAR Architecture. It provides top-down guidance,
-      consolidates programme-level results, and ensures alignment with international standards...
-flagships: []
+    en: Ongoing programme-support project for SESAR architecture and Master Plan deployment monitoring. LFV is a
+      partner; no public results yet.
+  long:
+    en: The project started in 2026-07 and runs until 2029-06. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €114,207). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 1
+  end: 1
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities:
+- AR-1
+builds_on:
+- project: pj19-w2-ci
+  how:
+    en: Continues the programme-level architecture and content integration work of PJ19 and PJ19-W2.
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101286328
+- https://cordis.europa.eu/project/id/101286328
+last_verified: '2026-11-30'

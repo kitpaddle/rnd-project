@@ -1,67 +1,61 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101263875.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101263875.json.
+# Project started 2026-06 - no public deliverables yet; based on the CORDIS project description.
+
 id: spesar
-draft: true
 acronym: SPESAR
 title:
-  en: Space-based Presicion & Exact Surveillance with multilAteRation as a Service
+  en: SPESAR – Space-based Precision and Exact Surveillance with Multilateration as a Service
 status: ongoing
 period:
-  start: 2026-06-01
-  end: 2029-05-31
+  start: '2026-06-01'
+  end: '2029-05-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101263875"
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101263875'
 description:
   short:
-    en: '"The SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service)
-      project directly addresses Work Area WA3.2, “Enhanced CNS capabilities” of the IR02 Work
-      Programme, with a focus on two R&I needs: “Satellite based multilateration (MLAT)”, and...'
+    en: SESAR 3 industrial research project (2026–2029) developing a space-based multilateration (MLAT) surveillance
+      service, resilient to GNSS jamming and spoofing, integrated with ground surveillance.
   long:
-    en: >-
-      "The SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service)
-      project directly addresses Work Area WA3.2, “Enhanced CNS capabilities” of the IR02 Work
-      Programme, with a focus on two R&I needs: “Satellite based multilateration (MLAT)”, and “CNS
-      as a service"", targeting to raise up to TRL6 the IR-3-09 “Surveillance capabilities to
-      increase ATM system robustness” and IR-3-01 “Resilient integrated Surveillance as a service”
-      development actions.
-
-      SPESAR leverages the outcomes of the ESA EURIALO project, a major space-centric initiative
-      conducted by the same core partners, and intends to bring benefits to ANSPs through four main
-      ambitions: 
-
-      -	delivering by 2030-40 a global, space-based surveillance MLAT service, highly resilient to
-      GNSS jamming and spoofing, certified for ATC separation
-
-      -	paving the way for the defragmentation of ATC Surveillance assets, as a strong move towards
-      the Digital Sky.
-
-      -	enabling for the future optimization of Surveillance infrastructures, through the flexible
-      combination of terrestrial and space assets
-
-      -	creating the basis of a global, EU-centric sovereign ATC surveillance infrastructure,
-      securing the future of the wider EU aviation ecosystem in a changing geopolitical environment.
-
-      SPESAR will therefore address the following objectives:
-
-      -	consolidate the operational needs of ANSPs, and further possible users, e.g. Military
-
-      -	develop a new SESAR Solution, the “Integrated Space & Ground Surveillance”, delivering a
-      “Space-MLAT” service and an “Integrated Surveillance” service
-
-      -	perform an end-to-end validation of the new services, on multiple use cases in various
-      operational environments  
-
-      -	assess their business perspective through a CBA, and prepare for future operations through a
-      certification roadmap
-
-      SPESAR involves a core team of 6 ATM, Space and ICT industry players, a panel of 11 ANSPs from
-      Europe and Asia, and an External Advisory Board involving Eurocontrol and ESA."
+    en: SPESAR, led by Thales and building on the ESA EURIALO project, aims to deliver by 2030–2040 a global, space-based
+      MLAT surveillance service certified for ATC separation and highly resilient to GNSS jamming and spoofing.
+      It develops a new SESAR solution, Integrated Space & Ground Surveillance, with a Space-MLAT service and an
+      integrated surveillance service, validated end-to-end in multiple environments, with a cost-benefit analysis
+      and certification roadmap. A panel of 11 ANSPs from Europe and Asia consolidates operational needs.
 summary:
   short:
-    en: '"The SPESAR (Space-based Presicion & Exact Surveillance with multilAteRation as a Service)
-      project directly addresses Work Area WA3.2, “Enhanced CNS capabilities” of the IR02 Work
-      Programme, with a focus on two R&I needs: “Satellite based multilateration (MLAT)”, and...'
-flagships: []
+    en: Ongoing research on satellite-based surveillance as a service. LFV is one of the ANSPs involved; no public
+      results yet.
+  long:
+    en: The project started in 2026-06 and runs until 2029-05. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €413,137). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 4
+  end: 6
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- connected-automated-atm
+- civil-military
+sesar_solutions: []
+sdo_assessed:
+- action: '9.4'
+  rationale:
+    en: Space-based multilateration directly targets SDO 9.4 (optimise surveillance leveraging terrestrial and space-based
+      information).
+cp1: []
+development_priorities:
+- IR-3-09
+- IR-3-01
+builds_on: []
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101263875
+- https://cordis.europa.eu/project/id/101263875
+last_verified: '2026-11-30'

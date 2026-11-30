@@ -1,54 +1,62 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101289055.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101289055.json.
+# Project started 2026-09 - no public deliverables yet; based on the CORDIS project description.
+
 id: ehra
-draft: true
 acronym: EHRA
 title:
-  en: EVOLUTION OF THE HUMAN ROLE SUPPORTED BY AUTOMATION
+  en: Evolution of the Human Role Supported by Automation
 status: ongoing
 period:
-  start: 2026-09-01
-  end: 2029-02-28
+  start: '2026-09-01'
+  end: '2029-02-28'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Exploratory Research (2025)
-    grant_id: "101289055"
+- funder: sesar-ju
+  programme: SESAR 3 – Exploratory Research (2025)
+  grant_id: '101289055'
 description:
   short:
-    en: The evolution toward highly automated Air Traffic Management systems, central to the Digital
-      European Sky vision, presents regulatory, operational, and human-factors challenges that
-      current frameworks cannot adequately address. Critical gaps include the unpredictability of...
+    en: SESAR 3 exploratory research project (2026–2029) developing a regulator-ready method to assess the human–automation
+      interface for highly automated civil and military ATM.
   long:
-    en: >-
-      The evolution toward highly automated Air Traffic Management systems, central to the Digital
-      European Sky vision, presents regulatory, operational, and human-factors challenges that
-      current frameworks cannot adequately address. Critical gaps include the unpredictability of
-      automation behavior, regulatory uncertainty for Levels 3–4 autonomy, weak integration of
-      military aviation needs, and the absence of standardized human performance and safety metrics.
-      These deficiencies risk eroding operator trust, weakening safety assurance, and creating legal
-      ambiguity—ultimately jeopardizing the safe and acceptable deployment of higher automation.
-
-
-      The EHRA project aims to deliver a validated, regulator-ready methodology for assessing the
-      human–automation interface in both civil and military ATM contexts. By combining regulatory
-      and interoperability analysis with model-based, simulation-validated use-case experimentation,
-      EHRA will provide a robust evidence base to support higher levels of automation. The
-      methodology will systematically integrate legal, operational, human factors, and technical
-      perspectives to: (i) identify regulatory enablers and gaps in areas such as liability,
-      licensing, certification, and insurance; (ii) quantify the effects of advanced automation on
-      vigilance, fatigue, workload, situational awareness, and cognitive skills; and (iii) develop
-      hazard identification and mitigation strategies for supervisory human–machine teaming roles.
-      The ambition is to establish a repeatable, multidisciplinary framework that bridges research
-      and regulation, enables evidence-based decision-making, ensures civil–military
-      interoperability, and prepares regulation for both deterministic and AI-based automation
-      technologies. By providing actionable insights, standardized validation methods, and
-      regulatory recommendations, EHRA will directly contribute to harmonised European airspace
-      integration and the safe, efficient, and human-centric introduction of advanced ATM
-      automation.
+    en: Moving towards automation levels 3–4 raises open questions about unpredictable automation behaviour, regulation,
+      military needs and missing human-performance and safety metrics. EHRA, led by DLR, combines regulatory and
+      interoperability analysis with simulation-validated use cases to identify regulatory gaps (liability, licensing,
+      certification, insurance), quantify effects on vigilance, fatigue, workload, situational awareness and skills,
+      and develop hazard identification and mitigation for supervisory human–machine teaming – for both deterministic
+      and AI-based automation.
 summary:
   short:
-    en: The evolution toward highly automated Air Traffic Management systems, central to the Digital
-      European Sky vision, presents regulatory, operational, and human-factors challenges that
-      current frameworks cannot adequately address. Critical gaps include the unpredictability of...
-flagships: []
+    en: Ongoing research on how higher ATM automation changes the controller's role and what regulation must account
+      for. LFV is a partner; no public results yet.
+  long:
+    en: The project started in 2026-09 and runs until 2029-02. No deliverables are public yet; this description
+      is based on the CORDIS project summary.
+lfv_role:
+  en: LFV is a partner (EU contribution approx. €242,333). LFV's specific tasks are not yet described in public
+    documents.
+conclusions:
+  pending: true
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Target maturity per CORDIS; to be confirmed when results are published.
+flagships:
+- ai
+- connected-automated-atm
+- civil-military
+sesar_solutions: []
+sdo_assessed:
+- action: '4.2'
+  rationale:
+    en: Addresses the human role under increasing automation support for controllers, the theme of SDO 4.
+cp1: []
+development_priorities:
+- AR-1
+- IR-3-06
+builds_on: []
+related: []
+documents: []
 sources:
-  - https://cordis.europa.eu/project/id/101289055
+- https://cordis.europa.eu/project/id/101289055
+last_verified: '2026-11-30'
