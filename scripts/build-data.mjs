@@ -95,7 +95,8 @@ const projects = files.map((f) => {
       err(file, 'trl { start, end } (heltal 1–9, start ≤ end) saknas eller är ogiltigt')
     const c = p.conclusions
     if (p.status === 'completed') {
-      if (!c || c.pending) err(file, 'conclusions krävs för avslutade projekt')
+      if (!c) err(file, 'conclusions krävs för avslutade projekt')
+      else if (c.pending) { if (!hasText(c.pending_reason)) err(file, 'conclusions.pending för avslutat projekt kräver pending_reason { en }') }
       else {
         if (!hasText(c.overall)) err(file, 'conclusions.overall saknas')
         for (const k of ['worked', 'did_not_work']) {

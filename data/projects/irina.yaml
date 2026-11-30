@@ -1,9 +1,10 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101114735.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101114735.json.
+# No public deliverables on CORDIS yet – based on the CORDIS project description.
+
 id: irina
-draft: true
 acronym: IRINA
 title:
-  en: IFR RPAS Integration into EuropeaN Airspace
+  en: IFR RPAS Integration into European Airspace
 status: completed
 period:
   start: 2023-06-01
@@ -12,23 +13,79 @@ funding:
   - funder: sesar-ju
     programme: SESAR 3 – Industrial Research (2022)
     grant_id: "101114735"
+
 description:
   short:
-    en: The project aims to continue the research work done in SESAR 2020 PJ 13 ERICA. It will finalize
-      the effort for the ATM infrastructure and services and DAA regarding IFR RPAS integration in
-      Airspace Class A to C. Also it will in an additional working package newly address the...
+    en: >-
+      SESAR 3 project continuing ERICA: completing ATM infrastructure, services and detect-and-avoid for
+      integrating IFR RPAS in airspace classes A–C, and starting work on RPAS accommodation in classes D–G and
+      the transition between ATM and U-space.
   long:
-    en: The project aims to continue the research work done in SESAR 2020 PJ 13 ERICA. It will finalize
-      the effort for the ATM infrastructure and services and DAA regarding IFR RPAS integration in
-      Airspace Class A to C. Also it will in an additional working package newly address the ATM
-      infrastructure and services and DAA regarding IFR RPAS accommodation in Airspace Class D to G.
-      Both Work Packages aim to support the full integration of RPAS into European Airspace and to
-      address the transition between ATM and UTM airspaces.
+    en: |
+      IRINA, coordinated by EUROCONTROL, aimed to finalise the work of SESAR 2020 PJ13 ERICA on ATM
+      infrastructure and services and detect-and-avoid (DAA) for IFR RPAS integration in airspace classes A
+      to C. A new work package addressed the ATM infrastructure, services and DAA needed to accommodate IFR
+      RPAS in airspace classes D to G. Together, the two work packages support full integration of RPAS into
+      European airspace and address the transition between ATM and U-space (UTM) airspace.
+
 summary:
   short:
-    en: The project aims to continue the research work done in SESAR 2020 PJ 13 ERICA. It will finalize
-      the effort for the ATM infrastructure and services and DAA regarding IFR RPAS integration in
-      Airspace Class A to C. Also it will in an additional working package newly address the...
-flagships: []
+    en: >-
+      Follow-up of ERICA towards full IFR RPAS integration in airspace A–C and first steps in classes D–G.
+      Its solution (IRINA 0379) is listed under SDO 10.1 and the CP2 proposal (E.1/E.2). LFV was a partner;
+      no public results yet.
+  long:
+    en: |
+      IRINA's solution for IFR RPAS integration with DAA in airspace A–C (solution 0379) is listed in the ATM
+      Master Plan 2025 under SDO 10.1 and is the basis for the CP2 proposal's IFR RPAS integration
+      sub-functionalities (E.1 ground, E.2 airborne). The project ended in May 2026; its deliverables were not
+      yet published on CORDIS at the time of writing. The work continues in IRINA2.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €123,000). LFV's specific tasks are not yet described in
+    public documents.
+
+conclusions:
+  pending: true
+  pending_reason:
+    en: The project ended in May 2026 but no deliverables or final report are public on CORDIS yet.
+
+trl:
+  start: 4
+  end: 6
+  note: { en: "Continues ERICA Solution 117 (V2) towards V3/TRL6 (target; not yet confirmed publicly)." }
+
+flagships: [air-ground-integration, u-space-uam]
+
+sesar_solutions: []
+
+sdo_assessed:
+  - action: "10.1"
+    rationale:
+      en: >-
+        IRINA's own solution (IRINA 0379) is listed under SDO 10.1; LFV's specific contribution to it is not
+        yet documented publicly, so the link is recorded at project level.
+
+cp1: []
+development_priorities: [IR-5-03, IR-6-02]
+
+builds_on:
+  - project: pj13-w2-erica
+    how:
+      en: Continues the ERICA work on IFR RPAS integration and detect-and-avoid in airspace A–C.
+
+related: []
+
+documents: []
+
+review:
+  status: needs-review
+  questions:
+    - en: >-
+        What did LFV do in IRINA (e.g. another Sturup simulation, airspace D–G work)? Re-check CORDIS when the
+        deliverables are published.
+
 sources:
   - https://cordis.europa.eu/project/id/101114735
+last_verified: 2026-11-30

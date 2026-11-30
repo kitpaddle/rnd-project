@@ -1,9 +1,10 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/101287470.json.
+# Facts (budget, LFV EU contribution, partners) come from data/cordis/101287470.json.
+# Project started September 2026 – no public deliverables yet.
+
 id: irina2
-draft: true
 acronym: IRINA2
 title:
-  en: Integration of RPAS In the EuropeaN Airspace
+  en: Integration of RPAS In the European Airspace
 status: ongoing
 period:
   start: 2026-09-01
@@ -12,50 +13,67 @@ funding:
   - funder: sesar-ju
     programme: SESAR 3 – Industrial Research (2025)
     grant_id: "101287470"
+
 description:
   short:
-    en: IRINA2's ATM solutions aim to enable safe and efficient integration of Remotely Piloted Aircraft
-      Systems (RPAS) into ATC-separated and non-ATC-separated airspaces with main focus, but not
-      limited to, on airspace classes D, E and G, through a coordinated conflict management...
-  long:
     en: >-
-      IRINA2's ATM solutions aim to enable safe and efficient integration of Remotely Piloted
-      Aircraft Systems (RPAS) into ATC-separated and non-ATC-separated airspaces with main focus,
-      but not limited to, on airspace classes D, E and G, through a coordinated conflict management
-      approach involving both onboard Detect-and-Avoid (DAA) systems and Air Traffic Control (ATC),
-      when provided. 
+      SESAR 3 project (2026–2029) on integrating RPAS of all types into ATC-separated and non-ATC-separated
+      airspace – mainly classes D, E and G – through coordinated conflict management between onboard
+      detect-and-avoid and air traffic control.
+  long:
+    en: |
+      IRINA2, coordinated by EUROCONTROL, develops ATM solutions for safe and efficient RPAS integration in
+      airspace classes D, E and G, for high- and low-performance RPAS including fixed-wing, rotary-wing and
+      VTOL-capable aircraft. It defines and validates ATC and remote pilot procedures for detect-and-avoid
+      capabilities (ACAS Xu, ACAS Xr, EUDAAS) in nominal and non-nominal situations, and develops
+      low-SWaP non-cooperative surveillance sensors (radar, EO/IR) to detect VFR traffic not transmitting
+      its position. It also supports airworthiness validation, flight planning, cross-border operations,
+      civil–military coordination and regulatory work with EASA, ICAO and EUROCAE.
 
-
-      These solutions support high and low performance RPAS of all types, including fixed-wing
-      aircraft, rotary-wing platforms (e.g., helicopters), and VTOL-capable aircraft (VCA) and
-      address technical (e.g., DAA function, communication) and operational aspects.
-
-      ATC, when provided, and remote pilot procedures related to the use of DAA capabilities (e.g.
-      ACAS Xu, ACAS Xr, EUDAAS) are being defined and validated for both nominal and non-nominal
-      situations.
-
-
-      In support of the DAA function, low performance (SWaP) surveillance sensors are being
-      developed and validated to detect VFR traffic that may not be transmitting position data,
-      i.e., onboard non-cooperative sensors (e.g., radar, EO/IR).
-
-
-      IRINA2 supports airworthiness validation through RTS and performance modeling, and helps
-      defines the technical specification for RPAS systems.
-
-
-      The project considers the impact of RPAS integration on flight planning processes and also
-      addresses cross-border RPAS operations and civil-military coordination.
-
-
-      The project will enhance the implementation of regulations for complex UAS operations
-      supporting regulatory efforts with EASA and ICAO together with standardization bodies (i.e.,
-      EUROCAE).
 summary:
   short:
-    en: IRINA2's ATM solutions aim to enable safe and efficient integration of Remotely Piloted Aircraft
-      Systems (RPAS) into ATC-separated and non-ATC-separated airspaces with main focus, but not
-      limited to, on airspace classes D, E and G, through a coordinated conflict management...
-flagships: []
+    en: >-
+      Ongoing follow-up of IRINA extending RPAS integration to airspace D–G with DAA–ATC coordination and new
+      non-cooperative sensors. LFV is a partner; no public results yet.
+  long:
+    en: The project started in September 2026. No deliverables are public yet.
+
+lfv_role:
+  en: |
+    LFV is a partner (EU contribution approx. €213,000). LFV's specific tasks are not yet described in
+    public documents.
+
+conclusions:
+  pending: true
+
+trl:
+  start: 2
+  end: 6
+  note: { en: "Targets to be confirmed when the project's solutions are published." }
+
+flagships: [air-ground-integration, u-space-uam, civil-military]
+
+sesar_solutions: []
+
+sdo_assessed:
+  - action: "10.1"
+    rationale:
+      en: >-
+        Extends the IFR RPAS integration and DAA work of IRINA (solution 0379, listed under SDO 10.1) to
+        airspace classes D–G.
+
+cp1: []
+development_priorities: [IR-5-03, IR-6-02, IR-6-03]
+
+builds_on:
+  - project: irina
+    how:
+      en: Continues IRINA's RPAS integration and DAA work, shifting focus to airspace classes D, E and G.
+
+related: []
+
+documents: []
+
 sources:
   - https://cordis.europa.eu/project/id/101287470
+last_verified: 2026-11-30

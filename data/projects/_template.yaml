@@ -46,6 +46,7 @@ conclusions:                   # obligatoriskt för completed; för ongoing/prop
   recommendations:             # (valfritt) vad projektet rekommenderar härnäst
     - { en: ... }
   # pending: true              # för pågående projekt utan slutsatser än
+  # pending_reason: { en: ... } # krävs om ett AVSLUTAT projekt saknar publika resultat
 
 trl:                           # obligatoriskt (utom utkast); mognad per lösning anges under sesar_solutions
   start: 2
