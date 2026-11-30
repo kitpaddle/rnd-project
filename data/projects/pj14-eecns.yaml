@@ -1,9 +1,10 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/734168.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/734168.json.
+# LFV's EU contribution in CORDIS is €0 – formal participation within COOPANS.
+
 id: pj14-eecns
-draft: true
 acronym: PJ14 EECNS
 title:
-  en: Essential and Efficient Communication Navigation and Surveillance Integrated System
+  en: Essential and Efficient Communication, Navigation and Surveillance Integrated System
 status: completed
 period:
   start: 2016-11-01
@@ -12,59 +13,89 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "734168"
+
 description:
   short:
-    en: The PJ 14 CNS aims to specify and develop the future Technologies coming from the Communication,
-      Navigation and Surveillance domains in order to support and manage the Operational Services,
-      like the 4D Trajectory Management, in the future ATM System.Performance requirements...
-  long:
     en: >-
-      The PJ 14 CNS aims to specify and develop the future Technologies coming from the
-      Communication, Navigation and Surveillance domains in order to support and manage the
-      Operational Services, like the 4D Trajectory Management, in the future ATM System.
+      SESAR 2020 Wave 1 project on the communication, navigation and surveillance (CNS) infrastructure needed for
+      future ATM – an integrated CNS strategy and roadmap, future air–ground datalinks, GNSS-based navigation and new
+      surveillance techniques, with spectrum efficiency in mind.
+  long:
+    en: |
+      CNS systems underpin all of ATM. PJ14, led by Leonardo, worked at European level to avoid fragmentation and
+      ensure interoperability with the ICAO Global Air Navigation Plan. A transversal solution (PJ14-01-01) provided
+      the CNS evolution strategy and roadmap with an integrated view of communication, navigation, surveillance and
+      spectrum. Solutions in the communication domain addressed the future communication infrastructure (e.g.
+      LDACS, SATCOM); in navigation, GNSS evolutions such as GBAS and ionosphere threat mitigation; and in
+      surveillance, new and more efficient techniques.
 
-      Performance requirements for CNS systems are becoming increasingly complex and demanding and
-      need to be considered as part of an integrated and holistic System of Systems, which includes
-      air and ground CNS solutions considering convergence towards a common infrastructure, and a
-      unified concept of operations, where possible.
-
-      In parallel, CNS systems and infrastructure for both airborne and ground must take a more
-      business- and performance oriented approach with efficient use of resources delivering the
-      required capability in a cost-effective and spectrum efficient manner.
-
-      All the activities performed in the PJ 14 CNS will be developed at European Level in order to
-      avoid a fragmented approach and to ensure the interoperability as depicted in the ICAO Global
-      Air Navigation Plan (GANP). The CNS technologies support the  GANP in terms of:
-
-      • Airport Operations
-
-      • Globally Interoperable System Data
-
-      • Optimum capacity and flexible flights
-
-      The PJ 14 aims to develop and improve solution, not already available, from the technological
-      point of view to support the future ATM global system, according the timeframe addressed by
-      the ATM Master Plan, mainly in:
-
-      • Surface Data Sharing to let a huge data exchange for an effective and efficient airport
-      operations and awareness
-
-      • New Data Communications infrastructure to reduce the ATCo Workload avoiding
-      misunderstandings and improve the efficiency
-
-      •Collaborative Air Traffic Management to support the ATCos, pilots, airport operators to
-      improve the situation awareness
-
-      • Optimisation of Capacity, Flexible Use of Airspace and Turn-around operations to avoid
-      congestion in ATM domain
-
-      In the PJ14 all the main stakeholders are involved to ensure that all the operational needs
-      are well considered.
 summary:
   short:
-    en: The PJ 14 CNS aims to specify and develop the future Technologies coming from the Communication,
-      Navigation and Surveillance domains in order to support and manage the Operational Services,
-      like the 4D Trajectory Management, in the future ATM System.Performance requirements...
-flagships: []
+    en: >-
+      PJ14 delivered the first integrated CNS strategy and roadmap for SESAR and matured several communication,
+      navigation and surveillance enablers to V1–V3. LFV participated formally within COOPANS, with no EU funding
+      of its own.
+  long:
+    en: |
+      Across some seventeen data packs, PJ14 progressed the future communication infrastructure, navigation
+      (including GBAS and ionospheric threat mitigation, with Scandinavian monitoring data) and surveillance
+      solutions, and set out an integrated performance approach and robustness analysis for CNS. The work continued
+      in PJ14-W2 I-CNSS, whose results now underpin SDO 7 and SDO 9 of the ATM Master Plan 2025.
+
+lfv_role:
+  en: |
+    LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents list LFV
+    only among the COOPANS members and do not describe LFV-specific tasks.
+
+conclusions:
+  overall:
+    en: >-
+      PJ14 laid the European CNS roadmap that later shaped the Master Plan's CNS deployment objectives. LFV's
+      involvement was formal.
+  worked:
+    - point: { en: "An integrated CNS evolution strategy and roadmap at European level." }
+      why: { en: "A transversal solution kept communication, navigation, surveillance and spectrum aspects aligned and interoperable with the ICAO GANP." }
+  did_not_work:
+    - point: { en: "No documented LFV contribution." }
+      why: { en: "LFV participated formally within COOPANS without its own budget." }
+  recommendations:
+    - { en: "Continue towards TRL6 for the main CNS enablers in Wave 2 (PJ14-W2 I-CNSS)." }
+
+trl:
+  start: 1
+  end: 6
+  note: { en: "Various CNS solutions at V1–V3 / TRL2–TRL6." }
+
+flagships: [connected-automated-atm, air-ground-integration]
+
+sesar_solutions: []
+
+sdo_assessed:
+  - action: "7.1"
+    rationale:
+      en: >-
+        PJ14's future communication infrastructure work is the precursor of the multilink air–ground connectivity
+        in SDO 7 (continued as PJ.14-W2-77, listed under 7.1).
+
+cp1: []
+development_priorities: [IR-2-01, IR-3-09]
+
+builds_on: []
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca8da854&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: LFV had €0 EU contribution here (formal COOPANS participation). Show with a "formal participation" marker?
+
 sources:
   - https://cordis.europa.eu/project/id/734168
+  - "PJ14 Final Project Report"
+last_verified: 2026-11-30

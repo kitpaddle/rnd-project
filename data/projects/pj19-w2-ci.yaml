@@ -1,9 +1,9 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874473.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874473.json.
+
 id: pj19-w2-ci
-draft: true
 acronym: PJ19-W2 CI
 title:
-  en: PJ.19 W2 Content Integration, Performance Management and Business Case Development
+  en: Content Integration, Performance Management and Business Case Development
 status: completed
 period:
   start: 2019-12-01
@@ -12,47 +12,87 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874473"
+
 description:
   short:
-    en: PJ19 W2 CI  is a transversal activity of the SESAR 2020 Programme in continuation of the SESAR
-      Wave 1 PJ19 CI Content Integration project.It aims to integrate the SESAR Solutions into the
-      integrated European ATM System in order to achieve the objectives set by the ATM Master...
-  long:
     en: >-
-      PJ19 W2 CI  is a transversal activity of the SESAR 2020 Programme in continuation of the SESAR
-      Wave 1 PJ19 CI Content Integration project.
+      SESAR 2020 Wave 2 transversal project integrating the programme's content – Operational Concept Document,
+      architecture, service roadmap – and managing performance and business cases across all Wave 2 solutions.
+  long:
+    en: |
+      PJ19-W2, led by EUROCONTROL, continued PJ19 and added performance management and business case development.
+      Its yearly outputs included the **Operational Concept Document (OCD)**, the **Architecture Description
+      Document** and EATMA guidance, the **service roadmap**, the eATM portal, **validation targets for Wave 2**, a
+      **performance assessment and gap analysis**, and a performance framework companion document for U-space.
 
-      It aims to integrate the SESAR Solutions into the integrated European ATM System in order to
-      achieve the objectives set by the ATM Master Plan (MP). This integrated European ATM System
-      provides the overall European ATM concept, the high-level architecture options, the services,
-      the supporting solutions, and the performance achievements associated with them. As such,
-      PJ.19 W2 does not create any specific ATM concept or solution but produces a set of
-      deliverables which consolidate the SESAR 2020 Programme outcomes and provides yearly
-      integrated reference material – the SESAR 2020 Architecture release (EATMA version) . This is
-      done in close collaboration and coordination with all SESAR 2020 Solutions and the SJU through
-      continuous, rolling and iterative content integration.
-
-      PJ19-W2 allows the assessment of the overall performance of the SESAR Solutions compared with
-      the performance improvements expected for the European ATM.
-
-      Whilst the decisions are made by SJU management and SESAR governance, PJ.19 W2 activities
-      support and guide the processes (e.g. safety, security assessment, human performance,
-      performance assessment, cost benefit analysis (CBA), architecture, requirements) to bring the
-      SESAR Solutions together and assess their maturity (completeness, consistency and coherency)
-      from a holistic perspective represented in the SESAR 2020 Concept of Operations. 
-
-      The PJ.19 W2 activities provide major inputs for the ATM MP production (ATM architecture
-      information (e.g. data set), performance and CBA consolidation, business case production),
-      which are further consolidated at the time of the ATM MP update campaign by the PJ.20 W2
-      ‘Master Planning’ project).
-
-      PJ19-W2 provides support for the SJU/SESAR governance decision-making and programme execution
-      monitoring and also contributes to the realisation of the ATM MP.
 summary:
   short:
-    en: PJ19 W2 CI  is a transversal activity of the SESAR 2020 Programme in continuation of the SESAR
-      Wave 1 PJ19 CI Content Integration project.It aims to integrate the SESAR Solutions into the
-      integrated European ATM System in order to achieve the objectives set by the ATM Master...
-flagships: []
+    en: >-
+      PJ19-W2 provided the operational concept, architecture and performance reference for SESAR 2020 Wave 2 and
+      analysed the gap between expected and achieved performance. LFV/COOPANS co-authored the Operational Concept
+      Document 2020.
+  long:
+    en: |
+      Between 2020 and 2023 the project kept the operational concept and architecture aligned with the solutions
+      being validated, defined Wave 2 validation targets and produced a final performance assessment and gap
+      analysis of how far SESAR solutions contribute to the Master Plan's performance ambitions – input to the
+      European ATM Master Plan 2025.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €63,000) as LFV/COOPANS, co-author and co-owner of the **Operational
+    Concept Document (OCD) 2020** and contributor to the yearly architecture, service roadmap and portal material.
+
+conclusions:
+  overall:
+    en: >-
+      PJ19-W2 kept Wave 2 coherent and measurable, and its performance gap analysis fed the Master Plan 2025. As a
+      transversal project it produced reference and assessment material rather than validated solutions.
+  worked:
+    - point: { en: "A common operational concept and performance yardstick for Wave 2." }
+      why: { en: "Yearly OCD, architecture and validation targets gave all solution projects a shared reference." }
+  did_not_work:
+    - point: { en: "No operational solutions of its own." }
+      why: { en: "Its benefits materialise through the projects and plans that use its material." }
+  recommendations:
+    - { en: "Use the performance gap analysis to steer SESAR 3 research priorities (reflected in the Master Plan 2025)." }
+
+trl:
+  start: 1
+  end: 1
+  note: { en: "Transversal project – no solution maturity of its own." }
+
+flagships: [connected-automated-atm]
+
+sesar_solutions: []
+
+sdo_assessed: []
+
+cp1: []
+development_priorities: [AR-1]
+
+builds_on:
+  - project: pj19-ci
+    how:
+      en: Continues PJ19's content integration (CONOPS → Operational Concept Document, architecture, performance framework).
+
+related: []
+
+documents:
+  - title: Operational Concept Document (OCD) 2020
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5e12f7c97&appId=PPGMS
+    language: en
+  - title: Operational Concept Document (OCD) 2023
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500f856b9&appId=PPGMS
+    language: en
+  - title: Performance Assessment and Gap Analysis Report – Final
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5022389dc&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/874473
+  - "Operational Concept Document (OCD) 2020"
+last_verified: 2026-11-30

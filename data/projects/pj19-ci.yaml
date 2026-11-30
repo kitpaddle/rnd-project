@@ -1,6 +1,6 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/731765.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/731765.json.
+
 id: pj19-ci
-draft: true
 acronym: PJ19 CI
 title:
   en: Content Integration
@@ -12,46 +12,86 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "731765"
+
 description:
   short:
-    en: SESAR 2020 Programme aims to modernise and harmonise the European ATM System from operational
-      and technological perspective. It will develop and validate different ATM solutions that will
-      contribute to achieving its high level performance objectives. In this complex context...
-  long:
     en: >-
-      SESAR 2020 Programme aims to modernise and harmonise the European ATM System from operational
-      and technological perspective. It will develop and validate different ATM solutions that will
-      contribute to achieving its high level performance objectives. In this complex context, it is
-      crucial to have a transversal activity that generates a consolidated big picture of the future
-      European ATM System – the SESAR 2020 Concept of Operations, the High Level Architecture
-      options, Services and the associated performance results. In SESAR2020 this important task
-      will be under the responsibility of PJ19 – Content Integration.
+      SESAR 2020 Wave 1 transversal project that kept the whole SESAR programme coherent: the SESAR Concept of
+      Operations, the European ATM architecture (EATMA), performance framework, validation targets and supporting
+      reference material for all other projects.
+  long:
+    en: |
+      With dozens of parallel SESAR projects, someone has to make sure the results fit together. PJ19, led by
+      EUROCONTROL, produced the programme's integrating reference material every year, including:
 
-      The other main task of the PJ19 will be to provide steering guidance, principles and
-      frameworks to support and facilitate the production and the integration of the content
-      produced by SESAR2020 Solution and Enabling projects. It will enable the assessment of the
-      overall performance of the SESAR Solutions brought together against the performance
-      improvements expectations. It will provide the main input for the future updates of the
-      European ATM Master Plan.
+      - the **SESAR Concept of Operations (CONOPS)** – the shared operational picture of how future ATM will work;
+      - the **Architecture Description Document** and the **European ATM Architecture (EATMA)** model and portal;
+      - the **performance framework** and **validation targets** that solutions are measured against;
+      - reports on services, information and terminology, and the integrated roadmap data set.
 
-      PJ19 will bring together 16 partners. The broad representation of experts from the European
-      Air Navigation Service Providers, Airports, Airborne and Ground industries and Network Manager
-      will provide the necessary skills to successfully and efficiently carry out the project tasks
-      and to meet the expectations of the SJU.
-
-      PJ19 will produce a set of deliverables that consolidate the SESAR2020 Programme outcomes and
-      provide an integrated reference material on a yearly basis. All these tasks will be performed
-      in collaboration with all SESAR 2020 projects throughout an interactive, continuous and
-      iterative process on all aspects of content integration.
-
-      PJ19 deliverables will support the SJU to assess the maturity of the SESAR Solutions for
-      delivery to the SESAR Deployment Manager, to monitor the SESAR2020 Programme execution and to
-      support the SJU decision making.
 summary:
   short:
-    en: SESAR 2020 Programme aims to modernise and harmonise the European ATM System from operational
-      and technological perspective. It will develop and validate different ATM solutions that will
-      contribute to achieving its high level performance objectives. In this complex context...
-flagships: []
+    en: >-
+      PJ19 delivered the yearly SESAR Concept of Operations, architecture and performance reference material for the
+      whole SESAR 2020 programme. LFV/COOPANS was one of seven organisations in the work package that wrote the SESAR
+      CONOPS 2017–2019.
+  long:
+    en: |
+      Each year from 2016 to 2019, PJ19 updated the CONOPS, EATMA, performance framework and validation targets,
+      giving SESAR solution projects a common reference and the SESAR JU a consolidated view of the programme. The
+      CONOPS was written by Work Package 2 ("ATM Operations") – Airbus, DFS, EUROCONTROL, LFV/COOPANS, NATS,
+      Skyguide and Indra – and fed into the European ATM Master Plan. The work continued in PJ19-W2.
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €331,000) as LFV/COOPANS. LFV/COOPANS was one of the seven
+    organisations in **PJ19 Work Package 2 (ATM Operations)** that created and co-own the **SESAR Concept of
+    Operations** editions 2017, 2018 and 2019, and contributed to the yearly architecture and EATMA material.
+
+conclusions:
+  overall:
+    en: >-
+      PJ19 gave SESAR 2020 a common operational concept, architecture and performance yardstick, without which the
+      solutions could not be integrated into the Master Plan. As a transversal project it produced reference
+      material rather than validated solutions.
+  worked:
+    - point: { en: "A shared, yearly updated Concept of Operations and architecture for the whole programme." }
+      why: { en: "A dedicated content-integration project with operational partners such as LFV/COOPANS kept CONOPS, EATMA, performance framework and validation targets aligned year by year." }
+  did_not_work:
+    - point: { en: "No direct operational solutions or measurable performance gains of its own." }
+      why: { en: "Its role was integration and reference material; benefits materialise through the other projects that use it." }
+  recommendations:
+    - { en: "Continue content integration, performance management and business case development in Wave 2 (PJ19-W2)." }
+
+trl:
+  start: 1
+  end: 1
+  note: { en: "Transversal project – no solution maturity of its own." }
+
+flagships: [connected-automated-atm]
+
+sesar_solutions: []
+
+sdo_assessed: []
+
+cp1: []
+development_priorities: [AR-1]
+
+builds_on: []
+
+related: []
+
+documents:
+  - title: "PJ19: CONOPS (2019) – SESAR Concept of Operations"
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c91e877d&appId=PPGMS
+    language: en
+  - title: "PJ19: CONOPS (2017)"
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b6d2b912&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/731765
+  - "SESAR Concept of Operations (CONOPS) 2017, 2018, 2019"
+last_verified: 2026-11-30
