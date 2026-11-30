@@ -1,9 +1,10 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/731730.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/731730.json.
+# LFV's EU contribution in CORDIS is €0 – LFV participated formally within COOPANS.
+
 id: pj09-dcb
-draft: true
 acronym: PJ09 DCB
 title:
-  en: Advanced DCB
+  en: Advanced Demand–Capacity Balancing
 status: completed
 period:
   start: 2016-11-01
@@ -12,43 +13,95 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "731730"
+
 description:
   short:
-    en: The S2020 project “PJ09 Advanced DCB” evolves the existing DCB process to a powerful distributed
-      network management function which takes full advantage from the SESAR Layered Collaborative
-      Planning, Trajectory Management principles and SWIM Technology to improve the...
-  long:
     en: >-
-      The S2020 project “PJ09 Advanced DCB” evolves the existing DCB process to a powerful
-      distributed network management function which takes full advantage from the SESAR Layered
-      Collaborative Planning, Trajectory Management principles and SWIM Technology to improve the
-      effectiveness of ATM resource planning and the network performance of the ATM system in
-      Europe. 
+      SESAR 2020 Wave 1 project evolving demand–capacity balancing into a distributed network management function –
+      better traffic and complexity prediction, integrated local network management and ATC planning (INAP), and
+      collaborative network management.
+  long:
+    en: |
+      PJ09, led by EUROCONTROL, used SESAR layered collaborative planning, trajectory management and SWIM to make ATM
+      resource planning more effective:
 
-      Solution 1 develops shared situation awareness with respect to demand, capacity and
-      performance impacts. Traffic and demand forecast have improved reliability based on complexity
-      assessment and the computation of confidence indexes. Network Operations will be continuously
-      monitored through Network Performance KPA/KPI. Network impact assessment will analyse
-      trade-offs and facilitate collaborative decision making processes.
+      - **Solution 1 – network prediction and performance:** probabilistic demand prediction, complexity prediction
+        and network performance monitoring;
+      - **Solution 2 – integrated local DCB processes (INAP):** integrating local network management with extended
+        ATC planning and arrival management, including airspace management;
+      - **Solution 3 – collaborative network management functions.**
 
-      Solution 2 forms the core functionality of the INAP process (everything which can and should
-      be decided locally. Solution PJ09-02 is the logical follow-up of the SESAR1 Local DCB toolset.
-      It includes: INAP management, ASM integrated into DCB, reconciliation of DCB measures with
-      local complexity management, ATC and Arrival Management. The solution addresses the
-      integration of Local Network Management with extended ATC planning and arrival management
-      activities in the short-term to execution in a seamless process.
-
-      Solution 3 delivers subsidiary Network Management facilitated by a rolling NOP planning
-      environment (including weather, demand pattern and capacity bottlenecks). Network Operations
-      planning and Execution is managed by an agreed set of rules and procedures, guiding subsidiary
-      DCB and UDPP measures under consideration of trade-offs and network performance targets.
-      Collaborative 4D constraints management integrates AUs priorities and reconciles DCB measures
-      with Airports, ACCs, AU and NM.
 summary:
   short:
-    en: The S2020 project “PJ09 Advanced DCB” evolves the existing DCB process to a powerful distributed
-      network management function which takes full advantage from the SESAR Layered Collaborative
-      Planning, Trajectory Management principles and SWIM Technology to improve the...
-flagships: []
+    en: >-
+      PJ09 brought network prediction, integrated local DCB (INAP) and collaborative network management to V2,
+      laying the ground for dynamic airspace configuration in Wave 2. LFV participated formally, with no EU funding of
+      its own.
+  long:
+    en: |
+      Probabilistic demand prediction was received positively by flow management positions, improving situational
+      awareness without adding workload; cognitive-complexity prediction was judged promising; and including affected
+      stakeholders' performance indicators in choosing flights for DCB measures was appreciated. INAP showed that the
+      local traffic manager, extended ATC planner and supervisor work closely with NM, airspace users, airports and
+      ATC rather than in isolation. All three solutions met most V2 criteria with no blocking points. The work
+      continued in PJ09-W2 DNMS.
+
+lfv_role:
+  en: |
+    LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents do not
+    describe any LFV-specific tasks.
+
+conclusions:
+  overall:
+    en: >-
+      PJ09 matured network-level demand–capacity balancing to V2 and prepared dynamic airspace configuration. LFV's
+      involvement was formal.
+  worked:
+    - point: { en: "Probabilistic demand prediction improved flow managers' situational awareness." }
+      why: { en: "Predictions based on time uncertainty gave FMPs a better picture with no negative impact on workload." }
+    - point: { en: "All three solutions reached V2." }
+      why: { en: "The majority of V2 criteria were achieved with no blocking points." }
+  did_not_work:
+    - point: { en: "No documented LFV contribution." }
+      why: { en: "LFV participated formally without its own budget; the public reports do not describe LFV tasks." }
+  recommendations:
+    - { en: "Continue to dynamic airspace configuration and integrated network management (done in PJ09-W2 DNMS)." }
+
+trl:
+  start: 2
+  end: 4
+  note: { en: "Solutions 1–3 to V2." }
+
+flagships: [capacity-dynamic-airspace, connected-automated-atm]
+
+sesar_solutions: []
+
+sdo_assessed:
+  - action: "3.1"
+    rationale:
+      en: >-
+        PJ09's integrated local DCB and network management are the precursor of PJ.09-W2-44 dynamic airspace
+        configuration, listed under SDO 3.1.
+
+cp1: [AF4]
+development_priorities: [IR-3-05]
+
+builds_on: []
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9126830&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: LFV had €0 EU contribution here (formal participation). Should this project be shown with a "formal participation" marker on the site?
+
 sources:
   - https://cordis.europa.eu/project/id/731730
+  - "PJ09 Final Project Report"
+last_verified: 2026-11-30

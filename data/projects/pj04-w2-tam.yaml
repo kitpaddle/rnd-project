@@ -1,9 +1,9 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/874472.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/874472.json.
+
 id: pj04-w2-tam
-draft: true
 acronym: PJ04-W2 TAM
 title:
-  en: PJ04 W2 Total Airport Management
+  en: Total Airport Management (Wave 2)
 status: completed
 period:
   start: 2019-12-01
@@ -12,48 +12,100 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 2
     grant_id: "874472"
+
 description:
   short:
-    en: The need for European airports to become more operationally efficient is fundamental as Airport
-      Council International forecasts that passenger numbers across the continent will rise an
-      average of 3.3% per annum to reach 3.9 billion by 2036. PJ04-W2 will develop concepts,
-      tools...
-  long:
     en: >-
-      The need for European airports to become more operationally efficient is fundamental as
-      Airport Council International forecasts that passenger numbers across the continent will rise
-      an average of 3.3% per annum to reach 3.9 billion by 2036. PJ04-W2 will develop concepts,
-      tools and procedures to increase the predictability and resilience of airport operations,
-      improving the punctuality of flights in a safe and environmentally sustainable manner.
+      SESAR 2020 Wave 2 project making airport operations more predictable and resilient – connecting regional
+      airports to the Network Manager, collaborative management at regional airports, and better integration of
+      airside, landside, weather and environment in airport operations.
+  long:
+    en: |
+      PJ04-W2, led by Paris Aéroport (ADP), continued Total Airport Management from Wave 1 in two work packages,
+      "Network Connected Airports" and "Digital Smart Airports", delivering seven solutions. Among them:
 
+      - **PJ.04-W2-28.1 – Connected regional airports:** connecting regional airports to the Network Manager
+        through Departure Planning Information (DPI) messages based on target times and a reduced set of
+        turnaround milestones – a new "Regional Network Integrated" (RNI) airport category between full A-CDM
+        and advanced tower airports.
+      - **28.2** – a "Lite APOC" for regional airports; **28.3** – airport–network integration at large airports;
+      - **29.x** – airside/landside integration, MET impact and environmental management at airports.
 
-      The aim will be to improve airport/network integration for large and medium/regional airports,
-      improve airport airside/landside integration, reduce the impact of MET aspects on airport
-      operations, make  further investigations about how environmental aspects could be monitored
-      and managed in day-to-day airport operations.   
-
-
-      This will be achieved through increasing the coordination between Airport and the Network,
-      validating the concept of regional connected airports. On the airport side, the project will
-      have a focus on the airport hypervision concept, and how airport operations could be better
-      predicted with anticipated impact, managed in a pro-active way and synchronised in various
-      situations. This includes the development of performance and role-based dashboards as well as
-      what-if, prediction and impact assessment tools. Here data-driven airport operations
-      management and digital technologies are required enablers, as connected, data-based,
-      intelligent toolboxes supporting all airport stakeholders must be developed.
-
-
-      To ensure that full benefits are achieved and that the expected performance improvements are
-      realised in the context of overall ATM Network, close coordination will take place with other
-      projects, particularly those addressing network management, airport airside and runway
-      throughput, enhanced arrivals and departures as well as the overall integration within the
-      programme.
 summary:
   short:
-    en: The need for European airports to become more operationally efficient is fundamental as Airport
-      Council International forecasts that passenger numbers across the continent will rise an
-      average of 3.3% per annum to reach 3.9 billion by 2036. PJ04-W2 will develop concepts,
-      tools...
-flagships: []
+    en: >-
+      PJ04-W2 delivered seven airport solutions; "Connected regional airports" (28.1) reached V3 in a shadow-mode
+      trial at Göteborg Landvetter with LFV controllers taking part, and is listed under SDO 2.1 and the CP2
+      proposal (A.1).
+  long:
+    en: |
+      For Solution 28.1, a shadow-mode trial at Göteborg Landvetter on 23–25 May 2022 compared today's departure
+      estimates – based on flight plans with delay and change messages and no TOBT sharing – with target take-off
+      times calculated by an Indra AOP prototype from arrival estimates and known airline behaviour, and shared
+      with the Network Manager via DPI messages. The solution reached V3 and is now part of SDO 2.1 and CP2
+      sub-functionality A.1 ("Connected regional airports").
+
+lfv_role:
+  en: |
+    LFV was a partner (EU contribution approx. €42,000) as LFV/COOPANS and one of the contributing partners to
+    **Solution 28.1** (led by EUROCONTROL, with Swedavia and Indra). **LFV air traffic controllers took part in
+    the V3 shadow-mode validation at Göteborg Landvetter** (May–June 2022) and were consulted on the ANSP costs in
+    the cost-benefit analysis. LFV/COOPANS also reviewed the 28.2 and 28.3 documents.
+
+conclusions:
+  overall:
+    en: >-
+      Regional airports can be connected to the Network Manager with a light, largely automated subset of A-CDM,
+      improving departure predictability without changing local procedures – mature enough (V3) to move towards
+      deployment.
+  worked:
+    - point: { en: "Connected regional airports (28.1) reached V3." }
+      why: { en: "The Göteborg Landvetter shadow-mode trial showed that automatically calculated target times, shared with NM via B2B DPI messages, can replace manual milestone input at regional airports." }
+    - point: { en: "The solution does not change airport procedures." }
+      why: { en: "It mainly increases situational awareness through more accurate indicators (TOBT, TSAT), with most costs on the airport side." }
+  did_not_work:
+    - point: { en: "Effects on live operations could not be measured." }
+      why: { en: "The trial ran in shadow mode with no impact on live operations." }
+    - point: { en: "Ground handling costs could not be confirmed." }
+      why: { en: "The ground handler in the Gothenburg exercise did not answer the cost questionnaire, so earlier A-CDM estimates were used." }
+  recommendations:
+    - { en: "Proceed towards deployment of the RNI airport concept at medium and small airports without full A-CDM." }
+
+trl:
+  start: 4
+  end: 6
+  note: { en: "Solution 28.1 V2 → V3." }
+
+flagships: [connected-automated-atm, multimodality-passenger]
+
+sesar_solutions:
+  - id: PJ.04-W2-28.1
+    maturity: { start: V2, end: V3 }
+
+sdo_assessed: []
+
+cp1: [AF4]
+development_priorities: [IR-4-01]
+
+builds_on:
+  - project: pj04-tam
+    how:
+      en: Continues the Wave 1 Total Airport Management solutions PJ.04-01/02 (AOP, turnaround monitoring, automated milestones for regional airports).
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e500b84c22&appId=PPGMS
+    language: en
+  - title: Solution PJ.04-W2-28.1 V3 Data Pack (incl. Göteborg Landvetter shadow-mode trial)
+    type: deliverable
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e505438fa2&appId=PPGMS
+    language: en
+
 sources:
   - https://cordis.europa.eu/project/id/874472
+  - "PJ.04-W2 Final Project Report (section 1.3.1)"
+  - "PJ04-W2-28.1 CBA for V3"
+last_verified: 2026-11-30

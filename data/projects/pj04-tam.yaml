@@ -1,6 +1,7 @@
-# Utkast skapat från CORDIS 2026-11-29. Fakta (budget, partners, dokument) hämtas från data/cordis/733121.json.
+# Facts (budget, LFV EU contribution, partners, all deliverables) come from data/cordis/733121.json.
+# LFV's EU contribution in CORDIS is €0 – LFV participated formally within COOPANS.
+
 id: pj04-tam
-draft: true
 acronym: PJ04 TAM
 title:
   en: Total Airport Management
@@ -12,54 +13,93 @@ funding:
   - funder: sesar-ju
     programme: SESAR 2020 Wave 1
     grant_id: "733121"
+
 description:
   short:
-    en: '"Why ? : Airport Operations Management in SESAR1 promoted enhanced situational awareness via
-      the Airport Operations Plan (AOP) whilst reinforcing the collaborative decision making process
-      through the Airport Operations Centre (APOC).  Validation activities stressed the need to...'
-  long:
     en: >-
-      "
+      SESAR 2020 Wave 1 project on holistic airport operations management – an Airport Operations Plan covering
+      aircraft, passenger and baggage processes, and collaborative performance management in an Airport Operations
+      Centre.
+  long:
+    en: |
+      Building on SESAR 1's Airport Operations Plan (AOP) and its integration with the Network Operations Plan, PJ04,
+      led by Paris Aéroport (ADP), aimed at "performance-driven" airports: from reactive firefighting to proactive
+      collaborative decision-making. It had two solutions:
 
-      Why ? : Airport Operations Management in SESAR1 promoted enhanced situational awareness via
-      the Airport Operations Plan (AOP) whilst reinforcing the collaborative decision making process
-      through the Airport Operations Centre (APOC).  Validation activities stressed the need to
-      further develop the Performance Monitoring and Management services promoting the evolution
-      from a reactive (“firefighting”) approach toward one of pro-active collaborative decision
-      making.
+      - **PJ.04-01 – Enhanced collaborative airport performance planning and monitoring:** extending the AOP with
+        landside processes such as passengers, passengers with reduced mobility and baggage, and automated turnaround
+        milestones – also as a motivation for regional airports to deploy A-CDM.
+      - **PJ.04-02 – Enhanced collaborative airport performance management** in the Airport Operations Centre (APOC).
 
-
-      Impact : Includes the evolution toward a “performance-driven” airport through holistic
-      monitoring of demand and capacity.  Decision making will be based on more reliable information
-      with enhanced decision impact assessment.  Expected is an increase in the predictability,
-      flexibility and efficiency of airport operations as well as increased resilience through
-      shorter recovery to normal operations. 
-
-
-      Focus : PJ04  is articulated around two ‘SESAR Solutions’, emphasising  all of the key airport
-      processes. Integration of airports into the ATM network will be addressed through sharing
-      information in a timely manner between the Network Operations Plan and the individual AOPs
-      using SWIM technology. 
-
-
-      Who ?: PJ04 unites key European aviation industry partners combining the right expertise to
-      address these challenges and to drive deployment of  validated improvements.
-
-
-      Benefits : As clients of airport services, airlines will  benefit from enhanced operational
-      efficiency. For passengers, benefits will be tangible. Information available will be of high
-      quality and the more efficient use of airport resources will lead to enhanced service quality.
-
-
-      EU Strategic :  PJ04 will focus on  a range of different airport complexity levels developing
-      scalable and cost-effective solutions, optimising both the local benefits and those for the
-      European network. Societal concerns will be addressed by ensuring that environmental
-      mitigation measures and impact are included in the airport performance ""trade off""."
 summary:
   short:
-    en: '"Why ? : Airport Operations Management in SESAR1 promoted enhanced situational awareness via
-      the Airport Operations Plan (AOP) whilst reinforcing the collaborative decision making process
-      through the Airport Operations Centre (APOC).  Validation activities stressed the need to...'
-flagships: []
+    en: >-
+      PJ04 extended the Airport Operations Plan to landside processes and automated turnaround monitoring, paving the
+      way for the regional-airport solutions of Wave 2. LFV participated formally within COOPANS, with no EU funding
+      of its own.
+  long:
+    en: |
+      Including passenger, PRM and baggage processes in the AOP improved monitoring of airport operations and the
+      predictability of departure estimates; automated milestone generation in an A-CDM context was explored as an
+      enabler for regional airports. Platform testing for one PJ.04-02 exercise involved operational experts from
+      Oslo and Stockholm airports. The work continued in PJ04-W2, including "Connected regional airports", validated
+      at Göteborg Landvetter.
+
+lfv_role:
+  en: |
+    LFV appears in CORDIS as a participant with no EU contribution of its own (€0). In the public documents LFV is
+    only listed among the COOPANS members (with Croatia Control, IAA and Naviair) represented by the COOPANS SESAR
+    programme manager in reviewing and approving the final project report. No LFV-specific tasks are described.
+
+conclusions:
+  overall:
+    en: >-
+      PJ04 broadened airport operations planning beyond the aircraft process and set the stage for connecting regional
+      airports to the network in Wave 2. LFV's involvement was formal, through COOPANS.
+  worked:
+    - point: { en: "Landside processes were successfully included in the Airport Operations Plan." }
+      why: { en: "Adding passengers, PRM and baggage allowed their impact on airside operations to be detected and improved departure predictability." }
+  did_not_work:
+    - point: { en: "No documented LFV contribution." }
+      why: { en: "LFV participated formally within COOPANS without its own budget; the public reports do not describe LFV tasks." }
+  recommendations:
+    - { en: "Continue with regional airport integration and automated milestones (done in PJ04-W2)." }
+
+trl:
+  start: 2
+  end: 4
+  note: { en: "Solutions PJ.04-01 and PJ.04-02 to V2." }
+
+flagships: [connected-automated-atm, multimodality-passenger]
+
+sesar_solutions: []
+
+sdo_assessed:
+  - action: "2.1"
+    rationale:
+      en: >-
+        PJ04's AOP extension and automated milestones are the precursor of PJ.04-W2-28.1 "Connected regional
+        airports", which is listed under SDO 2.1.
+
+cp1: [AF2, AF4]
+development_priorities: [IR-4-01]
+
+builds_on: []
+
+related: []
+
+documents:
+  - title: Final Project Report
+    type: final-report
+    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca0971f2&appId=PPGMS
+    language: en
+
+review:
+  status: needs-review
+  questions:
+    - en: LFV had €0 EU contribution here (formal COOPANS participation). Should this project be shown with a "formal participation" marker on the site?
+
 sources:
   - https://cordis.europa.eu/project/id/733121
+  - "PJ04 Final Project Report (Edition 01.00.00)"
+last_verified: 2026-11-30
