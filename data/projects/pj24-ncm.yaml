@@ -62,10 +62,10 @@ builds_on: []
 related: []
 documents: []
 review:
-  status: needs-review
-  questions:
-  - en: LFV had little or no EU contribution here and no specific tasks in public documents. Show with a "formal
-      participation" marker?
+  status: reviewed
+  reviewed: '2026-12-01'
+  note:
+    en: Shown as a regular project (decision 2026-12-01).
 sources:
 - https://cordis.europa.eu/project/id/733021
 - PJ24 Demonstration Report

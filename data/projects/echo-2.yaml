@@ -28,8 +28,16 @@ summary:
   long:
     en: The project runs until December 2026; its CNS studies and flight trials are the basis for SCAN.
 lfv_role:
-  en: LFV is a partner (EU contribution approx. €328,000). The public material (project website) lists LFV among
+  en: 'LFV is a partner (EU contribution approx. €328,000). The public material (project website) lists LFV among
     the partners but does not yet describe LFV-specific tasks.
+
+
+    As in most of its SESAR participation, LFV''s contribution consists mainly of operational expertise – ATM specialists
+    supporting concept development – and, where validations are involved, these are typically carried out at the
+    LFV Research Centre in Malmö. (General description of LFV''s role; project-specific tasks are not described
+    in public documents.)
+
+    '
 conclusions:
   pending: true
 trl:
@@ -54,10 +62,10 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51d2baa1f&appId=PPGMS
   language: en
 review:
-  status: needs-review
-  questions:
-  - en: LFV has a substantial share (~€328k) but no public description of its tasks. What does LFV do in ECHO 2
-      (e.g. Esrange/Kiruna space launches)?
+  status: reviewed
+  reviewed: '2026-12-01'
+  note:
+    en: LFV-specific tasks unknown; general LFV role added (operational ATM expertise).
 sources:
 - https://cordis.europa.eu/project/id/101114697
 - https://higherairspace.eu/

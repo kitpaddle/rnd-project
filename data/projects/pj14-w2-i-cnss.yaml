@@ -7,97 +7,104 @@ title:
   en: Integrated Communication, Navigation and Surveillance System
 status: completed
 period:
-  start: 2019-12-01
-  end: 2023-06-30
+  start: '2019-12-01'
+  end: '2023-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 2
-    grant_id: "874478"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 2
+  grant_id: '874478'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 2 project moving CNS from analogue, fragmented systems towards integrated, digital and
-      network-centric services – future communication infrastructure and LDACS, satellite datalinks, alternative
-      positioning, GBAS, and new surveillance techniques.
+    en: SESAR 2020 Wave 2 project moving CNS from analogue, fragmented systems towards integrated, digital and network-centric
+      services – future communication infrastructure and LDACS, satellite datalinks, alternative positioning, GBAS,
+      and new surveillance techniques.
   long:
-    en: |
-      PJ14-W2, led by Leonardo, aimed to bring most of its solutions to TRL6, with a transversal solution (76)
+    en: 'PJ14-W2, led by Leonardo, aimed to bring most of its solutions to TRL6, with a transversal solution (76)
+
       providing the integrated CNS and spectrum view, performance-based concepts, roadmap and civil–military
+
       aspects. Main solutions included future communication infrastructure services (77), LDACS air–ground datalink
+
       (60), future satellite communications (107), hyper-connected ATM (61), alternative positioning, navigation
+
       and timing (81), dual-frequency multi-constellation GBAS (79), and cooperative and non-cooperative surveillance
+
       evolutions (84), including multi-sensor data fusion, secured surveillance and surveillance for multiple remote
+
       towers.
 
+      '
 summary:
   short:
-    en: >-
-      PJ14-W2 brought many CNS enablers to TRL6 – several of which (77, 79a, 84b, 84c, 107) are now listed under SDO
-      6.2, 7 and 9 of the ATM Master Plan 2025. LFV participated formally, with no EU funding of its own.
+    en: PJ14-W2 brought many CNS enablers to TRL6 – several of which (77, 79a, 84b, 84c, 107) are now listed under
+      SDO 6.2, 7 and 9 of the ATM Master Plan 2025. LFV participated formally, with no EU funding of its own.
   long:
-    en: |
-      Some 27 data packs document the progress of communication, navigation and surveillance solutions, from TRL2
+    en: 'Some 27 data packs document the progress of communication, navigation and surveillance solutions, from
+      TRL2
+
       concepts such as hyper-connected ATM to TRL6 results such as future communication infrastructure services,
-      GAST-D GBAS and secured surveillance. They form the technical basis of the Master Plan's CNS deployment
+
+      GAST-D GBAS and secured surveillance. They form the technical basis of the Master Plan''s CNS deployment
+
       objectives (SDO 7 multilink connectivity, SDO 9 CNS optimisation) and the CP2 multilink proposal.
 
+      '
 lfv_role:
-  en: |
-    LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents do not
+  en: 'LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents do not
+
     describe LFV-specific tasks.
 
+    '
 conclusions:
   overall:
-    en: >-
-      PJ14-W2 delivered much of the CNS technology base for the Master Plan 2025 and CP2. LFV's involvement was formal.
+    en: PJ14-W2 delivered much of the CNS technology base for the Master Plan 2025 and CP2. LFV's involvement was
+      formal.
   worked:
-    - point: { en: "Several CNS solutions reached TRL6 and entered the Master Plan's deployment objectives." }
-      why: { en: "A transversal integrated-CNS solution kept communication, navigation, surveillance and spectrum work coherent." }
+  - point:
+      en: Several CNS solutions reached TRL6 and entered the Master Plan's deployment objectives.
+    why:
+      en: A transversal integrated-CNS solution kept communication, navigation, surveillance and spectrum work coherent.
   did_not_work:
-    - point: { en: "No documented LFV contribution." }
-      why: { en: "LFV participated formally without its own budget." }
+  - point:
+      en: No documented LFV contribution.
+    why:
+      en: LFV participated formally without its own budget.
   recommendations:
-    - { en: "Deploy multilink connectivity and CNS rationalisation (SDO 7, SDO 9, CP2 F)." }
-
+  - en: Deploy multilink connectivity and CNS rationalisation (SDO 7, SDO 9, CP2 F).
 trl:
   start: 2
   end: 6
-  note: { en: "Solutions from TRL2 to TRL6." }
-
-flagships: [connected-automated-atm, air-ground-integration]
-
+  note:
+    en: Solutions from TRL2 to TRL6.
+flagships:
+- connected-automated-atm
+- air-ground-integration
 sesar_solutions: []
-
 sdo_assessed:
-  - action: "7.1"
-    rationale:
-      en: >-
-        The project's future communication infrastructure (PJ.14-W2-77) is listed under SDO 7.1; LFV's specific
-        contribution is not documented, so the link is recorded at project level.
-
+- action: '7.1'
+  rationale:
+    en: The project's future communication infrastructure (PJ.14-W2-77) is listed under SDO 7.1; LFV's specific
+      contribution is not documented, so the link is recorded at project level.
 cp1: []
-development_priorities: [IR-2-01, IR-3-09]
-
+development_priorities:
+- IR-2-01
+- IR-3-09
 builds_on:
-  - project: pj14-eecns
-    how:
-      en: Continues the Wave 1 CNS strategy and enablers towards TRL6.
-
+- project: pj14-eecns
+  how:
+    en: Continues the Wave 1 CNS strategy and enablers towards TRL6.
 related: []
-
 documents:
-  - title: PJ14-W2 Final Project Report
-    type: final-report
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd4cc7d3&appId=PPGMS
-    language: en
-
+- title: PJ14-W2 Final Project Report
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd4cc7d3&appId=PPGMS
+  language: en
 review:
-  status: needs-review
-  questions:
-    - en: LFV had €0 EU contribution here (formal participation). Show with a "formal participation" marker?
-
+  status: reviewed
+  reviewed: '2026-12-01'
+  note:
+    en: Shown as a regular project (decision 2026-12-01).
 sources:
-  - https://cordis.europa.eu/project/id/874478
-  - "PJ.14-W2 Final Project Report (D1.2)"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/874478
+- PJ.14-W2 Final Project Report (D1.2)
+last_verified: '2026-11-30'

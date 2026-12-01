@@ -7,17 +7,15 @@ title:
   en: Total Airport Management
 status: completed
 period:
-  start: 2016-12-01
-  end: 2019-12-31
+  start: '2016-12-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "733121"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '733121'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 1 project on holistic airport operations management – an Airport Operations Plan covering
+    en: SESAR 2020 Wave 1 project on holistic airport operations management – an Airport Operations Plan covering
       aircraft, passenger and baggage processes, and collaborative performance management in an Airport Operations
       Centre.
   long:
@@ -30,13 +28,11 @@ description:
         landside processes such as passengers, passengers with reduced mobility and baggage, and automated turnaround
         milestones – also as a motivation for regional airports to deploy A-CDM.
       - **PJ.04-02 – Enhanced collaborative airport performance management** in the Airport Operations Centre (APOC).
-
 summary:
   short:
-    en: >-
-      PJ04 extended the Airport Operations Plan to landside processes and automated turnaround monitoring, paving the
-      way for the regional-airport solutions of Wave 2. LFV participated formally within COOPANS, with no EU funding
-      of its own.
+    en: PJ04 extended the Airport Operations Plan to landside processes and automated turnaround monitoring, paving
+      the way for the regional-airport solutions of Wave 2. LFV participated formally within COOPANS, with no EU
+      funding of its own.
   long:
     en: |
       Including passenger, PRM and baggage processes in the AOP improved monitoring of airport operations and the
@@ -44,62 +40,61 @@ summary:
       enabler for regional airports. Platform testing for one PJ.04-02 exercise involved operational experts from
       Oslo and Stockholm airports. The work continued in PJ04-W2, including "Connected regional airports", validated
       at Göteborg Landvetter.
-
 lfv_role:
   en: |
     LFV appears in CORDIS as a participant with no EU contribution of its own (€0). In the public documents LFV is
     only listed among the COOPANS members (with Croatia Control, IAA and Naviair) represented by the COOPANS SESAR
     programme manager in reviewing and approving the final project report. No LFV-specific tasks are described.
-
 conclusions:
   overall:
-    en: >-
-      PJ04 broadened airport operations planning beyond the aircraft process and set the stage for connecting regional
-      airports to the network in Wave 2. LFV's involvement was formal, through COOPANS.
+    en: PJ04 broadened airport operations planning beyond the aircraft process and set the stage for connecting
+      regional airports to the network in Wave 2. LFV's involvement was formal, through COOPANS.
   worked:
-    - point: { en: "Landside processes were successfully included in the Airport Operations Plan." }
-      why: { en: "Adding passengers, PRM and baggage allowed their impact on airside operations to be detected and improved departure predictability." }
+  - point:
+      en: Landside processes were successfully included in the Airport Operations Plan.
+    why:
+      en: Adding passengers, PRM and baggage allowed their impact on airside operations to be detected and improved
+        departure predictability.
   did_not_work:
-    - point: { en: "No documented LFV contribution." }
-      why: { en: "LFV participated formally within COOPANS without its own budget; the public reports do not describe LFV tasks." }
+  - point:
+      en: No documented LFV contribution.
+    why:
+      en: LFV participated formally within COOPANS without its own budget; the public reports do not describe LFV
+        tasks.
   recommendations:
-    - { en: "Continue with regional airport integration and automated milestones (done in PJ04-W2)." }
-
+  - en: Continue with regional airport integration and automated milestones (done in PJ04-W2).
 trl:
   start: 2
   end: 4
-  note: { en: "Solutions PJ.04-01 and PJ.04-02 to V2." }
-
-flagships: [connected-automated-atm, multimodality-passenger]
-
+  note:
+    en: Solutions PJ.04-01 and PJ.04-02 to V2.
+flagships:
+- connected-automated-atm
+- multimodality-passenger
 sesar_solutions: []
-
 sdo_assessed:
-  - action: "2.1"
-    rationale:
-      en: >-
-        PJ04's AOP extension and automated milestones are the precursor of PJ.04-W2-28.1 "Connected regional
-        airports", which is listed under SDO 2.1.
-
-cp1: [AF2, AF4]
-development_priorities: [IR-4-01]
-
+- action: '2.1'
+  rationale:
+    en: PJ04's AOP extension and automated milestones are the precursor of PJ.04-W2-28.1 "Connected regional airports",
+      which is listed under SDO 2.1.
+cp1:
+- AF2
+- AF4
+development_priorities:
+- IR-4-01
 builds_on: []
-
 related: []
-
 documents:
-  - title: Final Project Report
-    type: final-report
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca0971f2&appId=PPGMS
-    language: en
-
+- title: Final Project Report
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca0971f2&appId=PPGMS
+  language: en
 review:
-  status: needs-review
-  questions:
-    - en: LFV had €0 EU contribution here (formal COOPANS participation). Should this project be shown with a "formal participation" marker on the site?
-
+  status: reviewed
+  reviewed: '2026-12-01'
+  note:
+    en: Shown as a regular project (decision 2026-12-01).
 sources:
-  - https://cordis.europa.eu/project/id/733121
-  - "PJ04 Final Project Report (Edition 01.00.00)"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/733121
+- PJ04 Final Project Report (Edition 01.00.00)
+last_verified: '2026-11-30'

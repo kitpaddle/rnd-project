@@ -6,19 +6,17 @@ title:
   en: Controller Working Position / Human Machine Interface – CWP/HMI
 status: completed
 period:
-  start: 2016-11-01
-  end: 2019-12-31
+  start: '2016-11-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "734141"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '734141'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 1 project on the controller working position: separating the controller's
-      workstation from the data centre that produces the data (the virtual centre), and new ways for
-      controllers to interact with the system, such as speech recognition and attention guidance.
+    en: 'SESAR 2020 Wave 1 project on the controller working position: separating the controller''s workstation
+      from the data centre that produces the data (the virtual centre), and new ways for controllers to interact
+      with the system, such as speech recognition and attention guidance.'
   long:
     en: |
       Europe's ATM systems are fragmented, with country-specific architectures where each centre's
@@ -34,14 +32,12 @@ description:
       - **PJ.16-04 – workstation and controller productivity:** new interaction modes at the controller
         working position – multi-touch inputs, automatic speech recognition (ASR), attention guidance,
         user profile management and virtualisation of the working position (thin clients).
-
 summary:
   short:
-    en: >-
-      PJ16 took the virtual centre technology from concept to TRL6 – an agreed concept, a target
-      architecture and a set of ATM data services – and brought five new HMI interaction modes to TRL4.
-      LFV took part through COOPANS in the virtual centre validations, including a demonstration in
-      Malmö in October 2019, and in the speech recognition and attention guidance work.
+    en: PJ16 took the virtual centre technology from concept to TRL6 – an agreed concept, a target architecture
+      and a set of ATM data services – and brought five new HMI interaction modes to TRL4. LFV took part through
+      COOPANS in the virtual centre validations, including a demonstration in Malmö in October 2019, and in the
+      speech recognition and attention guidance work.
   long:
     en: |
       PJ.16-03 delivered an agreed definition of the virtual centre concept, a target architecture
@@ -55,7 +51,6 @@ summary:
       situational awareness. All five interaction modes reached TRL4; multi-touch input was judged ready
       for industrialisation, and CWP virtualisation was absorbed into the virtual centre concept. ASR and
       attention guidance continued to TRL6 in PJ10-W2 PROSA (Solution 96).
-
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €152,000) and participated within COOPANS, which
@@ -69,85 +64,97 @@ lfv_role:
       among the partners; COOPANS took part in the joint ASR exercise with Thales, DLR, ANS CR and
       Integra in February and May 2019.
     - **Attention guidance (PJ.16-04-03).** COOPANS, represented by LFV, is listed among the partners.
-
 conclusions:
   overall:
-    en: >-
-      The virtual centre moved from idea to a validated architecture and service set that now underpins
-      delegation of air traffic services between centres. The new HMI interaction modes showed real
-      workload and situational awareness benefits, but needed integration in one prototype and further
-      maturing before deployment.
+    en: The virtual centre moved from idea to a validated architecture and service set that now underpins delegation
+      of air traffic services between centres. The new HMI interaction modes showed real workload and situational
+      awareness benefits, but needed integration in one prototype and further maturing before deployment.
   worked:
-    - point: { en: "The virtual centre concept reached TRL6 with an agreed definition and target architecture." }
-      why: { en: "The work was coordinated with PJ.15-09 on the operational side and validated by several ANSP groups on different platforms; it produced 25 ADSP services and new enablers in the European ATM architecture, and informed the Airspace Architecture Study." }
-    - point: { en: "Advanced HMI technologies reduced workload and improved situational awareness at TRL4." }
-      why: { en: "Mature technologies from other domains – speech recognition, touch input, eye-tracking-based attention guidance – were applied to ATM tasks and tested in several exercises; multi-touch input was judged ready for industrialisation." }
+  - point:
+      en: The virtual centre concept reached TRL6 with an agreed definition and target architecture.
+    why:
+      en: The work was coordinated with PJ.15-09 on the operational side and validated by several ANSP groups on
+        different platforms; it produced 25 ADSP services and new enablers in the European ATM architecture, and
+        informed the Airspace Architecture Study.
+  - point:
+      en: Advanced HMI technologies reduced workload and improved situational awareness at TRL4.
+    why:
+      en: Mature technologies from other domains – speech recognition, touch input, eye-tracking-based attention
+        guidance – were applied to ATM tasks and tested in several exercises; multi-touch input was judged ready
+        for industrialisation.
   did_not_work:
-    - point: { en: "Several virtual centre services were only partly validated." }
-      why: { en: "Services such as operational supervision and airspace status distribution needed further development and testing against concrete delegation use cases – work handed over to Wave 2 Solution 93." }
-    - point: { en: "The HMI technologies were validated separately, and tower working positions were not covered." }
-      why: { en: "Each interaction mode had its own exercises; an integrated prototype combining ASR, touch input, attention guidance and user profiles was recommended, and tower CWP work was left to Wave 2 (PJ.05-97)." }
-    - point: { en: "Regulatory and organisational questions for the virtual centre remained open." }
-      why: { en: "Changes in regulation, operational rules and procedures are needed to define the roles and responsibilities of the ATSUs and ADSPs involved." }
+  - point:
+      en: Several virtual centre services were only partly validated.
+    why:
+      en: Services such as operational supervision and airspace status distribution needed further development and
+        testing against concrete delegation use cases – work handed over to Wave 2 Solution 93.
+  - point:
+      en: The HMI technologies were validated separately, and tower working positions were not covered.
+    why:
+      en: Each interaction mode had its own exercises; an integrated prototype combining ASR, touch input, attention
+        guidance and user profiles was recommended, and tower CWP work was left to Wave 2 (PJ.05-97).
+  - point:
+      en: Regulatory and organisational questions for the virtual centre remained open.
+    why:
+      en: Changes in regulation, operational rules and procedures are needed to define the roles and responsibilities
+        of the ATSUs and ADSPs involved.
   recommendations:
-    - { en: "Continue the virtual centre services in Wave 2 Solution PJ.10-W2-93, based on the PJ.15-09 use cases." }
-    - { en: "Integrate ASR, multi-touch input, attention guidance and user profile management in one CWP prototype for a combined validation." }
-    - { en: "Take ASR and attention guidance to TRL6 (PJ.10-W2-96) and investigate tower CWP interaction (PJ.05-97)." }
-
+  - en: Continue the virtual centre services in Wave 2 Solution PJ.10-W2-93, based on the PJ.15-09 use cases.
+  - en: Integrate ASR, multi-touch input, attention guidance and user profile management in one CWP prototype for
+      a combined validation.
+  - en: Take ASR and attention guidance to TRL6 (PJ.10-W2-96) and investigate tower CWP interaction (PJ.05-97).
 trl:
   start: 1
   end: 6
-  note: { en: "PJ.16-03 TRL0 → TRL6; all five PJ.16-04 interaction modes TRL0 → TRL4." }
-
-flagships: [virtualisation-cyber, connected-automated-atm]
-
+  note:
+    en: PJ.16-03 TRL0 → TRL6; all five PJ.16-04 interaction modes TRL0 → TRL4.
+flagships:
+- virtualisation-cyber
+- connected-automated-atm
 sesar_solutions:
-  # Solutions where LFV (via COOPANS) is listed as a contributing partner.
-  - id: PJ.16-03
-    maturity: { start: TRL0, end: TRL6 }
-  - id: PJ.16-04-02
-    maturity: { start: TRL0, end: TRL4 }
-  - id: PJ.16-04-03
-    maturity: { start: TRL0, end: TRL4 }
-
+- id: PJ.16-03
+  maturity:
+    start: TRL0
+    end: TRL6
+- id: PJ.16-04-02
+  maturity:
+    start: TRL0
+    end: TRL4
+- id: PJ.16-04-03
+  maturity:
+    start: TRL0
+    end: TRL4
 sdo_assessed:
-  - action: "6.1"
-    solution: PJ.16-03
-    rationale:
-      en: >-
-        PJ.16-03 developed the virtual centre technology and ADSP services on which delegation between
-        centres is built; its successor PJ.10-W2-93 is listed under SDO 6.1.
-  - action: "4.2"
-    solution: PJ.16-04-02
-    rationale:
-      en: >-
-        SDO 4.2 covers automatic speech recognition, user profile management and attention guidance.
-        PJ.16-04 took ASR and attention guidance to TRL4; the successor PJ.10-W2-96 is listed under 4.2.
-
+- action: '6.1'
+  solution: PJ.16-03
+  rationale:
+    en: PJ.16-03 developed the virtual centre technology and ADSP services on which delegation between centres is
+      built; its successor PJ.10-W2-93 is listed under SDO 6.1.
+- action: '4.2'
+  solution: PJ.16-04-02
+  rationale:
+    en: SDO 4.2 covers automatic speech recognition, user profile management and attention guidance. PJ.16-04 took
+      ASR and attention guidance to TRL4; the successor PJ.10-W2-96 is listed under 4.2.
 cp1: []
-development_priorities: [IR-3-01, IR-3-06]
-
+development_priorities:
+- IR-3-01
+- IR-3-06
 builds_on: []
-
 related:
-  - project: pj15-coser
-    note: { en: "PJ.16-03 (technical side) was coordinated with PJ.15-09 (operational side) on delegation in a virtual centre." }
-
+- project: pj15-coser
+  note:
+    en: PJ.16-03 (technical side) was coordinated with PJ.15-09 (operational side) on delegation in a virtual centre.
 documents:
-  - title: Final Project Report (incl. solution summary slides)
-    type: final-report
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6878ef&appId=PPGMS
-    language: en
-
+- title: Final Project Report (incl. solution summary slides)
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6878ef&appId=PPGMS
+  language: en
 review:
-  status: needs-review
-  questions:
-    - en: >-
-        The COOPANS virtual centre exercises (TRL4 Sept 2018, TRL6 Oct 2019) and the Malmö demo event
-        are credited to COOPANS. Were they run at LFV (e.g. Malmö ACC)? The data packs are confidential,
-        so the public documents do not say.
-
+  status: reviewed
+  reviewed: '2026-12-01'
+  note:
+    en: No further information available; text kept as based on public documents.
 sources:
-  - https://cordis.europa.eu/project/id/734141
-  - "PJ16 Final Project Report V2 and the attached SESAR 2020 Wave 1 solution summary slides (Dec 2019)"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/734141
+- PJ16 Final Project Report V2 and the attached SESAR 2020 Wave 1 solution summary slides (Dec 2019)
+last_verified: '2026-11-30'
