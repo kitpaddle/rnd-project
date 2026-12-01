@@ -1,211 +1,54 @@
-<script setup>
-import { useRouter } from 'vue-router'
-import { useProjects } from '../composables/useProjects'
-
-const props = defineProps({
-  project: {
-    type: Object,
-    required: true
-  }
-})
-
-const router = useRouter()
-const { allCategories } = useProjects()
-
-const openProject = () => {
-  router.push({ name: 'ProjectDetail', params: { id: props.project.id } })
-}
-
-const formatDate = (dateStr) => {
-  if (!dateStr) return 'N/A'
-  const [day, month, year] = dateStr.split('/')
-  return new Date(year, month - 1, day).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short'
-  })
-}
-
-const getStatusColor = (status) => {
-  const colors = {
-    proposal: 'var(--status-proposal)',
-    ongoing: 'var(--status-ongoing)',
-    completed: 'var(--status-completed)',
-    paused: 'var(--status-paused)'
-  }
-  return colors[status] || '#999'
-}
-
-const truncate = (text, length = 400) => {
-  if (!text) return ''
-  return text.length > length ? text.substring(0, length) + '...' : text
-}
-
-const matchesCategory = (cat, projectCategory) => {
-  if (!projectCategory) return false
-  // Handle both exact matches and comma-separated category lists
-  const categories = projectCategory.split(',').map(c => c.trim())
-  return categories.includes(cat)
-}
-
-const getActiveCategories = (projectCategory) => {
-  if (!projectCategory) return []
-  const categories = projectCategory.split(',').map(c => c.trim())
-  // Show all categories, don't filter them
-  return categories
-}
-</script>
-
 <template>
-  <div class="project-card" @click="openProject">
-    <div class="card-top">
-      <div>
-        <h3 class="project-name">{{ project.name }}</h3>
-        <p class="project-title">{{ project.title }}</p>
+  <RouterLink :to="`/project/${p.id}`" class="pcard card">
+    <div class="pcard-stripe" :style="{ background: flagshipColor(p.primaryFlagship) }" />
+    <div class="pcard-body">
+      <div class="pcard-top">
+        <span class="badge">{{ group.short }}</span>
+        <span class="badge" :class="p.status">{{ statusLabel(p.status) }}</span>
+        <span class="pcard-years tiny muted">{{ years(p) }}</span>
       </div>
-      <span class="status-badge" :style="{ backgroundColor: getStatusColor(project.status) }">
-        {{ project.status }}
-      </span>
-    </div>
-
-    <p class="project-summary">{{ truncate(project.intro_short, 400) }}</p>
-
-    <div class="card-categories" v-if="getActiveCategories(project.category).length > 0">
-      <span 
-        v-for="cat in getActiveCategories(project.category)" 
-        :key="cat"
-        class="category-tag"
-      >
-        {{ cat }}
-      </span>
-    </div>
-
-    <div class="card-info">
-      <div class="info-row">
-        <span class="info-value">{{ formatDate(project.date_start) }} - {{ formatDate(project.date_end) }}</span>
-        <span class="trl-value" v-if="project.trl_start && project.trl_end">TRL {{ project.trl_start }} → {{ project.trl_end }}</span>
-        <span class="contact" v-if="project.contact">👤 {{ project.contact }}</span>
+      <h3 class="pcard-acronym">{{ p.acronym }}</h3>
+      <div class="pcard-title small muted">{{ p.titleText }}</div>
+      <p class="pcard-summary small">{{ p.summaryShort }}</p>
+      <div class="pcard-flags">
+        <span v-for="f in p.flagships" :key="f" class="flag tiny">
+          <span class="dot" :style="{ background: flagshipColor(f) }" />{{ t(flagshipById[f].name) }}
+        </span>
+      </div>
+      <div class="pcard-foot tiny">
+        <span v-if="p.derived.sdos.length" class="sdo-list">
+          <span v-for="s in p.derived.sdos" :key="s" class="sdo" :title="t(sdoById[s].name)">{{ s.replace('SDO', 'SDO ') }}</span>
+        </span>
+        <span class="muted">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
+        <span v-if="p.lfvEc" class="muted">LFV {{ money(p.lfvEc) }}</span>
       </div>
     </div>
-  </div>
+  </RouterLink>
 </template>
 
+<script setup>
+import { computed } from 'vue'
+import { t, flagshipById, flagshipColor, sdoById, programmeGroupById } from '../lib/data.js'
+import { money, years, statusLabel } from '../lib/format.js'
+
+const props = defineProps({ p: { type: Object, required: true } })
+const group = computed(() => programmeGroupById[props.p.group])
+</script>
+
 <style scoped>
-.project-card {
-  background: white;
-  border: 1px solid #e8e8e8;
-  border-radius: 8px;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  transition: all 0.3s ease;
-  cursor: pointer;
-}
-
-.project-card:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  border-color: #d0d0d0;
-}
-
-.card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 12px;
-}
-
-.project-name {
-  margin: 0 0 4px 0;
-  font-size: 18px;
-  font-weight: 600;
-  color: #222;
-}
-
-.project-title {
-  margin: 0;
-  font-size: 13px;
-  color: #888;
-  font-weight: 400;
-  line-height: 1.4;
-}
-
-.status-badge {
-  padding: 5px 12px;
-  border-radius: 4px;
-  font-size: 11px;
-  font-weight: 600;
-  color: white;
-  text-transform: capitalize;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.project-summary {
-  margin: 0;
-  font-size: 14px;
-  color: #555;
-  line-height: 1.6;
-  height: auto;
-  max-height: 160px;
-  overflow: hidden;
-}
-
-.card-categories {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.category-tag {
-  display: inline-block;
-  background: #e3f2fd;
-  color: #1976d2;
-  padding: 4px 12px;
-  border-radius: 16px;
-  font-size: 13px;
-  font-weight: 500;
-}
-
-.card-info {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding-top: 12px;
-  border-top: 1px solid #f0f0f0;
-  margin-top: auto;
-}
-
-.info-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-
-.info-value {
-  font-size: 12px;
-  color: #777;
-}
-
-.trl-value {
-  font-size: 12px;
-  color: #777;
-  white-space: nowrap;
-}
-
-.contact {
-  font-size: 12px;
-  color: #777;
-  white-space: nowrap;
-}
-
-
-
-/* CSS Variables for status colors */
-:root {
-  --status-proposal: #2196f3;
-  --status-ongoing: #4caf50;
-  --status-completed: #9c27b0;
-  --status-paused: #ff9800;
-}
+.pcard { display: flex; overflow: hidden; color: var(--text); text-decoration: none; transition: box-shadow 0.15s, transform 0.15s, border-color 0.15s; height: 100%; }
+.pcard:hover { text-decoration: none; box-shadow: var(--shadow-lg); border-color: var(--border-strong); transform: translateY(-1px); }
+.pcard-stripe { width: 4px; flex: none; }
+.pcard-body { padding: 14px 16px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1; }
+.pcard-top { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.pcard-years { margin-left: auto; }
+.pcard-acronym { font-size: 1.12rem; margin-top: 2px; }
+.pcard-title { line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pcard-summary { margin: 2px 0 0; color: var(--text); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.pcard-flags { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: auto; padding-top: 6px; }
+.flag { display: inline-flex; align-items: center; gap: 5px; color: var(--text-2); }
+.pcard-foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--border); padding-top: 8px; margin-top: 4px; }
+.sdo-list { display: inline-flex; gap: 4px; flex-wrap: wrap; }
+.sdo { background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 0 6px; font-weight: 600; }
+.pcard-foot .muted:last-child { margin-left: auto; }
 </style>

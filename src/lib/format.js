@@ -1,0 +1,27 @@
+import { marked } from 'marked'
+
+marked.setOptions({ gfm: true, breaks: false })
+
+/** Render trusted Markdown (our own YAML content) to HTML. */
+export const md = (s) => (s ? marked.parse(s) : '')
+
+/** Inline Markdown (no wrapping <p>). */
+export const mdInline = (s) => (s ? marked.parseInline(s) : '')
+
+export function money(n, { compact = true } = {}) {
+  if (n == null || isNaN(n)) return '–'
+  if (!compact) return '€' + Math.round(n).toLocaleString('en-GB')
+  if (n >= 1e6) return '€' + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M'
+  if (n >= 1e3) return '€' + Math.round(n / 1e3) + 'k'
+  return '€' + Math.round(n)
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+export const monthYear = (d) => (d ? `${MONTHS[d.getMonth()]} ${d.getFullYear()}` : '–')
+export const period = (p) => `${monthYear(p.start)} – ${monthYear(p.end)}`
+export const years = (p) => {
+  const a = p.start?.getFullYear(), b = p.end?.getFullYear()
+  return a === b ? `${a}` : `${a}–${b}`
+}
+
+export const statusLabel = (s) => ({ completed: 'Completed', ongoing: 'Ongoing', proposal: 'Proposal' }[s] ?? s)

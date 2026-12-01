@@ -1,35 +1,19 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import OverviewPage from './views/OverviewPage.vue'
-import ProjectDetailPage from './views/ProjectDetailPage.vue'
-import CategoryNetworkPage from './views/CategoryNetworkPage.vue'
-import TRLHeatmapPage from './views/TRLHeatmapPage.vue'
 
 const routes = [
-  {
-    path: '/',
-    name: 'Overview',
-    component: OverviewPage
-  },
-  {
-    path: '/project/:id',
-    name: 'ProjectDetail',
-    component: ProjectDetailPage
-  },
-  {
-    path: '/categories',
-    name: 'CategoryNetwork',
-    component: CategoryNetworkPage
-  },
-  {
-    path: '/trl-heatmap',
-    name: 'TRLHeatmap',
-    component: TRLHeatmapPage
-  }
+  { path: '/', name: 'Overview', component: OverviewPage },
+  { path: '/project/:id', name: 'Project', component: () => import('./views/ProjectPage.vue') },
+  { path: '/timeline', name: 'Timeline', component: () => import('./views/TimelinePage.vue') },
+  { path: '/atm-plan', name: 'AtmPlan', component: () => import('./views/AtmPlanPage.vue') },
+  { path: '/network', name: 'Network', component: () => import('./views/NetworkPage.vue') },
+  { path: '/partners', name: 'Partners', component: () => import('./views/PartnersPage.vue') },
+  { path: '/trl', name: 'Trl', component: () => import('./views/TrlPage.vue') },
+  { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
 
-const router = createRouter({
+export default createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes
+  routes,
+  scrollBehavior: (to, from, saved) => saved || { top: 0 },
 })
-
-export default router

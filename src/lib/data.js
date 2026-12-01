@@ -1,0 +1,174 @@
+// Central data layer: everything the views need, derived once from
+// src/generated/data.json (built from data/*.yaml by scripts/build-data.mjs).
+import data from '../generated/data.json'
+
+export const reference = data.reference
+export const LFV_CORDIS_ID = '942346077'
+export const TODAY = new Date('2026-12-01')
+
+/** Pick display text from a { en, sv } object (English is primary for now). */
+export const t = (x) => (x ? x.en || x.sv || '' : '')
+
+const indexBy = (arr, key = 'id') => Object.fromEntries(arr.map((x) => [x[key], x]))
+
+// ---------- Reference data ----------
+export const flagships = reference.flagships
+export const flagshipById = indexBy(flagships)
+export const flagshipColor = (id) => `var(--fl-${id})`
+
+export const sdos = reference.sdo
+export const sdoById = indexBy(sdos)
+export const sdoActionById = {}
+for (const s of sdos) for (const a of s.actions) sdoActionById[a.id] = { ...a, sdo: s }
+
+export const cp1ById = indexBy(reference.cp1)
+export const cp2Functionalities = reference.cp2.functionalities ?? []
+export const cp2FunctionalityById = indexBy(cp2Functionalities)
+export const cp2SubById = {}
+for (const f of cp2Functionalities) for (const s of f.sub) cp2SubById[s.id] = { ...s, functionality: f }
+
+export const devPriorityById = {}
+for (const g of reference.developmentPriorities) {
+  devPriorityById[g.id] = { id: g.id, text: g.name, flagships: g.flagships ?? [] }
+  for (const i of g.items ?? []) devPriorityById[i.id] = { id: i.id, text: i.text, flagships: i.flagships ?? [], group: g }
+}
+
+// ---------- Programme groups (used for filters, bands and the TRL view) ----------
+export const programmeGroups = [
+  { id: 'w1', label: 'SESAR 2020 Wave 1', short: 'Wave 1' },
+  { id: 'w2', label: 'SESAR 2020 Wave 2', short: 'Wave 2' },
+  { id: 'w3', label: 'SESAR 2020 Wave 3 & VLD', short: 'Wave 3 / VLD' },
+  { id: 'er', label: 'SESAR 2020 Exploratory Research', short: 'SESAR 2020 ER' },
+  { id: 's3', label: 'SESAR 3', short: 'SESAR 3' },
+  { id: 'h', label: 'Horizon 2020 / Horizon Europe', short: 'Horizon' },
+]
+export const programmeGroupById = indexBy(programmeGroups)
+
+function programmeGroup(programme = '') {
+  if (programme.startsWith('SESAR 3')) return 's3'
+  if (programme.includes('Wave 1')) return 'w1'
+  if (programme.includes('Wave 2')) return 'w2'
+  if (programme.includes('Wave 3') || programme.includes('VLD')) return 'w3'
+  if (programme.includes('Exploratory')) return 'er'
+  return 'h'
+}
+
+// ---------- Organisation names ----------
+// CORDIS gives legal names in capitals; show the names people actually use.
+const ORG_NAMES = {
+  'AUSTRO CONTROL OSTERREICHISCHE GESELLSCHAFT FUR ZIVILLUFTFAHRT MBH': 'Austro Control',
+  'HRVATSKA KONTROLA ZRACNE PLOVIDBE DOO': 'Croatia Control',
+  'STICHTING KONINKLIJK NEDERLANDS LUCHT - EN RUIMTEVAARTCENTRUM': 'NLR',
+  'HUNGAROCONTROL MAGYAR LEGIFORGALMISZOLGALAT ZARTKORUEN MUKODO RESZVENYTARSASAG': 'HungaroControl',
+  'TECHNO SKY SRL TECHNOLOGIES FOR AIR TRAFFIC MANAGEMENT': 'Techno Sky',
+  'LETOVE PREVADZKOVE SLUZBY SLOVENSKEJ REPUBLIKY, STATNY PODNIK': 'LPS SR',
+  'AKCINE BENDROVE ORO NAVIGACIJA': 'Oro Navigacija',
+  'UDARAS EITLIOCHTA NA HEIREANN THE IRISH AVIATION AUTHORITY': 'IAA',
+  'THE IRISH AIR NAVIGATION SERVICE': 'AirNav Ireland',
+  'DARJAVNO PREDPRIYATIE RAKOVODSTVO NA VAZDUSHNOTO DVIJENIE TPP': 'BULATSA',
+  'LEIDOS INNOVATIONS UK LTD': 'Leidos',
+  'EUROCONTROL - EUROPEAN ORGANISATION FOR THE SAFETY OF AIR NAVIGATION': 'EUROCONTROL',
+  'LINKOPINGS UNIVERSITET': 'Linköping University',
+  'RIZENI LETOVEHO PROVOZU CESKE REPUBLIKY STATNI PODNIK': 'ANS CR',
+  'NATS (EN ROUTE) PUBLIC LIMITED COMPANY': 'NATS',
+  'AVINOR FLYSIKRING AS': 'Avinor Air Navigation',
+  'THALES ITALIA SPA': 'Thales Italia',
+  'SAAB AKTIEBOLAG': 'Saab',
+  'THALES LAS FRANCE SAS': 'Thales LAS France',
+  'ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN': 'ROMATSA',
+  'NAVEGACAO AEREA DE PORTUGAL - NAV PORTUGAL EPE': 'NAV Portugal',
+  'SKYGUIDE, SA SUISSE POUR LES SERVICES DE LA NAVIGATION AERIENNE CIVILS ET MILITAIRES': 'skyguide',
+}
+const ACRONYMS = new Set(['DLR', 'DSNA', 'ENAV', 'NATS', 'DFS', 'PANSA', 'CRIDA', 'ENAIRE', 'ANS', 'CR', 'IAA',
+  'NLR', 'SINTEF', 'EUROCONTROL', 'LFV', 'ADP', 'MUAC', 'ENAC', 'ONERA', 'CIRA', 'SICTA', 'NAIS', 'HISRO', 'INECO', 'ISDEFE', 'AENA',
+  'SME', 'IDS', 'PDTS', 'FMG', 'FZAG', 'BAS', 'ATM', 'ATC', 'UK', 'EU', 'AVS', 'SIX', 'GTS', 'LAS', 'MIS', 'NAV', 'ATN', 'COOPANS'])
+const LEGAL = /\b(S\.?A\.?S?|S\.?R\.?L\.?|SPA|S\.P\.A\.|GMBH|MBH|AB|AS|AG|BV|NV|OY|LTD|LIMITED|EV|SRO|SL|SCPA|EPE|DOO|INC|PLC|SPOL|AKTIEBOLAG|SOCIETA PER\s+AZIONI)\b\.?/g
+
+function titleCase(s) {
+  return s.toLowerCase().split(/(\s+|-|\/|\(|\))/)
+    .map((w) => (ACRONYMS.has(w.toUpperCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join('')
+}
+const clean = (s) => s.replace(LEGAL, '').replace(/[\s,-]+$/, '').replace(/\s{2,}/g, ' ').trim()
+
+export function orgName(p) {
+  const raw = p.name || ''
+  if (ORG_NAMES[raw]) return ORG_NAMES[raw]
+  let base = p.short && p.short.length <= 22 ? p.short : raw
+  base = clean(base) || base
+  if (base !== base.toUpperCase()) return base
+  if (ACRONYMS.has(base) || (base.length <= 4 && !base.includes(' '))) return base
+  return titleCase(base)
+}
+
+// ---------- Projects ----------
+export const projects = data.projects
+  .map((p) => {
+    const c = p.cordis?.[0] ?? null
+    const participants = c?.participants ?? []
+    const partners = participants.filter((o) => o.cordis_id !== LFV_CORDIS_ID)
+    const coordinator = participants.find((o) => o.role === 'coordinator')
+    const funding = p.funding?.[0] ?? {}
+    return {
+      ...p,
+      primaryFlagship: p.flagships?.[0] ?? 'connected-automated-atm',
+      group: programmeGroup(funding.programme),
+      programme: funding.programme ?? '',
+      start: p.period?.start ? new Date(p.period.start) : null,
+      end: p.period?.end ? new Date(p.period.end) : null,
+      lfvEc: c?.lfv?.ec_contribution ?? 0,
+      totalCost: c?.total_cost || null,
+      ecMax: c?.ec_max_contribution || null,
+      coordinator: coordinator ? orgName(coordinator) : null,
+      partners,
+      cordisUrl: c?.url ?? null,
+      deliverables: c?.deliverables ?? [],
+      titleText: t(p.title),
+      summaryShort: t(p.summary?.short) || t(p.description?.short),
+    }
+  })
+  .sort((a, b) => (b.start ?? 0) - (a.start ?? 0))
+
+export const projectById = indexBy(projects)
+
+// ---------- Lineage ----------
+export const lineageEdges = []
+export const relatedEdges = []
+for (const p of projects) {
+  for (const b of p.builds_on ?? []) {
+    if (b.project && projectById[b.project]) lineageEdges.push({ source: b.project, target: p.id, how: t(b.how) })
+  }
+  for (const r of p.related ?? []) {
+    if (r.project && projectById[r.project]) relatedEdges.push({ source: p.id, target: r.project, note: t(r.note) })
+  }
+}
+
+// ---------- Partners ----------
+export const partnerIndex = (() => {
+  const m = new Map()
+  for (const p of projects) {
+    for (const o of p.partners) {
+      const key = o.cordis_id || o.name
+      if (!m.has(key)) m.set(key, { key, name: orgName(o), fullName: o.name, country: o.country, projects: [] })
+      const e = m.get(key)
+      if (!e.projects.includes(p.id)) e.projects.push(p.id)
+    }
+  }
+  return [...m.values()].sort((a, b) => b.projects.length - a.projects.length || a.name.localeCompare(b.name))
+})()
+
+// ---------- Headline stats ----------
+export const stats = (() => {
+  const years = projects.flatMap((p) => [p.start, p.end]).filter(Boolean).map((d) => d.getFullYear())
+  const sdoSet = new Set(projects.flatMap((p) => p.derived?.sdos ?? []))
+  return {
+    count: projects.length,
+    completed: projects.filter((p) => p.status === 'completed').length,
+    ongoing: projects.filter((p) => p.status === 'ongoing').length,
+    lfvEc: projects.reduce((s, p) => s + (p.lfvEc || 0), 0),
+    firstYear: Math.min(...years),
+    lastYear: Math.max(...years),
+    sdosCovered: sdoSet.size,
+    partners: partnerIndex.length,
+  }
+})()

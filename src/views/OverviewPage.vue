@@ -1,523 +1,115 @@
-<script setup>
-import { onMounted, ref } from 'vue'
-import { useRouter } from 'vue-router'
-import ProjectCard from '../components/ProjectCard.vue'
-import { useProjects } from '../composables/useProjects'
-
-const router = useRouter()
-const { 
-  searchQuery, 
-  selectedStatus, 
-  selectedCategories,
-  selectedTRLs,
-  selectedYears,
-  filteredProjects,
-  totalProjectCount, 
-  availableStatuses,
-  allCategories,
-  allTRLs,
-  allYears,
-  isLoading,
-  loadProjects 
-} = useProjects()
-
-const categoryDropdownOpen = ref(false)
-const statusDropdownOpen = ref(false)
-const trlDropdownOpen = ref(false)
-const yearDropdownOpen = ref(false)
-
-onMounted(() => {
-  loadProjects()
-})
-
-const clearFilters = () => {
-  searchQuery.value = ''
-  selectedStatus.value = [...availableStatuses.value]
-  selectedCategories.value = [...allCategories.value]
-  selectedTRLs.value = [...allTRLs.value]
-  selectedYears.value = [...allYears.value]
-  statusDropdownOpen.value = false
-  categoryDropdownOpen.value = false
-  trlDropdownOpen.value = false
-  yearDropdownOpen.value = false
-}
-
-const toggleCategory = (category) => {
-  const index = selectedCategories.value.indexOf(category)
-  if (index > -1) {
-    selectedCategories.value.splice(index, 1)
-  } else {
-    selectedCategories.value.push(category)
-  }
-  // Don't close dropdown, keep it open for multiple selections
-}
-
-const toggleTRL = (trl) => {
-  const index = selectedTRLs.value.indexOf(trl)
-  if (index > -1) {
-    selectedTRLs.value.splice(index, 1)
-  } else {
-    selectedTRLs.value.push(trl)
-  }
-}
-
-const toggleYear = (year) => {
-  const index = selectedYears.value.indexOf(year)
-  if (index > -1) {
-    selectedYears.value.splice(index, 1)
-  } else {
-    selectedYears.value.push(year)
-  }
-}
-
-const toggleStatus = (status) => {
-  const index = selectedStatus.value.indexOf(status)
-  if (index > -1) {
-    selectedStatus.value.splice(index, 1)
-  } else {
-    selectedStatus.value.push(status)
-  }
-}
-</script>
-
 <template>
-  <div class="overview-container">
-    <header class="overview-header">
-      <div class="header-content">
-        <h1>Projects Overview</h1>
-        <p class="subtitle">Browse and discover our {{ totalProjectCount }} current and past projects</p>
+  <div class="page">
+    <section class="hero">
+      <div>
+        <h1>LFV in European ATM research</h1>
+        <p class="lead">
+          What LFV has researched in SESAR and Horizon projects since 2016, how the projects have built on each other,
+          and how they connect to the European ATM Master Plan and the coming Common Project 2.
+        </p>
       </div>
-      <div class="header-buttons">
-        <button class="view-toggle-btn" @click="router.push('/categories')" title="View category network">
-          Category Network
-        </button>
-        <button class="view-toggle-btn" @click="router.push('/trl-heatmap')" title="View TRL heatmap">
-          TRL Heatmap
-        </button>
+      <div class="tiles">
+        <div class="tile card"><div class="tile-num">{{ stats.count }}</div><div class="tile-lbl">research projects</div></div>
+        <div class="tile card"><div class="tile-num">{{ money(stats.lfvEc) }}</div><div class="tile-lbl">EU funding to LFV</div></div>
+        <div class="tile card"><div class="tile-num">{{ stats.firstYear }}–{{ stats.lastYear }}</div><div class="tile-lbl">{{ stats.completed }} completed · {{ stats.ongoing }} ongoing</div></div>
+        <div class="tile card"><div class="tile-num">{{ stats.sdosCovered }}/10</div><div class="tile-lbl">Master Plan deployment objectives addressed</div></div>
+        <div class="tile card"><div class="tile-num">{{ stats.partners }}</div><div class="tile-lbl">partner organisations</div></div>
       </div>
-    </header>
+    </section>
 
-    <div class="controls-section">
-      <div class="search-bar">
-        <input
-          v-model="searchQuery"
-          type="text"
-          placeholder="Search projects by name or description..."
-          class="search-input"
-        />
+    <section class="filters card">
+      <div class="filter-row">
+        <input v-model="q" class="input search" type="search" placeholder="Search projects, topics, places…" aria-label="Search projects" />
+        <select v-model="sdo" class="input" aria-label="Filter by SDO">
+          <option value="">All SDOs</option>
+          <option v-for="s in sdos" :key="s.id" :value="s.id">SDO {{ s.number }} – {{ t(s.name) }}</option>
+        </select>
+        <select v-model="sort" class="input" aria-label="Sort">
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+          <option value="lfv">LFV funding</option>
+          <option value="az">A–Z</option>
+        </select>
       </div>
-
-      <div class="filters">
-        <div class="filter-group">
-          <div class="category-dropdown-wrapper">
-            <button 
-              type="button"
-              class="dropdown-trigger"
-              @click="statusDropdownOpen = !statusDropdownOpen"
-            >
-              <span v-if="selectedStatus.length === 0">All Statuses</span>
-              <span v-else-if="selectedStatus.length === availableStatuses.length">All Statuses</span>
-              <span v-else>{{ selectedStatus.length }} selected</span>
-              <span class="dropdown-arrow" :class="{ open: statusDropdownOpen }">▼</span>
-            </button>
-            <div v-show="statusDropdownOpen" class="dropdown-menu">
-              <div v-for="status in availableStatuses" :key="status" class="dropdown-item">
-                <input
-                  type="checkbox"
-                  :id="`status-${status}`"
-                  :checked="selectedStatus.includes(status)"
-                  @change="toggleStatus(status)"
-                  class="dropdown-checkbox"
-                />
-                <label :for="`status-${status}`" class="dropdown-label">{{ status }}</label>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="filter-group">
-          <div class="category-dropdown-wrapper">
-            <button 
-              type="button"
-              class="dropdown-trigger"
-              @click="categoryDropdownOpen = !categoryDropdownOpen"
-            >
-              <span v-if="selectedCategories.length === 0">All Categories</span>
-              <span v-else-if="selectedCategories.length === allCategories.length">All Categories</span>
-              <span v-else>{{ selectedCategories.length }} selected</span>
-              <span class="dropdown-arrow" :class="{ open: categoryDropdownOpen }">▼</span>
-            </button>
-            <div v-show="categoryDropdownOpen" class="dropdown-menu">
-              <div v-for="category in allCategories" :key="category" class="dropdown-item">
-                <input
-                  type="checkbox"
-                  :id="`cat-${category}`"
-                  :checked="selectedCategories.includes(category)"
-                  @change="toggleCategory(category)"
-                  class="dropdown-checkbox"
-                />
-                <label :for="`cat-${category}`" class="dropdown-label">{{ category }}</label>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="filter-group">
-          <div class="category-dropdown-wrapper">
-            <button 
-              type="button"
-              class="dropdown-trigger"
-              @click="trlDropdownOpen = !trlDropdownOpen"
-            >
-              <span v-if="selectedTRLs.length === 0">All TRLs</span>
-              <span v-else-if="selectedTRLs.length === allTRLs.length">All TRLs</span>
-              <span v-else>{{ selectedTRLs.length }} selected</span>
-              <span class="dropdown-arrow" :class="{ open: trlDropdownOpen }">▼</span>
-            </button>
-            <div v-show="trlDropdownOpen" class="dropdown-menu">
-              <div v-for="trl in allTRLs" :key="trl" class="dropdown-item">
-                <input
-                  type="checkbox"
-                  :id="`trl-${trl}`"
-                  :checked="selectedTRLs.includes(trl)"
-                  @change="toggleTRL(trl)"
-                  class="dropdown-checkbox"
-                />
-                <label :for="`trl-${trl}`" class="dropdown-label">TRL {{ trl }}</label>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="filter-group">
-          <div class="category-dropdown-wrapper">
-            <button 
-              type="button"
-              class="dropdown-trigger"
-              @click="yearDropdownOpen = !yearDropdownOpen"
-            >
-              <span v-if="selectedYears.length === 0">All Years</span>
-              <span v-else-if="selectedYears.length === allYears.length">All Years</span>
-              <span v-else>{{ selectedYears.length }} selected</span>
-              <span class="dropdown-arrow" :class="{ open: yearDropdownOpen }">▼</span>
-            </button>
-            <div v-show="yearDropdownOpen" class="dropdown-menu">
-              <div v-for="year in allYears" :key="year" class="dropdown-item">
-                <input
-                  type="checkbox"
-                  :id="`year-${year}`"
-                  :checked="selectedYears.includes(year)"
-                  @change="toggleYear(year)"
-                  class="dropdown-checkbox"
-                />
-                <label :for="`year-${year}`" class="dropdown-label">{{ year }}</label>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <button 
-          v-if="searchQuery || selectedStatus.length < availableStatuses.length || selectedCategories.length < allCategories.length || selectedTRLs.length < allTRLs.length || selectedYears.length < allYears.length" 
-          @click="clearFilters"
-          class="clear-filters-btn"
-        >
-          Clear Filters
+      <div class="filter-row chips">
+        <span class="flabel tiny muted">Topic</span>
+        <button v-for="f in usedFlagships" :key="f.id" class="chip" :class="{ active: fl.includes(f.id) }" @click="toggle(fl, f.id)">
+          <span class="dot" :style="{ background: flagshipColor(f.id) }" />{{ t(f.name) }}
         </button>
       </div>
-    </div>
+      <div class="filter-row chips">
+        <span class="flabel tiny muted">Programme</span>
+        <button v-for="g in programmeGroups" :key="g.id" class="chip" :class="{ active: grp.includes(g.id) }" @click="toggle(grp, g.id)">{{ g.short }}</button>
+        <span class="flabel tiny muted sep">Status</span>
+        <button v-for="s in ['completed', 'ongoing']" :key="s" class="chip" :class="{ active: st.includes(s) }" @click="toggle(st, s)">{{ statusLabel(s) }}</button>
+        <button v-if="anyFilter" class="clear tiny" @click="clear">Clear filters</button>
+      </div>
+    </section>
 
-    <div class="results-info">
-      <p>{{ filteredProjects.length }} project(s) found</p>
-    </div>
+    <div class="result-line small muted">{{ list.length }} of {{ projects.length }} projects</div>
 
-    <div v-if="isLoading" class="loading">
-      <p>Loading projects...</p>
-    </div>
-
-    <div v-else-if="filteredProjects.length === 0" class="no-results">
-      <p>No projects found matching your criteria</p>
-    </div>
-
-    <div v-else class="projects-grid">
-      <ProjectCard 
-        v-for="project in filteredProjects" 
-        :key="project.id"
-        :project="project"
-      />
-    </div>
+    <section class="grid">
+      <ProjectCard v-for="p in list" :key="p.id" :p="p" />
+    </section>
+    <p v-if="!list.length" class="muted">No projects match the filters.</p>
   </div>
 </template>
 
+<script setup>
+import { ref, computed, reactive } from 'vue'
+import ProjectCard from '../components/ProjectCard.vue'
+import { projects, flagships, flagshipColor, sdos, programmeGroups, stats, t } from '../lib/data.js'
+import { money, statusLabel } from '../lib/format.js'
+
+const q = ref('')
+const sdo = ref('')
+const sort = ref('new')
+const fl = reactive([])
+const grp = reactive([])
+const st = reactive([])
+
+const usedFlagships = flagships.filter((f) => projects.some((p) => p.flagships.includes(f.id)))
+const toggle = (arr, v) => { const i = arr.indexOf(v); i >= 0 ? arr.splice(i, 1) : arr.push(v) }
+const anyFilter = computed(() => q.value || sdo.value || fl.length || grp.length || st.length)
+const clear = () => { q.value = ''; sdo.value = ''; fl.splice(0); grp.splice(0); st.splice(0) }
+
+const haystack = Object.fromEntries(projects.map((p) => [p.id, [
+  p.acronym, p.titleText, p.summaryShort, t(p.description?.long), t(p.lfv_role), p.programme,
+  ...(p.sesar_solutions ?? []).map((s) => s.id),
+].join(' ').toLowerCase()]))
+
+const list = computed(() => {
+  const needle = q.value.trim().toLowerCase()
+  const out = projects.filter((p) =>
+    (!needle || haystack[p.id].includes(needle)) &&
+    (!sdo.value || p.derived.sdos.includes(sdo.value)) &&
+    (!fl.length || p.flagships.some((f) => fl.includes(f))) &&
+    (!grp.length || grp.includes(p.group)) &&
+    (!st.length || st.includes(p.status)))
+  const by = {
+    new: (a, b) => b.start - a.start,
+    old: (a, b) => a.start - b.start,
+    lfv: (a, b) => b.lfvEc - a.lfvEc,
+    az: (a, b) => a.acronym.localeCompare(b.acronym),
+  }[sort.value]
+  return out.sort(by)
+})
+</script>
+
 <style scoped>
-.overview-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
-.overview-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 24px;
-  margin-bottom: 40px;
-}
-
-.header-content {
-  flex: 1;
-  text-align: left;
-}
-
-.header-content h1 {
-  margin: 0;
-  font-size: 36px;
-  font-weight: 700;
-  color: #222;
-}
-
-.subtitle {
-  margin: 8px 0 0 0;
-  font-size: 16px;
-  color: #888;
-}
-
-.header-buttons {
-  display: flex;
-  gap: 12px;
-  flex-shrink: 0;
-}
-
-.view-toggle-btn {
-  padding: 10px 20px;
-  background: #607d8b;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s ease;
-  white-space: nowrap;
-  margin-top: 4px;
-}
-
-.view-toggle-btn:hover {
-  background: #455a64;
-}
-
-.controls-section {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin-bottom: 30px;
-}
-
-.search-bar {
-  width: 100%;
-}
-
-.search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 15px;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-  box-sizing: border-box;
-  transition: border-color 0.3s ease;
-}
-
-.search-input:focus {
-  outline: none;
-  border-color: #007bff;
-  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.1);
-}
-
-.filters {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  flex-wrap: wrap;
-}
-
-.filter-group {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.filter-group label {
-  font-weight: 500;
-  color: #444;
-  font-size: 14px;
-}
-
-.filter-select {
-  padding: 8px 12px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  font-size: 14px;
-  background: white;
-  cursor: pointer;
-  transition: border-color 0.3s ease;
-}
-
-.filter-select:focus {
-  outline: none;
-  border-color: #007bff;
-}
-
-.category-dropdown-wrapper {
-  position: relative;
-}
-
-.dropdown-trigger {
-  padding: 8px 12px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  font-size: 14px;
-  background: white;
-  cursor: pointer;
-  transition: border-color 0.3s ease;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: #333;
-  font-family: inherit;
-  font-weight: 400;
-}
-
-.dropdown-trigger:hover {
-  border-color: #999;
-}
-
-.dropdown-trigger:focus {
-  outline: none;
-  border-color: #007bff;
-}
-
-.dropdown-arrow {
-  font-size: 11px;
-  margin-left: 8px;
-  flex-shrink: 0;
-  transition: transform 0.2s ease;
-}
-
-.dropdown-arrow.open {
-  transform: rotate(180deg);
-}
-
-.dropdown-menu {
-  position: absolute;
-  top: calc(100% + 2px);
-  left: 0;
-  right: 0;
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  max-height: 250px;
-  overflow-y: auto;
-  z-index: 1000;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
-}
-
-.dropdown-item {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 12px;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.dropdown-item:hover {
-  background-color: #f5f5f5;
-}
-
-.dropdown-checkbox {
-  cursor: pointer;
-  width: 16px;
-  height: 16px;
-  accent-color: #2196f3;
-  flex-shrink: 0;
-}
-
-.dropdown-label {
-  cursor: pointer;
-  font-size: 13px;
-  color: #555;
-  font-weight: 400;
-  margin: 0;
-  flex: 1;
-}
-
-.clear-filters-btn {
-  padding: 8px 16px;
-  background: #f5f5f5;
-  color: #333;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.clear-filters-btn:hover {
-  background: #efefef;
-  border-color: #999;
-}
-
-.results-info {
-  margin-bottom: 20px;
-}
-
-.results-info p {
-  margin: 0;
-  font-size: 14px;
-  color: #666;
-  font-weight: 500;
-}
-
-.loading,
-.no-results {
-  text-align: center;
-  padding: 40px 20px;
-  color: #666;
-  font-size: 16px;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-  gap: 24px;
-}
-
-/* Responsive design */
-@media (max-width: 768px) {
-  .overview-container {
-    padding: 20px 16px;
-  }
-
-  .header-content h1 {
-    font-size: 28px;
-  }
-
-  .filters {
-    flex-direction: column;
-    width: 100%;
-  }
-
-  .filter-group {
-    width: 100%;
-  }
-
-  .filter-select {
-    width: 100%;
-  }
-
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-}
+.hero { display: grid; gap: 22px; margin-bottom: 22px; }
+.lead { color: var(--text-2); font-size: 1.05rem; max-width: 780px; margin: 8px 0 0; }
+.tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.tile { padding: 14px 16px; }
+.tile-num { font-size: 1.6rem; font-weight: 750; letter-spacing: -0.02em; }
+.tile-lbl { color: var(--text-2); font-size: 0.82rem; line-height: 1.3; }
+.filters { padding: 14px 16px; display: grid; gap: 10px; margin-bottom: 12px; }
+.filter-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.search { flex: 1 1 260px; }
+.flabel { min-width: 68px; }
+.flabel.sep { margin-left: 10px; min-width: auto; }
+.clear { margin-left: auto; background: none; border: none; color: var(--accent); cursor: pointer; }
+.result-line { margin: 6px 2px 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
 </style>
