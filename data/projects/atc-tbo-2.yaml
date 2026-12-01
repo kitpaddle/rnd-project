@@ -7,19 +7,17 @@ title:
   en: Air Traffic Control – Trajectory Based Operations 2
 status: ongoing
 period:
-  start: 2026-09-01
-  end: 2029-08-31
+  start: '2026-09-01'
+  end: '2029-08-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101288975"
-
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101288975'
 description:
   short:
-    en: >-
-      SESAR 3 project (2026–2029) continuing ATC-TBO, validating four trajectory-based operations
-      solutions for the tactical phase of en-route and TMA control towards SESAR Phase D – from EFB/FMS
-      interaction with ATC to highly automated ATC.
+    en: SESAR 3 project (2026–2029) continuing ATC-TBO, validating four trajectory-based operations solutions for
+      the tactical phase of en-route and TMA control towards SESAR Phase D – from EFB/FMS interaction with ATC to
+      highly automated ATC.
   long:
     en: |
       ATC-TBO 2, coordinated by EUROCONTROL with 14 ANSPs, 4 airspace users, 15 industry partners and
@@ -32,54 +30,48 @@ description:
       - **HAA – highly automated ATC** (TRL2 → TRL4)
 
       The project also contributes to the SESAR Global TBO document led by NETWORK-TBO 2.
-
 summary:
   short:
-    en: >-
-      Ongoing follow-up of ATC-TBO, extending CPDLC trajectory synchronisation to TRL6 in en-route and into
-      the TMA, and exploring EFB/FMS–ATC interaction and highly automated ATC. LFV is a partner; no public
-      results yet.
+    en: Ongoing follow-up of ATC-TBO, extending CPDLC trajectory synchronisation to TRL6 in en-route and into the
+      TMA, and exploring EFB/FMS–ATC interaction and highly automated ATC. LFV is a partner; no public results yet.
   long:
     en: |
       The project started in September 2026. Its results are expected to contribute to capacity,
       operational efficiency, safety, environment and cost efficiency. No deliverables are public yet.
-
 lfv_role:
   en: |
     LFV is a partner (EU contribution approx. €29,000). LFV's specific tasks are not yet described in
     public documents.
-
 conclusions:
   pending: true
-
 trl:
   start: 1
   end: 6
-  note: { en: "EFA, DLT and HAA to TRL4; DLE TRL4 → TRL6 (targets)." }
-
-flagships: [connected-automated-atm, air-ground-integration, ai]
-
+  note:
+    en: EFA, DLT and HAA to TRL4; DLE TRL4 → TRL6 (targets).
+flagships:
+- connected-automated-atm
+- air-ground-integration
+- ai
 sesar_solutions: []
-
 sdo_assessed:
-  - action: "5.2"
-    rationale:
-      en: >-
-        The DLE and DLT solutions extend CPDLC-based air/ground trajectory synchronisation (ATC-TBO solution
-        0469, listed under SDO 5.2) to TRL6 en-route and into the TMA.
-
-cp1: [AF6]
-development_priorities: [IR-1-01, IR-1-04, IR-3-04]
-
+- action: '5.2'
+  rationale:
+    en: The DLE and DLT solutions extend CPDLC-based air/ground trajectory synchronisation (ATC-TBO solution 0469,
+      listed under SDO 5.2) to TRL6 en-route and into the TMA.
+cp1:
+- AF6
+development_priorities:
+- IR-1-01
+- IR-1-04
+- IR-3-04
 builds_on:
-  - project: atc-tbo
-    how:
-      en: Continues ATC-TBO's tactical TBO solutions, in particular CPDLC trajectory synchronisation (0469) and high automation (0470).
-
+- project: atc-tbo
+  how:
+    en: Continues ATC-TBO's tactical TBO solutions, in particular CPDLC trajectory synchronisation (0469) and high
+      automation (0470).
 related: []
-
 documents: []
-
 sources:
-  - https://cordis.europa.eu/project/id/101288975
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/101288975
+last_verified: '2026-11-30'

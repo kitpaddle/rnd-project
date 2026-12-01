@@ -35,19 +35,12 @@ summary:
       training, and that endorsing controllers for a cluster of aerodromes could cut recurrent training and increase
       job satisfaction.
 lfv_role:
-  en: 'LFV was a partner (EU contribution approx. €294,000) and:
+  en: |-
+    LFV was a partner (EU contribution approx. €294,000) and:
 
-
-    - **Led Solution 2 (0378) – IFAV applied in a Remote Tower Centre**, writing its V1 validation report; the validation
-    (TVAL.06.1) was a series of workshops with controllers held in **Malmö-Sturup** and Braunschweig from April
-    to July 2025 with NLR and DLR, validating eight technical and procedural enablers and the concept of aerodrome
-    cluster endorsements.
-
-    - **Provided real traffic data for ATCC Stockholm and Malmö** (11–12 October 2022) used by Linköping University
-    to demonstrate optimised controller rostering with smart sector grouping (0543), with Stockholm and Malmö sector
-    combinations as a feasible scenario.
-
-    - Co-authored the V3 validation report and other solution documents.'
+    - **Led Solution 2 (0378) – IFAV applied in a Remote Tower Centre**, writing its V1 validation report; the validation (TVAL.06.1) was a series of workshops with controllers held in **Malmö-Sturup** and Braunschweig from April to July 2025 with NLR and DLR, validating eight technical and procedural enablers and the concept of aerodrome cluster endorsements.
+    - **Provided real traffic data for ATCC Stockholm and Malmö** (11–12 October 2022) used by Linköping University to demonstrate optimised controller rostering with smart sector grouping (0543), with Stockholm and Malmö sector combinations as a feasible scenario.
+    - Co-authored the V3 validation report and other solution documents.
 conclusions:
   overall:
     en: Flexible controller validations are now supported by mature tools and methods at TRL6, and the idea extends

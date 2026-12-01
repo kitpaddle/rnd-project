@@ -6,19 +6,17 @@ title:
   en: Concept of Operations for European U-space Services – Extension for Urban Air Mobility
 status: completed
 period:
-  start: 2021-01-01
-  end: 2023-04-30
+  start: '2021-01-01'
+  end: '2023-04-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Very Large Demonstrators (VLD2)
-    grant_id: "101017682"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Very Large Demonstrators (VLD2)
+  grant_id: '101017682'
 description:
   short:
-    en: >-
-      SESAR very large demonstration project that extended the European U-space concept of operations to
-      urban air mobility and demonstrated integrated drone and eVTOL operations with manned traffic in six
-      European countries – including an autonomous cargo flight between Linköping and Norrköping.
+    en: SESAR very large demonstration project that extended the European U-space concept of operations to urban
+      air mobility and demonstrated integrated drone and eVTOL operations with manned traffic in six European countries
+      – including an autonomous cargo flight between Linköping and Norrköping.
   long:
     en: |
       CORUS-XUAM, coordinated by EUROCONTROL with the consortium that wrote the 2019 CORUS U-space concept of
@@ -31,14 +29,12 @@ description:
         covering passenger transport, logistics, delivery, emergency response and surveillance, with
         coordination between ATC and U-space;
       - consolidated the ConOps and architecture from the demonstration results.
-
 summary:
   short:
-    en: >-
-      CORUS-XUAM delivered the final U-space ConOps and architecture for urban air mobility and six national
-      demonstrations. In the Swedish demonstration, led by LFV, an autonomous cargo drone flew from Linköping
-      towards Norrköping through controlled and uncontrolled airspace with LFV acting as both air navigation
-      service provider and U-space service provider.
+    en: CORUS-XUAM delivered the final U-space ConOps and architecture for urban air mobility and six national demonstrations.
+      In the Swedish demonstration, led by LFV, an autonomous cargo drone flew from Linköping towards Norrköping
+      through controlled and uncontrolled airspace with LFV acting as both air navigation service provider and U-space
+      service provider.
   long:
     en: |
       The demonstrations tested U-space services such as network identification, geo-awareness, flight
@@ -51,7 +47,6 @@ summary:
       planned. Most objectives were met; three objectives linked to simulated strategic and tactical
       deconfliction could not be tested because of the early landing. An interactive "Exploranation"
       exhibition on urban air mobility was also produced and shown at the Visualisation Center in Norrköping.
-
 lfv_role:
   en: |
     LFV was a partner with one of its larger EU contributions (approx. €403,500), a member of the project
@@ -68,85 +63,101 @@ lfv_role:
       Norrköping.
     - **Concept work:** LFV contributed to the final U-space ConOps, including the regulatory and legal impact
       study.
-
 conclusions:
   overall:
-    en: >-
-      The Swedish demonstration showed that drones can move between controlled and uncontrolled airspace with
+    en: The Swedish demonstration showed that drones can move between controlled and uncontrolled airspace with
       ANSP and U-space cooperating smoothly and that well-prepared contingency plans work – but also that early
       involvement of society and a complete regulatory framework are prerequisites for UAM.
   worked:
-    - point: { en: "The contingency procedure worked exactly as planned." }
-      why: { en: "When the drone lost its command-and-control link, it made a contingency landing according to the emergency plan in the approved SORA; identifying alternate landing sites proved to be a key success factor." }
-    - point: { en: "Cooperation between ANSPs and the (simulated) USSP worked as expected." }
-      why: { en: "Transparency was high, and the air traffic services units – including a military air base and a test airfield – engaged actively to understand U-space and UAS operations." }
-    - point: { en: "Transition between airspace classes was seamless." }
-      why: { en: "The drone left class C and entered class G without problems; the UAS zone was activated and closed through ATCC Stockholm as planned." }
-    - point: { en: "Involving municipalities and regions early created acceptance." }
-      why: { en: "Dialogue through local channels and the interactive Exploranation exhibition made UAM understandable to the public." }
+  - point:
+      en: The contingency procedure worked exactly as planned.
+    why:
+      en: When the drone lost its command-and-control link, it made a contingency landing according to the emergency
+        plan in the approved SORA; identifying alternate landing sites proved to be a key success factor.
+  - point:
+      en: Cooperation between ANSPs and the (simulated) USSP worked as expected.
+    why:
+      en: Transparency was high, and the air traffic services units – including a military air base and a test airfield
+        – engaged actively to understand U-space and UAS operations.
+  - point:
+      en: Transition between airspace classes was seamless.
+    why:
+      en: The drone left class C and entered class G without problems; the UAS zone was activated and closed through
+        ATCC Stockholm as planned.
+  - point:
+      en: Involving municipalities and regions early created acceptance.
+    why:
+      en: Dialogue through local channels and the interactive Exploranation exhibition made UAM understandable to
+        the public.
   did_not_work:
-    - point: { en: "The flight was cut short and strategic/tactical deconfliction could not be demonstrated." }
-      why: { en: "A command-and-control link loss after 22–24 km forced a contingency landing, so three objectives relying on the later part of the flight were rated not OK." }
-    - point: { en: "U-space could not be integrated with LFV's operational ATM systems." }
-      why: { en: "An ongoing LFV public procurement prevented integration; U-space clients ran on the open internet instead." }
-    - point: { en: "No proper U-space airspace could be declared." }
-      why: { en: "The U-space regulatory framework was not yet in force, so a restricted area was used in place of a UAS zone, and some objectives were only partly met for regulatory reasons." }
+  - point:
+      en: The flight was cut short and strategic/tactical deconfliction could not be demonstrated.
+    why:
+      en: A command-and-control link loss after 22–24 km forced a contingency landing, so three objectives relying
+        on the later part of the flight were rated not OK.
+  - point:
+      en: U-space could not be integrated with LFV's operational ATM systems.
+    why:
+      en: An ongoing LFV public procurement prevented integration; U-space clients ran on the open internet instead.
+  - point:
+      en: No proper U-space airspace could be declared.
+    why:
+      en: The U-space regulatory framework was not yet in force, so a restricted area was used in place of a UAS
+        zone, and some objectives were only partly met for regulatory reasons.
   recommendations:
-    - { en: "Involve stakeholders early, especially newcomers to the UAS world – it takes time to build understanding." }
-    - { en: "Always prepare thorough contingency plans, including alternate landing sites." }
-    - { en: "Use corridor-based airspace design as a starting point for low and medium UAM traffic, and avoid fragmentation of U-space services with transparent market rules." }
-
+  - en: Involve stakeholders early, especially newcomers to the UAS world – it takes time to build understanding.
+  - en: Always prepare thorough contingency plans, including alternate landing sites.
+  - en: Use corridor-based airspace design as a starting point for low and medium UAM traffic, and avoid fragmentation
+      of U-space services with transparent market rules.
 trl:
   start: 5
   end: 7
-  note: { en: "Very large demonstration (pre-deployment) of U-space services for UAM." }
-
-flagships: [u-space-uam, multimodality-passenger]
-
+  note:
+    en: Very large demonstration (pre-deployment) of U-space services for UAM.
+flagships:
+- u-space-uam
+- multimodality-passenger
 sesar_solutions: []
-
 sdo_assessed:
-  - action: "10.2"
-    rationale:
-      en: >-
-        The Swedish demonstration provided the foundational U-space services (network identification,
-        geo-awareness, flight authorisation, traffic information) defined in Regulation (EU) 2021/664, which is
-        what SDO 10.2 asks to be implemented.
-
+- action: '10.2'
+  rationale:
+    en: The Swedish demonstration provided the foundational U-space services (network identification, geo-awareness,
+      flight authorisation, traffic information) defined in Regulation (EU) 2021/664, which is what SDO 10.2 asks
+      to be implemented.
 cp1: []
-development_priorities: [IR-6-03, IR-6-04, AR-2]
-
+development_priorities:
+- IR-6-03
+- IR-6-04
+- AR-2
 builds_on:
-  - external: CORUS (U-space ConOps, 2019)
-    how:
-      en: Extends the 2019 SESAR CORUS U-space concept of operations to urban air mobility.
-
+- external: CORUS (U-space ConOps, 2019)
+  how:
+    en: Extends the 2019 SESAR CORUS U-space concept of operations to urban air mobility.
 related:
-  - project: ensure
-    note: { en: Both address how ATC and U-space service providers cooperate around controlled airspace. }
-
+- project: ensure
+  note:
+    en: Both address how ATC and U-space service providers cooperate around controlled airspace.
 documents:
-  - title: VLD report Sweden (Linköping–Norrköping cargo flight)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f527f61c&appId=PPGMS
-    language: en
-  - title: Interactive exploration/explanation of the impact of UAM on society (Exploranation)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fa9a1d4f&appId=PPGMS
-    language: en
-  - title: Final U-space ConOps and architecture
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2973&appId=PPGMS
-    language: en
-  - title: Demonstration and validation report (DEMOR)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2e27&appId=PPGMS
-    language: en
-
+- title: VLD report Sweden (Linköping–Norrköping cargo flight)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5f527f61c&appId=PPGMS
+  language: en
+- title: Interactive exploration/explanation of the impact of UAM on society (Exploranation)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fa9a1d4f&appId=PPGMS
+  language: en
+- title: Final U-space ConOps and architecture
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2973&appId=PPGMS
+  language: en
+- title: Demonstration and validation report (DEMOR)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e501ba2e27&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101017682
-  - "CORUS-XUAM VLD 10 Sweden report"
-  - "CORUS-XUAM Management report (D1.4)"
-  - "Interactive exploration/explanation of the impact of UAM on society (WP10)"
-  - "Final U-space ConOps and architecture, incl. regulatory and legal impact study annex"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/101017682
+- CORUS-XUAM VLD 10 Sweden report
+- CORUS-XUAM Management report (D1.4)
+- Interactive exploration/explanation of the impact of UAM on society (WP10)
+- Final U-space ConOps and architecture, incl. regulatory and legal impact study annex
+last_verified: '2026-11-30'

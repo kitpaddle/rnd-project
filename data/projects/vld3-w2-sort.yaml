@@ -6,19 +6,17 @@ title:
   en: Safely Optimized Runway Throughput
 status: completed
 period:
-  start: 2020-04-01
-  end: 2023-06-30
+  start: '2020-04-01'
+  end: '2023-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 2
-    grant_id: "874520"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 2
+  grant_id: '874520'
 description:
   short:
-    en: >-
-      SESAR very large demonstration bridging runway-throughput solutions from Wave 1 towards deployment, with
-      demonstrations at London Heathrow, Vienna, Zurich and Stockholm-Arlanda – where an integrated arrival
-      and departure runway sequencer was run in shadow mode with live traffic.
+    en: SESAR very large demonstration bridging runway-throughput solutions from Wave 1 towards deployment, with
+      demonstrations at London Heathrow, Vienna, Zurich and Stockholm-Arlanda – where an integrated arrival and
+      departure runway sequencer was run in shadow mode with live traffic.
   long:
     en: |
       Capacity-constrained airports must increase runway throughput while maintaining or improving runway
@@ -31,11 +29,9 @@ description:
         runway occupancy time classification;
       - **Stockholm-Arlanda:** an Integrated Runway Sequence Function (IRSF) combining arrival and departure
         management, demonstrated in shadow mode with live traffic.
-
 summary:
   short:
-    en: >-
-      SORT demonstrated runway-throughput solutions at four major airports. At Stockholm-Arlanda, LFV ran the
+    en: SORT demonstrated runway-throughput solutions at four major airports. At Stockholm-Arlanda, LFV ran the
       integrated arrival–departure sequencer in shadow mode with live traffic over long periods without failures;
       it showed a potential capacity gain of 12.5% – from 40 to 45 landings per hour.
   long:
@@ -51,7 +47,6 @@ summary:
 
       Other SORT demonstrations covered pairwise separations at Heathrow, a wake decay enhancing device in
       Vienna and reduced separation (ROCAT) in Zurich.
-
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €490,000) and co-author of the demonstration report. LFV, with
@@ -60,67 +55,81 @@ lfv_role:
     EARTH. Results were shared at an open day in **Malmö on 9 June 2022**, in a video with feedback from LFV,
     Swedavia and SINTEF, in a scientific paper on Integrated Runway Sequence Management for Arlanda, and at the
     SESAR Innovation Days 2022 in Budapest.
-
 conclusions:
   overall:
-    en: >-
-      The Arlanda demonstration confirmed in live conditions what the V3 simulation had shown: integrated runway
+    en: 'The Arlanda demonstration confirmed in live conditions what the V3 simulation had shown: integrated runway
       sequencing is stable, safe and brings capacity, efficiency and predictability benefits – with even larger
-      potential if operating constraints were relaxed.
+      potential if operating constraints were relaxed.'
   worked:
-    - point: { en: "The IRSF ran without problems or crashes over long demonstration periods with live data." }
-      why: { en: "The system was stable and confirmed the results previously obtained in the V3 real-time simulation." }
-    - point: { en: "Potential runway capacity at Arlanda rose by 12.5% (40 → 45 landings per hour)." }
-      why: { en: "The IRSF plans the five permitted landings on the departure runway into departure gaps early, which is hard to do manually." }
-    - point: { en: "Predictability improved, also for en-route controllers." }
-      why: { en: "The integrated sequence was set early, and variable taxi times based on visibility, surface and traffic conditions were added." }
+  - point:
+      en: The IRSF ran without problems or crashes over long demonstration periods with live data.
+    why:
+      en: The system was stable and confirmed the results previously obtained in the V3 real-time simulation.
+  - point:
+      en: Potential runway capacity at Arlanda rose by 12.5% (40 → 45 landings per hour).
+    why:
+      en: The IRSF plans the five permitted landings on the departure runway into departure gaps early, which is
+        hard to do manually.
+  - point:
+      en: Predictability improved, also for en-route controllers.
+    why:
+      en: The integrated sequence was set early, and variable taxi times based on visibility, surface and traffic
+        conditions were added.
   did_not_work:
-    - point: { en: "Taxi-time benefits could not be demonstrated." }
-      why: { en: "No ground radar was used in the demonstration set-up, so taxi times were uncertain and the objective was not met." }
-    - point: { en: "Flight-time benefits in live traffic could not be measured reliably." }
-      why: { en: "In shadow mode the IRSF's proposals were not applied to real flights, so actual landing times did not follow its plan." }
+  - point:
+      en: Taxi-time benefits could not be demonstrated.
+    why:
+      en: No ground radar was used in the demonstration set-up, so taxi times were uncertain and the objective was
+        not met.
+  - point:
+      en: Flight-time benefits in live traffic could not be measured reliably.
+    why:
+      en: In shadow mode the IRSF's proposals were not applied to real flights, so actual landing times did not
+        follow its plan.
   recommendations:
-    - { en: "Show the runway sequence in the radar label and provide TSAT including planned de-icing." }
-    - { en: "Allowing mixed-mode operations on Arlanda's parallel runways (e.g. via the environmental permit) would let the IRSF increase capacity and cut arrival flight time further." }
-
+  - en: Show the runway sequence in the radar label and provide TSAT including planned de-icing.
+  - en: Allowing mixed-mode operations on Arlanda's parallel runways (e.g. via the environmental permit) would let
+      the IRSF increase capacity and cut arrival flight time further.
 trl:
   start: 6
   end: 7
-  note: { en: "Pre-industrialisation demonstration of V3 solutions (PJ.02-08-01/02) in shadow mode." }
-
-flagships: [connected-automated-atm, green-deal]
-
+  note:
+    en: Pre-industrialisation demonstration of V3 solutions (PJ.02-08-01/02) in shadow mode.
+flagships:
+- connected-automated-atm
+- green-deal
 sesar_solutions:
-  - id: PJ.02-08-01
-    maturity: { start: V3, end: V3 }
-  - id: PJ.02-08-02
-    maturity: { start: V3, end: V3 }
-
+- id: PJ.02-08-01
+  maturity:
+    start: V3
+    end: V3
+- id: PJ.02-08-02
+  maturity:
+    start: V3
+    end: V3
 sdo_assessed:
-  - action: "2.6"
-    solution: PJ.02-08-01
-    rationale:
-      en: >-
-        SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures; the Arlanda
-        demonstration showed a potential 12.5% gain from integrated arrival–departure sequencing.
-
-cp1: [AF1, AF2]
-development_priorities: [IR-4-06]
-
+- action: '2.6'
+  solution: PJ.02-08-01
+  rationale:
+    en: SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures; the Arlanda demonstration
+      showed a potential 12.5% gain from integrated arrival–departure sequencing.
+cp1:
+- AF1
+- AF2
+development_priorities:
+- IR-4-06
 builds_on:
-  - project: pj02-earth
-    how:
-      en: Demonstrates in live traffic at Arlanda the Integrated Runway Sequence Function that LFV-COOPANS validated to V3 in PJ02-08.
-
+- project: pj02-earth
+  how:
+    en: Demonstrates in live traffic at Arlanda the Integrated Runway Sequence Function that LFV-COOPANS validated
+      to V3 in PJ02-08.
 related: []
-
 documents:
-  - title: DEMOR-VLD3-W2 (demonstration report, incl. the Stockholm-Arlanda IRSF demonstration)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fce963df&appId=PPGMS
-    language: en
-
+- title: DEMOR-VLD3-W2 (demonstration report, incl. the Stockholm-Arlanda IRSF demonstration)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fce963df&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/874520
-  - "VLD3-W2-SORT DEMO Report Part I (D1.4) incl. Appendix C (WP5 IRSF)"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/874520
+- VLD3-W2-SORT DEMO Report Part I (D1.4) incl. Appendix C (WP5 IRSF)
+last_verified: '2026-11-30'

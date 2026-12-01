@@ -19,42 +19,28 @@ description:
       services – future communication infrastructure and LDACS, satellite datalinks, alternative positioning, GBAS,
       and new surveillance techniques.
   long:
-    en: 'PJ14-W2, led by Leonardo, aimed to bring most of its solutions to TRL6, with a transversal solution (76)
-
+    en: |
+      PJ14-W2, led by Leonardo, aimed to bring most of its solutions to TRL6, with a transversal solution (76)
       providing the integrated CNS and spectrum view, performance-based concepts, roadmap and civil–military
-
       aspects. Main solutions included future communication infrastructure services (77), LDACS air–ground datalink
-
       (60), future satellite communications (107), hyper-connected ATM (61), alternative positioning, navigation
-
       and timing (81), dual-frequency multi-constellation GBAS (79), and cooperative and non-cooperative surveillance
-
       evolutions (84), including multi-sensor data fusion, secured surveillance and surveillance for multiple remote
-
       towers.
-
-      '
 summary:
   short:
     en: PJ14-W2 brought many CNS enablers to TRL6 – several of which (77, 79a, 84b, 84c, 107) are now listed under
       SDO 6.2, 7 and 9 of the ATM Master Plan 2025. LFV participated formally, with no EU funding of its own.
   long:
-    en: 'Some 27 data packs document the progress of communication, navigation and surveillance solutions, from
-      TRL2
-
+    en: |
+      Some 27 data packs document the progress of communication, navigation and surveillance solutions, from TRL2
       concepts such as hyper-connected ATM to TRL6 results such as future communication infrastructure services,
-
-      GAST-D GBAS and secured surveillance. They form the technical basis of the Master Plan''s CNS deployment
-
+      GAST-D GBAS and secured surveillance. They form the technical basis of the Master Plan's CNS deployment
       objectives (SDO 7 multilink connectivity, SDO 9 CNS optimisation) and the CP2 multilink proposal.
-
-      '
 lfv_role:
-  en: 'LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents do not
-
+  en: |
+    LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents do not
     describe LFV-specific tasks.
-
-    '
 conclusions:
   overall:
     en: PJ14-W2 delivered much of the CNS technology base for the Master Plan 2025 and CP2. LFV's involvement was

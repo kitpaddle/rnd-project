@@ -28,16 +28,10 @@ summary:
   long:
     en: The project runs until December 2026; its CNS studies and flight trials are the basis for SCAN.
 lfv_role:
-  en: 'LFV is a partner (EU contribution approx. €328,000). The public material (project website) lists LFV among
-    the partners but does not yet describe LFV-specific tasks.
+  en: |
+    LFV is a partner (EU contribution approx. €328,000). The public material (project website) lists LFV among the partners but does not yet describe LFV-specific tasks.
 
-
-    As in most of its SESAR participation, LFV''s contribution consists mainly of operational expertise – ATM specialists
-    supporting concept development – and, where validations are involved, these are typically carried out at the
-    LFV Research Centre in Malmö. (General description of LFV''s role; project-specific tasks are not described
-    in public documents.)
-
-    '
+    As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
 conclusions:
   pending: true
 trl:

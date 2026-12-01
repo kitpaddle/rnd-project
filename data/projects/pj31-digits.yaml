@@ -35,18 +35,10 @@ summary:
       data showed how downlinked EPP compares with flown trajectories, including flights to Stockholm-Arlanda, and
       fed the TBO solutions of 4D Skyways.
 lfv_role:
-  en: 'LFV participated as COOPANS/LFV (EU contribution approx. €67,000), with COOPANS represented in the project
-    team. The demonstration report lists LFV among the five COOPANS ANSPs (LFV, Naviair, Austro Control, Croatia
-    Control, IAA) in the operational stakeholder group "controlling DIGITS airspace". The public documents do not
-    describe an LFV ground-system demonstration.
+  en: |
+    LFV participated as COOPANS/LFV (EU contribution approx. €67,000), with COOPANS represented in the project team. The demonstration report lists LFV among the five COOPANS ANSPs (LFV, Naviair, Austro Control, Croatia Control, IAA) in the operational stakeholder group "controlling DIGITS airspace". The public documents do not describe an LFV ground-system demonstration.
 
-
-    As in most of its SESAR participation, LFV''s contribution consists mainly of operational expertise – ATM specialists
-    supporting concept development – and, where validations are involved, these are typically carried out at the
-    LFV Research Centre in Malmö. (General description of LFV''s role; project-specific tasks are not described
-    in public documents.)
-
-    '
+    As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
 conclusions:
   overall:
     en: DIGITS turned trajectory downlink from prototype to certified, in-service capability – a key step towards

@@ -6,19 +6,17 @@ title:
   en: Increased Runway and Airport Throughput
 status: completed
 period:
-  start: 2016-12-01
-  end: 2020-03-31
+  start: '2016-12-01'
+  end: '2020-03-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "731781"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '731781'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 1 project on increasing runway and airport throughput – optimised wake separations,
-      runway sequencing, new approach procedures and better access to secondary airports – without new
-      runways and while preserving safety and the environment.
+    en: SESAR 2020 Wave 1 project on increasing runway and airport throughput – optimised wake separations, runway
+      sequencing, new approach procedures and better access to secondary airports – without new runways and while
+      preserving safety and the environment.
   long:
     en: |
       More than twenty European airports were expected to operate at 80% or more of capacity for many hours a
@@ -34,13 +32,11 @@ description:
         Sequence Function (IRSF) combining arrival and departure management, its integration with a runway
         manager (RMAN), and runway occupancy time optimisation;
       - **PJ02-11 – enhanced terminal area for efficient curved operations** using GNSS and RF legs.
-
 summary:
   short:
-    en: >-
-      EARTH matured several runway throughput solutions to V3. LFV/COOPANS led Solution PJ02-08, whose
-      Integrated Runway Sequence Function was validated at Stockholm-Arlanda and showed a 5.1% capacity gain,
-      reaching V3 and readiness for industrialisation.
+    en: EARTH matured several runway throughput solutions to V3. LFV/COOPANS led Solution PJ02-08, whose Integrated
+      Runway Sequence Function was validated at Stockholm-Arlanda and showed a 5.1% capacity gain, reaching V3 and
+      readiness for industrialisation.
   long:
     en: |
       PJ02-08's integrated arrival–departure sequencing reached V3 both for single-runway and multiple-runway
@@ -53,7 +49,6 @@ summary:
       In PJ02-11, where LFV-COOPANS was a point of contact, a V1 validation of curved GNSS approaches with a
       smooth baro-to-GNSS vertical transition showed lower pilot workload, better situational awareness and
       improved safety.
-
 lfv_role:
   en: |
     LFV was a partner with one of its largest EU contributions (approx. €1.75 million), as LFV-COOPANS.
@@ -65,90 +60,105 @@ lfv_role:
       punctuality, human performance and safety. LFV-COOPANS also ran Arlanda simulations in the V2 phase.
     - **Point of contact for PJ02-11** (curved GNSS approaches) and co-author of its V1 documents, alongside
       Swedavia and Avinor.
-
 conclusions:
   overall:
-    en: >-
-      Integrating arrival and departure sequencing is mature and brings real capacity, efficiency and
-      human-performance benefits at busy airports such as Arlanda – but benefits for all performance areas
-      cannot be obtained at once, and each airport must choose its trade-offs.
+    en: Integrating arrival and departure sequencing is mature and brings real capacity, efficiency and human-performance
+      benefits at busy airports such as Arlanda – but benefits for all performance areas cannot be obtained at once,
+      and each airport must choose its trade-offs.
   worked:
-    - point: { en: "The Integrated Runway Sequence Function reached V3 and was judged ready for industrialisation." }
-      why: { en: "Fast- and real-time validations at several airports showed positive results for all performance areas and positive controller feedback, in nominal and non-nominal situations including failure modes." }
-    - point: { en: "Arlanda capacity increased by 5.1% to about 90 flights per hour." }
-      why: { en: "Optimising the combined arrival–departure sequence on independent parallel runways exceeded the validation target in LFV-COOPANS's simulation." }
-    - point: { en: "Controllers' situational awareness improved and workload and stress fell." }
-      why: { en: "A shared, accurate integrated sequence gave the team a common plan." }
+  - point:
+      en: The Integrated Runway Sequence Function reached V3 and was judged ready for industrialisation.
+    why:
+      en: Fast- and real-time validations at several airports showed positive results for all performance areas
+        and positive controller feedback, in nominal and non-nominal situations including failure modes.
+  - point:
+      en: Arlanda capacity increased by 5.1% to about 90 flights per hour.
+    why:
+      en: Optimising the combined arrival–departure sequence on independent parallel runways exceeded the validation
+        target in LFV-COOPANS's simulation.
+  - point:
+      en: Controllers' situational awareness improved and workload and stress fell.
+    why:
+      en: A shared, accurate integrated sequence gave the team a common plan.
   did_not_work:
-    - point: { en: "Benefits for all performance areas cannot be achieved simultaneously." }
-      why: { en: "Building the integrated sequence always involves trade-offs – e.g. capacity versus punctuality or environment – so one area must be prioritised." }
-    - point: { en: "Dynamic runway-occupancy-time prediction for medium airports did not reach V3." }
-      why: { en: "The concept (AO-0338) did not meet the V3 criteria in the validation." }
-    - point: { en: "One planned real-time simulation (ENAV, Rome) was cancelled." }
-      why: { en: "Results for that environment had to rely on fast-time simulation instead." }
+  - point:
+      en: Benefits for all performance areas cannot be achieved simultaneously.
+    why:
+      en: Building the integrated sequence always involves trade-offs – e.g. capacity versus punctuality or environment
+        – so one area must be prioritised.
+  - point:
+      en: Dynamic runway-occupancy-time prediction for medium airports did not reach V3.
+    why:
+      en: The concept (AO-0338) did not meet the V3 criteria in the validation.
+  - point:
+      en: One planned real-time simulation (ENAV, Rome) was cancelled.
+    why:
+      en: Results for that environment had to rely on fast-time simulation instead.
   recommendations:
-    - { en: "Move the Integrated Runway Sequence Function to industrialisation and demonstrate it with live traffic (done at Arlanda in VLD3-W2 SORT)." }
-    - { en: "For curved GNSS approaches, investigate impact on ATC (separation, mixed fleets), costs/benefits and airspace design in V2." }
-
+  - en: Move the Integrated Runway Sequence Function to industrialisation and demonstrate it with live traffic (done
+      at Arlanda in VLD3-W2 SORT).
+  - en: For curved GNSS approaches, investigate impact on ATC (separation, mixed fleets), costs/benefits and airspace
+      design in V2.
 trl:
   start: 2
   end: 6
-  note: { en: "PJ02-08-01/02 V2 → V3; PJ02-11 to V1." }
-
-flagships: [connected-automated-atm, green-deal]
-
+  note:
+    en: PJ02-08-01/02 V2 → V3; PJ02-11 to V1.
+flagships:
+- connected-automated-atm
+- green-deal
 sesar_solutions:
-  - id: PJ.02-08-01
-    maturity: { start: V2, end: V3 }
-  - id: PJ.02-08-02
-    maturity: { start: V2, end: V3 }
-  - id: PJ.02-11
-    maturity: { start: V0, end: V1 }
-
+- id: PJ.02-08-01
+  maturity:
+    start: V2
+    end: V3
+- id: PJ.02-08-02
+  maturity:
+    start: V2
+    end: V3
+- id: PJ.02-11
+  maturity:
+    start: V0
+    end: V1
 sdo_assessed:
-  - action: "2.6"
-    solution: PJ.02-08-01
-    rationale:
-      en: >-
-        SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures. PJ02-08's
-        integrated arrival–departure sequencing increased Arlanda runway capacity by 5.1% in simulation; the
-        related PJ.02-08-03 (ROT-based throughput) is listed under 2.6.
-  - action: "2.5"
-    solution: PJ.02-11
-    rationale:
-      en: >-
-        SDO 2.5 covers optimised descent and advanced approach procedures to reduce environmental impact;
-        PJ02-11's curved GNSS approaches with continuous descent continued as PJ.02-W2-14.x solutions listed
-        under 2.5.
-
-cp1: [AF1, AF2]
-development_priorities: [IR-4-06]
-
+- action: '2.6'
+  solution: PJ.02-08-01
+  rationale:
+    en: SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures. PJ02-08's integrated
+      arrival–departure sequencing increased Arlanda runway capacity by 5.1% in simulation; the related PJ.02-08-03
+      (ROT-based throughput) is listed under 2.6.
+- action: '2.5'
+  solution: PJ.02-11
+  rationale:
+    en: SDO 2.5 covers optimised descent and advanced approach procedures to reduce environmental impact; PJ02-11's
+      curved GNSS approaches with continuous descent continued as PJ.02-W2-14.x solutions listed under 2.5.
+cp1:
+- AF1
+- AF2
+development_priorities:
+- IR-4-06
 builds_on: []
-
 related: []
-
 documents:
-  - title: Final Project Report
-    type: final-report
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d5dd2d0e&appId=PPGMS
-    language: en
-  - title: Solution PJ02-08 V3 Data Pack (incl. the LFV-COOPANS Arlanda simulation)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cd81d16b&appId=PPGMS
-    language: en
-  - title: Solution PJ02-08 V2 Data Pack
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bf1643a5&appId=PPGMS
-    language: en
-  - title: Solution PJ02-11 V1 Data Pack (curved GNSS approaches)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7673246&appId=PPGMS
-    language: en
-
+- title: Final Project Report
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d5dd2d0e&appId=PPGMS
+  language: en
+- title: Solution PJ02-08 V3 Data Pack (incl. the LFV-COOPANS Arlanda simulation)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5cd81d16b&appId=PPGMS
+  language: en
+- title: Solution PJ02-08 V2 Data Pack
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5bf1643a5&appId=PPGMS
+  language: en
+- title: Solution PJ02-11 V1 Data Pack (curved GNSS approaches)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c7673246&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/731781
-  - "PJ02 Final Project Report"
-  - "PJ02-08 V3 VALR (D6.1.23) and V2 VALR (D6.1.13)"
-  - "PJ02-11 V1 SPR-INTEROP/OSED Parts I and V"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/731781
+- PJ02 Final Project Report
+- PJ02-08 V3 VALR (D6.1.23) and V2 VALR (D6.1.13)
+- PJ02-11 V1 SPR-INTEROP/OSED Parts I and V
+last_verified: '2026-11-30'

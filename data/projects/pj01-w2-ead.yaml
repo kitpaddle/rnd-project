@@ -6,19 +6,17 @@ title:
   en: Enhanced Arrivals and Departures (Wave 2)
 status: completed
 period:
-  start: 2019-11-01
-  end: 2023-06-30
+  start: '2019-11-01'
+  end: '2023-06-30'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 2
-    grant_id: "872085"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 2
+  grant_id: '872085'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 2 continuation of PJ01: optimising arrival and departure flows in busy terminal areas –
+    en: 'SESAR 2020 Wave 2 continuation of PJ01: optimising arrival and departure flows in busy terminal areas –
       short-term demand–capacity balancing with a TMA management tool, and automatic controlled times of arrival
-      (CTA) uplinked to aircraft en route and even before departure.
+      (CTA) uplinked to aircraft en route and even before departure.'
   long:
     en: |
       PJ01-W2, led by NATS, aimed to optimise traffic flows and improve fuel efficiency, environmental footprint,
@@ -33,13 +31,11 @@ description:
 
       Other solutions addressed airborne and ground aspects of dynamic TMA operations (08B, with PJ37 ITARO) and
       further TMA concepts (06).
-
 summary:
   short:
-    en: >-
-      PJ01-W2 showed positive results for automatic controlled times of arrival into Stockholm-Arlanda in an
-      LFV/COOPANS real-time simulation in Malmö – safety, workload and situational awareness maintained or
-      improved, less fuel and better predictability – and positive feedback on a TMA management tool at Düsseldorf.
+    en: PJ01-W2 showed positive results for automatic controlled times of arrival into Stockholm-Arlanda in an LFV/COOPANS
+      real-time simulation in Malmö – safety, workload and situational awareness maintained or improved, less fuel
+      and better predictability – and positive feedback on a TMA management tool at Düsseldorf.
   long:
     en: |
       In the LFV/COOPANS simulation of Arlanda and its TMA, the arrival flow was sequenced automatically by the
@@ -50,7 +46,6 @@ summary:
       fell and predictability improved. The DFS shadow-mode trial of the TMA management tool at Düsseldorf gave
       positive operational feedback and indications of punctuality and time-efficiency benefits, though limited by
       COVID-19 traffic levels.
-
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €590,000) as LFV/COOPANS. LFV/COOPANS **led and ran the real-time
@@ -59,70 +54,84 @@ lfv_role:
     **Stockholm-Arlanda (ARN) and its TMA**, including integration of departures from airports within the AMAN
     horizon and processing of constraints by both ground and aircraft. LFV also co-authored the solutions'
     safety and human performance assessments.
-
 conclusions:
   overall:
-    en: >-
-      Automatic controlled times of arrival, set even before departure, are promising: the Arlanda simulation showed
-      maintained safety, lower fuel use and better predictability. Further work on operating methods and airspace
-      design is needed to make CTAs easy to implement and keep.
+    en: 'Automatic controlled times of arrival, set even before departure, are promising: the Arlanda simulation
+      showed maintained safety, lower fuel use and better predictability. Further work on operating methods and
+      airspace design is needed to make CTAs easy to implement and keep.'
   worked:
-    - point: { en: "Safety, situational awareness and workload were maintained or improved with automatic CTA." }
-      why: { en: "The ground system built the sequence automatically with what-if conflict probing, so controllers handled fewer manual sequencing tasks (LFV/COOPANS Arlanda RTS)." }
-    - point: { en: "Fuel consumption fell and predictability improved." }
-      why: { en: "Aircraft – including those still on the ground – received arrival times early and could fly their optimal trajectory to the metering fix." }
-    - point: { en: "A new controller vector tool was very well received." }
-      why: { en: "It supported controllers in meeting time constraints while vectoring." }
+  - point:
+      en: Safety, situational awareness and workload were maintained or improved with automatic CTA.
+    why:
+      en: The ground system built the sequence automatically with what-if conflict probing, so controllers handled
+        fewer manual sequencing tasks (LFV/COOPANS Arlanda RTS).
+  - point:
+      en: Fuel consumption fell and predictability improved.
+    why:
+      en: Aircraft – including those still on the ground – received arrival times early and could fly their optimal
+        trajectory to the metering fix.
+  - point:
+      en: A new controller vector tool was very well received.
+    why:
+      en: It supported controllers in meeting time constraints while vectoring.
   did_not_work:
-    - point: { en: "The simulation had limitations and covered mainly nominal conditions." }
-      why: { en: "Results are indications rather than full evidence; the HMI needed additional information requested by controllers." }
-    - point: { en: "The TMA management tool trial could not explore all benefits." }
-      why: { en: "COVID-19 traffic recovery reduced traffic at Düsseldorf; the Berlin/Bremen part was dropped and the trial combined with an office validation." }
+  - point:
+      en: The simulation had limitations and covered mainly nominal conditions.
+    why:
+      en: Results are indications rather than full evidence; the HMI needed additional information requested by
+        controllers.
+  - point:
+      en: The TMA management tool trial could not explore all benefits.
+    why:
+      en: COVID-19 traffic recovery reduced traffic at Düsseldorf; the Berlin/Bremen part was dropped and the trial
+        combined with an office validation.
   recommendations:
-    - { en: "Develop operating methods and airspace design to improve cooperation between TMA and approach sectors in implementing and maintaining CTAs." }
-    - { en: "Add the controller-requested HMI information and extend validation to non-nominal conditions." }
-
+  - en: Develop operating methods and airspace design to improve cooperation between TMA and approach sectors in
+      implementing and maintaining CTAs.
+  - en: Add the controller-requested HMI information and extend validation to non-nominal conditions.
 trl:
   start: 2
   end: 6
-  note: { en: "08A2 V1 → V2; 08A1 V2 → V3." }
-
-flagships: [connected-automated-atm, air-ground-integration, green-deal]
-
+  note:
+    en: 08A2 V1 → V2; 08A1 V2 → V3.
+flagships:
+- connected-automated-atm
+- air-ground-integration
+- green-deal
 sesar_solutions:
-  - id: PJ.01-W2-08A2
-    maturity: { start: V1, end: V2 }
-
+- id: PJ.01-W2-08A2
+  maturity:
+    start: V1
+    end: V2
 sdo_assessed:
-  - action: "2.4"
-    solution: PJ.01-W2-08A2
-    rationale:
-      en: >-
-        SDO 2.4 covers better management of arrival constraints between E-AMAN units and integration of out-of-area
-        inbound flights; automatic CTA including pre-departure flights in the AMAN horizon serves exactly this.
-
-cp1: [AF1, AF6]
-development_priorities: [IR-1-01, IR-1-03]
-
+- action: '2.4'
+  solution: PJ.01-W2-08A2
+  rationale:
+    en: SDO 2.4 covers better management of arrival constraints between E-AMAN units and integration of out-of-area
+      inbound flights; automatic CTA including pre-departure flights in the AMAN horizon serves exactly this.
+cp1:
+- AF1
+- AF6
+development_priorities:
+- IR-1-01
+- IR-1-03
 builds_on:
-  - project: pj01-ead
-    how:
-      en: Continues the Wave 1 E-AMAN and CTA/i4D simulations that LFV-COOPANS ran in Malmö (PJ.01-01), now with automatic CTA and pre-departure integration.
-
+- project: pj01-ead
+  how:
+    en: Continues the Wave 1 E-AMAN and CTA/i4D simulations that LFV-COOPANS ran in Malmö (PJ.01-01), now with automatic
+      CTA and pre-departure integration.
 related: []
-
 documents:
-  - title: Final Project Report
-    type: final-report
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fde65b1f&appId=PPGMS
-    language: en
-  - title: PJ01-W2-08A1/08A2 V3 Data Pack (incl. the LFV/COOPANS Arlanda CTA simulation)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fde34ecd&appId=PPGMS
-    language: en
-
+- title: Final Project Report
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fde65b1f&appId=PPGMS
+  language: en
+- title: PJ01-W2-08A1/08A2 V3 Data Pack (incl. the LFV/COOPANS Arlanda CTA simulation)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fde34ecd&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/872085
-  - "PJ.01-W2-08A1/08A2 V3 VALR (D2.1.400)"
-  - "PJ.01-W2-08A2 V2 OSED Parts IV–VI"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/872085
+- PJ.01-W2-08A1/08A2 V3 VALR (D2.1.400)
+- PJ.01-W2-08A2 V2 OSED Parts IV–VI
+last_verified: '2026-11-30'

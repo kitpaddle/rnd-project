@@ -6,19 +6,17 @@ title:
   en: Content Integration
 status: completed
 period:
-  start: 2016-11-01
-  end: 2019-12-31
+  start: '2016-11-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "731765"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '731765'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 1 transversal project that kept the whole SESAR programme coherent: the SESAR Concept of
+    en: 'SESAR 2020 Wave 1 transversal project that kept the whole SESAR programme coherent: the SESAR Concept of
       Operations, the European ATM architecture (EATMA), performance framework, validation targets and supporting
-      reference material for all other projects.
+      reference material for all other projects.'
   long:
     en: |
       With dozens of parallel SESAR projects, someone has to make sure the results fit together. PJ19, led by
@@ -28,70 +26,65 @@ description:
       - the **Architecture Description Document** and the **European ATM Architecture (EATMA)** model and portal;
       - the **performance framework** and **validation targets** that solutions are measured against;
       - reports on services, information and terminology, and the integrated roadmap data set.
-
 summary:
   short:
-    en: >-
-      PJ19 delivered the yearly SESAR Concept of Operations, architecture and performance reference material for the
-      whole SESAR 2020 programme. LFV/COOPANS was one of seven organisations in the work package that wrote the SESAR
-      CONOPS 2017–2019.
+    en: PJ19 delivered the yearly SESAR Concept of Operations, architecture and performance reference material for
+      the whole SESAR 2020 programme. LFV/COOPANS was one of seven organisations in the work package that wrote
+      the SESAR CONOPS 2017–2019.
   long:
     en: |
       Each year from 2016 to 2019, PJ19 updated the CONOPS, EATMA, performance framework and validation targets,
       giving SESAR solution projects a common reference and the SESAR JU a consolidated view of the programme. The
       CONOPS was written by Work Package 2 ("ATM Operations") – Airbus, DFS, EUROCONTROL, LFV/COOPANS, NATS,
       Skyguide and Indra – and fed into the European ATM Master Plan. The work continued in PJ19-W2.
-
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €331,000) as LFV/COOPANS. LFV/COOPANS was one of the seven
     organisations in **PJ19 Work Package 2 (ATM Operations)** that created and co-own the **SESAR Concept of
     Operations** editions 2017, 2018 and 2019, and contributed to the yearly architecture and EATMA material.
-
 conclusions:
   overall:
-    en: >-
-      PJ19 gave SESAR 2020 a common operational concept, architecture and performance yardstick, without which the
-      solutions could not be integrated into the Master Plan. As a transversal project it produced reference
+    en: PJ19 gave SESAR 2020 a common operational concept, architecture and performance yardstick, without which
+      the solutions could not be integrated into the Master Plan. As a transversal project it produced reference
       material rather than validated solutions.
   worked:
-    - point: { en: "A shared, yearly updated Concept of Operations and architecture for the whole programme." }
-      why: { en: "A dedicated content-integration project with operational partners such as LFV/COOPANS kept CONOPS, EATMA, performance framework and validation targets aligned year by year." }
+  - point:
+      en: A shared, yearly updated Concept of Operations and architecture for the whole programme.
+    why:
+      en: A dedicated content-integration project with operational partners such as LFV/COOPANS kept CONOPS, EATMA,
+        performance framework and validation targets aligned year by year.
   did_not_work:
-    - point: { en: "No direct operational solutions or measurable performance gains of its own." }
-      why: { en: "Its role was integration and reference material; benefits materialise through the other projects that use it." }
+  - point:
+      en: No direct operational solutions or measurable performance gains of its own.
+    why:
+      en: Its role was integration and reference material; benefits materialise through the other projects that
+        use it.
   recommendations:
-    - { en: "Continue content integration, performance management and business case development in Wave 2 (PJ19-W2)." }
-
+  - en: Continue content integration, performance management and business case development in Wave 2 (PJ19-W2).
 trl:
   start: 1
   end: 1
-  note: { en: "Transversal project – no solution maturity of its own." }
-
-flagships: [connected-automated-atm]
-
+  note:
+    en: Transversal project – no solution maturity of its own.
+flagships:
+- connected-automated-atm
 sesar_solutions: []
-
 sdo_assessed: []
-
 cp1: []
-development_priorities: [AR-1]
-
+development_priorities:
+- AR-1
 builds_on: []
-
 related: []
-
 documents:
-  - title: "PJ19: CONOPS (2019) – SESAR Concept of Operations"
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c91e877d&appId=PPGMS
-    language: en
-  - title: "PJ19: CONOPS (2017)"
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b6d2b912&appId=PPGMS
-    language: en
-
+- title: 'PJ19: CONOPS (2019) – SESAR Concept of Operations'
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c91e877d&appId=PPGMS
+  language: en
+- title: 'PJ19: CONOPS (2017)'
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5b6d2b912&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/731765
-  - "SESAR Concept of Operations (CONOPS) 2017, 2018, 2019"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/731765
+- SESAR Concept of Operations (CONOPS) 2017, 2018, 2019
+last_verified: '2026-11-30'

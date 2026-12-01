@@ -19,43 +19,28 @@ description:
       for future ATM – an integrated CNS strategy and roadmap, future air–ground datalinks, GNSS-based navigation
       and new surveillance techniques, with spectrum efficiency in mind.
   long:
-    en: 'CNS systems underpin all of ATM. PJ14, led by Leonardo, worked at European level to avoid fragmentation
-      and
-
+    en: |
+      CNS systems underpin all of ATM. PJ14, led by Leonardo, worked at European level to avoid fragmentation and
       ensure interoperability with the ICAO Global Air Navigation Plan. A transversal solution (PJ14-01-01) provided
-
-      the CNS evolution strategy and roadmap with an integrated view of communication, navigation, surveillance
-      and
-
+      the CNS evolution strategy and roadmap with an integrated view of communication, navigation, surveillance and
       spectrum. Solutions in the communication domain addressed the future communication infrastructure (e.g.
-
       LDACS, SATCOM); in navigation, GNSS evolutions such as GBAS and ionosphere threat mitigation; and in
-
       surveillance, new and more efficient techniques.
-
-      '
 summary:
   short:
     en: PJ14 delivered the first integrated CNS strategy and roadmap for SESAR and matured several communication,
       navigation and surveillance enablers to V1–V3. LFV participated formally within COOPANS, with no EU funding
       of its own.
   long:
-    en: 'Across some seventeen data packs, PJ14 progressed the future communication infrastructure, navigation
-
+    en: |
+      Across some seventeen data packs, PJ14 progressed the future communication infrastructure, navigation
       (including GBAS and ionospheric threat mitigation, with Scandinavian monitoring data) and surveillance
-
       solutions, and set out an integrated performance approach and robustness analysis for CNS. The work continued
-
       in PJ14-W2 I-CNSS, whose results now underpin SDO 7 and SDO 9 of the ATM Master Plan 2025.
-
-      '
 lfv_role:
-  en: 'LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents list
-    LFV
-
+  en: |
+    LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents list LFV
     only among the COOPANS members and do not describe LFV-specific tasks.
-
-    '
 conclusions:
   overall:
     en: PJ14 laid the European CNS roadmap that later shaped the Master Plan's CNS deployment objectives. LFV's

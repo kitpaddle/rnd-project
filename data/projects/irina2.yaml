@@ -7,19 +7,17 @@ title:
   en: Integration of RPAS In the European Airspace
 status: ongoing
 period:
-  start: 2026-09-01
-  end: 2029-08-31
+  start: '2026-09-01'
+  end: '2029-08-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2025)
-    grant_id: "101287470"
-
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2025)
+  grant_id: '101287470'
 description:
   short:
-    en: >-
-      SESAR 3 project (2026–2029) on integrating RPAS of all types into ATC-separated and non-ATC-separated
-      airspace – mainly classes D, E and G – through coordinated conflict management between onboard
-      detect-and-avoid and air traffic control.
+    en: SESAR 3 project (2026–2029) on integrating RPAS of all types into ATC-separated and non-ATC-separated airspace
+      – mainly classes D, E and G – through coordinated conflict management between onboard detect-and-avoid and
+      air traffic control.
   long:
     en: |
       IRINA2, coordinated by EUROCONTROL, develops ATM solutions for safe and efficient RPAS integration in
@@ -29,51 +27,44 @@ description:
       low-SWaP non-cooperative surveillance sensors (radar, EO/IR) to detect VFR traffic not transmitting
       its position. It also supports airworthiness validation, flight planning, cross-border operations,
       civil–military coordination and regulatory work with EASA, ICAO and EUROCAE.
-
 summary:
   short:
-    en: >-
-      Ongoing follow-up of IRINA extending RPAS integration to airspace D–G with DAA–ATC coordination and new
+    en: Ongoing follow-up of IRINA extending RPAS integration to airspace D–G with DAA–ATC coordination and new
       non-cooperative sensors. LFV is a partner; no public results yet.
   long:
     en: The project started in September 2026. No deliverables are public yet.
-
 lfv_role:
   en: |
     LFV is a partner (EU contribution approx. €213,000). LFV's specific tasks are not yet described in
     public documents.
-
 conclusions:
   pending: true
-
 trl:
   start: 2
   end: 6
-  note: { en: "Targets to be confirmed when the project's solutions are published." }
-
-flagships: [air-ground-integration, u-space-uam, civil-military]
-
+  note:
+    en: Targets to be confirmed when the project's solutions are published.
+flagships:
+- air-ground-integration
+- u-space-uam
+- civil-military
 sesar_solutions: []
-
 sdo_assessed:
-  - action: "10.1"
-    rationale:
-      en: >-
-        Extends the IFR RPAS integration and DAA work of IRINA (solution 0379, listed under SDO 10.1) to
-        airspace classes D–G.
-
+- action: '10.1'
+  rationale:
+    en: Extends the IFR RPAS integration and DAA work of IRINA (solution 0379, listed under SDO 10.1) to airspace
+      classes D–G.
 cp1: []
-development_priorities: [IR-5-03, IR-6-02, IR-6-03]
-
+development_priorities:
+- IR-5-03
+- IR-6-02
+- IR-6-03
 builds_on:
-  - project: irina
-    how:
-      en: Continues IRINA's RPAS integration and DAA work, shifting focus to airspace classes D, E and G.
-
+- project: irina
+  how:
+    en: Continues IRINA's RPAS integration and DAA work, shifting focus to airspace classes D, E and G.
 related: []
-
 documents: []
-
 sources:
-  - https://cordis.europa.eu/project/id/101287470
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/101287470
+last_verified: '2026-11-30'

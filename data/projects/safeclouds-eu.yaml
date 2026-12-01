@@ -30,17 +30,10 @@ summary:
       and visual information representations, and identified potential unknown hazards, demonstrating the value
       of data-driven safety analysis across organisations.
 lfv_role:
-  en: 'LFV was a partner (EU contribution approx. €358,000) as one of the ANSPs providing operational data; Swedish
-    data (including Stockholm-Arlanda) appear in the data preparation, analytics and information representation
-    work. The public documents do not detail LFV''s specific analyses.
+  en: |
+    LFV was a partner (EU contribution approx. €358,000) as one of the ANSPs providing operational data; Swedish data (including Stockholm-Arlanda) appear in the data preparation, analytics and information representation work. The public documents do not detail LFV's specific analyses.
 
-
-    As in most of its SESAR participation, LFV''s contribution consists mainly of operational expertise – ATM specialists
-    supporting concept development – and, where validations are involved, these are typically carried out at the
-    LFV Research Centre in Malmö. (General description of LFV''s role; project-specific tasks are not described
-    in public documents.)
-
-    '
+    As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
 conclusions:
   overall:
     en: Data sharing between airlines, ANSPs and authorities enables new safety insights, but requires secure infrastructure

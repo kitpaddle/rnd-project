@@ -6,19 +6,17 @@ title:
   en: Enhanced Arrivals and Departures
 status: completed
 period:
-  start: 2016-11-01
-  end: 2019-12-31
+  start: '2016-11-01'
+  end: '2019-12-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 1
-    grant_id: "731864"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 1
+  grant_id: '731864'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 1 project on increasing the capacity of terminal manoeuvring areas (TMAs) safely,
-      cost-effectively and sustainably – extended arrival management across centres and airports, use of
-      arrival/departure information, dynamic routes for continuous climb and descent, and more.
+    en: SESAR 2020 Wave 1 project on increasing the capacity of terminal manoeuvring areas (TMAs) safely, cost-effectively
+      and sustainably – extended arrival management across centres and airports, use of arrival/departure information,
+      dynamic routes for continuous climb and descent, and more.
   long:
     en: |
       PJ01, led by NATS, aimed to improve the flow of arriving and departing traffic in extended TMAs, to
@@ -32,14 +30,11 @@ description:
       - **PJ.01-03A/B** – improved parallel operations and a dynamic E-TMA for advanced continuous climb and
         descent operations;
       - **PJ.01-05/06/07** – airborne spacing, rotorcraft and GA integration, and assisted visual separation.
-
 summary:
   short:
-    en: >-
-      PJ01 matured extended arrival management and other TMA improvements, mostly to V2. LFV-COOPANS planned
-      and ran two real-time simulations in Malmö-Sturup: E-AMAN advisories from Stockholm-Arlanda, Bromma,
-      Helsinki and Tallinn in en-route sectors, and controlled times of arrival with a coupled business-jet
-      simulator.
+    en: 'PJ01 matured extended arrival management and other TMA improvements, mostly to V2. LFV-COOPANS planned
+      and ran two real-time simulations in Malmö-Sturup: E-AMAN advisories from Stockholm-Arlanda, Bromma, Helsinki
+      and Tallinn in en-route sectors, and controlled times of arrival with a coupled business-jet simulator.'
   long:
     en: |
       Solution 01-01 ran seven validation activities across NATS, DLR, EUROCONTROL, COOPANS and ENAV. The LFV
@@ -53,7 +48,6 @@ summary:
       Stockholm TMA with Arlanda and Bromma departures and arrivals, run by Austro Control (COOPANS) and ENAIRE
       with LFV as a solution member. The extended arrival management work later fed into CP1 AF1 deployment and
       ATC-TBO.
-
 lfv_role:
   en: |
     LFV was a partner with one of its larger EU contributions (approx. €956,000), as LFV-COOPANS:
@@ -67,78 +61,93 @@ lfv_role:
       i4D-capable FMS, merging and sequencing to metering fixes (NILUG, TROSA) with 45% of flights i4D-capable.
     - **Solution member in 01-03B**, co-authoring the concept and validation documents for the Stockholm TMA
       continuous climb/descent fast-time simulation.
-
 conclusions:
   overall:
-    en: >-
-      Extended arrival management with controlled times of arrival into several airports works for controllers
-      and maintains safety and capacity, with signs of better predictability and fuel savings – but more data,
-      stable tools and clearer procedures for cancelling CTAs were needed.
+    en: Extended arrival management with controlled times of arrival into several airports works for controllers
+      and maintains safety and capacity, with signs of better predictability and fuel savings – but more data, stable
+      tools and clearer procedures for cancelling CTAs were needed.
   worked:
-    - point: { en: "E-AMAN with CTA into multiple airports kept workload acceptable and safety unaffected." }
-      why: { en: "Controllers could choose the most appropriate method for each situation and fall back to conventional time-to-lose/gain when needed (LFV Malmö simulation)." }
-    - point: { en: "Accuracy and predictability over metering fixes improved, and capacity was maintained." }
-      why: { en: "Aircraft flying to a CTA arrived more precisely than with conventional sequencing; Thales Avionics' analysis also indicated fuel savings with i4D/CTA." }
+  - point:
+      en: E-AMAN with CTA into multiple airports kept workload acceptable and safety unaffected.
+    why:
+      en: Controllers could choose the most appropriate method for each situation and fall back to conventional
+        time-to-lose/gain when needed (LFV Malmö simulation).
+  - point:
+      en: Accuracy and predictability over metering fixes improved, and capacity was maintained.
+    why:
+      en: Aircraft flying to a CTA arrived more precisely than with conventional sequencing; Thales Avionics' analysis
+        also indicated fuel savings with i4D/CTA.
   did_not_work:
-    - point: { en: "Not enough data for statistically valid accuracy results." }
-      why: { en: "The number of runs in the LFV simulation was too small; more runs were recommended." }
-    - point: { en: "Monitoring CTA flights took a lot of controller time." }
-      why: { en: "Controllers spent much attention on CTA flights; parallel lanes where CTA flights can fly undisturbed were suggested for heavy flows." }
-    - point: { en: "Tool maturity varied across the solution." }
-      why: { en: "In another exercise (NATS), the E-AMAN prototype crashed repeatedly and produced illogical sequences, so no quantitative results could be produced there." }
+  - point:
+      en: Not enough data for statistically valid accuracy results.
+    why:
+      en: The number of runs in the LFV simulation was too small; more runs were recommended.
+  - point:
+      en: Monitoring CTA flights took a lot of controller time.
+    why:
+      en: Controllers spent much attention on CTA flights; parallel lanes where CTA flights can fly undisturbed
+        were suggested for heavy flows.
+  - point:
+      en: Tool maturity varied across the solution.
+    why:
+      en: In another exercise (NATS), the E-AMAN prototype crashed repeatedly and produced illogical sequences,
+        so no quantitative results could be produced there.
   recommendations:
-    - { en: "Clarify procedures so that CTAs are cancelled when needed – controllers must never maintain a CTA at the expense of safety." }
-    - { en: "Display intermediate waypoint and predicted speed-change information from EPP to controllers, especially in free route airspace." }
-    - { en: "Test emergencies and unexpected traffic, and robustness of retaining RTA across aircraft types." }
-
+  - en: Clarify procedures so that CTAs are cancelled when needed – controllers must never maintain a CTA at the
+      expense of safety.
+  - en: Display intermediate waypoint and predicted speed-change information from EPP to controllers, especially
+      in free route airspace.
+  - en: Test emergencies and unexpected traffic, and robustness of retaining RTA across aircraft types.
 trl:
   start: 2
   end: 4
-  note: { en: "PJ.01-01 V1 → V2 (TS-0305-B at V2; TS-0109/TS-0315 partly V1–V2); 01-03B to V2." }
-
-flagships: [connected-automated-atm, capacity-dynamic-airspace]
-
+  note:
+    en: PJ.01-01 V1 → V2 (TS-0305-B at V2; TS-0109/TS-0315 partly V1–V2); 01-03B to V2.
+flagships:
+- connected-automated-atm
+- capacity-dynamic-airspace
 sesar_solutions:
-  - id: PJ.01-01
-    maturity: { start: V1, end: V2 }
-  - id: PJ.01-03B
-    maturity: { start: V1, end: V2 }
-
+- id: PJ.01-01
+  maturity:
+    start: V1
+    end: V2
+- id: PJ.01-03B
+  maturity:
+    start: V1
+    end: V2
 sdo_assessed:
-  - action: "2.4"
-    solution: PJ.01-01
-    rationale:
-      en: >-
-        SDO 2.4 covers managing arrival constraints between different E-AMAN units across borders and integrating
-        out-of-area inbound flights; PJ.01-01's overlapping AMAN operations for Stockholm, Helsinki and Tallinn
-        address exactly this (cf. PJ.25-01/02 listed under 2.4).
-
-cp1: [AF1, AF6]
-development_priorities: [IR-1-01]
-
+- action: '2.4'
+  solution: PJ.01-01
+  rationale:
+    en: SDO 2.4 covers managing arrival constraints between different E-AMAN units across borders and integrating
+      out-of-area inbound flights; PJ.01-01's overlapping AMAN operations for Stockholm, Helsinki and Tallinn address
+      exactly this (cf. PJ.25-01/02 listed under 2.4).
+cp1:
+- AF1
+- AF6
+development_priorities:
+- IR-1-01
 builds_on: []
-
 related:
-  - project: pj18-4dtm
-    note: { en: "i4D/CTA and EPP trajectory information link PJ01's arrival management with the TBO work in PJ18." }
-
+- project: pj18-4dtm
+  note:
+    en: i4D/CTA and EPP trajectory information link PJ01's arrival management with the TBO work in PJ18.
 documents:
-  - title: Final Project Report
-    type: final-report
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ce547597&appId=PPGMS
-    language: en
-  - title: Solution PJ.01-01 V2 Data Pack (incl. the LFV-COOPANS Malmö simulations)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c97a954b&appId=PPGMS
-    language: en
-  - title: Solution PJ.01-03B Activity Report (V2)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c97a6783&appId=PPGMS
-    language: en
-
+- title: Final Project Report
+  type: final-report
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ce547597&appId=PPGMS
+  language: en
+- title: Solution PJ.01-01 V2 Data Pack (incl. the LFV-COOPANS Malmö simulations)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c97a954b&appId=PPGMS
+  language: en
+- title: Solution PJ.01-03B Activity Report (V2)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c97a6783&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/731864
-  - "PJ01-01 VALR V2 (D1.1.030), EXE-004 and EXE-007 (LFV-COOPANS)"
-  - "PJ01-03B VALR (D3.4.030)"
-  - "PJ01 Final Project Report"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/731864
+- PJ01-01 VALR V2 (D1.1.030), EXE-004 and EXE-007 (LFV-COOPANS)
+- PJ01-03B VALR (D3.4.030)
+- PJ01 Final Project Report
+last_verified: '2026-11-30'

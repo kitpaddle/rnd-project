@@ -6,19 +6,17 @@ title:
   en: Network Trajectory Based Operations
 status: completed
 period:
-  start: 2023-09-01
-  end: 2026-08-31
+  start: '2023-09-01'
+  end: '2026-08-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 3 – Industrial Research (2022)
-    grant_id: "101114748"
-
+- funder: sesar-ju
+  programme: SESAR 3 – Industrial Research (2022)
+  grant_id: '101114748'
 description:
   short:
-    en: >-
-      SESAR 3 project validating trajectory-based operations at network level – keeping the 4D trajectory
-      synchronised between airlines, the Network Manager and air navigation service providers from
-      planning through execution, building on FF-ICE.
+    en: SESAR 3 project validating trajectory-based operations at network level – keeping the 4D trajectory synchronised
+      between airlines, the Network Manager and air navigation service providers from planning through execution,
+      building on FF-ICE.
   long:
     en: |
       Trajectory-based operations require that the Network Manager, airspace users and local ATC share and
@@ -33,13 +31,11 @@ description:
         exchange of ACC coordination data between ATSUs and with the Network Manager via SWIM, and provision
         of ADS-C EPP data to the Network Manager for trajectory prediction (split into solutions 0442 and
         0567).
-
 summary:
   short:
-    en: >-
-      NETWORK TBO brought network–local trajectory synchronisation to TRL6: coordination messages exchanged
-      via SWIM (solution 0442, listed under SDO 5.7) and aircraft EPP data used in Network Manager trajectory
-      prediction (0567). LFV contributed within COOPANS as co-author of the Solution 3 concept document.
+    en: 'NETWORK TBO brought network–local trajectory synchronisation to TRL6: coordination messages exchanged via
+      SWIM (solution 0442, listed under SDO 5.7) and aircraft EPP data used in Network Manager trajectory prediction
+      (0567). LFV contributed within COOPANS as co-author of the Solution 3 concept document.'
   long:
     en: |
       Real-time and shadow-mode simulations with expert assessments showed improved consistency between
@@ -52,7 +48,6 @@ summary:
       sample and limitations of the NM validation platform with some OLDI data. Solution 0567 reached TRL6,
       demonstrating reception, processing and use of ADS-C EPP data in NM trajectory prediction. 0442 is
       listed in the ATM Master Plan 2025 under SDO 5.7 (seamless ATC–ATC coordination shared with NM).
-
 lfv_role:
   en: |
     LFV had a small EU contribution (approx. €10,000) and took part as LFV-COOPANS. In **Solution 3**
@@ -60,73 +55,82 @@ lfv_role:
     Part I), alongside EUROCONTROL, Airbus, Leonardo and Skyguide, and took part in the safety assessment
     sessions together with Skyguide, Leonardo, Airbus and EUROCONTROL. LFV also reviewed and approved the
     solution's deliverables and the project's communication plan.
-
 conclusions:
   overall:
-    en: >-
-      Synchronising network and local trajectories works and improves predictability and situational
-      awareness; both parts of Solution 3 reached TRL6. Full integration into Network Manager processes was
-      held back by validation platform and data limitations.
+    en: Synchronising network and local trajectories works and improves predictability and situational awareness;
+      both parts of Solution 3 reached TRL6. Full integration into Network Manager processes was held back by validation
+      platform and data limitations.
   worked:
-    - point: { en: "Coordination messages between ATSUs and NM were exchanged, published and processed via SWIM." }
-      why: { en: "The technical enablers operated reliably under realistic conditions in real-time and shadow-mode simulations, giving sufficient evidence for TRL6 (0442)." }
-    - point: { en: "ADS-C EPP data improved Network Manager trajectory prediction." }
-      why: { en: "Reception, processing and use of EPP data in the NM validation platform was demonstrated, with consistent prediction improvements across scenarios (0567, TRL6)." }
+  - point:
+      en: Coordination messages between ATSUs and NM were exchanged, published and processed via SWIM.
+    why:
+      en: The technical enablers operated reliably under realistic conditions in real-time and shadow-mode simulations,
+        giving sufficient evidence for TRL6 (0442).
+  - point:
+      en: ADS-C EPP data improved Network Manager trajectory prediction.
+    why:
+      en: Reception, processing and use of EPP data in the NM validation platform was demonstrated, with consistent
+        prediction improvements across scenarios (0567, TRL6).
   did_not_work:
-    - point: { en: "Clearances in advance could not be fully integrated in NM processes." }
-      why: { en: "The traffic sample was outdated and the NM validation platform could not process some OLDI data elements (e.g. the airspeed field)." }
+  - point:
+      en: Clearances in advance could not be fully integrated in NM processes.
+    why:
+      en: The traffic sample was outdated and the NM validation platform could not process some OLDI data elements
+        (e.g. the airspeed field).
   recommendations:
-    - { en: "Continue refining data exchange mechanisms and coordination protocols for seamless network trajectory synchronisation." }
-
+  - en: Continue refining data exchange mechanisms and coordination protocols for seamless network trajectory synchronisation.
 trl:
   start: 4
   end: 6
-  note: { en: "Solution 3 (0442, 0567) to TRL6; solutions 1 and 2 targeted TRL6 (LFV involvement documented for Solution 3)." }
-
-flagships: [connected-automated-atm]
-
+  note:
+    en: Solution 3 (0442, 0567) to TRL6; solutions 1 and 2 targeted TRL6 (LFV involvement documented for Solution
+      3).
+flagships:
+- connected-automated-atm
 sesar_solutions:
-  - id: NETWORK-TBO 0442
-    maturity: { start: TRL4, end: TRL6 }
-  - id: NETWORK-TBO 0567
-    maturity: { start: TRL4, end: TRL6 }
-
+- id: NETWORK-TBO 0442
+  maturity:
+    start: TRL4
+    end: TRL6
+- id: NETWORK-TBO 0567
+  maturity:
+    start: TRL4
+    end: TRL6
 sdo_assessed:
-  - action: "5.6"
-    solution: NETWORK-TBO 0567
-    rationale:
-      en: >-
-        SDO 5.6 aims to improve traffic load calculation and network performance with richer trajectory
-        services; 0567 brings aircraft EPP data into Network Manager trajectory prediction.
-
-cp1: [AF5, AF6]
-development_priorities: [IR-1-02, IR-1-03]
-
+- action: '5.6'
+  solution: NETWORK-TBO 0567
+  rationale:
+    en: SDO 5.6 aims to improve traffic load calculation and network performance with richer trajectory services;
+      0567 brings aircraft EPP data into Network Manager trajectory prediction.
+cp1:
+- AF5
+- AF6
+development_priorities:
+- IR-1-02
+- IR-1-03
 builds_on:
-  - project: pj18-w2-4d-skyways
-    how:
-      en: Continues the trajectory management definition and ground–ground/air–ground exchanges from 4D Skyways.
-
+- project: pj18-w2-4d-skyways
+  how:
+    en: Continues the trajectory management definition and ground–ground/air–ground exchanges from 4D Skyways.
 related:
-  - project: atc-tbo
-    note: { en: Sister SESAR 3 project on TBO in tactical ATC; the two share an advisory board. }
-
+- project: atc-tbo
+  note:
+    en: Sister SESAR 3 project on TBO in tactical ATC; the two share an advisory board.
 documents:
-  - title: Sol 3 VALR (solutions 0442 and 0567)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53432c360&appId=PPGMS
-    language: en
-  - title: Sol 3 SPR-Interop/OSED
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5343333eb&appId=PPGMS
-    language: en
-  - title: Sol 3 Contextual Note
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53688e3fb&appId=PPGMS
-    language: en
-
+- title: Sol 3 VALR (solutions 0442 and 0567)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53432c360&appId=PPGMS
+  language: en
+- title: Sol 3 SPR-Interop/OSED
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5343333eb&appId=PPGMS
+  language: en
+- title: Sol 3 Contextual Note
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53688e3fb&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101114748
-  - "NETWORK TBO Solution 3 (442) VALR, OSED Part I and Part II (SSAR)"
-  - "CORDIS periodic report (period 1)"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/101114748
+- NETWORK TBO Solution 3 (442) VALR, OSED Part I and Part II (SSAR)
+- CORDIS periodic report (period 1)
+last_verified: '2026-11-30'

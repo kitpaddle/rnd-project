@@ -6,19 +6,16 @@ title:
   en: Virtual Centre
 status: completed
 period:
-  start: 2021-01-01
-  end: 2023-05-31
+  start: '2021-01-01'
+  end: '2023-05-31'
 funding:
-  - funder: sesar-ju
-    programme: SESAR 2020 Wave 3
-    grant_id: "101017587"
-
+- funder: sesar-ju
+  programme: SESAR 2020 Wave 3
+  grant_id: '101017587'
 description:
   short:
-    en: >-
-      SESAR 2020 Wave 3 project on the air traffic flow and capacity management (ATFCM) side of
-      delegating airspace between air traffic control centres in a virtual centre, complementing the
-      ATC work in PJ10-W2-93.
+    en: SESAR 2020 Wave 3 project on the air traffic flow and capacity management (ATFCM) side of delegating airspace
+      between air traffic control centres in a virtual centre, complementing the ATC work in PJ10-W2-93.
   long:
     en: |
       Delegating airspace from one air traffic service unit (ATSU) to another – to balance load, to
@@ -32,14 +29,11 @@ description:
       The validation consisted of five real-time simulations – load balancing within one ANSP, between
       neighbouring ANSPs, between distant ANSPs across ECAC, and civil–military delegation combined with
       contingency – plus a fast-time simulation of the network-wide benefits of capacity on demand.
-
 summary:
   short:
-    en: >-
-      PJ32 showed that delegating air traffic and flow management services between centres is
-      operationally feasible and acceptable, and took the ATFCM solution to V2. LFV controllers and
-      traffic managers took part in a Copenhagen–Malmö exercise that combined delegation, dynamic
-      sectorisation and flow measures across the Swedish–Danish border.
+    en: PJ32 showed that delegating air traffic and flow management services between centres is operationally feasible
+      and acceptable, and took the ATFCM solution to V2. LFV controllers and traffic managers took part in a Copenhagen–Malmö
+      exercise that combined delegation, dynamic sectorisation and flow measures across the Swedish–Danish border.
   long:
     en: |
       Across the exercises, delegation was demonstrated as operationally feasible and acceptable and was
@@ -52,7 +46,6 @@ summary:
       a V3 campaign. Practical feasibility factors – licensing and endorsement, controller availability,
       demand accuracy, system and data compatibility, and political and social factors – raised concerns
       and were recommended for further study.
-
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €147,500) and an author of the solution's maturity
@@ -63,77 +56,92 @@ lfv_role:
     delegation), PJ10-W2-93 (delegation of ATS) and PJ09-W2-44 (dynamic airspace configuration) – to
     find the best sector configuration across the border while taking short-term ATFCM measures (STAM)
     into account.
-
 conclusions:
   overall:
-    en: >-
-      Delegation of air traffic and flow management services between centres works and adds flexibility
-      to demand and capacity management, but its practical rollout depends on licensing, compatible
-      systems and data, and clearer roles for supervisors and flow managers.
+    en: Delegation of air traffic and flow management services between centres works and adds flexibility to demand
+      and capacity management, but its practical rollout depends on licensing, compatible systems and data, and
+      clearer roles for supervisors and flow managers.
   worked:
-    - point: { en: "Delegation proved operationally feasible and acceptable to controllers and flow managers." }
-      why: { en: "In the Copenhagen–Malmö exercise, controllers compared it to a regular split/collapse of internal sectors, and the planned configuration schedule was shown on the controller working positions with a warning five minutes before each change." }
-    - point: { en: "Cross-border delegation widened the set of possible sector configurations." }
-      why: { en: "With eight elementary sectors (four per side) instead of the planned three, more combinations were available to match traffic and staffing in both centres." }
-    - point: { en: "Indicated capacity and cost-efficiency benefits." }
-      why: { en: "More flexible rostering and optimised use of controllers and FMPs, and – according to the fast-time simulation – lower ATFCM delays at network level for airspace users." }
+  - point:
+      en: Delegation proved operationally feasible and acceptable to controllers and flow managers.
+    why:
+      en: In the Copenhagen–Malmö exercise, controllers compared it to a regular split/collapse of internal sectors,
+        and the planned configuration schedule was shown on the controller working positions with a warning five
+        minutes before each change.
+  - point:
+      en: Cross-border delegation widened the set of possible sector configurations.
+    why:
+      en: With eight elementary sectors (four per side) instead of the planned three, more combinations were available
+        to match traffic and staffing in both centres.
+  - point:
+      en: Indicated capacity and cost-efficiency benefits.
+    why:
+      en: More flexible rostering and optimised use of controllers and FMPs, and – according to the fast-time simulation
+        – lower ATFCM delays at network level for airspace users.
   did_not_work:
-    - point: { en: "One of three objectives in the Copenhagen–Malmö exercise was not met, and dynamic airspace configuration was not exercised." }
-      why: { en: "Only elementary sectors were used instead of dynamic configurations, and real sector occupancy and capacity figures were not used – they must be known and shared by all partners in a real delegation." }
-    - point: { en: "Flow managers found unfamiliar airspace harder to evaluate." }
-      why: { en: "They missed the experience-based knowledge of their own airspace – underlying airports, SID/STAR points, navaids – and needed more system support and information exchange with the other side." }
-    - point: { en: "Feasibility concerns remained." }
-      why: { en: "Licensing and endorsement of controllers and FMPs, controller availability, demand accuracy and system/data compatibility were raised as open issues." }
+  - point:
+      en: One of three objectives in the Copenhagen–Malmö exercise was not met, and dynamic airspace configuration
+        was not exercised.
+    why:
+      en: Only elementary sectors were used instead of dynamic configurations, and real sector occupancy and capacity
+        figures were not used – they must be known and shared by all partners in a real delegation.
+  - point:
+      en: Flow managers found unfamiliar airspace harder to evaluate.
+    why:
+      en: They missed the experience-based knowledge of their own airspace – underlying airports, SID/STAR points,
+        navaids – and needed more system support and information exchange with the other side.
+  - point:
+      en: Feasibility concerns remained.
+    why:
+      en: Licensing and endorsement of controllers and FMPs, controller availability, demand accuracy and system/data
+        compatibility were raised as open issues.
   recommendations:
-    - { en: "Give the supervisor, not a regular FMP, the decision to initiate or accept a delegation." }
-    - { en: "Send counter-proposals from the receiving unit to the delegating unit as well as to the Network Manager, and increase information exchange between FMPs and LTMs." }
-    - { en: "Validate further with more ATSUs, more diverse traffic and fully operational systems including NM, and study licensing and political/social feasibility." }
-
+  - en: Give the supervisor, not a regular FMP, the decision to initiate or accept a delegation.
+  - en: Send counter-proposals from the receiving unit to the delegating unit as well as to the Network Manager,
+      and increase information exchange between FMPs and LTMs.
+  - en: Validate further with more ATSUs, more diverse traffic and fully operational systems including NM, and study
+      licensing and political/social feasibility.
 trl:
   start: 2
   end: 4
-  note: { en: "Solution PJ32-W3-01 V1 → V2 (most V2 criteria met)." }
-
-flagships: [virtualisation-cyber, capacity-dynamic-airspace]
-
+  note:
+    en: Solution PJ32-W3-01 V1 → V2 (most V2 criteria met).
+flagships:
+- virtualisation-cyber
+- capacity-dynamic-airspace
 sesar_solutions:
-  - id: PJ32-W3-01
-    maturity: { start: V1, end: V2 }
-
+- id: PJ32-W3-01
+  maturity:
+    start: V1
+    end: V2
 sdo_assessed:
-  - action: "6.1"
-    solution: PJ32-W3-01
-    rationale:
-      en: >-
-        PJ32-W3-01 defines the flow and capacity management procedures needed to decide on and coordinate
-        delegation between ATSUs in a virtual centre – the operational counterpart of PJ.10-W2-93, which
-        is listed under SDO 6.1.
-
+- action: '6.1'
+  solution: PJ32-W3-01
+  rationale:
+    en: PJ32-W3-01 defines the flow and capacity management procedures needed to decide on and coordinate delegation
+      between ATSUs in a virtual centre – the operational counterpart of PJ.10-W2-93, which is listed under SDO
+      6.1.
 cp1: []
-development_priorities: [IR-3-05]
-
+development_priorities:
+- IR-3-05
 builds_on:
-  - project: pj10-w2-prosa
-    how:
-      en: >-
-        Complements Solution PJ.10-W2-93 by adding the ATFCM aspects of airspace delegation, and provided
-        the virtual-centre validation infrastructure for its exercises.
-
+- project: pj10-w2-prosa
+  how:
+    en: Complements Solution PJ.10-W2-93 by adding the ATFCM aspects of airspace delegation, and provided the virtual-centre
+      validation infrastructure for its exercises.
 related: []
-
 documents:
-  - title: PJ32-W3 Solution Data Pack V2 (incl. the Copenhagen–Malmö exercise EXE-103)
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc1beb19&appId=PPGMS
-    language: en
-  - title: VC Maturity Report
-    type: deliverable
-    url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc1bef4b&appId=PPGMS
-    language: en
-
+- title: PJ32-W3 Solution Data Pack V2 (incl. the Copenhagen–Malmö exercise EXE-103)
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc1beb19&appId=PPGMS
+  language: en
+- title: VC Maturity Report
+  type: deliverable
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fc1bef4b&appId=PPGMS
+  language: en
 sources:
-  - https://cordis.europa.eu/project/id/101017587
-  - "PJ32-W3-01 VALR V2 (v01.01.00), Appendix C: EXE-103"
-  - "PJ32-W3 SPR-INTEROP/OSED Part IV – HPAR"
-  - "PJ.32-W3 Maturity Report"
-last_verified: 2026-11-30
+- https://cordis.europa.eu/project/id/101017587
+- 'PJ32-W3-01 VALR V2 (v01.01.00), Appendix C: EXE-103'
+- PJ32-W3 SPR-INTEROP/OSED Part IV – HPAR
+- PJ.32-W3 Maturity Report
+last_verified: '2026-11-30'
