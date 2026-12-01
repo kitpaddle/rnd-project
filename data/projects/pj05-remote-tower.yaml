@@ -53,10 +53,11 @@ lfv_role:
     LFV was a partner with one of its largest EU contributions (approx. €1.99 million), participating as
     LFV/COOPANS:
 
-    - **Multiple remote tower (PJ.05-02).** The COOPANS V3 real-time simulation (EXE-05.02-V3-002) combined
+    - **Multiple remote tower (PJ.05-02).** LFV carried out validations of multiple remote tower at the
+      **LFV Research Centre in Malmö** (confirmed by LFV), including the V2 validation on the COOPANS NARSIM
+      R&D platform. The COOPANS V3 real-time simulation (EXE-05.02-V3-002) combined
       **Kiruna (ESNQ), Visby (ESSV) and Linköping/Saab (ESSL)** – airports of similar size but different
-      layouts – on Saab's industrial platform in Växjö, building on an earlier V2 validation on the COOPANS
-      NARSIM R&D platform. Controllers from Sweden, Austria and Croatia took part. Experience from LFV's
+      layouts – on Saab's industrial platform in Växjö. Controllers from Sweden, Austria and Croatia took part. Experience from LFV's
       Sundsvall remote tower centre – three connected aerodromes in operation – informed the assumptions on
       how many endorsements a controller can hold.
     - **Remote tower centre (PJ.05-03).** A supervisor planning tool for allocating aerodromes to modules was
@@ -64,8 +65,6 @@ lfv_role:
       up by experienced LFV controllers and supervisor feedback from LFV. SINTEF demonstrated computer-vision
       technologies for remote towers using camera video from **Sundsvall-Timrå (ESNN)** provided by Saab,
       courtesy of LFV.
-
-        LFV carried out the multiple remote tower validations at the LFV Research Centre in Malmö (confirmed by LFV).
 conclusions:
   overall:
     en: 'Multiple remote tower works: one controller can safely handle two or three small airports at realistic
