@@ -3,25 +3,33 @@
 
 - id: airport
   name: { sv: Flygplatsverksamhet, en: Airport operations }
+  short: { en: 'Airport operations' }
   description: { en: 'Runway throughput, surface management and total airport management.' }
 - id: remote-virtual
   name: { sv: Fjärr- och virtuell flygtrafiktjänst, en: Remote and virtual ATS }
+  short: { en: 'Remote & virtual ATS' }
   description: { en: 'Remote and digital towers, virtual centres and flexible controller endorsements.' }
 - id: trajectories
   name: { sv: Ankomster och trajektoriebaserad drift, en: Arrivals and trajectory-based operations }
+  short: { en: 'Arrivals & TBO' }
   description: { en: 'Arrival and departure management, 4D trajectories and trajectory information sharing.' }
 - id: network
   name: { sv: Nätverks- och luftrumshantering, en: Network and airspace management }
+  short: { en: 'Network & airspace' }
   description: { en: 'Demand–capacity balancing, traffic flows, free route and dynamic airspace.' }
 - id: automation
   name: { sv: Flygledarverktyg, automation och människa–AI, en: 'Controller tools, automation and human–AI teaming' }
+  short: { en: 'Controller tools & AI' }
   description: { en: 'Separation tools, controller working positions, AI support and the changing human role.' }
 - id: new-users
   name: { sv: Drönare, RPAS och nya luftrumsanvändare, en: 'Drones, RPAS and new airspace users' }
+  short: { en: 'Drones & new users' }
   description: { en: 'RPAS integration, U-space, urban air mobility and higher-airspace operations.' }
 - id: infrastructure
   name: { sv: CNS, data och cybersäkerhet, en: 'CNS, data and cybersecurity infrastructure' }
+  short: { en: 'CNS, data & cyber' }
   description: { en: 'Communication, navigation and surveillance, SWIM, interoperability and cybersecurity.' }
 - id: programme-support
   name: { sv: Programstöd och masterplanering, en: Programme support and master planning }
+  short: { en: 'Programme support' }
   description: { en: 'Content integration, performance management and ATM Master Plan maintenance.' }

@@ -26,9 +26,10 @@
         </defs>
         <g :transform="zoomT">
           <g v-if="layoutMode === 'lanes'" class="guide">
+            <rect x="0" y="0" :width="LANE_GUTTER - 14" :height="H" class="gutter" />
             <g v-for="(th, i) in themes" :key="th.id">
               <line v-if="i" :x1="0" :x2="W" :y1="laneTop(i)" :y2="laneTop(i)" class="lane-sep" />
-              <text x="8" :y="laneTop(i) + 13" class="tlabel">{{ t(th.name) }}</text>
+              <text x="12" :y="laneTop(i) + laneH / 2 + 4" class="tlabel"><title>{{ t(th.name) }}</title>{{ t(th.short) || t(th.name) }}</text>
             </g>
           </g>
           <g v-if="layoutMode === 'year' || layoutMode === 'lanes'" class="guide">
@@ -89,7 +90,9 @@ const modes = [
 // --- arrangement guides ---
 const yearsAll = projects.map((p) => p.start.getFullYear())
 const years = Array.from({ length: Math.max(...yearsAll) - Math.min(...yearsAll) + 2 }, (_, i) => Math.min(...yearsAll) + i)
-const yearX = (yr) => 60 + ((yr - years[0]) / (years.length - 1)) * (W.value - 120)
+const LANE_GUTTER = 160
+const plotLeft = computed(() => (layoutMode.value === 'lanes' ? LANE_GUTTER : 60))
+const yearX = (yr) => plotLeft.value + ((yr - years[0]) / (years.length - 1)) * (W.value - plotLeft.value - 60)
 const dateX = (d) => yearX(d.getFullYear() + d.getMonth() / 12)
 const themeCentres = computed(() => {
   const cols = 4, rows = Math.ceil(themes.length / cols), cw = W.value / cols, ch = H / rows
@@ -99,7 +102,7 @@ const centreOf = (id) => themeCentres.value.find((c) => c.id === id)
 const LANE_TOP = 26
 const laneH = (H - LANE_TOP) / themes.length
 const laneTop = (i) => LANE_TOP + i * laneH
-const laneY = (id) => laneTop(themes.findIndex((th) => th.id === id)) + laneH / 2 + 12
+const laneY = (id) => laneTop(themes.findIndex((th) => th.id === id)) + laneH / 2
 
 // --- anchor layouts: SDOs or lead organisations on an ellipse; projects pulled towards theirs ---
 const TOP_COORD = 7
@@ -200,7 +203,7 @@ function build() {
     .force('collide', forceCollide((d) => d.r + 22))
     .on('tick', () => {
       for (const n of ns) {
-        n.x = Math.max(n.r + 30, Math.min(W.value - n.r - 30, n.x))
+        n.x = Math.max(n.r + (layoutMode.value === 'lanes' ? LANE_GUTTER : 30), Math.min(W.value - n.r - 30, n.x))
         n.y = Math.max(n.r + 8, Math.min(H - n.r - 20, n.y))
       }
       nodes.value = [...ns]; links.value = [...ls]; tick.value++
@@ -270,6 +273,7 @@ onBeforeUnmount(() => { sim?.stop(); ro?.disconnect(); hideTooltip() })
 .anchors rect { fill: var(--surface-2); stroke: var(--border-strong); }
 .anchors text { font-size: 11px; font-weight: 700; fill: var(--text); }
 .guide .lane-sep { stroke: var(--border); }
+.guide .gutter { fill: var(--surface-2); opacity: 0.5; }
 .guide .tlabel { font-size: 11.5px; font-weight: 600; fill: var(--text-2); }
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-bottom: 12px; }
 .check { display: inline-flex; gap: 6px; align-items: center; color: var(--text-2); cursor: pointer; }
