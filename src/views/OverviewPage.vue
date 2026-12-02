@@ -20,10 +20,6 @@
     <section class="filters card">
       <div class="filter-row">
         <input v-model="q" class="input search" type="search" placeholder="Search projects, topics, places…" aria-label="Search projects" />
-        <select v-model="theme" class="input" aria-label="Filter by theme">
-          <option value="">All themes</option>
-          <option v-for="th in themes" :key="th.id" :value="th.id">{{ t(th.name) }}</option>
-        </select>
         <select v-model="sdo" class="input" aria-label="Filter by SDO">
           <option value="">All SDOs</option>
           <option v-for="s in sdos" :key="s.id" :value="s.id">SDO {{ s.number }} – {{ t(s.name) }}</option>
@@ -38,9 +34,15 @@
         </select>
       </div>
       <div class="filter-row chips">
+        <span class="flabel tiny muted">Theme</span>
+        <button v-for="th in themes" :key="th.id" class="chip" :class="{ active: th_.includes(th.id) }" @click="toggle(th_, th.id)">
+          <span class="dot" :style="{ background: themeColor(th.id) }" />{{ t(th.name) }}
+        </button>
+      </div>
+      <div class="filter-row chips">
         <span class="flabel tiny muted">Topic</span>
         <button v-for="f in usedFlagships" :key="f.id" class="chip" :class="{ active: fl.includes(f.id) }" @click="toggle(fl, f.id)">
-          <span class="dot" :style="{ background: flagshipColor(f.id) }" />{{ t(f.name) }}
+          {{ t(f.name) }}
         </button>
       </div>
       <div class="filter-row chips">
@@ -64,12 +66,12 @@
 <script setup>
 import { ref, computed, reactive } from 'vue'
 import ProjectCard from '../components/ProjectCard.vue'
-import { projects, flagships, flagshipColor, sdos, themes, programmeGroups, stats, t } from '../lib/data.js'
+import { projects, flagships, sdos, themes, themeColor, programmeGroups, stats, t } from '../lib/data.js'
 import { money, statusLabel } from '../lib/format.js'
 
 const q = ref('')
 const sdo = ref('')
-const theme = ref('')
+const th_ = reactive([])
 const sort = ref('new')
 const fl = reactive([])
 const grp = reactive([])
@@ -77,8 +79,8 @@ const st = reactive([])
 
 const usedFlagships = flagships.filter((f) => projects.some((p) => p.flagships.includes(f.id)))
 const toggle = (arr, v) => { const i = arr.indexOf(v); i >= 0 ? arr.splice(i, 1) : arr.push(v) }
-const anyFilter = computed(() => q.value || theme.value || sdo.value || fl.length || grp.length || st.length)
-const clear = () => { q.value = ''; theme.value = ''; sdo.value = ''; fl.splice(0); grp.splice(0); st.splice(0) }
+const anyFilter = computed(() => q.value || th_.length || sdo.value || fl.length || grp.length || st.length)
+const clear = () => { q.value = ''; th_.splice(0); sdo.value = ''; fl.splice(0); grp.splice(0); st.splice(0) }
 
 const haystack = Object.fromEntries(projects.map((p) => [p.id, [
   p.acronym, p.titleText, p.summaryShort, t(p.description?.long), t(p.lfv_role), p.programme,
@@ -89,7 +91,7 @@ const list = computed(() => {
   const needle = q.value.trim().toLowerCase()
   const out = projects.filter((p) =>
     (!needle || haystack[p.id].includes(needle)) &&
-    (!theme.value || p.theme === theme.value) &&
+    (!th_.length || th_.includes(p.theme)) &&
     (!sdo.value || p.derived.sdos.includes(sdo.value)) &&
     (!fl.length || p.flagships.some((f) => fl.includes(f))) &&
     (!grp.length || grp.includes(p.group)) &&

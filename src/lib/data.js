@@ -45,7 +45,7 @@ export const programmeGroups = [
   { id: 'h', label: 'Horizon 2020 / Horizon Europe', short: 'Horizon' },
 ]
 export const programmeGroupById = indexBy(programmeGroups)
-export const programmeColor = (g) => `var(--pg-${g})`
+export const themeColor = (id) => `var(--th-${id})`
 /** Flagships actually used by at least one project, in reference order. */
 export const usedFlagships = () => flagships.filter((f) => projects.some((p) => p.flagships.includes(f.id)))
 

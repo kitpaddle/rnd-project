@@ -27,9 +27,9 @@
   --fl-multimodality-passenger: #6a4ce2;
   --fl-ai: #ec4647;
   --fl-civil-military: #8a8f98;
-  --pg-w1: #257de0; --pg-w2: #f47230; --pg-w3: #00b894; --pg-er: #f2a600; --pg-s3: #ee7fac; --pg-h: #008a17;
+  /* theme colours: validated categorical palette, fixed order as in data/reference/themes.yaml */
+  --th-airport: #257de0; --th-remote-virtual: #f47230; --th-trajectories: #00b894; --th-network: #f2a600; --th-automation: #ee7fac; --th-new-users: #008a17; --th-infrastructure: #6a4ce2; --th-programme-support: #ec4647;
   --off: #d5d9df;
-  --lens-1: #341a9e; --lens-2: #6a4ce2; --lens-3: #a593f5;
 
   --status-ongoing: #1b64be;
   --status-completed: #5a616c;
@@ -68,9 +68,8 @@
     --fl-multimodality-passenger: #9887ef;
     --fl-ai: #eb6263;
     --fl-civil-military: #7d838d;
-    --pg-w1: #338ced; --pg-w2: #e76624; --pg-w3: #00a888; --pg-er: #d28e05; --pg-s3: #e24d8b; --pg-h: #0aac23;
+    --th-airport: #338ced; --th-remote-virtual: #e76624; --th-trajectories: #00a888; --th-network: #d28e05; --th-automation: #e24d8b; --th-new-users: #0aac23; --th-infrastructure: #9887ef; --th-programme-support: #eb6263;
     --off: #3a3e46;
-  --lens-1: #c6b9fb; --lens-2: #8f78f0; --lens-3: #5b3dd6;
     --status-ongoing: #6aabf1;
     --status-completed: #a5abb4;
     --seq-0: #22252b; --seq-1: #0e3d7e; --seq-2: #0f4a96; --seq-3: #1757ac;
@@ -102,9 +101,8 @@
   --fl-multimodality-passenger: #9887ef;
   --fl-ai: #eb6263;
   --fl-civil-military: #7d838d;
-  --pg-w1: #338ced; --pg-w2: #e76624; --pg-w3: #00a888; --pg-er: #d28e05; --pg-s3: #e24d8b; --pg-h: #0aac23;
+    --th-airport: #338ced; --th-remote-virtual: #e76624; --th-trajectories: #00a888; --th-network: #d28e05; --th-automation: #e24d8b; --th-new-users: #0aac23; --th-infrastructure: #9887ef; --th-programme-support: #eb6263;
   --off: #3a3e46;
-  --lens-1: #c6b9fb; --lens-2: #8f78f0; --lens-3: #5b3dd6;
   --status-ongoing: #6aabf1;
   --status-completed: #a5abb4;
   --seq-0: #22252b; --seq-1: #0e3d7e; --seq-2: #0f4a96; --seq-3: #1757ac;

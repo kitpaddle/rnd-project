@@ -11,7 +11,7 @@
       <h1>{{ p.acronym }}</h1>
       <p class="ptitle">{{ p.titleText }}</p>
       <div class="flags">
-        <span v-for="f in p.flagships" :key="f" class="chip static"><span class="dot" :style="{ background: flagshipColor(f) }" />{{ t(flagshipById[f].name) }}</span>
+        <span v-for="f in p.flagships" :key="f" class="chip static">{{ t(flagshipById[f].name) }}</span>
       </div>
     </header>
 
@@ -161,7 +161,7 @@
         <div class="card pad facts">
           <div class="fact"><div class="fact-label">Period</div><div>{{ period(p) }}</div></div>
           <div class="fact"><div class="fact-label">Programme</div><div>{{ p.programme }}</div></div>
-          <div v-if="themeById[p.theme]" class="fact"><div class="fact-label">Theme</div><div>{{ t(themeById[p.theme].name) }}</div></div>
+          <div v-if="themeById[p.theme]" class="fact"><div class="fact-label">Theme</div><div><span class="dot" :style="{ background: themeColor(p.theme) }" /> {{ t(themeById[p.theme].name) }}</div></div>
           <div v-if="p.coordinator" class="fact"><div class="fact-label">Coordinator</div><div>{{ p.coordinator }}</div></div>
           <div v-if="p.lfvEc" class="fact"><div class="fact-label">EU funding to LFV</div><div class="big">{{ money(p.lfvEc, { compact: false }) }}</div></div>
           <div v-if="p.ecMax" class="fact"><div class="fact-label">EU funding, whole project</div><div>{{ money(p.ecMax, { compact: false }) }}</div></div>
@@ -196,7 +196,7 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import {
-  t, projects, projectById, flagshipById, flagshipColor, sdoActionById, cp1ById, cp2SubById, devPriorityById,
+  t, projects, projectById, flagshipById, themeColor, sdoActionById, cp1ById, cp2SubById, devPriorityById,
   programmeGroupById, orgName, themeById,
 } from '../lib/data.js'
 import { md, money, period, statusLabel, pct } from '../lib/format.js'

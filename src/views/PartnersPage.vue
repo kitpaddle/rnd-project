@@ -47,7 +47,7 @@
           <div class="small stat">{{ selOrg.projects.length }} projects together with LFV</div>
           <div class="plist">
             <RouterLink v-for="p in selProjects" :key="p.id" :to="`/project/${p.id}`" class="pitem">
-              <span class="dot" :style="{ background: programmeColor(p.group) }" />
+              <span class="dot" :style="{ background: themeColor(p.theme) }" />
               <span class="pacr">{{ p.acronym }}</span>
               <span class="tiny muted">{{ years(p) }}</span>
             </RouterLink>
@@ -71,7 +71,7 @@
 
 <script setup>
 import { ref, computed, onBeforeUnmount } from 'vue'
-import { projects, projectById, partnerIndex, programmeColor } from '../lib/data.js'
+import { projects, projectById, partnerIndex, themeColor } from '../lib/data.js'
 import { years } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 

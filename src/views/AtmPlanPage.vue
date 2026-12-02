@@ -33,7 +33,7 @@
           <button class="clear tiny" @click="selected = null">Clear</button></div>
         <div class="chips-wrap">
           <RouterLink v-for="p in selectedProjects" :key="p.id" :to="`/project/${p.id}`" class="chip">
-            <span class="dot" :style="{ background: programmeColor(p.group) }" />{{ p.acronym }}
+            <span class="dot" :style="{ background: themeColor(p.theme) }" />{{ p.acronym }}
           </RouterLink>
         </div>
       </div>
@@ -53,9 +53,9 @@
           <div class="action-text small"><strong>{{ a.id }}</strong> {{ shorten(t(a.text)) }}</div>
           <div class="chips-wrap">
             <RouterLink v-for="c in contributors[a.id] ?? []" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="c.basis"
-              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? 'Official link' : 'Assessed link', c.p.titleText], programmeColor(c.p.group))"
+              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? 'Official link' : 'Assessed link', c.p.titleText], themeColor(c.p.theme))"
               @mousemove="moveTooltip" @mouseleave="hideTooltip">
-              <span class="dot" :style="{ background: programmeColor(c.p.group) }" />{{ c.p.acronym }}
+              <span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
             </RouterLink>
             <span v-if="!(contributors[a.id] ?? []).length" class="tiny muted">No LFV project</span>
           </div>
@@ -68,7 +68,7 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
-import { projects, sdos, sdoById, flagships, flagshipById, flagshipColor, cp2Functionalities, programmeColor, t } from '../lib/data.js'
+import { projects, sdos, sdoById, flagships, flagshipById, cp2Functionalities, themeColor, t } from '../lib/data.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const wrap = ref(null)
@@ -101,7 +101,7 @@ const graph = computed(() => {
   for (const p of projects) {
     if (!p.derived.sdos.length) continue
     const nF = p.flagships.length, nS = p.derived.sdos.length
-    for (const fid of p.flagships) add('f:' + fid, t(flagshipById[fid].name), flagshipColor(fid)).projects.add(p.id)
+    for (const fid of p.flagships) add('f:' + fid, t(flagshipById[fid].name), 'var(--accent)').projects.add(p.id)
     for (const s of p.derived.sdos) {
       const sdo = sdoById[s]
       add('s:' + s, `SDO ${sdo.number}`, 'var(--text-3)', `SDO ${sdo.number} – ${t(sdo.name)}`).projects.add(p.id)
