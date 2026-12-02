@@ -2,15 +2,15 @@
   <div class="page">
     <header class="page-head">
       <h1>From research to the ATM Master Plan</h1>
-      <p>How LFV's research topics flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be
+      <p>How LFV's research themes flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be
         deployed by 2035) and on into the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040). Flow width = number of
-        projects; a project that touches several topics or SDOs is split equally between them, so no topic is treated as its "main" one. Click a node to list its projects.</p>
+        projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.</p>
     </header>
 
     <section class="card sankey-card">
-      <div class="cols tiny muted"><span>Research topic</span><span>Strategic Deployment Objective</span><span>Common Project 2 (proposal)</span></div>
+      <div class="cols tiny muted"><span>Theme</span><span>Strategic Deployment Objective</span><span>Common Project 2 (proposal)</span></div>
       <div ref="wrap" class="sankey-wrap">
-        <svg :width="W" :height="H" role="img" aria-label="Flow from research topics to SDOs to CP2">
+        <svg :width="W" :height="H" role="img" aria-label="Flow from research themes to SDOs to CP2">
           <g class="links">
             <path v-for="(l, i) in graph.links" :key="i" :d="linkPath(l)" :stroke="linkColor(l)" :stroke-width="Math.max(1.5, l.width)"
               class="link" :class="{ dim: selected && !linkSelected(l) }"
@@ -42,23 +42,27 @@
     <h2 class="section-title">The ten Strategic Deployment Objectives</h2>
     <p class="muted small">Solid border = official link (LFV contributed to a SESAR solution listed for the deployment action).
       Dashed = assessed link (our judgement, reasoning on the project page).</p>
-    <section class="sdo-grid">
-      <div v-for="s in sdos" :key="s.id" class="sdo card">
-        <div class="sdo-top">
+    <section class="card sdo-list">
+      <div v-for="s in sdos" :key="s.id" class="sdo">
+        <div class="sdo-head">
           <span class="sdo-num">SDO {{ s.number }}</span>
+          <h3>{{ t(s.name) }}</h3>
           <span v-for="f in cp2For(s.id)" :key="f.id" class="badge" :title="t(f.name)">CP2 {{ f.id }}</span>
+          <span class="sdo-count tiny muted">{{ sdoProjectCount(s) }} project{{ sdoProjectCount(s) === 1 ? '' : 's' }}</span>
         </div>
-        <h3>{{ t(s.name) }}</h3>
-        <div v-for="a in s.actions" :key="a.id" class="action">
-          <div class="action-text small"><strong>{{ a.id }}</strong> {{ shorten(t(a.text)) }}</div>
+        <div v-for="a in s.actions.filter((a) => contributors[a.id])" :key="a.id" class="arow">
+          <div class="atext small"><strong>{{ a.id }}</strong> {{ shorten(t(a.text)) }}</div>
           <div class="chips-wrap">
-            <RouterLink v-for="c in contributors[a.id] ?? []" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="c.basis"
+            <RouterLink v-for="c in contributors[a.id]" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="c.basis"
               @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? 'Official link' : 'Assessed link', c.p.titleText], themeColor(c.p.theme))"
               @mousemove="moveTooltip" @mouseleave="hideTooltip">
               <span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
             </RouterLink>
-            <span v-if="!(contributors[a.id] ?? []).length" class="tiny muted">No LFV project</span>
           </div>
+        </div>
+        <div v-if="s.actions.some((a) => !contributors[a.id])" class="anone tiny muted">
+          No LFV project yet:
+          <span v-for="(a, i) in s.actions.filter((a) => !contributors[a.id])" :key="a.id" :title="t(a.text)" class="aid">{{ a.id }}{{ i < s.actions.filter((a) => !contributors[a.id]).length - 1 ? ',' : '' }}</span>
         </div>
       </div>
     </section>
@@ -68,7 +72,7 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
-import { projects, sdos, sdoById, flagships, flagshipById, cp2Functionalities, themeColor, t } from '../lib/data.js'
+import { projects, sdos, sdoById, themes, themeById, cp2Functionalities, themeColor, t } from '../lib/data.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const wrap = ref(null)
@@ -82,15 +86,16 @@ const contributors = {}
 for (const p of projects) for (const l of p.derived.sdo_links) (contributors[l.action] ??= []).push({ p, basis: l.basis })
 for (const k in contributors) contributors[k].sort((a, b) => (a.basis === b.basis ? a.p.start - b.p.start : a.basis === 'official' ? -1 : 1))
 
+const sdoProjectCount = (s) => new Set(s.actions.flatMap((a) => (contributors[a.id] ?? []).map((c) => c.p.id))).size
 const cp2For = (sdoId) => cp2Functionalities.filter((f) => f.sdo === sdoId)
 const shorten = (s) => (s.length > 150 ? s.slice(0, 147).replace(/\s+\S*$/, '') + '…' : s)
 
-// --- Sankey graph: topic -> SDO -> CP2 functionality ---
+// --- Sankey graph: theme -> SDO -> CP2 functionality ---
 const graph = computed(() => {
   const nodes = new Map()
   const add = (id, label, color, full) => { if (!nodes.has(id)) nodes.set(id, { id, label, color, full, projects: new Set() }); return nodes.get(id) }
   const linkMap = new Map()
-  // each project carries weight 1, split equally over its topics, its SDOs and its CP2 functionalities
+  // each project carries weight 1 (from its single theme), split equally over its SDOs and its CP2 functionalities
   const link = (a, b, pid, w) => {
     const k = a + '|' + b
     if (!linkMap.has(k)) linkMap.set(k, { source: a, target: b, projects: new Set(), weight: 0 })
@@ -100,12 +105,12 @@ const graph = computed(() => {
   }
   for (const p of projects) {
     if (!p.derived.sdos.length) continue
-    const nF = p.flagships.length, nS = p.derived.sdos.length
-    for (const fid of p.flagships) add('f:' + fid, t(flagshipById[fid].name), 'var(--accent)').projects.add(p.id)
+    const nS = p.derived.sdos.length
+    add('f:' + p.theme, t(themeById[p.theme].name), themeColor(p.theme)).projects.add(p.id)
     for (const s of p.derived.sdos) {
       const sdo = sdoById[s]
       add('s:' + s, `SDO ${sdo.number}`, 'var(--text-3)', `SDO ${sdo.number} – ${t(sdo.name)}`).projects.add(p.id)
-      for (const fid of p.flagships) link('f:' + fid, 's:' + s, p.id, 1 / (nF * nS))
+      link('f:' + p.theme, 's:' + s, p.id, 1 / nS)
       // CP2 functionalities (A–G) that implement this SDO and that the project links to
       const funcs = new Set(p.derived.cp2.map((c) => c.id[0]).filter((fid) => cp2For(s).some((fn) => fn.id === fid)))
       if (funcs.size) {
@@ -121,7 +126,7 @@ const graph = computed(() => {
     }
   }
   const order = (id) => {
-    if (id.startsWith('f:')) return flagships.findIndex((f) => 'f:' + f.id === id)
+    if (id.startsWith('f:')) return themes.findIndex((th) => 'f:' + th.id === id)
     if (id.startsWith('s:')) return +id.slice(5)
     return id === 'c:none' ? 99 : id.charCodeAt(2)
   }
@@ -170,12 +175,18 @@ svg { display: block; font-family: var(--font); }
 .chips-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
 .chips-wrap .chip { text-decoration: none; }
 .section-title { margin: 8px 0 4px; }
-.sdo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; margin-top: 12px; }
-.sdo { padding: 14px 16px; display: grid; gap: 10px; align-content: start; }
-.sdo-top { display: flex; gap: 6px; align-items: center; }
+.sdo-list { padding: 4px 18px; }
+.sdo { padding: 14px 0; border-top: 1px solid var(--border); display: grid; gap: 6px; }
+.sdo:first-child { border-top: none; }
+.sdo-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.sdo-head h3 { margin: 0; font-size: 1rem; }
 .sdo-num { font-weight: 800; color: var(--accent); font-size: 0.85rem; letter-spacing: 0.03em; }
-.action { border-top: 1px solid var(--border); padding-top: 8px; display: grid; gap: 6px; }
-.action-text { color: var(--text-2); }
+.sdo-count { margin-left: auto; }
+.arow { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 14px; align-items: start; padding: 4px 0 4px 12px; }
+.atext { color: var(--text-2); }
+.anone { padding-left: 12px; }
+.aid { margin-left: 4px; cursor: help; text-decoration: underline dotted; }
+@media (max-width: 760px) { .arow { grid-template-columns: 1fr; gap: 4px; } }
 .pchip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; border: 1.5px solid var(--border-strong); color: var(--text); text-decoration: none; }
 .pchip.assessed { border-style: dashed; color: var(--text-2); }
 .pchip:hover { text-decoration: none; border-color: var(--accent); }
