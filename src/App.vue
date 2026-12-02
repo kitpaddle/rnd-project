@@ -40,6 +40,7 @@ const links = [
   { to: '/timeline', label: 'Timeline' },
   { to: '/atm-plan', label: 'ATM Master Plan' },
   { to: '/network', label: 'Network' },
+  { to: '/funding', label: 'Funding' },
   { to: '/partners', label: 'Partners' },
   { to: '/trl', label: 'TRL' },
 ]

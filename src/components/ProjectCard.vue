@@ -19,8 +19,13 @@
         <span v-if="p.derived.sdos.length" class="sdo-list">
           <span v-for="s in p.derived.sdos" :key="s" class="sdo" :title="t(sdoById[s].name)">{{ s.replace('SDO', 'SDO ') }}</span>
         </span>
-        <span class="muted">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
-        <span v-if="p.lfvEc" class="muted">LFV {{ money(p.lfvEc) }}</span>
+        <span class="muted trl">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
+      </div>
+      <div class="pcard-money tiny">
+        <span title="EU funding for the whole project"><span class="muted">Project</span> {{ money(p.ecMax) }}</span>
+        <span v-if="p.lfvEc" title="EU funding to LFV and LFV's share of the project's EU funding"><span class="muted">LFV</span> {{ money(p.lfvEc) }} <span class="share">{{ pct(p.lfvShare) }}</span></span>
+        <span v-else class="muted" title="CORDIS reports no EU contribution to LFV for this project">LFV share not reported</span>
+        <span class="sharebar" aria-hidden="true"><span :style="{ width: Math.min(100, (p.lfvShare || 0) * 100 * 3) + '%' }" /></span>
       </div>
     </div>
   </RouterLink>
@@ -29,7 +34,7 @@
 <script setup>
 import { computed } from 'vue'
 import { t, flagshipById, flagshipColor, sdoById, programmeGroupById } from '../lib/data.js'
-import { money, years, statusLabel } from '../lib/format.js'
+import { money, years, statusLabel, pct } from '../lib/format.js'
 
 const props = defineProps({ p: { type: Object, required: true } })
 const group = computed(() => programmeGroupById[props.p.group])
@@ -50,5 +55,9 @@ const group = computed(() => programmeGroupById[props.p.group])
 .pcard-foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--border); padding-top: 8px; margin-top: 4px; }
 .sdo-list { display: inline-flex; gap: 4px; flex-wrap: wrap; }
 .sdo { background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 0 6px; font-weight: 600; }
-.pcard-foot .muted:last-child { margin-left: auto; }
+.pcard-foot .trl { margin-left: auto; }
+.pcard-money { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.share { font-weight: 700; }
+.sharebar { flex: 1 1 40px; min-width: 40px; height: 4px; background: var(--surface-2); border-radius: 2px; overflow: hidden; }
+.sharebar span { display: block; height: 100%; background: var(--accent); }
 </style>

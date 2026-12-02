@@ -63,7 +63,16 @@ cp1: []
 development_priorities:
 - IR-5-01
 builds_on: []
-related: []
+related:
+- project: pj13-w2-erica
+  note:
+    en: Monthly exchange in the SESAR RPAS Projects Collaboration Panel.
+- project: corus-xuam
+  note:
+    en: Monthly exchange in the SESAR RPAS Projects Collaboration Panel.
+- project: pj14-w2-i-cnss
+  note:
+    en: SAFELAND compared its C2-link needs with the PJ14-W2 communication solutions (rated complementary).
 documents:
 - title: Final Project result report
   type: deliverable
@@ -72,4 +81,6 @@ documents:
 sources:
 - https://cordis.europa.eu/project/id/890599
 - SAFELAND Final Project Results Report
-last_verified: '2026-11-30'
+- SAFELAND dissemination report
+- SAFELAND Final Concept
+last_verified: '2026-12-02'

@@ -62,7 +62,11 @@ sdo_assessed: []
 cp1: []
 development_priorities:
 - IR-3-02
-builds_on: []
+builds_on:
+- project: pj02-earth
+  how:
+    en: Its runway-occupancy real-time simulation reused the Vienna traffic samples and eDEP set-up from the PJ02-03
+      simulations.
 related: []
 documents:
 - title: Data preparation
@@ -77,4 +81,5 @@ review:
 sources:
 - https://cordis.europa.eu/project/id/724100
 - SafeClouds.eu D3.1 Data preparation
-last_verified: '2026-11-30'
+- SafeClouds.eu D6.2 Runway Validation
+last_verified: '2026-12-02'

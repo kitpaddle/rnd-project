@@ -71,7 +71,10 @@ cp1: []
 development_priorities:
 - IR-3-02
 - IR-3-04
-builds_on: []
+builds_on:
+- project: pj10-prosa
+  how:
+    en: Built its operational concept on the Flight-Centric ATC solution PJ.10-01b validated in PROSA.
 related: []
 documents:
 - title: HYPERSOLVER Exploratory Research Report (ERR)
@@ -81,4 +84,5 @@ documents:
 sources:
 - https://cordis.europa.eu/project/id/101114820
 - HYPERSOLVER Exploratory Research Report (ed. 01.00)
-last_verified: '2026-11-30'
+- HYPERSOLVER Concept Outline (ed. 01.03)
+last_verified: '2026-12-02'

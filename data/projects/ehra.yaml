@@ -55,8 +55,12 @@ development_priorities:
 - AR-1
 - IR-3-06
 builds_on: []
-related: []
+related:
+- project: haiku
+  note:
+    en: 'Assessed: both address human–AI teaming and liability/regulatory questions for higher automation; no public
+      EHRA documents yet.'
 documents: []
 sources:
 - https://cordis.europa.eu/project/id/101289055
-last_verified: '2026-11-30'
+last_verified: '2026-12-02'

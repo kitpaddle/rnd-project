@@ -120,6 +120,9 @@ builds_on:
   how:
     en: Continues the Wave 1 E-AMAN and CTA/i4D simulations that LFV-COOPANS ran in Malmö (PJ.01-01), now with automatic
       CTA and pre-departure integration.
+- project: pj25-xstream
+  how:
+    en: Solution PJ.01-W2-08B follows up the Wave 1 work of PJ.25 on extended arrival management and target times.
 related: []
 documents:
 - title: Final Project Report
@@ -134,4 +137,5 @@ sources:
 - https://cordis.europa.eu/project/id/872085
 - PJ.01-W2-08A1/08A2 V3 VALR (D2.1.400)
 - PJ.01-W2-08A2 V2 OSED Parts IV–VI
-last_verified: '2026-11-30'
+- PJ.01-W2-08B SPR-INTEROP/OSED, section 2.4
+last_verified: '2026-12-02'

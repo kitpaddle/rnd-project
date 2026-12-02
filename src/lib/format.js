@@ -11,7 +11,7 @@ export const mdInline = (s) => (s ? marked.parseInline(s) : '')
 export function money(n, { compact = true } = {}) {
   if (n == null || isNaN(n)) return '–'
   if (!compact) return '€' + Math.round(n).toLocaleString('en-GB')
-  if (n >= 1e6) return '€' + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M'
+  if (n >= 999500) return '€' + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M'
   if (n >= 1e3) return '€' + Math.round(n / 1e3) + 'k'
   return '€' + Math.round(n)
 }
@@ -25,3 +25,5 @@ export const years = (p) => {
 }
 
 export const statusLabel = (s) => ({ completed: 'Completed', ongoing: 'Ongoing', proposal: 'Proposal' }[s] ?? s)
+
+export const pct = (x) => (x == null ? '–' : (x < 0.01 ? '<1' : Math.round(x * 100)) + '%')

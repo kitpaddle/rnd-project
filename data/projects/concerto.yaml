@@ -89,8 +89,25 @@ cp1: []
 development_priorities:
 - IR-3-07
 - FR-1
-builds_on: []
-related: []
+builds_on:
+- project: pj09-w2-dnms
+  how:
+    en: CONCERTO's Solution 0404 is described as the successor of Wave 2 solution PJ.09-W2-44 (DCB for dynamic airspace
+      configuration) and reuses its OSED requirements.
+- project: pj06-tobefree
+  how:
+    en: Solution 405 relies on the Wave 1 free-route work (PJ.06-01) so that flights can be re-planned around climate-sensitive
+      'ECO areas'.
+- external: ATM4E
+  how:
+    en: SESAR exploratory research on algorithmic climate change functions (aCCFs); Solution 405 builds on its results.
+- external: FlyATM4E
+  how:
+    en: SESAR exploratory research on climate-optimised flight planning; Solution 405 builds on its results.
+related:
+- project: network-tbo
+  note:
+    en: Coordination with NETWORK-TBO Solution 1, which Solution 0404 could integrate with.
 documents:
 - title: VALR (Solution 2) – climate-optimised traffic flows
   type: deliverable
@@ -99,4 +116,6 @@ documents:
 sources:
 - https://cordis.europa.eu/project/id/101114785
 - CONCERTO Solution 2 VALR (ed. 3.0)
-last_verified: '2026-11-30'
+- CONCERTO Solution 0404 SPR-INTEROP/OSED, background
+- CONCERTO Solution 405 validation plan, background
+last_verified: '2026-12-02'

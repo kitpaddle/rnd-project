@@ -164,6 +164,10 @@
           <div v-if="p.coordinator" class="fact"><div class="fact-label">Coordinator</div><div>{{ p.coordinator }}</div></div>
           <div v-if="p.lfvEc" class="fact"><div class="fact-label">EU funding to LFV</div><div class="big">{{ money(p.lfvEc, { compact: false }) }}</div></div>
           <div v-if="p.ecMax" class="fact"><div class="fact-label">EU funding, whole project</div><div>{{ money(p.ecMax, { compact: false }) }}</div></div>
+          <div v-if="p.lfvShare" class="fact"><div class="fact-label">LFV share of EU funding</div><div class="big">{{ pct(p.lfvShare) }}</div>
+            <div class="sbar"><span :style="{ width: p.lfvShare * 100 + '%' }" /></div>
+            <div class="tiny muted">Rank {{ shareRank }} of {{ withShare }} projects by LFV share</div></div>
+          <div v-else-if="!p.lfvEc" class="fact"><div class="fact-label">EU funding to LFV</div><div class="small muted">Not reported in CORDIS for this project.</div></div>
           <div v-if="p.totalCost" class="fact"><div class="fact-label">Total cost</div><div>{{ money(p.totalCost, { compact: false }) }}</div></div>
           <div class="fact">
             <div class="fact-label">Technology readiness</div>
@@ -191,16 +195,19 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import {
-  t, projectById, flagshipById, flagshipColor, sdoActionById, cp1ById, cp2SubById, devPriorityById,
+  t, projects, projectById, flagshipById, flagshipColor, sdoActionById, cp1ById, cp2SubById, devPriorityById,
   programmeGroupById, orgName,
 } from '../lib/data.js'
-import { md, money, period, statusLabel } from '../lib/format.js'
+import { md, money, period, statusLabel, pct } from '../lib/format.js'
 
 const route = useRoute()
 const p = computed(() => projectById[route.params.id])
 const group = computed(() => programmeGroupById[p.value.group])
 const lineageIn = computed(() => (p.value.builds_on ?? []).map((b, i) => ({ ...b, key: i, how: t(b.how) })))
 const lineageOut = computed(() => p.value.derived.led_to ?? [])
+const ranked = projects.filter((x) => x.lfvShare).sort((a, b) => b.lfvShare - a.lfvShare)
+const withShare = ranked.length
+const shareRank = computed(() => ranked.findIndex((x) => x.id === p.value.id) + 1)
 const related = computed(() => (p.value.related ?? []).filter((r) => projectById[r.project]))
 const partnersSorted = computed(() =>
   [...p.value.partners].sort((a, b) => (a.role === 'coordinator' ? -1 : b.role === 'coordinator' ? 1 : orgName(a).localeCompare(orgName(b)))))
@@ -249,6 +256,8 @@ h3.ok, h3.nok { display: flex; align-items: center; gap: 8px; }
 .facts { display: grid; gap: 14px; }
 .fact-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-3); font-weight: 600; margin-bottom: 2px; }
 .big { font-size: 1.3rem; font-weight: 700; }
+.sbar { height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; margin: 4px 0; }
+.sbar span { display: block; height: 100%; background: var(--accent); }
 .trl { display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; margin: 4px 0; }
 .trl-cell { text-align: center; font-size: 0.72rem; padding: 3px 0; border-radius: 4px; background: var(--surface-2); color: var(--text-3); }
 .trl-cell.on { background: var(--accent); color: #fff; font-weight: 700; }

@@ -135,6 +135,14 @@ builds_on:
   how:
     en: Solutions 04.1–04.3 split and mature the curved-approach concept (OI AOM-0607) brought to V1 by PJ02-11
       in Wave 1.
+- project: safeclouds-eu
+  how:
+    en: Uses the SafeClouds machine-learning results on runway occupancy time and exit prediction as background
+      for the ROT work.
+- project: pj03a-sumo
+  how:
+    en: Solutions 17.4a–c build on and progress the Wave 1 PJ03a-04 work on vision-based (EFVS) operations in low
+      visibility.
 related: []
 documents:
 - title: Final Project Report
@@ -149,4 +157,6 @@ sources:
 - https://cordis.europa.eu/project/id/874477
 - PJ.02-W2-04.1/2/3 VALR (01.00.00)
 - PJ.02-W2-04.1/3 SPR-INTEROP/OSED Parts I–V
-last_verified: '2026-11-30'
+- PJ.02-W2 SPR-INTEROP/OSED (ROT background)
+- PJ.02-W2 Solution 17.4 background
+last_verified: '2026-12-02'

@@ -61,7 +61,10 @@ cp1:
 development_priorities:
 - IR-3-01
 builds_on: []
-related: []
+related:
+- project: pj18-4dtm
+  note:
+    en: 'Assessed: both work on Flight Object interoperability (PCP AF5) between ATC centres.'
 documents: []
 review:
   status: reviewed
@@ -70,4 +73,4 @@ review:
     en: Shown as a regular project (decision 2026-12-01).
 sources:
 - https://cordis.europa.eu/project/id/734140
-last_verified: '2026-11-30'
+last_verified: '2026-12-02'

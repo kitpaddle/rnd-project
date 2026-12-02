@@ -119,6 +119,8 @@ export const projects = data.projects
       lfvEc: c?.lfv?.ec_contribution ?? 0,
       totalCost: c?.total_cost || null,
       ecMax: c?.ec_max_contribution || null,
+      lfvShare: c?.lfv?.ec_contribution && c?.ec_max_contribution ? c.lfv.ec_contribution / c.ec_max_contribution : null,
+      externalPredecessors: (p.builds_on ?? []).filter((b) => b.external).map((b) => b.external),
       coordinator: coordinator ? orgName(coordinator) : null,
       partners,
       cordisUrl: c?.url ?? null,

@@ -3,7 +3,8 @@
     <header class="page-head">
       <h1>Timeline</h1>
       <p>Every project as a bar over time. Arrows show how projects built on each other – from SESAR 2020 Wave 1 through
-        to SESAR 3. Hover a project to highlight its predecessors and successors; click to open it.</p>
+        to SESAR 3. Hover a project to highlight its predecessors and successors; click to open it.
+        Links come from the projects' own documents (OSEDs, plans, reports); predecessors outside LFV's portfolio are named in grey.</p>
     </header>
 
     <div class="toolbar">
@@ -65,6 +66,7 @@
           <text :x="LABEL_W - 10" :y="r.y + 4" class="rlabel" text-anchor="end">{{ r.p.acronym }}</text>
           <rect :x="x(r.p.start)" :y="r.y - BAR / 2" :width="Math.max(4, x(r.p.end) - x(r.p.start))" :height="BAR" rx="4"
             :fill="flagshipColor(r.p.primaryFlagship)" :class="['bar', r.p.status]" />
+          <text v-if="r.p.externalPredecessors.length" v-bind="extPos(r.p)" :y="r.y + 4" class="ext">builds on {{ r.p.externalPredecessors.join(', ') }} (external)</text>
         </g>
       </svg>
     </div>
@@ -123,7 +125,7 @@ const layout = computed(() => {
     const multi = threads.filter((l) => l.length > 1).sort((a, b) => b.length - a.length || a[0].start - b[0].start)
     const singles = threads.filter((l) => l.length === 1).flat().sort((a, b) => a.start - b.start)
     groups = multi.map((l) => ({ key: l[0].id, label: threadName(l), list: l }))
-    groups.push({ key: 'singles', label: `Standalone projects (${singles.length})`, list: singles })
+    groups.push({ key: 'singles', label: `No documented predecessor or successor among LFV projects (${singles.length})`, list: singles })
   } else {
     groups = usedFlagships.map((f) => ({
       key: f.id, label: `${t(f.name)} (${projects.filter((p) => p.primaryFlagship === f.id).length})`,
@@ -167,6 +169,10 @@ const hiSet = computed(() => {
 })
 const isEdgeHi = (e) => hover.value && hiSet.value.has(e.source) && hiSet.value.has(e.target)
 
+function extPos(p) {
+  const w = (p.externalPredecessors.join(', ').length + 21) * 5.6
+  return x(p.end) + 8 + w < W.value ? { x: x(p.end) + 8, 'text-anchor': 'start' } : { x: x(p.start) - 8, 'text-anchor': 'end' }
+}
 function enter(ev, p) {
   hover.value = p.id
   showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), flagshipColor(p.primaryFlagship))
@@ -204,6 +210,7 @@ onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
 .row .hit { fill: transparent; }
 .row:hover .hit { fill: var(--surface-2); }
 .rlabel { font-size: 12px; fill: var(--text); }
+.ext { font-size: 10.5px; fill: var(--text-3); font-style: italic; }
 .bar { stroke: var(--surface); stroke-width: 1; }
 .bar.ongoing { opacity: 0.75; }
 .row.dim { opacity: 0.25; }

@@ -65,7 +65,10 @@ cp1: []
 development_priorities:
 - IR-3-02
 - IR-3-06
-builds_on: []
+builds_on:
+- external: MUFASA
+  how:
+    en: Uses the conflict-resolution decoding structure from MUFASA (SESAR WP-E) on strategy conformance.
 related: []
 documents:
 - title: Final Project Results Report
@@ -76,4 +79,5 @@ sources:
 - https://cordis.europa.eu/project/id/892970
 - MAHALO Final Project Results Report
 - MAHALO 2nd Workshop report (LFV)
-last_verified: '2026-11-30'
+- MAHALO D2.2 Concept report
+last_verified: '2026-12-02'

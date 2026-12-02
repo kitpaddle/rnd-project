@@ -97,6 +97,9 @@ builds_on:
   how:
     en: Continues the Wave 1 Total Airport Management solutions PJ.04-01/02 (AOP, turnaround monitoring, automated
       milestones for regional airports).
+- project: pj24-ncm
+  how:
+    en: Solution 28.3 (DPI exchange airport–network) builds on the PJ24 very large-scale demonstration (WP6, EXE03a).
 related: []
 documents:
 - title: Final Project Report
@@ -111,4 +114,5 @@ sources:
 - https://cordis.europa.eu/project/id/874472
 - PJ.04-W2 Final Project Report (section 1.3.1)
 - PJ04-W2-28.1 CBA for V3
-last_verified: '2026-11-30'
+- PJ04-W2-28.3 CBA
+last_verified: '2026-12-02'

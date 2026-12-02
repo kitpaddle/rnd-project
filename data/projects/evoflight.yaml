@@ -53,8 +53,12 @@ development_priorities:
 - IR-5-01
 - IR-5-02
 builds_on: []
-related: []
+related:
+- project: safeland
+  note:
+    en: 'Assessed: both address single-pilot operations and pilot incapacitation; no public EvoFLIGHT documents
+      yet.'
 documents: []
 sources:
 - https://cordis.europa.eu/project/id/101290769
-last_verified: '2026-11-30'
+last_verified: '2026-12-02'

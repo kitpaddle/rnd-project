@@ -7,6 +7,7 @@ const routes = [
   { path: '/timeline', name: 'Timeline', component: () => import('./views/TimelinePage.vue') },
   { path: '/atm-plan', name: 'AtmPlan', component: () => import('./views/AtmPlanPage.vue') },
   { path: '/network', name: 'Network', component: () => import('./views/NetworkPage.vue') },
+  { path: '/funding', name: 'Funding', component: () => import('./views/FundingPage.vue') },
   { path: '/partners', name: 'Partners', component: () => import('./views/PartnersPage.vue') },
   { path: '/trl', name: 'Trl', component: () => import('./views/TrlPage.vue') },
   { path: '/:pathMatch(.*)*', redirect: '/' },

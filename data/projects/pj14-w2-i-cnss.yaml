@@ -79,6 +79,9 @@ builds_on:
 - project: pj14-eecns
   how:
     en: Continues the Wave 1 CNS strategy and enablers towards TRL6.
+- project: pj17-swim-ti
+  how:
+    en: The SWIM purple profile for air–ground exchange starts from the Wave 1 PJ.17-01 and PJ.17-07 technical specifications.
 related: []
 documents:
 - title: PJ14-W2 Final Project Report
@@ -93,4 +96,5 @@ review:
 sources:
 - https://cordis.europa.eu/project/id/874478
 - PJ.14-W2 Final Project Report (D1.2)
-last_verified: '2026-11-30'
+- PJ.14-W2 SWIM purple profile specifications
+last_verified: '2026-12-02'

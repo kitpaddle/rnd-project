@@ -27,7 +27,9 @@
         <select v-model="sort" class="input" aria-label="Sort">
           <option value="new">Newest first</option>
           <option value="old">Oldest first</option>
-          <option value="lfv">LFV funding</option>
+          <option value="size">Project size (EU funding)</option>
+          <option value="lfv">EU funding to LFV</option>
+          <option value="share">LFV share of project</option>
           <option value="az">A–Z</option>
         </select>
       </div>
@@ -89,7 +91,9 @@ const list = computed(() => {
   const by = {
     new: (a, b) => b.start - a.start,
     old: (a, b) => a.start - b.start,
+    size: (a, b) => (b.ecMax || 0) - (a.ecMax || 0),
     lfv: (a, b) => b.lfvEc - a.lfvEc,
+    share: (a, b) => (b.lfvShare || 0) - (a.lfvShare || 0),
     az: (a, b) => a.acronym.localeCompare(b.acronym),
   }[sort.value]
   return out.sort(by)
