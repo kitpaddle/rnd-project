@@ -3,10 +3,15 @@
     <header class="page-head">
       <h1>Project network</h1>
       <p>Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another;
-        dashed lines show thematically related projects. Drag to rearrange, scroll to zoom, click to open a project.</p>
+        dashed lines show thematically related projects. Arrange the projects by start year (left to right) or group them by theme. Drag to rearrange, scroll to zoom, click to open a project.</p>
     </header>
 
     <div class="toolbar">
+      <div class="seg" role="group" aria-label="Arrange">
+        <button :class="{ active: layoutMode === 'year' }" @click="layoutMode = 'year'">By start year</button>
+        <button :class="{ active: layoutMode === 'theme' }" @click="layoutMode = 'theme'">By theme</button>
+        <button :class="{ active: layoutMode === 'free' }" @click="layoutMode = 'free'">Free</button>
+      </div>
       <label class="check small"><input v-model="showStandalone" type="checkbox" /> Show projects without links ({{ standaloneCount }})</label>
     </div>
     <ColorLens>
@@ -22,8 +27,17 @@
           </marker>
         </defs>
         <g :transform="zoomT">
+          <g v-if="layoutMode === 'year'" class="guide">
+            <g v-for="yr in years" :key="yr">
+              <line :x1="yearX(yr)" :x2="yearX(yr)" :y1="22" :y2="H - 6" />
+              <text :x="yearX(yr) + 4" y="16">{{ yr }}</text>
+            </g>
+          </g>
+          <g v-if="layoutMode === 'theme'" class="guide">
+            <text v-for="c in themeCentres" :key="c.id" :x="c.x" :y="c.y - 125" text-anchor="middle" class="tlabel">{{ c.label }}</text>
+          </g>
           <line v-for="e in links" :key="e.key" :x1="e.source.x" :y1="e.source.y" :x2="ex(e)" :y2="ey(e)"
-            class="edge" :class="[e.kind, { dim: hover && !isNbrEdge(e) }]" :marker-end="e.kind === 'lineage' ? 'url(#net-arrow)' : null" />
+            class="edge" :class="[e.kind, { dim: hover && !isNbrEdge(e), cross: layoutMode === 'theme' && !hover && e.source.p.theme !== e.target.p.theme }]" :marker-end="e.kind === 'lineage' ? 'url(#net-arrow)' : null" />
           <g v-for="n in nodes" :key="n.id" class="node" :class="{ dim: hover && !nbrs.has(n.id) }" :transform="`translate(${n.x},${n.y})`"
             @mouseenter="(ev) => enter(ev, n)" @mousemove="moveTooltip" @mouseleave="leave" @click="open(n)" :data-id="n.id">
             <circle :r="n.r" :fill="markColor(n.p)" :class="{ off: isDimmed(n.p) }" />
@@ -39,7 +53,7 @@
 import { ref, shallowRef, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
 import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide, forceX, forceY, select, zoom, drag } from 'd3'
-import { projects, lineageEdges, relatedEdges } from '../lib/data.js'
+import { projects, lineageEdges, relatedEdges, themes, t } from '../lib/data.js'
 import { markColor, isDimmed } from '../lib/lens.js'
 import ColorLens from '../components/ColorLens.vue'
 import { period, money } from '../lib/format.js'
@@ -51,6 +65,44 @@ const svgEl = ref(null)
 const W = ref(1100)
 const H = 680
 const showStandalone = ref(false)
+const layoutMode = ref('year')
+
+// --- arrangement guides ---
+const yearsAll = projects.map((p) => p.start.getFullYear())
+const years = Array.from({ length: Math.max(...yearsAll) - Math.min(...yearsAll) + 2 }, (_, i) => Math.min(...yearsAll) + i)
+const yearX = (yr) => 60 + ((yr - years[0]) / (years.length - 1)) * (W.value - 120)
+const dateX = (d) => yearX(d.getFullYear() + d.getMonth() / 12)
+const themeCentres = computed(() => {
+  const cols = 4, rows = Math.ceil(themes.length / cols), cw = W.value / cols, ch = H / rows
+  return themes.map((th, i) => ({ id: th.id, label: t(th.name), x: cw * (i % cols) + cw / 2, y: ch * Math.floor(i / cols) + ch / 2, h: ch }))
+})
+const centreOf = (id) => themeCentres.value.find((c) => c.id === id)
+
+function applyLayout() {
+  if (!sim) return
+  const m = layoutMode.value
+  const link = sim.force('link')
+  if (m === 'year') {
+    sim.force('x', forceX((d) => dateX(d.p.start)).strength(0.9))
+      .force('y', forceY(H / 2).strength(0.06))
+      .force('charge', forceManyBody().strength(-160))
+      .force('center', null)
+    link.strength(0.15)
+  } else if (m === 'theme') {
+    sim.force('x', forceX((d) => centreOf(d.p.theme).x).strength(0.35))
+      .force('y', forceY((d) => centreOf(d.p.theme).y + 10).strength(0.35))
+      .force('charge', forceManyBody().strength(-60))
+      .force('center', null)
+    link.strength(0.02)
+  } else {
+    sim.force('x', forceX(W.value / 2).strength(0.03))
+      .force('y', forceY(H / 2).strength(0.05))
+      .force('charge', forceManyBody().strength(-420))
+      .force('center', forceCenter(W.value / 2, H / 2))
+    link.strength(0.5)
+  }
+  sim.alpha(0.9).restart()
+}
 
 const allLinks = [
   ...lineageEdges.map((e) => ({ ...e, kind: 'lineage', key: 'l' + e.source + e.target })),
@@ -87,6 +139,7 @@ function build() {
     })
   nodes.value = ns
   links.value = ls
+  applyLayout()
   nextTick(attachDrag)
 }
 
@@ -136,10 +189,17 @@ onMounted(() => {
   ro.observe(wrap.value)
 })
 watch(showStandalone, build)
+watch(layoutMode, applyLayout)
 onBeforeUnmount(() => { sim?.stop(); ro?.disconnect(); hideTooltip() })
 </script>
 
 <style scoped>
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { border: none; background: none; padding: 6px 12px; cursor: pointer; color: var(--text-2); font-size: 0.85rem; }
+.seg button.active { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.guide line { stroke: var(--grid); }
+.guide text { font-size: 11px; fill: var(--text-3); }
+.guide .tlabel { font-size: 11.5px; font-weight: 600; fill: var(--text-2); }
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-bottom: 12px; }
 .check { display: inline-flex; gap: 6px; align-items: center; color: var(--text-2); cursor: pointer; }
 .net { overflow: hidden; }
@@ -147,6 +207,7 @@ svg { display: block; font-family: var(--font); cursor: grab; }
 .edge { stroke: var(--text-3); stroke-width: 1.4; opacity: 0.7; }
 .edge.related { stroke-dasharray: 4 3; opacity: 0.55; }
 .edge.dim { opacity: 0.08; }
+.edge.cross { opacity: 0.18; }
 .node { cursor: pointer; }
 .node circle { stroke: var(--surface); stroke-width: 2; }
 .node:hover circle { stroke: var(--text); }
