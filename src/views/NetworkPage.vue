@@ -2,7 +2,7 @@
   <div class="page">
     <header class="page-head">
       <h1>Project network</h1>
-      <p>Each circle is a project, sized by EU funding to LFV and coloured by programme (or by the topics you highlight). Arrows show that one project built on another;
+      <p>Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another;
         dashed lines show thematically related projects. Drag to rearrange, scroll to zoom, click to open a project.</p>
     </header>
 
