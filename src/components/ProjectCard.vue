@@ -1,6 +1,6 @@
 <template>
   <RouterLink :to="`/project/${p.id}`" class="pcard card">
-    <div class="pcard-stripe" :style="{ background: flagshipColor(p.primaryFlagship) }" />
+    <div class="pcard-stripe" :style="{ background: programmeColor(p.group) }" :title="group.label" />
     <div class="pcard-body">
       <div class="pcard-top">
         <span class="badge">{{ group.short }}</span>
@@ -33,7 +33,7 @@
 
 <script setup>
 import { computed } from 'vue'
-import { t, flagshipById, flagshipColor, sdoById, programmeGroupById } from '../lib/data.js'
+import { t, flagshipById, flagshipColor, sdoById, programmeGroupById, programmeColor } from '../lib/data.js'
 import { money, years, statusLabel, pct } from '../lib/format.js'
 
 const props = defineProps({ p: { type: Object, required: true } })

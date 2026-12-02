@@ -14,7 +14,7 @@
           <button :class="{ active: rows === 'programme' }" @click="rows = 'programme'">By programme</button>
         </div>
       </div>
-      <p class="small muted">Number of projects reaching each TRL at the end of the project.</p>
+      <p class="small muted">Number of projects reaching each TRL at the end of the project.<template v-if="rows === 'topic'"> A project is counted under every topic it touches, so the topic totals add up to more than {{ projects.length }}.</template></p>
       <div class="hm-wrap">
         <table class="hm">
           <thead>
@@ -48,43 +48,44 @@
         </select>
       </div>
       <p class="small muted">Each line runs from the TRL at project start (hollow) to the TRL at the end (filled). Ongoing projects show the target.</p>
+      <ColorLens />
       <div class="db">
         <div class="db-axis">
           <span />
           <span class="db-scale"><span v-for="n in 9" :key="n" :style="{ left: pos(n) + '%' }" class="db-tick tiny muted">{{ n }}</span></span>
         </div>
         <RouterLink v-for="p in sorted" :key="p.id" :to="`/project/${p.id}`" class="db-row"
-          @mouseenter="(e) => showTooltip(e, p.acronym, [`TRL ${p.trl.start} → ${p.trl.end}`, t(p.trl.note) || p.titleText], flagshipColor(p.primaryFlagship))"
+          @mouseenter="(e) => showTooltip(e, p.acronym, [`TRL ${p.trl.start} → ${p.trl.end}`, t(p.trl.note) || p.titleText], markColor(p))"
           @mousemove="moveTooltip" @mouseleave="hideTooltip">
           <span class="db-name">{{ p.acronym }}<span v-if="p.status === 'ongoing'" class="tiny muted"> · ongoing</span></span>
           <span class="db-scale">
             <span v-for="n in 9" :key="n" class="db-grid" :style="{ left: pos(n) + '%' }" />
-            <span class="db-line" :style="{ left: pos(p.trl.start) + '%', width: pos(p.trl.end) - pos(p.trl.start) + '%', background: flagshipColor(p.primaryFlagship) }" />
-            <span class="db-dot start" :style="{ left: pos(p.trl.start) + '%', borderColor: flagshipColor(p.primaryFlagship) }" />
-            <span class="db-dot end" :class="{ ongoing: p.status === 'ongoing' }" :style="{ left: pos(p.trl.end) + '%', background: flagshipColor(p.primaryFlagship), borderColor: flagshipColor(p.primaryFlagship) }" />
+            <span class="db-line" :style="{ left: pos(p.trl.start) + '%', width: pos(p.trl.end) - pos(p.trl.start) + '%', background: markColor(p) }" />
+            <span class="db-dot start" :style="{ left: pos(p.trl.start) + '%', borderColor: markColor(p) }" />
+            <span class="db-dot end" :class="{ ongoing: p.status === 'ongoing' }" :style="{ left: pos(p.trl.end) + '%', background: markColor(p), borderColor: markColor(p) }" />
           </span>
         </RouterLink>
       </div>
-      <div class="legend legend-bottom">
-        <span v-for="f in usedFlagships" :key="f.id"><span class="dot" :style="{ background: flagshipColor(f.id) }" />{{ t(f.name) }}</span>
-      </div>
+
     </section>
   </div>
 </template>
 
 <script setup>
 import { ref, computed, onBeforeUnmount } from 'vue'
-import { projects, flagships, flagshipColor, programmeGroups, t } from '../lib/data.js'
+import { projects, usedFlagships as usedFl, flagshipColor, programmeGroups, programmeColor, t } from '../lib/data.js'
+import { markColor } from '../lib/lens.js'
+import ColorLens from '../components/ColorLens.vue'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const rows = ref('topic')
 const sortBy = ref('start')
-const usedFlagships = flagships.filter((f) => projects.some((p) => p.primaryFlagship === f.id))
+const usedFlagships = usedFl()
 
 const heat = computed(() => {
   const groups = rows.value === 'topic'
-    ? usedFlagships.map((f) => ({ key: f.id, label: t(f.name), color: flagshipColor(f.id), match: (p) => p.primaryFlagship === f.id }))
-    : programmeGroups.map((g) => ({ key: g.id, label: g.label, match: (p) => p.group === g.id }))
+    ? usedFlagships.map((f) => ({ key: f.id, label: t(f.name), color: flagshipColor(f.id), match: (p) => p.flagships.includes(f.id) }))
+    : programmeGroups.map((g) => ({ key: g.id, label: g.label, color: programmeColor(g.id), match: (p) => p.group === g.id }))
   return groups.map((g) => {
     const cells = Array(9).fill(0), names = Array.from({ length: 9 }, () => [])
     const list = projects.filter(g.match)

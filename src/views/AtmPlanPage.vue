@@ -4,7 +4,7 @@
       <h1>From research to the ATM Master Plan</h1>
       <p>How LFV's research topics flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be
         deployed by 2035) and on into the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040). Flow width = number of
-        projects. Click a node to list its projects.</p>
+        projects; a project that touches several topics or SDOs is split equally between them, so no topic is treated as its "main" one. Click a node to list its projects.</p>
     </header>
 
     <section class="card sankey-card">
@@ -14,7 +14,7 @@
           <g class="links">
             <path v-for="(l, i) in graph.links" :key="i" :d="linkPath(l)" :stroke="linkColor(l)" :stroke-width="Math.max(1.5, l.width)"
               class="link" :class="{ dim: selected && !linkSelected(l) }"
-              @mouseenter="(e) => showTooltip(e, `${l.source.label} → ${l.target.label}`, [`${l.value} project${l.value > 1 ? 's' : ''}`])"
+              @mouseenter="(e) => showTooltip(e, `${l.source.label} → ${l.target.label}`, [`${l.projects.size} project${l.projects.size > 1 ? 's' : ''}`])"
               @mousemove="moveTooltip" @mouseleave="hideTooltip" />
           </g>
           <g v-for="n in graph.nodes" :key="n.id" class="node" :class="{ active: selected === n.id }" @click="select(n.id)"
@@ -33,7 +33,7 @@
           <button class="clear tiny" @click="selected = null">Clear</button></div>
         <div class="chips-wrap">
           <RouterLink v-for="p in selectedProjects" :key="p.id" :to="`/project/${p.id}`" class="chip">
-            <span class="dot" :style="{ background: flagshipColor(p.primaryFlagship) }" />{{ p.acronym }}
+            <span class="dot" :style="{ background: programmeColor(p.group) }" />{{ p.acronym }}
           </RouterLink>
         </div>
       </div>
@@ -53,9 +53,9 @@
           <div class="action-text small"><strong>{{ a.id }}</strong> {{ shorten(t(a.text)) }}</div>
           <div class="chips-wrap">
             <RouterLink v-for="c in contributors[a.id] ?? []" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="c.basis"
-              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? 'Official link' : 'Assessed link', c.p.titleText], flagshipColor(c.p.primaryFlagship))"
+              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? 'Official link' : 'Assessed link', c.p.titleText], programmeColor(c.p.group))"
               @mousemove="moveTooltip" @mouseleave="hideTooltip">
-              <span class="dot" :style="{ background: flagshipColor(c.p.primaryFlagship) }" />{{ c.p.acronym }}
+              <span class="dot" :style="{ background: programmeColor(c.p.group) }" />{{ c.p.acronym }}
             </RouterLink>
             <span v-if="!(contributors[a.id] ?? []).length" class="tiny muted">No LFV project</span>
           </div>
@@ -68,7 +68,7 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
-import { projects, sdos, sdoById, flagships, flagshipById, flagshipColor, cp2Functionalities, t } from '../lib/data.js'
+import { projects, sdos, sdoById, flagships, flagshipById, flagshipColor, cp2Functionalities, programmeColor, t } from '../lib/data.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const wrap = ref(null)
@@ -90,30 +90,33 @@ const graph = computed(() => {
   const nodes = new Map()
   const add = (id, label, color, full) => { if (!nodes.has(id)) nodes.set(id, { id, label, color, full, projects: new Set() }); return nodes.get(id) }
   const linkMap = new Map()
-  const link = (a, b, pid) => {
+  // each project carries weight 1, split equally over its topics, its SDOs and its CP2 functionalities
+  const link = (a, b, pid, w) => {
     const k = a + '|' + b
-    if (!linkMap.has(k)) linkMap.set(k, { source: a, target: b, projects: new Set() })
-    linkMap.get(k).projects.add(pid)
+    if (!linkMap.has(k)) linkMap.set(k, { source: a, target: b, projects: new Set(), weight: 0 })
+    const l = linkMap.get(k)
+    l.projects.add(pid)
+    l.weight += w
   }
   for (const p of projects) {
     if (!p.derived.sdos.length) continue
-    const f = flagshipById[p.primaryFlagship]
-    add('f:' + f.id, t(f.name), flagshipColor(f.id)).projects.add(p.id)
+    const nF = p.flagships.length, nS = p.derived.sdos.length
+    for (const fid of p.flagships) add('f:' + fid, t(flagshipById[fid].name), flagshipColor(fid)).projects.add(p.id)
     for (const s of p.derived.sdos) {
       const sdo = sdoById[s]
       add('s:' + s, `SDO ${sdo.number}`, 'var(--text-3)', `SDO ${sdo.number} – ${t(sdo.name)}`).projects.add(p.id)
-      link('f:' + f.id, 's:' + s, p.id)
+      for (const fid of p.flagships) link('f:' + fid, 's:' + s, p.id, 1 / (nF * nS))
       // CP2 functionalities (A–G) that implement this SDO and that the project links to
       const funcs = new Set(p.derived.cp2.map((c) => c.id[0]).filter((fid) => cp2For(s).some((fn) => fn.id === fid)))
       if (funcs.size) {
         for (const fid of funcs) {
           const fn = cp2Functionalities.find((x) => x.id === fid)
           add('c:' + fid, `${fid} ${t(fn.name)}`, 'var(--accent)', `CP2 ${fid} – ${t(fn.name)}`).projects.add(p.id)
-          link('s:' + s, 'c:' + fid, p.id)
+          link('s:' + s, 'c:' + fid, p.id, 1 / (nS * funcs.size))
         }
       } else {
         add('c:none', 'Not (yet) in CP2', 'var(--border-strong)').projects.add(p.id)
-        link('s:' + s, 'c:none', p.id)
+        link('s:' + s, 'c:none', p.id, 1 / nS)
       }
     }
   }
@@ -123,7 +126,7 @@ const graph = computed(() => {
     return id === 'c:none' ? 99 : id.charCodeAt(2)
   }
   const nodeArr = [...nodes.values()].sort((a, b) => order(a.id) - order(b.id))
-  const links = [...linkMap.values()].map((l) => ({ ...l, value: l.projects.size }))
+  const links = [...linkMap.values()].map((l) => ({ ...l, value: l.weight }))
   const gen = sankey().nodeId((d) => d.id).nodeWidth(12).nodePadding(10).nodeSort((a, b) => order(a.id) - order(b.id))
     .extent([[8, 8], [W.value - 8, H - 8]])
   const g = gen({ nodes: nodeArr.map((n) => ({ ...n })), links: links.map((l) => ({ ...l })) })

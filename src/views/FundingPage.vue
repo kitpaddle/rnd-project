@@ -17,10 +17,9 @@
     <section class="card pad">
       <div class="head-row">
         <h2>Project size vs. LFV's share</h2>
-        <div class="legend">
-          <span v-for="f in usedFlagships" :key="f.id"><span class="dot" :style="{ background: flagshipColor(f.id) }" />{{ t(f.name) }}</span>
-        </div>
+
       </div>
+      <ColorLens />
       <p class="small muted">Circle area = EU funding to LFV. {{ missing.length }} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({{ missing.map((p) => p.acronym).join(', ') }}).</p>
       <div ref="wrap" class="sc-wrap">
         <svg :width="W" :height="H" role="img" aria-label="Scatter plot of project EU funding against LFV share">
@@ -38,7 +37,7 @@
           </g>
           <g v-for="p in plotted" :key="p.id" class="pt" :class="{ dim: hover && hover !== p.id }"
             @mouseenter="(e) => enter(e, p)" @mousemove="moveTooltip" @mouseleave="leave" @click="$router.push(`/project/${p.id}`)">
-            <circle :cx="x(p.ecMax)" :cy="y(p.lfvShare)" :r="r(p.lfvEc)" :fill="flagshipColor(p.primaryFlagship)" />
+            <circle :cx="x(p.ecMax)" :cy="y(p.lfvShare)" :r="r(p.lfvEc)" :fill="markColor(p)" :class="{ off: isDimmed(p) }" />
             <text v-if="labelPos[p.id]" :x="labelPos[p.id].x" :y="labelPos[p.id].y" :text-anchor="labelPos[p.id].anchor" class="plabel">{{ p.acronym }}</text>
           </g>
         </svg>
@@ -59,7 +58,7 @@
           </thead>
           <tbody>
             <tr v-for="p in rows" :key="p.id" @click="$router.push(`/project/${p.id}`)">
-              <td><span class="dot" :style="{ background: flagshipColor(p.primaryFlagship) }" /> <strong>{{ p.acronym }}</strong></td>
+              <td><span class="dot" :style="{ background: markColor(p) }" /> <strong>{{ p.acronym }}</strong></td>
               <td>{{ years(p) }}</td>
               <td>{{ programmeGroupById[p.group].short }}</td>
               <td class="num">{{ money(p.totalCost) }}</td>
@@ -82,11 +81,12 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { scaleLog, scaleLinear, scaleSqrt } from 'd3'
-import { projects, flagships, flagshipColor, programmeGroupById, stats, t } from '../lib/data.js'
+import { projects, programmeGroupById, stats } from '../lib/data.js'
+import { markColor, isDimmed } from '../lib/lens.js'
+import ColorLens from '../components/ColorLens.vue'
 import { money, pct, years, period } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
-const usedFlagships = flagships.filter((f) => projects.some((p) => p.primaryFlagship === f.id))
 const plotted = projects.filter((p) => p.lfvShare).sort((a, b) => b.lfvEc - a.lfvEc)
 const missing = projects.filter((p) => !p.lfvEc)
 const totalProject = projects.reduce((s, p) => s + (p.ecMax || 0), 0)
@@ -136,7 +136,7 @@ const labelPos = computed(() => {
 const hover = ref(null)
 function enter(e, p) {
   hover.value = p.id
-  showTooltip(e, p.acronym, [p.titleText, period(p), `Project EU funding ${money(p.ecMax)}`, `To LFV ${money(p.lfvEc)} (${pct(p.lfvShare)})`], flagshipColor(p.primaryFlagship))
+  showTooltip(e, p.acronym, [p.titleText, period(p), `Project EU funding ${money(p.ecMax)}`, `To LFV ${money(p.lfvEc)} (${pct(p.lfvShare)})`], markColor(p))
 }
 function leave() { hover.value = null; hideTooltip() }
 
@@ -181,6 +181,7 @@ svg { display: block; font-family: var(--font); }
 .pt circle { fill-opacity: 0.85; stroke: var(--surface); stroke-width: 2; }
 .pt:hover circle { stroke: var(--text); }
 .pt.dim { opacity: 0.25; }
+.pt circle.off { fill-opacity: 0.5; }
 .plabel { font-size: 11px; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
 .tbl-wrap { overflow-x: auto; }
 .tbl { width: 100%; border-collapse: collapse; }

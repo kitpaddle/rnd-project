@@ -10,13 +10,12 @@
     <div class="toolbar">
       <div class="seg" role="group" aria-label="Group by">
         <button :class="{ active: mode === 'threads' }" @click="mode = 'threads'">Group by research thread</button>
-        <button :class="{ active: mode === 'topic' }" @click="mode = 'topic'">Group by topic</button>
-      </div>
-      <div class="legend">
-        <span v-for="f in usedFlagships" :key="f.id"><span class="dot" :style="{ background: flagshipColor(f.id) }" />{{ t(f.name) }}</span>
-        <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>builds on</span>
+        <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">Group by programme</button>
       </div>
     </div>
+    <ColorLens>
+        <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>builds on</span>
+    </ColorLens>
 
     <div ref="wrap" class="chart card">
       <svg :width="W" :height="H" class="tl" role="img" aria-label="Timeline of LFV research projects">
@@ -65,7 +64,7 @@
           <rect :x="0" :y="r.y - ROW / 2" :width="W" :height="ROW" class="hit" />
           <text :x="LABEL_W - 10" :y="r.y + 4" class="rlabel" text-anchor="end">{{ r.p.acronym }}</text>
           <rect :x="x(r.p.start)" :y="r.y - BAR / 2" :width="Math.max(4, x(r.p.end) - x(r.p.start))" :height="BAR" rx="4"
-            :fill="flagshipColor(r.p.primaryFlagship)" :class="['bar', r.p.status]" />
+            :fill="markColor(r.p)" :class="['bar', r.p.status, { off: isDimmed(r.p) }]" />
           <text v-if="r.p.externalPredecessors.length" v-bind="extPos(r.p)" :y="r.y + 4" class="ext">builds on {{ r.p.externalPredecessors.join(', ') }} (external)</text>
         </g>
       </svg>
@@ -77,7 +76,9 @@
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
 import { scaleTime, timeYear } from 'd3'
-import { projects, lineageEdges, flagships, flagshipById, flagshipColor, t, TODAY } from '../lib/data.js'
+import { projects, lineageEdges, programmeGroups, TODAY } from '../lib/data.js'
+import { markColor, isDimmed } from '../lib/lens.js'
+import ColorLens from '../components/ColorLens.vue'
 import { period, money } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
@@ -91,7 +92,6 @@ const BAR = 13
 const AXIS_Y = 40
 const GROUP_H = 34
 
-const usedFlagships = flagships.filter((f) => projects.some((p) => p.primaryFlagship === f.id))
 const minDate = new Date('2016-06-01')
 const maxDate = new Date('2030-01-01')
 const x = (d) => xScale.value(d)
@@ -112,12 +112,7 @@ const threads = (() => {
   return Object.values(comps).map((list) => list.sort((a, b) => a.start - b.start || a.acronym.localeCompare(b.acronym)))
 })()
 
-const threadName = (list) => {
-  const topics = {}
-  list.forEach((p) => (topics[p.primaryFlagship] = (topics[p.primaryFlagship] || 0) + 1))
-  const top = Object.entries(topics).sort((a, b) => b[1] - a[1])[0][0]
-  return `${t(flagshipById[top].name)} — ${list[0].acronym} → ${list[list.length - 1].acronym} (${list.length} projects)`
-}
+const threadName = (list) => `${list[0].acronym} → ${list[list.length - 1].acronym} (${list.length} projects, ${list[0].start.getFullYear()}–${list[list.length - 1].end.getFullYear()})`
 
 const layout = computed(() => {
   let groups
@@ -127,10 +122,10 @@ const layout = computed(() => {
     groups = multi.map((l) => ({ key: l[0].id, label: threadName(l), list: l }))
     groups.push({ key: 'singles', label: `No documented predecessor or successor among LFV projects (${singles.length})`, list: singles })
   } else {
-    groups = usedFlagships.map((f) => ({
-      key: f.id, label: `${t(f.name)} (${projects.filter((p) => p.primaryFlagship === f.id).length})`,
-      list: projects.filter((p) => p.primaryFlagship === f.id).sort((a, b) => a.start - b.start),
-    }))
+    groups = programmeGroups.map((g) => ({
+      key: g.id, label: `${g.label} (${projects.filter((p) => p.group === g.id).length})`,
+      list: projects.filter((p) => p.group === g.id).sort((a, b) => a.start - b.start),
+    })).filter((g) => g.list.length)
   }
   let y = AXIS_Y + 18
   const rows = [], gs = []
@@ -175,7 +170,7 @@ function extPos(p) {
 }
 function enter(ev, p) {
   hover.value = p.id
-  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), flagshipColor(p.primaryFlagship))
+  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), markColor(p))
 }
 function leave() { hover.value = null; hideTooltip() }
 function open(p) { hideTooltip(); router.push(`/project/${p.id}`) }
@@ -213,5 +208,6 @@ onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
 .ext { font-size: 10.5px; fill: var(--text-3); font-style: italic; }
 .bar { stroke: var(--surface); stroke-width: 1; }
 .bar.ongoing { opacity: 0.75; }
+.bar.off { opacity: 0.55; }
 .row.dim { opacity: 0.25; }
 </style>

@@ -2,18 +2,17 @@
   <div class="page">
     <header class="page-head">
       <h1>Project network</h1>
-      <p>Each circle is a project, sized by EU funding to LFV and coloured by main topic. Arrows show that one project built on another;
+      <p>Each circle is a project, sized by EU funding to LFV and coloured by programme (or by the topics you highlight). Arrows show that one project built on another;
         dashed lines show thematically related projects. Drag to rearrange, scroll to zoom, click to open a project.</p>
     </header>
 
     <div class="toolbar">
       <label class="check small"><input v-model="showStandalone" type="checkbox" /> Show projects without links ({{ standaloneCount }})</label>
-      <div class="legend">
-        <span v-for="f in usedFlagships" :key="f.id"><span class="dot" :style="{ background: flagshipColor(f.id) }" />{{ t(f.name) }}</span>
+    </div>
+    <ColorLens>
         <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" /></svg>builds on</span>
         <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" stroke-dasharray="4 3" /></svg>related</span>
-      </div>
-    </div>
+    </ColorLens>
 
     <div ref="wrap" class="net card">
       <svg ref="svgEl" :width="W" :height="H" role="img" aria-label="Network of LFV research projects">
@@ -27,7 +26,7 @@
             class="edge" :class="[e.kind, { dim: hover && !isNbrEdge(e) }]" :marker-end="e.kind === 'lineage' ? 'url(#net-arrow)' : null" />
           <g v-for="n in nodes" :key="n.id" class="node" :class="{ dim: hover && !nbrs.has(n.id) }" :transform="`translate(${n.x},${n.y})`"
             @mouseenter="(ev) => enter(ev, n)" @mousemove="moveTooltip" @mouseleave="leave" @click="open(n)" :data-id="n.id">
-            <circle :r="n.r" :fill="flagshipColor(n.p.primaryFlagship)" />
+            <circle :r="n.r" :fill="markColor(n.p)" :class="{ off: isDimmed(n.p) }" />
             <text :y="n.r + 12" text-anchor="middle" class="nlabel">{{ n.p.acronym }}</text>
           </g>
         </g>
@@ -40,7 +39,9 @@
 import { ref, shallowRef, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
 import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide, forceX, forceY, select, zoom, drag } from 'd3'
-import { projects, lineageEdges, relatedEdges, flagships, flagshipColor, t } from '../lib/data.js'
+import { projects, lineageEdges, relatedEdges } from '../lib/data.js'
+import { markColor, isDimmed } from '../lib/lens.js'
+import ColorLens from '../components/ColorLens.vue'
 import { period, money } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
@@ -50,7 +51,6 @@ const svgEl = ref(null)
 const W = ref(1100)
 const H = 680
 const showStandalone = ref(false)
-const usedFlagships = flagships.filter((f) => projects.some((p) => p.primaryFlagship === f.id))
 
 const allLinks = [
   ...lineageEdges.map((e) => ({ ...e, kind: 'lineage', key: 'l' + e.source + e.target })),
@@ -112,7 +112,7 @@ function enter(ev, n) {
   if (dragging) return
   hover.value = n.id
   const p = n.p
-  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), flagshipColor(p.primaryFlagship))
+  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), markColor(p))
 }
 function leave() { hover.value = null; hideTooltip() }
 function open(n) { if (dragging) return; hideTooltip(); router.push(`/project/${n.id}`) }
@@ -152,4 +152,5 @@ svg { display: block; font-family: var(--font); cursor: grab; }
 .node:hover circle { stroke: var(--text); }
 .nlabel { font-size: 10.5px; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
 .node.dim { opacity: 0.18; }
+.node circle.off { opacity: 0.6; }
 </style>
