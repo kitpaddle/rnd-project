@@ -6,6 +6,7 @@ acronym: SPESAR
 title:
   en: SPESAR – Space-based Precision and Exact Surveillance with Multilateration as a Service
 status: ongoing
+theme: infrastructure
 period:
   start: '2026-06-01'
   end: '2029-05-31'

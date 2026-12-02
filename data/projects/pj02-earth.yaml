@@ -5,6 +5,7 @@ acronym: PJ02 EARTH
 title:
   en: Increased Runway and Airport Throughput
 status: completed
+theme: airport
 period:
   start: '2016-12-01'
   end: '2020-03-31'

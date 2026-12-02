@@ -5,6 +5,7 @@ acronym: PJ31 DIGITS
 title:
   en: DIGITS – Initial Trajectory Information Sharing
 status: completed
+theme: trajectories
 period:
   start: '2016-09-01'
   end: '2020-12-31'

@@ -16,6 +16,7 @@ const ref = (name) => load(join(dataDir, 'reference', `${name}.yaml`)) ?? []
 
 const reference = {
   flagships: ref('flagships'),
+  themes: ref('themes'),
   sdo: ref('sdo'),
   eoc: ref('eoc'),
   cp1: ref('cp1'),
@@ -27,6 +28,7 @@ const reference = {
 const ids = (list) => new Set(list.map((x) => x.id))
 const known = {
   flagship: ids(reference.flagships),
+  theme: ids(reference.themes),
   eoc: ids(reference.eoc),
   cp1: ids(reference.cp1),
   org: ids(reference.organisations),
@@ -132,6 +134,8 @@ const projects = files.map((f) => {
   if (!lfvInCordis && !orgs.some((o) => o.org === 'lfv')) err(file, 'LFV saknas i organisations')
 
   if (!p.draft && !p.flagships?.length) err(file, 'minst ett flaggskepp krävs (eller draft: true)')
+  if (!p.draft && !p.theme) err(file, 'theme krävs (se reference/themes.yaml)')
+  if (p.theme && !known.theme.has(p.theme)) err(file, `okänt tema "${p.theme}"`)
   for (const x of p.flagships ?? []) if (!known.flagship.has(x)) err(file, `okänt flaggskepp "${x}"`)
   for (const x of p.cp1 ?? []) if (!known.cp1.has(x)) err(file, `okänd CP1-funktion "${x}"`)
   for (const a of p.sdo_assessed ?? []) {

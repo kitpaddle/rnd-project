@@ -6,6 +6,7 @@ acronym: EvoFLIGHT
 title:
   en: EvoFLIGHT – load-aware in-cockpit guidance towards highly automated ATC in TMAs and on the airport surface
 status: ongoing
+theme: automation
 period:
   start: '2026-10-01'
   end: '2029-09-30'

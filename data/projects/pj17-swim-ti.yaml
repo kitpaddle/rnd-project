@@ -5,6 +5,7 @@ acronym: PJ17 SWIM-TI
 title:
   en: SWIM-TI – SWIM Technical Infrastructure
 status: completed
+theme: infrastructure
 period:
   start: '2016-11-01'
   end: '2020-03-31'

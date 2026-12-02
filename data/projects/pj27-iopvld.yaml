@@ -5,6 +5,7 @@ acronym: PJ27 IOPVLD
 title:
   en: Flight Object Interoperability VLD Demonstration
 status: completed
+theme: infrastructure
 period:
   start: '2016-11-01'
   end: '2019-12-31'

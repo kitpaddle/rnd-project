@@ -5,6 +5,7 @@ acronym: PJ10-W2 PROSA
 title:
   en: Separation Management and Controller Tools
 status: completed
+theme: automation
 period:
   start: '2019-12-01'
   end: '2023-06-30'

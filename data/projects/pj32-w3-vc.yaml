@@ -5,6 +5,7 @@ acronym: PJ32-W3 VC
 title:
   en: Virtual Centre
 status: completed
+theme: remote-virtual
 period:
   start: '2021-01-01'
   end: '2023-05-31'

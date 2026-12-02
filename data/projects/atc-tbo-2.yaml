@@ -6,6 +6,7 @@ acronym: ATC-TBO 2
 title:
   en: Air Traffic Control – Trajectory Based Operations 2
 status: ongoing
+theme: trajectories
 period:
   start: '2026-09-01'
   end: '2029-08-31'

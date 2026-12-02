@@ -5,6 +5,7 @@ acronym: PJ18 4DTM
 title:
   en: 4D Trajectory Management
 status: completed
+theme: trajectories
 period:
   start: '2016-11-01'
   end: '2020-11-30'

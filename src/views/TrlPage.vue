@@ -11,6 +11,7 @@
         <h2>Where projects ended up</h2>
         <div class="seg" role="group" aria-label="Rows">
           <button :class="{ active: rows === 'topic' }" @click="rows = 'topic'">By topic</button>
+          <button :class="{ active: rows === 'theme' }" @click="rows = 'theme'">By theme</button>
           <button :class="{ active: rows === 'programme' }" @click="rows = 'programme'">By programme</button>
         </div>
       </div>
@@ -73,7 +74,7 @@
 
 <script setup>
 import { ref, computed, onBeforeUnmount } from 'vue'
-import { projects, usedFlagships as usedFl, flagshipColor, programmeGroups, programmeColor, t } from '../lib/data.js'
+import { projects, usedFlagships as usedFl, flagshipColor, programmeGroups, programmeColor, themes, t } from '../lib/data.js'
 import { markColor } from '../lib/lens.js'
 import ColorLens from '../components/ColorLens.vue'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
@@ -85,6 +86,8 @@ const usedFlagships = usedFl()
 const heat = computed(() => {
   const groups = rows.value === 'topic'
     ? usedFlagships.map((f) => ({ key: f.id, label: t(f.name), color: flagshipColor(f.id), match: (p) => p.flagships.includes(f.id) }))
+    : rows.value === 'theme'
+    ? themes.map((th) => ({ key: th.id, label: t(th.name), color: null, match: (p) => p.theme === th.id }))
     : programmeGroups.map((g) => ({ key: g.id, label: g.label, color: programmeColor(g.id), match: (p) => p.group === g.id }))
   return groups.map((g) => {
     const cells = Array(9).fill(0), names = Array.from({ length: 9 }, () => [])

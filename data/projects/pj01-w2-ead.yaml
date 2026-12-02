@@ -5,6 +5,7 @@ acronym: PJ01-W2 EAD
 title:
   en: Enhanced Arrivals and Departures (Wave 2)
 status: completed
+theme: trajectories
 period:
   start: '2019-11-01'
   end: '2023-06-30'

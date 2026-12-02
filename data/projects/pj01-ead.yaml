@@ -5,6 +5,7 @@ acronym: PJ01 EAD
 title:
   en: Enhanced Arrivals and Departures
 status: completed
+theme: trajectories
 period:
   start: '2016-11-01'
   end: '2019-12-31'

@@ -5,6 +5,7 @@ acronym: PJ10 PROSA
 title:
   en: Controller Tools and Team Organisation for the Provision of Separation in Air Traffic Management
 status: completed
+theme: automation
 period:
   start: '2016-11-01'
   end: '2019-12-31'

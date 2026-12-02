@@ -5,6 +5,7 @@ acronym: SEC-AIRSPACE
 title:
   en: SEC-AIRSPACE – Cyber security risk assessment in virtualised airspace scenarios
 status: completed
+theme: infrastructure
 period:
   start: '2023-09-01'
   end: '2026-02-28'

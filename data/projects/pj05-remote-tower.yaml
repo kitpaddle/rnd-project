@@ -5,6 +5,7 @@ acronym: PJ05 Remote Tower
 title:
   en: Remote Tower for Multiple Airports
 status: completed
+theme: remote-virtual
 period:
   start: '2016-11-01'
   end: '2019-11-30'

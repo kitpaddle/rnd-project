@@ -14,6 +14,8 @@ const indexBy = (arr, key = 'id') => Object.fromEntries(arr.map((x) => [x[key], 
 // ---------- Reference data ----------
 export const flagships = reference.flagships
 export const flagshipById = indexBy(flagships)
+export const themes = reference.themes ?? []
+export const themeById = indexBy(themes)
 export const flagshipColor = (id) => `var(--fl-${id})`
 
 export const sdos = reference.sdo

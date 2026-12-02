@@ -5,6 +5,7 @@ acronym: NETWORK TBO
 title:
   en: Network Trajectory Based Operations
 status: completed
+theme: network
 period:
   start: '2023-09-01'
   end: '2026-08-31'

@@ -7,6 +7,7 @@ acronym: EXEMPEL               # kortnamn som visas på kort och i grafer
 title:
   en: Full project title
 status: completed              # proposal | ongoing | completed
+theme: automation              # one of the ids in reference/themes.yaml (operational area)
 period:
   start: 2020-01-01
   end: 2022-12-31

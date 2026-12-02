@@ -5,6 +5,7 @@ acronym: PJ25 XSTREAM
 title:
   en: xStream – Cross-border SESAR trials for enhanced arrival management
 status: completed
+theme: trajectories
 period:
   start: '2017-01-01'
   end: '2019-12-31'

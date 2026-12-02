@@ -5,6 +5,7 @@ acronym: PJ16 CWP HMI
 title:
   en: Controller Working Position / Human Machine Interface – CWP/HMI
 status: completed
+theme: automation
 period:
   start: '2016-11-01'
   end: '2019-12-31'

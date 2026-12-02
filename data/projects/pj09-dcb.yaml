@@ -6,6 +6,7 @@ acronym: PJ09 DCB
 title:
   en: Advanced Demand–Capacity Balancing
 status: completed
+theme: network
 period:
   start: '2016-11-01'
   end: '2019-12-31'

@@ -9,8 +9,8 @@
 
     <div class="toolbar">
       <div class="seg" role="group" aria-label="Group by">
-        <button :class="{ active: mode === 'threads' }" @click="mode = 'threads'">Group by research thread</button>
         <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">Group by programme</button>
+        <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">Group by theme</button>
       </div>
     </div>
     <ColorLens>
@@ -76,14 +76,14 @@
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
 import { scaleTime, timeYear } from 'd3'
-import { projects, lineageEdges, programmeGroups, TODAY } from '../lib/data.js'
+import { projects, lineageEdges, programmeGroups, themes, t, TODAY } from '../lib/data.js'
 import { markColor, isDimmed } from '../lib/lens.js'
 import ColorLens from '../components/ColorLens.vue'
 import { period, money } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const router = useRouter()
-const mode = ref('threads')
+const mode = ref('programme')
 const wrap = ref(null)
 const W = ref(1100)
 const LABEL_W = 150
@@ -102,25 +102,13 @@ const periods = [
   { label: 'SESAR 3', start: new Date('2022-09-01'), end: new Date('2029-12-31') },
 ]
 
-// --- research threads = connected components of the lineage graph ---
-const threads = (() => {
-  const parent = Object.fromEntries(projects.map((p) => [p.id, p.id]))
-  const find = (a) => (parent[a] === a ? a : (parent[a] = find(parent[a])))
-  for (const e of lineageEdges) parent[find(e.source)] = find(e.target)
-  const comps = {}
-  for (const p of projects) (comps[find(p.id)] ??= []).push(p)
-  return Object.values(comps).map((list) => list.sort((a, b) => a.start - b.start || a.acronym.localeCompare(b.acronym)))
-})()
-
-const threadName = (list) => `${list[0].acronym} → ${list[list.length - 1].acronym} (${list.length} projects, ${list[0].start.getFullYear()}–${list[list.length - 1].end.getFullYear()})`
-
 const layout = computed(() => {
   let groups
-  if (mode.value === 'threads') {
-    const multi = threads.filter((l) => l.length > 1).sort((a, b) => b.length - a.length || a[0].start - b[0].start)
-    const singles = threads.filter((l) => l.length === 1).flat().sort((a, b) => a.start - b.start)
-    groups = multi.map((l) => ({ key: l[0].id, label: threadName(l), list: l }))
-    groups.push({ key: 'singles', label: `No documented predecessor or successor among LFV projects (${singles.length})`, list: singles })
+  if (mode.value === 'theme') {
+    groups = themes.map((th) => {
+      const list = projects.filter((p) => p.theme === th.id).sort((a, b) => a.start - b.start || a.acronym.localeCompare(b.acronym))
+      return { key: th.id, label: `${t(th.name)} (${list.length})`, list }
+    }).filter((g) => g.list.length)
   } else {
     groups = programmeGroups.map((g) => ({
       key: g.id, label: `${g.label} (${projects.filter((p) => p.group === g.id).length})`,

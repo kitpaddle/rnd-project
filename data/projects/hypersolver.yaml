@@ -5,6 +5,7 @@ acronym: HYPERSOLVER
 title:
   en: HYPERSOLVER – an AI controller for ATC and ATFM in one framework
 status: completed
+theme: automation
 period:
   start: '2023-06-01'
   end: '2025-11-30'
