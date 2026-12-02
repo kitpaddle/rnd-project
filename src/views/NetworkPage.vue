@@ -3,14 +3,12 @@
     <header class="page-head">
       <h1>Project network</h1>
       <p>Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another;
-        dashed lines show thematically related projects. Arrange the projects by start year (left to right) or group them by theme. Drag to rearrange, scroll to zoom, click to open a project.</p>
+        dashed lines show thematically related projects. Arrange them by start year, by year and theme, by theme, around the Master Plan SDOs, or by the organisation that coordinated them. Drag to rearrange, scroll to zoom, click to open a project.</p>
     </header>
 
     <div class="toolbar">
       <div class="seg" role="group" aria-label="Arrange">
-        <button :class="{ active: layoutMode === 'year' }" @click="layoutMode = 'year'">By start year</button>
-        <button :class="{ active: layoutMode === 'theme' }" @click="layoutMode = 'theme'">By theme</button>
-        <button :class="{ active: layoutMode === 'free' }" @click="layoutMode = 'free'">Free</button>
+        <button v-for="m in modes" :key="m.id" :class="{ active: layoutMode === m.id }" :title="m.title" @click="layoutMode = m.id">{{ m.label }}</button>
       </div>
       <label class="check small"><input v-model="showStandalone" type="checkbox" /> Show projects without links ({{ standaloneCount }})</label>
     </div>
@@ -27,7 +25,13 @@
           </marker>
         </defs>
         <g :transform="zoomT">
-          <g v-if="layoutMode === 'year'" class="guide">
+          <g v-if="layoutMode === 'lanes'" class="guide">
+            <g v-for="(th, i) in themes" :key="th.id">
+              <line v-if="i" :x1="0" :x2="W" :y1="laneTop(i)" :y2="laneTop(i)" class="lane-sep" />
+              <text x="8" :y="laneTop(i) + 13" class="tlabel">{{ t(th.name) }}</text>
+            </g>
+          </g>
+          <g v-if="layoutMode === 'year' || layoutMode === 'lanes'" class="guide">
             <g v-for="yr in years" :key="yr">
               <line :x1="yearX(yr)" :x2="yearX(yr)" :y1="22" :y2="H - 6" />
               <text :x="yearX(yr) + 4" y="16">{{ yr }}</text>
@@ -37,11 +41,18 @@
             <text v-for="c in themeCentres" :key="c.id" :x="c.x" :y="c.y - 125" text-anchor="middle" class="tlabel">{{ c.label }}</text>
           </g>
           <line v-for="e in links" :key="e.key" :x1="e.source.x" :y1="e.source.y" :x2="ex(e)" :y2="ey(e)"
-            class="edge" :class="[e.kind, { dim: hover && !isNbrEdge(e), cross: layoutMode === 'theme' && !hover && e.source.p.theme !== e.target.p.theme }]" :marker-end="e.kind === 'lineage' ? 'url(#net-arrow)' : null" />
+            class="edge" :class="[e.kind, { dim: hover && !isNbrEdge(e), cross: !hover && ((layoutMode === 'theme' && e.source.p.theme !== e.target.p.theme) || layoutMode === 'sdo' || layoutMode === 'coord') }]" :marker-end="e.kind === 'lineage' ? 'url(#net-arrow)' : null" />
           <g v-for="n in nodes" :key="n.id" class="node" :class="{ dim: hover && !nbrs.has(n.id) }" :transform="`translate(${n.x},${n.y})`"
             @mouseenter="(ev) => enter(ev, n)" @mousemove="moveTooltip" @mouseleave="leave" @click="open(n)" :data-id="n.id">
             <circle :r="n.r" :fill="markColor(n.p)" :class="{ off: isDimmed(n.p) }" />
             <text :y="n.r + 12" text-anchor="middle" class="nlabel">{{ n.p.acronym }}</text>
+          </g>
+          <g v-if="anchors.length" class="anchors">
+            <g v-for="a in anchors" :key="a.id" :transform="`translate(${a.x},${a.y})`"
+              @mouseenter="(ev) => showTooltip(ev, a.full, [a.note])" @mousemove="moveTooltip" @mouseleave="hideTooltip">
+              <rect :x="-a.w / 2" y="-11" :width="a.w" height="22" rx="11" />
+              <text text-anchor="middle" y="4">{{ a.label }}</text>
+            </g>
           </g>
         </g>
       </svg>
@@ -53,7 +64,7 @@
 import { ref, shallowRef, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
 import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide, forceX, forceY, select, zoom, drag } from 'd3'
-import { projects, lineageEdges, relatedEdges, themes, t } from '../lib/data.js'
+import { projects, lineageEdges, relatedEdges, themes, sdos, t } from '../lib/data.js'
 import { markColor, isDimmed } from '../lib/lens.js'
 import ColorLens from '../components/ColorLens.vue'
 import { period, money } from '../lib/format.js'
@@ -66,6 +77,14 @@ const W = ref(1100)
 const H = 680
 const showStandalone = ref(false)
 const layoutMode = ref('year')
+const modes = [
+  { id: 'year', label: 'By start year', title: 'Left to right by start date' },
+  { id: 'lanes', label: 'Year × theme', title: 'Start date left to right, one lane per theme' },
+  { id: 'theme', label: 'By theme', title: 'One cluster per theme' },
+  { id: 'sdo', label: 'Around SDOs', title: 'Projects pulled towards the Master Plan SDOs they contribute to' },
+  { id: 'coord', label: 'By coordinator', title: 'Grouped by the organisation that led the project' },
+  { id: 'free', label: 'Free', title: 'Links only' },
+]
 
 // --- arrangement guides ---
 const yearsAll = projects.map((p) => p.start.getFullYear())
@@ -77,6 +96,42 @@ const themeCentres = computed(() => {
   return themes.map((th, i) => ({ id: th.id, label: t(th.name), x: cw * (i % cols) + cw / 2, y: ch * Math.floor(i / cols) + ch / 2, h: ch }))
 })
 const centreOf = (id) => themeCentres.value.find((c) => c.id === id)
+const LANE_TOP = 26
+const laneH = (H - LANE_TOP) / themes.length
+const laneTop = (i) => LANE_TOP + i * laneH
+const laneY = (id) => laneTop(themes.findIndex((th) => th.id === id)) + laneH / 2 + 12
+
+// --- anchor layouts: SDOs or lead organisations on an ellipse; projects pulled towards theirs ---
+const TOP_COORD = 7
+const coordCounts = {}
+for (const p of projects) if (p.coordinator) coordCounts[p.coordinator] = (coordCounts[p.coordinator] || 0) + 1
+const topCoord = Object.entries(coordCounts).sort((a, b) => b[1] - a[1]).slice(0, TOP_COORD).map(([name]) => name)
+const anchorDefs = {
+  sdo: [
+    ...sdos.map((s) => ({ id: s.id, label: `SDO ${s.number}`, full: `SDO ${s.number} – ${t(s.name)}`, has: (p) => p.derived.sdos.includes(s.id) })),
+    { id: 'none', label: 'No SDO link', full: 'Projects not linked to any SDO', has: (p) => !p.derived.sdos.length },
+  ],
+  coord: [
+    ...topCoord.map((name) => ({ id: name, label: name, full: `Coordinated by ${name}`, has: (p) => p.coordinator === name })),
+    { id: 'other', label: 'Other coordinators', full: `Coordinated by organisations leading fewer LFV projects`, has: (p) => !topCoord.includes(p.coordinator) },
+  ],
+}
+const anchors = computed(() => {
+  const defs = anchorDefs[layoutMode.value]
+  if (!defs) return []
+  const cx = W.value / 2, cy = H / 2, rx = W.value / 2 - 90, ry = H / 2 - 22
+  return defs.map((a, i) => {
+    const ang = -Math.PI / 2 + (i / defs.length) * 2 * Math.PI
+    const n = projects.filter(a.has).length
+    return { ...a, note: `${n} project${n === 1 ? '' : 's'}`, x: cx + rx * Math.cos(ang), y: cy + ry * Math.sin(ang), w: Math.max(52, a.label.length * 7 + 18) }
+  })
+})
+// mean of the project's anchors, pulled towards the centre so the anchor labels sit outside their cluster
+function anchorTarget(p) {
+  const hits = anchors.value.filter((a) => a.has(p))
+  const x = hits.reduce((s, a) => s + a.x, 0) / hits.length, y = hits.reduce((s, a) => s + a.y, 0) / hits.length
+  return { x: x + (W.value / 2 - x) * 0.36, y: y + (H / 2 - y) * 0.36 }
+}
 
 function applyLayout() {
   if (!sim) return
@@ -88,6 +143,18 @@ function applyLayout() {
       .force('charge', forceManyBody().strength(-160))
       .force('center', null)
     link.strength(0.15)
+  } else if (m === 'lanes') {
+    sim.force('x', forceX((d) => dateX(d.p.start)).strength(0.9))
+      .force('y', forceY((d) => laneY(d.p.theme)).strength(0.7))
+      .force('charge', forceManyBody().strength(-30))
+      .force('center', null)
+    link.strength(0)
+  } else if (m === 'sdo' || m === 'coord') {
+    sim.force('x', forceX((d) => anchorTarget(d.p).x).strength(0.3))
+      .force('y', forceY((d) => anchorTarget(d.p).y).strength(0.3))
+      .force('charge', forceManyBody().strength(-50))
+      .force('center', null)
+    link.strength(0)
   } else if (m === 'theme') {
     sim.force('x', forceX((d) => centreOf(d.p.theme).x).strength(0.35))
       .force('y', forceY((d) => centreOf(d.p.theme).y + 10).strength(0.35))
@@ -101,6 +168,7 @@ function applyLayout() {
       .force('center', forceCenter(W.value / 2, H / 2))
     link.strength(0.5)
   }
+  sim.force('collide', forceCollide((d) => d.r + (m === 'lanes' ? 6 : m === 'free' || m === 'year' ? 22 : 12)))
   sim.alpha(0.9).restart()
 }
 
@@ -199,6 +267,9 @@ onBeforeUnmount(() => { sim?.stop(); ro?.disconnect(); hideTooltip() })
 .seg button.active { background: var(--accent-soft); color: var(--text); font-weight: 600; }
 .guide line { stroke: var(--grid); }
 .guide text { font-size: 11px; fill: var(--text-3); }
+.anchors rect { fill: var(--surface-2); stroke: var(--border-strong); }
+.anchors text { font-size: 11px; font-weight: 700; fill: var(--text); }
+.guide .lane-sep { stroke: var(--border); }
 .guide .tlabel { font-size: 11.5px; font-weight: 600; fill: var(--text-2); }
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-bottom: 12px; }
 .check { display: inline-flex; gap: 6px; align-items: center; color: var(--text-2); cursor: pointer; }
