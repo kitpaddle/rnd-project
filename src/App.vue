@@ -75,7 +75,7 @@ main { flex: 1; }
 }
 .topbar-inner { max-width: 1240px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 24px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; flex: none; }
-.brand-mark { background: var(--accent); color: #fff; font-weight: 800; font-size: 0.8rem; padding: 4px 7px; border-radius: 6px; letter-spacing: 0.04em; }
+.brand-mark { background: #d9541a; color: #fff; font-weight: 800; font-size: 0.8rem; padding: 4px 7px; border-radius: 6px; letter-spacing: 0.04em; }
 .brand-text { font-weight: 650; font-size: 0.95rem; }
 .nav { display: flex; gap: 2px; flex: 1; overflow-x: auto; scrollbar-width: none; }
 .nav-link { padding: 6px 12px; border-radius: 8px; color: var(--text-2); font-size: 0.9rem; font-weight: 500; white-space: nowrap; text-decoration: none; }
