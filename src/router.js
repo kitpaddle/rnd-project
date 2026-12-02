@@ -9,6 +9,7 @@ const routes = [
   { path: '/network', name: 'Network', component: () => import('./views/NetworkPage.vue') },
   { path: '/funding', name: 'Funding', component: () => import('./views/FundingPage.vue') },
   { path: '/partners', name: 'Partners', component: () => import('./views/PartnersPage.vue') },
+  { path: '/guide', name: 'Guide', component: () => import('./views/GuidePage.vue') },
   { path: '/trl', name: 'Trl', component: () => import('./views/TrlPage.vue') },
   { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
@@ -16,5 +17,5 @@ const routes = [
 export default createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes,
-  scrollBehavior: (to, from, saved) => saved || { top: 0 },
+  scrollBehavior: (to, from, saved) => saved || (to.hash ? { el: to.hash, top: 72, behavior: from.path === to.path ? 'smooth' : 'auto' } : { top: 0 }),
 })

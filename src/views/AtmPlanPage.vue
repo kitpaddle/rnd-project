@@ -41,7 +41,7 @@
 
     <h2 class="section-title">The ten Strategic Deployment Objectives</h2>
     <p class="muted small">Solid border = official link (LFV contributed to a SESAR solution listed for the deployment action).
-      Dashed = assessed link (our judgement, reasoning on the project page).</p>
+      Dashed = assessed link (our judgement, reasoning on the project page). New to SDOs and Common Projects? See the <RouterLink to="/guide">guide</RouterLink>.</p>
     <section class="card sdo-list">
       <div v-for="s in sdos" :key="s.id" class="sdo">
         <div class="sdo-head">
@@ -62,7 +62,7 @@
         </div>
         <div v-if="s.actions.some((a) => !contributors[a.id])" class="anone tiny muted">
           No LFV project yet:
-          <span v-for="(a, i) in s.actions.filter((a) => !contributors[a.id])" :key="a.id" :title="t(a.text)" class="aid">{{ a.id }}{{ i < s.actions.filter((a) => !contributors[a.id]).length - 1 ? ',' : '' }}</span>
+          <RouterLink v-for="a in s.actions.filter((a) => !contributors[a.id])" :key="a.id" :to="`/guide#da-${a.id.replace('.', '-')}`" class="aid" :title="t(a.text)">{{ a.id }}</RouterLink>
         </div>
       </div>
     </section>
@@ -185,7 +185,7 @@ svg { display: block; font-family: var(--font); }
 .arow { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 14px; align-items: start; padding: 4px 0 4px 12px; }
 .atext { color: var(--text-2); }
 .anone { padding-left: 12px; }
-.aid { margin-left: 4px; cursor: help; text-decoration: underline dotted; }
+.aid { margin-left: 6px; }
 @media (max-width: 760px) { .arow { grid-template-columns: 1fr; gap: 4px; } }
 .pchip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; border: 1.5px solid var(--border-strong); color: var(--text); text-decoration: none; }
 .pchip.assessed { border-style: dashed; color: var(--text-2); }
