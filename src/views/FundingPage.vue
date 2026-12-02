@@ -20,7 +20,7 @@
 
       </div>
       <ColorLens />
-      <p class="small muted">Circle area = EU funding to LFV. {{ missing.length }} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({{ missing.map((p) => p.acronym).join(', ') }}).</p>
+      <p class="small muted">Circle area = EU funding for the whole project. {{ missing.length }} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({{ missing.map((p) => p.acronym).join(', ') }}).</p>
       <div ref="wrap" class="sc-wrap">
         <svg :width="W" :height="H" role="img" aria-label="Scatter plot of project EU funding against LFV share">
           <g class="axis">
@@ -37,7 +37,7 @@
           </g>
           <g v-for="p in plotted" :key="p.id" class="pt" :class="{ dim: hover && hover !== p.id }"
             @mouseenter="(e) => enter(e, p)" @mousemove="moveTooltip" @mouseleave="leave" @click="$router.push(`/project/${p.id}`)">
-            <circle :cx="x(p.ecMax)" :cy="y(p.lfvShare)" :r="r(p.lfvEc)" :fill="markColor(p)" :class="{ off: isDimmed(p) }" />
+            <circle :cx="x(p.ecMax)" :cy="y(p.lfvShare)" :r="r(p.ecMax)" :fill="markColor(p)" :class="{ off: isDimmed(p) }" />
             <text v-if="labelPos[p.id]" :x="labelPos[p.id].x" :y="labelPos[p.id].y" :text-anchor="labelPos[p.id].anchor" class="plabel">{{ p.acronym }}</text>
           </g>
         </svg>
@@ -87,7 +87,8 @@ import ColorLens from '../components/ColorLens.vue'
 import { money, pct, years, period } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
-const plotted = projects.filter((p) => p.lfvShare).sort((a, b) => b.lfvEc - a.lfvEc)
+// biggest circles first so smaller ones are drawn on top
+const plotted = projects.filter((p) => p.lfvShare).sort((a, b) => b.ecMax - a.ecMax)
 const missing = projects.filter((p) => !p.lfvEc)
 const totalProject = projects.reduce((s, p) => s + (p.ecMax || 0), 0)
 const shares = plotted.map((p) => p.lfvShare).sort((a, b) => a - b)
@@ -97,7 +98,7 @@ const top = plotted.reduce((a, b) => (b.lfvShare > a.lfvShare ? b : a))
 // label the projects that matter most for LFV: biggest shares and biggest amounts
 const labelled = new Set([
   ...[...plotted].sort((a, b) => b.lfvShare - a.lfvShare).slice(0, 7),
-  ...plotted.slice(0, 6),
+  ...[...plotted].sort((a, b) => b.lfvEc - a.lfvEc).slice(0, 6),
 ].map((p) => p.id))
 
 const wrap = ref(null)
@@ -108,7 +109,7 @@ const xDomain = [Math.min(...plotted.map((p) => p.ecMax)) * 0.8, Math.max(...plo
 const yMax = Math.ceil((top.lfvShare + 0.02) * 20) / 20
 const xs = computed(() => scaleLog().domain(xDomain).range([M.l, W.value - M.r]))
 const ys = scaleLinear().domain([0, yMax]).range([H - M.b, M.t])
-const rs = scaleSqrt().domain([0, Math.max(...plotted.map((p) => p.lfvEc))]).range([3, 22])
+const rs = scaleSqrt().domain([0, Math.max(...plotted.map((p) => p.ecMax))]).range([3, 22])
 const x = (v) => xs.value(v)
 const y = (v) => ys(v)
 const r = (v) => rs(v)
@@ -120,7 +121,7 @@ const labelPos = computed(() => {
   const placed = [], out = {}
   const ids = plotted.filter((p) => labelled.has(p.id)).sort((a, b) => b.lfvShare - a.lfvShare)
   for (const p of ids) {
-    const cx = x(p.ecMax), cy = y(p.lfvShare), rr = r(p.lfvEc), w = p.acronym.length * 6.6
+    const cx = x(p.ecMax), cy = y(p.lfvShare), rr = r(p.ecMax), w = p.acronym.length * 6.6
     const opts = [
       { x: cx + rr + 4, y: cy + 4, anchor: 'start', box: [cx + rr + 4, cy - 7, w, 13] },
       { x: cx - rr - 4, y: cy + 4, anchor: 'end', box: [cx - rr - 4 - w, cy - 7, w, 13] },

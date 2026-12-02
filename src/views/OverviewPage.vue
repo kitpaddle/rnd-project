@@ -40,12 +40,6 @@
         </button>
       </div>
       <div class="filter-row chips">
-        <span class="flabel tiny muted">Topic</span>
-        <button v-for="f in usedFlagships" :key="f.id" class="chip" :class="{ active: fl.includes(f.id) }" @click="toggle(fl, f.id)">
-          {{ t(f.name) }}
-        </button>
-      </div>
-      <div class="filter-row chips">
         <span class="flabel tiny muted">Programme</span>
         <button v-for="g in programmeGroups" :key="g.id" class="chip" :class="{ active: grp.includes(g.id) }" @click="toggle(grp, g.id)">{{ g.short }}</button>
         <span class="flabel tiny muted sep">Status</span>
@@ -66,21 +60,19 @@
 <script setup>
 import { ref, computed, reactive } from 'vue'
 import ProjectCard from '../components/ProjectCard.vue'
-import { projects, flagships, sdos, themes, themeColor, programmeGroups, stats, t } from '../lib/data.js'
+import { projects, sdos, themes, themeColor, programmeGroups, stats, t } from '../lib/data.js'
 import { money, statusLabel } from '../lib/format.js'
 
 const q = ref('')
 const sdo = ref('')
 const th_ = reactive([])
 const sort = ref('new')
-const fl = reactive([])
 const grp = reactive([])
 const st = reactive([])
 
-const usedFlagships = flagships.filter((f) => projects.some((p) => p.flagships.includes(f.id)))
 const toggle = (arr, v) => { const i = arr.indexOf(v); i >= 0 ? arr.splice(i, 1) : arr.push(v) }
-const anyFilter = computed(() => q.value || th_.length || sdo.value || fl.length || grp.length || st.length)
-const clear = () => { q.value = ''; th_.splice(0); sdo.value = ''; fl.splice(0); grp.splice(0); st.splice(0) }
+const anyFilter = computed(() => q.value || th_.length || sdo.value || grp.length || st.length)
+const clear = () => { q.value = ''; th_.splice(0); sdo.value = ''; grp.splice(0); st.splice(0) }
 
 const haystack = Object.fromEntries(projects.map((p) => [p.id, [
   p.acronym, p.titleText, p.summaryShort, t(p.description?.long), t(p.lfv_role), p.programme,
@@ -93,7 +85,6 @@ const list = computed(() => {
     (!needle || haystack[p.id].includes(needle)) &&
     (!th_.length || th_.includes(p.theme)) &&
     (!sdo.value || p.derived.sdos.includes(sdo.value)) &&
-    (!fl.length || p.flagships.some((f) => fl.includes(f))) &&
     (!grp.length || grp.includes(p.group)) &&
     (!st.length || st.includes(p.status)))
   const by = {

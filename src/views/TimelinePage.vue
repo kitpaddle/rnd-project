@@ -9,8 +9,8 @@
 
     <div class="toolbar">
       <div class="seg" role="group" aria-label="Group by">
-        <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">Group by theme</button>
         <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">Group by programme</button>
+        <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">Group by theme</button>
       </div>
     </div>
     <ColorLens>
@@ -83,7 +83,7 @@ import { period, money } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const router = useRouter()
-const mode = ref('theme')
+const mode = ref('programme')
 const wrap = ref(null)
 const W = ref(1100)
 const LABEL_W = 150
