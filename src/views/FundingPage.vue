@@ -148,7 +148,7 @@ const cols = [
   { key: 'lfvEc', label: 'EU funding, LFV', num: true },
   { key: 'lfvShare', label: 'LFV share', num: true },
 ]
-const sortKey = ref('lfvShare')
+const sortKey = ref('ecMax')
 const sortDir = ref(-1)
 const setSort = (k) => { if (sortKey.value === k) sortDir.value *= -1; else { sortKey.value = k; sortDir.value = k === 'acronym' ? 1 : -1 } }
 const rows = computed(() => [...euProjects].sort((a, b) => {
