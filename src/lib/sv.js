@@ -261,4 +261,18 @@ export default {
   "Vinnova – test beds for societal challenges": "Vinnova – testbäddar för samhällsutmaningar",
   Total: 'Totalt',
   Main: 'Huvudmeny',
+  // funding views
+  "Size vs. share": "Storlek mot andel",
+  "Over time": "Över tid",
+  "Top projects": "Största projekten",
+  "EU funding to LFV per year": "EU-finansiering till LFV per år",
+  "EU funding to LFV by theme": "EU-finansiering till LFV per tema",
+  "EU funding to LFV by programme": "EU-finansiering till LFV per program",
+  "Projects with the most EU funding to LFV": "Projekt med mest EU-finansiering till LFV",
+  "EU funding to LFV per year, by theme": "EU-finansiering till LFV per år, per tema",
+  "avg. share {p}": "snittandel {p}",
+  "Each project's EU funding to LFV is spread evenly over its duration and stacked by theme. Years after the current year are planned funding of ongoing projects (lighter).": "Varje projekts EU-finansiering till LFV är jämnt fördelad över projektets löptid och staplad per tema. År efter innevarande år är planerad finansiering för pågående projekt (ljusare).",
+  "Total EU funding to LFV per theme, with the number of EU projects. Use Highlight theme to pick out themes.": "Total EU-finansiering till LFV per tema, med antalet EU-projekt. Använd Markera tema för att lyfta fram teman.",
+  "Total EU funding to LFV per programme, with the number of projects and LFV's average share of each project's EU funding. Trafikverket-funded projects have no EU figures and are not included.": "Total EU-finansiering till LFV per program, med antalet projekt och LFV:s genomsnittliga andel av projektens EU-finansiering. Projekt finansierade av Trafikverket har inga EU-siffror och ingår inte.",
+  "The 15 projects with the largest EU funding to LFV. Click a bar to open the project.": "De 15 projekt som har störst EU-finansiering till LFV. Klicka på en stapel för att öppna projektet.",
 }

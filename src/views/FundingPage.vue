@@ -5,13 +5,44 @@
 
     <section class="card pad">
       <div class="head-row">
-        <h2>{{ L("Project size vs. LFV's share") }}</h2>
-
+        <h2>{{ L(viewTitle) }}</h2>
+        <div class="seg" role="group" :aria-label="L('Chart')">
+          <button v-for="v in views" :key="v.id" :class="{ active: view === v.id }" @click="view = v.id">{{ L(v.label) }}</button>
+        </div>
       </div>
-      <ColorLens />
-      <p class="small muted">{{ L('Circle area = EU funding for the whole project. {n} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({list}).', { n: missing.length, list: missing.map((p) => p.acronym).join(', ') }) }}</p>
+      <ColorLens v-if="view !== 'programme'" />
+      <p v-if="view === 'scatter'" class="small muted">{{ L('Circle area = EU funding for the whole project. {n} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({list}).', { n: missing.length, list: missing.map((p) => p.acronym).join(', ') }) }}</p>
+      <p v-else class="small muted">{{ L(viewNote) }}</p>
       <div ref="wrap" class="sc-wrap">
-        <svg :width="W" :height="H" role="img" :aria-label="L('Scatter plot of project EU funding against LFV share')">
+        <!-- over time: stacked bars per year, by theme -->
+        <svg v-if="view === 'time'" :width="W" :height="TH" role="img" :aria-label="L('EU funding to LFV per year, by theme')">
+          <g class="axis">
+            <g v-for="v in timeTicks" :key="'t' + v">
+              <line :x1="TM.l" :x2="W - TM.r" :y1="ty(v)" :y2="ty(v)" />
+              <text :x="TM.l - 8" :y="ty(v) + 4" text-anchor="end">{{ money(v) }}</text>
+            </g>
+            <text v-for="b in timeBars" :key="'yl' + b.year" :x="tx(b.year) + tbw / 2" :y="TH - TM.b + 16" text-anchor="middle">{{ b.year }}</text>
+          </g>
+          <g v-for="b in timeBars" :key="b.year" :class="{ future: b.future }">
+            <rect v-for="sg in b.segs" :key="sg.theme" class="seg-rect" :x="tx(b.year)" :y="ty(sg.y1)" :width="tbw" :height="Math.max(0, ty(sg.y0) - ty(sg.y1))"
+              :fill="themeFill(sg.theme)" :rx="sg.top ? 3 : 0"
+              @mouseenter="(e) => showTooltip(e, `${b.year} · ${t(themeById[sg.theme].short || themeById[sg.theme].name)}`, [money(sg.value), sg.names], themeColor(sg.theme))"
+              @mousemove="moveTooltip" @mouseleave="hideTooltip" />
+            <text :x="tx(b.year) + tbw / 2" :y="ty(b.total) - 6" text-anchor="middle" class="blabel">{{ money(b.total) }}</text>
+          </g>
+        </svg>
+        <!-- horizontal bars: by theme / by programme / top projects -->
+        <svg v-else-if="view !== 'scatter'" :width="W" :height="hbarsH" role="img" :aria-label="L(viewTitle)">
+          <g v-for="(b, i) in hbars" :key="b.key" class="hb" :class="{ link: b.to }" :transform="`translate(0,${HM.t + i * HROW})`"
+            @mouseenter="(e) => showTooltip(e, b.label, b.tip, b.color)" @mousemove="moveTooltip" @mouseleave="hideTooltip"
+            @click="b.to && $router.push(b.to)">
+            <rect x="0" :width="W" :height="HROW" class="hb-hit" />
+            <text :x="HM.l - 10" :y="HROW / 2 + 4" text-anchor="end" class="hb-name">{{ b.label }}</text>
+            <rect :x="HM.l" :y="(HROW - HBAR) / 2" :width="Math.max(2, hx(b.value) - HM.l)" :height="HBAR" rx="3" :fill="b.fill" />
+            <text :x="hx(b.value) + 8" :y="HROW / 2 + 4" class="hb-val">{{ money(b.value) }}<tspan class="hb-sub" dx="6">{{ b.sub }}</tspan></text>
+          </g>
+        </svg>
+        <svg v-else :width="W" :height="H" role="img" :aria-label="L('Scatter plot of project EU funding against LFV share')">
           <g class="axis">
             <g v-for="v in xTicks" :key="'x' + v">
               <line :x1="x(v)" :x2="x(v)" :y1="M.t" :y2="H - M.b" />
@@ -73,7 +104,9 @@ const INTRO = `How big each project was, and how big LFV's part of it was. Proje
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { scaleLog, scaleLinear, scaleSqrt } from 'd3'
-import { projects, programmeGroupById, stats } from '../lib/data.js'
+import { projects, programmeGroups, programmeGroupById, stats, themes, themeById, themeColor, t } from '../lib/data.js'
+import { lens } from '../lib/lens.js'
+import { TODAY } from '../lib/data.js'
 import { markColor, isDimmed } from '../lib/lens.js'
 import ColorLens from '../components/ColorLens.vue'
 import { money, pct, years, period } from '../lib/format.js'
@@ -154,6 +187,92 @@ const rows = computed(() => [...euProjects].sort((a, b) => {
   return (typeof va === 'string' ? va.localeCompare(vb) : va - vb) * sortDir.value
 }))
 
+// ---------- view toggle ----------
+const views = [
+  { id: 'scatter', label: 'Size vs. share', title: "Project size vs. LFV's share" },
+  { id: 'time', label: 'Over time', title: 'EU funding to LFV per year', note: `Each project's EU funding to LFV is spread evenly over its duration and stacked by theme. Years after the current year are planned funding of ongoing projects (lighter).` },
+  { id: 'theme', label: 'By theme', title: 'EU funding to LFV by theme', note: `Total EU funding to LFV per theme, with the number of EU projects. Use Highlight theme to pick out themes.` },
+  { id: 'programme', label: 'By programme', title: 'EU funding to LFV by programme', note: `Total EU funding to LFV per programme, with the number of projects and LFV's average share of each project's EU funding. Trafikverket-funded projects have no EU figures and are not included.` },
+  { id: 'top', label: 'Top projects', title: 'Projects with the most EU funding to LFV', note: `The 15 projects with the largest EU funding to LFV. Click a bar to open the project.` },
+]
+const view = ref('scatter')
+const viewDef = computed(() => views.find((v) => v.id === view.value))
+const viewTitle = computed(() => viewDef.value.title)
+const viewNote = computed(() => viewDef.value.note ?? '')
+const themeFill = (id) => (lens.themes.length && !lens.themes.includes(id) ? 'var(--off)' : themeColor(id))
+const withLfv = euProjects.filter((p) => p.lfvEc)
+const nProj = (n) => (n === 1 ? L('1 project') : L('{n} projects', { n }))
+
+const TODAY_YEAR = TODAY.getFullYear()
+// over time: spread each project's LFV funding over its days, per calendar year
+const timeData = (() => {
+  const by = {}
+  for (const p of withLfv) {
+    const s = p.start.getTime(), e = (p.end ?? p.start).getTime(), span = Math.max(1, e - s)
+    for (let yv = p.start.getFullYear(); yv <= (p.end ?? p.start).getFullYear(); yv++) {
+      const a = Math.max(s, Date.UTC(yv, 0, 1)), b = Math.min(e, Date.UTC(yv + 1, 0, 1))
+      if (b <= a) continue
+      const v = p.lfvEc * (b - a) / span
+      const row = (by[yv] ??= {})
+      const cell = (row[p.theme] ??= { value: 0, ps: [] })
+      cell.value += v; cell.ps.push(p.acronym)
+    }
+  }
+  const years = Object.keys(by).map(Number).sort((a, b) => a - b)
+  return years.map((yv) => {
+    let acc = 0
+    const segs = themes.filter((th) => by[yv][th.id]).map((th) => {
+      const c = by[yv][th.id]; const y0 = acc; acc += c.value
+      return { theme: th.id, value: c.value, y0, y1: acc, names: c.ps.join(', ') }
+    })
+    if (segs.length) segs[segs.length - 1].top = true
+    return { year: yv, total: acc, segs, future: yv > TODAY_YEAR }
+  })
+})()
+const TH = 420
+const TM = { t: 24, r: 16, b: 30, l: 64 }
+const timeBars = timeData
+const tMax = Math.max(...timeData.map((b) => b.total))
+const tys = scaleLinear().domain([0, tMax * 1.08]).range([TH - TM.b, TM.t]).nice()
+const ty = (v) => tys(v)
+const timeTicks = tys.ticks(5)
+const tstep = computed(() => (W.value - TM.l - TM.r) / timeData.length)
+const tbw = computed(() => Math.max(8, tstep.value - 10))
+const tx = (yv) => TM.l + (yv - timeData[0].year) * tstep.value + 5
+
+// horizontal bar views
+const HROW = 30, HBAR = 16
+const HM = { t: 4, l: 190, r: 210 }
+const hbars = computed(() => {
+  if (view.value === 'theme') {
+    return themes.map((th) => {
+      const ps = withLfv.filter((p) => p.theme === th.id)
+      const value = ps.reduce((s2, p) => s2 + p.lfvEc, 0)
+      return { key: th.id, label: t(th.short) || t(th.name), value, fill: themeFill(th.id), color: themeColor(th.id), sub: nProj(ps.length),
+        tip: [`${money(value)} ${L('to LFV')}`, nProj(ps.length), ps.sort((a, b) => b.lfvEc - a.lfvEc).slice(0, 6).map((p) => p.acronym).join(', ')] }
+    }).filter((b) => b.value).sort((a, b) => b.value - a.value)
+  }
+  if (view.value === 'programme') {
+    return programmeGroups.filter((g) => g.id !== 'trv').map((g) => {
+      const ps = withLfv.filter((p) => p.group === g.id)
+      const value = ps.reduce((s2, p) => s2 + p.lfvEc, 0)
+      const shares = ps.filter((p) => p.lfvShare).map((p) => p.lfvShare)
+      const avg = shares.length ? shares.reduce((a, b) => a + b, 0) / shares.length : null
+      const sub = `${nProj(ps.length)} · ${L('avg. share {p}', { p: pct(avg) })}`
+      return { key: g.id, label: g.label, value, fill: 'var(--accent)', color: 'var(--accent)', sub, tip: [`${money(value)} ${L('to LFV')}`, sub] }
+    }).filter((b) => b.value).sort((a, b) => b.value - a.value)
+  }
+  if (view.value === 'top') {
+    return [...withLfv].sort((a, b) => b.lfvEc - a.lfvEc).slice(0, 15).map((p) => ({
+      key: p.id, label: p.acronym, value: p.lfvEc, fill: markColor(p), color: themeColor(p.theme), sub: pct(p.lfvShare), to: `/project/${p.id}`,
+      tip: [p.titleText, period(p), `${L('To LFV')} ${money(p.lfvEc)} (${pct(p.lfvShare)})`, `${L('Project EU funding')} ${money(p.ecMax)}`] }))
+  }
+  return []
+})
+const hbarsH = computed(() => HM.t * 2 + hbars.value.length * HROW)
+const hMax = computed(() => Math.max(1, ...hbars.value.map((b) => b.value)))
+const hx = (v) => HM.l + (v / hMax.value) * (W.value - HM.l - HM.r)
+
 let ro
 onMounted(() => {
   ro = new ResizeObserver(([e]) => { W.value = Math.max(640, Math.floor(e.contentRect.width)) })
@@ -184,6 +303,19 @@ svg { display: block; font-family: var(--font); }
 .pt.dim { opacity: 0.25; }
 .pt circle.off { fill-opacity: 0.5; }
 .plabel { font-size: 11px; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); flex-wrap: wrap; }
+.seg button { border: none; background: none; padding: 6px 12px; cursor: pointer; color: var(--text-2); font-size: 0.85rem; }
+.seg button.active { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.seg-rect { stroke: var(--surface); stroke-width: 2; }
+.seg-rect:hover { stroke: var(--text); }
+.future .seg-rect { opacity: 0.45; }
+.blabel { font-size: 10.5px; fill: var(--text-2); }
+.hb-hit { fill: transparent; }
+.hb:hover .hb-hit { fill: var(--surface-2); }
+.hb.link { cursor: pointer; }
+.hb-name { font-size: 12px; fill: var(--text); }
+.hb-val { font-size: 12px; fill: var(--text); font-variant-numeric: tabular-nums; }
+.hb-sub { fill: var(--text-3); font-size: 11px; }
 .tbl-wrap { overflow-x: auto; }
 .tbl { width: 100%; border-collapse: collapse; }
 .tbl th, .tbl td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; white-space: nowrap; }
