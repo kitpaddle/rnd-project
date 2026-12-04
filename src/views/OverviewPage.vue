@@ -102,12 +102,15 @@ const list = computed(() => {
 </script>
 
 <style scoped>
-.hero { display: grid; gap: 12px; margin-bottom: 18px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 40px; align-items: center; margin-bottom: 18px; }
 .lead { color: var(--text-2); font-size: 1.05rem; max-width: 780px; margin: 8px 0 0; }
-.stats { display: flex; flex-wrap: wrap; gap: 4px 0; color: var(--text-2); }
-.stats > span { padding: 0 14px; border-left: 1px solid var(--border); }
-.stats > span:first-child { padding-left: 0; border-left: none; }
-.stats strong { color: var(--text); font-weight: 700; }
+.stats { display: grid; gap: 3px; color: var(--text-2); padding-left: 20px; border-left: 2px solid var(--border); white-space: nowrap; }
+.stats strong { color: var(--text); font-weight: 700; display: inline-block; min-width: 74px; }
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; }
+  .stats { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-left: 0; border-left: none; white-space: normal; }
+  .stats strong { min-width: 0; }
+}
 .filters { padding: 12px 14px; display: grid; gap: 8px; margin-bottom: 12px; }
 .filter-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .search { flex: 1 1 220px; }
