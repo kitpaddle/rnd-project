@@ -6,11 +6,13 @@
     <section class="card pad">
       <div class="head-row">
         <h2>{{ L(viewTitle) }}</h2>
+      </div>
+      <div class="toolbar">
         <div class="seg" role="group" :aria-label="L('Chart')">
           <button v-for="v in views" :key="v.id" :class="{ active: view === v.id }" @click="view = v.id">{{ L(v.label) }}</button>
         </div>
+        <ColorLens v-if="view !== 'programme'" class="inline" />
       </div>
-      <ColorLens v-if="view !== 'programme'" />
       <p v-if="view === 'scatter'" class="small muted">{{ L('Circle area = EU funding for the whole project. {n} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({list}).', { n: missing.length, list: missing.map((p) => p.acronym).join(', ') }) }}</p>
       <p v-else class="small muted">{{ L(viewNote) }}</p>
       <div ref="wrap" class="sc-wrap">
@@ -189,13 +191,13 @@ const rows = computed(() => [...euProjects].sort((a, b) => {
 
 // ---------- view toggle ----------
 const views = [
-  { id: 'scatter', label: 'Size vs. share', title: "Project size vs. LFV's share" },
   { id: 'time', label: 'Over time', title: 'EU funding to LFV per year', note: `Each project's EU funding to LFV is spread evenly over its duration and stacked by theme. Years after the current year are planned funding of ongoing projects (lighter).` },
+  { id: 'scatter', label: 'Size vs. share', title: "Project size vs. LFV's share" },
   { id: 'theme', label: 'By theme', title: 'EU funding to LFV by theme', note: `Total EU funding to LFV per theme, with the number of EU projects. Use Highlight theme to pick out themes.` },
   { id: 'programme', label: 'By programme', title: 'EU funding to LFV by programme', note: `Total EU funding to LFV per programme, with the number of projects and LFV's average share of each project's EU funding. Trafikverket-funded projects have no EU figures and are not included.` },
   { id: 'top', label: 'Top projects', title: 'Projects with the most EU funding to LFV', note: `The 15 projects with the largest EU funding to LFV. Click a bar to open the project.` },
 ]
-const view = ref('scatter')
+const view = ref('time')
 const viewDef = computed(() => views.find((v) => v.id === view.value))
 const viewTitle = computed(() => viewDef.value.title)
 const viewNote = computed(() => viewDef.value.note ?? '')
@@ -303,6 +305,7 @@ svg { display: block; font-family: var(--font); }
 .pt.dim { opacity: 0.25; }
 .pt circle.off { fill-opacity: 0.5; }
 .plabel { font-size: 11px; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); flex-wrap: wrap; }
 .seg button { border: none; background: none; padding: 6px 12px; cursor: pointer; color: var(--text-2); font-size: 0.85rem; }
 .seg button.active { background: var(--accent-soft); color: var(--text); font-weight: 600; }
