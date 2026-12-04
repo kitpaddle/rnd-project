@@ -1,11 +1,8 @@
 <template>
   <div class="page">
-    <header class="page-head">
-      <h1>Timeline</h1>
-      <p>Every project as a bar over time. Arrows show how projects built on each other – from SESAR 2020 Wave 1 through
+    <PageHead title="Timeline" :stats="headStats">Every project as a bar over time. Arrows show how projects built on each other – from SESAR 2020 Wave 1 through
         to SESAR 3. Hover a project to highlight its predecessors and successors; click to open it.
-        Links come from the projects' own documents (OSEDs, plans, reports); predecessors outside LFV's portfolio are named in grey.</p>
-    </header>
+        Links come from the projects' own documents (OSEDs, plans, reports); predecessors outside LFV's portfolio are named in grey.</PageHead>
 
     <div class="toolbar">
       <div class="seg" role="group" aria-label="Group by">
@@ -73,6 +70,7 @@
 </template>
 
 <script setup>
+import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
 import { scaleTime, timeYear } from 'd3'
@@ -169,6 +167,18 @@ onMounted(() => {
   ro.observe(wrap.value)
 })
 onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
+
+// key figures shown top right
+const headStats = (() => {
+  const ys = projects.flatMap((p) => [p.start, p.end]).filter(Boolean).map((d) => d.getFullYear())
+  const ext = new Set(projects.flatMap((p) => p.externalPredecessors))
+  return [
+    { num: projects.length, label: 'projects' },
+    { num: `${Math.min(...ys)}–${Math.max(...ys)}`, label: 'period covered' },
+    { num: lineageEdges.length, label: '"builds on" links' },
+    { num: ext.size, label: 'predecessors outside LFV' },
+  ]
+})()
 </script>
 
 <style scoped>

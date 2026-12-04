@@ -1,18 +1,9 @@
 <template>
   <div class="page">
-    <header class="page-head">
-      <h1>Funding</h1>
-      <p>How big each project was, and how big LFV's part of it was. Project size is the EU funding for the whole project
+    <PageHead title="Funding" :stats="headStats">How big each project was, and how big LFV's part of it was. Project size is the EU funding for the whole project
         (comparable across all programmes); LFV's share is the EU funding to LFV divided by that. Large projects are to the right;
-        projects where LFV had a large role are high up.</p>
-    </header>
+        projects where LFV had a large role are high up.</PageHead>
 
-    <section class="tiles">
-      <div class="tile card"><div class="tile-num">{{ money(totalProject) }}</div><div class="tile-lbl">EU funding for all {{ euProjects.length }} EU projects</div></div>
-      <div class="tile card"><div class="tile-num">{{ money(stats.lfvEc) }}</div><div class="tile-lbl">of which to LFV ({{ pct(stats.lfvEc / totalProject) }})</div></div>
-      <div class="tile card"><div class="tile-num">{{ pct(median) }}</div><div class="tile-lbl">median LFV share per project</div></div>
-      <div class="tile card"><div class="tile-num">{{ top.acronym }}</div><div class="tile-lbl">largest LFV share ({{ pct(top.lfvShare) }})</div></div>
-    </section>
 
     <section class="card pad">
       <div class="head-row">
@@ -81,6 +72,7 @@
 </template>
 
 <script setup>
+import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { scaleLog, scaleLinear, scaleSqrt } from 'd3'
 import { projects, programmeGroupById, stats } from '../lib/data.js'
@@ -170,13 +162,18 @@ onMounted(() => {
   ro.observe(wrap.value)
 })
 onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
+
+// key figures shown top right
+const headStats = [
+  { num: money(totalProject), label: `EU funding, ${euProjects.length} EU projects` },
+  { num: money(stats.lfvEc), label: `to LFV (${pct(stats.lfvEc / totalProject)})` },
+  { num: pct(median), label: 'median LFV share per project' },
+  { num: top.acronym, label: `largest LFV share (${pct(top.lfvShare)})` },
+  { num: cofunded.length, label: 'also co-funded by Trafikverket' },
+]
 </script>
 
 <style scoped>
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
-.tile { padding: 14px 16px; }
-.tile-num { font-size: 1.5rem; font-weight: 750; letter-spacing: -0.02em; }
-.tile-lbl { color: var(--text-2); font-size: 0.82rem; }
 .pad { padding: 16px 18px; margin-bottom: 18px; }
 .head-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .sc-wrap { overflow-x: auto; }
@@ -201,5 +198,4 @@ svg { display: block; font-family: var(--font); }
 .share-cell { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
 .sbar { width: 80px; height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; display: inline-block; }
 .sbar span { display: block; height: 100%; background: var(--accent); }
-@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
 </style>

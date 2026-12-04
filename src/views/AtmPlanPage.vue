@@ -1,11 +1,8 @@
 <template>
   <div class="page">
-    <header class="page-head">
-      <h1>From research to the ATM Master Plan</h1>
-      <p>How LFV's research themes flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be
+    <PageHead title="From research to the ATM Master Plan" :stats="headStats">How LFV's research themes flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be
         deployed by 2035) and on into the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040). Flow width = number of
-        projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.</p>
-    </header>
+        projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.</PageHead>
 
     <section class="card sankey-card">
       <div class="cols tiny muted"><span>Theme</span><span>Strategic Deployment Objective</span><span>Common Project 2 (proposal)</span></div>
@@ -70,6 +67,7 @@
 </template>
 
 <script setup>
+import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
 import { projects, sdos, sdoById, themes, themeById, cp2Functionalities, themeColor, t } from '../lib/data.js'
@@ -155,6 +153,20 @@ onMounted(() => {
   ro.observe(wrap.value)
 })
 onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
+
+// key figures shown top right
+const headStats = (() => {
+  const links = projects.flatMap((p) => p.derived.sdo_links)
+  const sdoSet = new Set(projects.flatMap((p) => p.derived.sdos))
+  const cp2Subs = cp2Functionalities.flatMap((f) => f.sub)
+  const cp2Hit = new Set(projects.flatMap((p) => p.derived.cp2.map((c) => c.id)))
+  return [
+    { num: `${sdoSet.size}/${sdos.length}`, label: 'SDOs addressed' },
+    { num: projects.filter((p) => p.derived.sdos.length).length, label: 'projects linked to an SDO' },
+    { num: `${links.filter((l) => l.basis === 'official').length} / ${links.filter((l) => l.basis === 'assessed').length}`, label: 'official / assessed links', title: 'Project–SDO action links: official (via SESAR solutions) and assessed' },
+    { num: `${cp2Hit.size}/${cp2Subs.length}`, label: 'CP2 sub-functionalities reached' },
+  ]
+})()
 </script>
 
 <style scoped>

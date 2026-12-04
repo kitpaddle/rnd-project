@@ -1,10 +1,7 @@
 <template>
   <div class="page">
-    <header class="page-head">
-      <h1>Technology readiness</h1>
-      <p>How mature the concepts were when LFV's projects started and finished, on the Technology Readiness Level scale (TRL 1 = basic
-        principles, 6 = validated in a relevant environment, 8–9 = ready for and proven in operations).</p>
-    </header>
+    <PageHead title="Technology readiness" :stats="headStats">How mature the concepts were when LFV's projects started and finished, on the Technology Readiness Level scale (TRL 1 = basic
+        principles, 6 = validated in a relevant environment, 8–9 = ready for and proven in operations).</PageHead>
 
     <section class="card pad">
       <div class="head-row">
@@ -73,6 +70,7 @@
 </template>
 
 <script setup>
+import PageHead from '../components/PageHead.vue'
 import { ref, computed, onBeforeUnmount } from 'vue'
 import { projects, usedFlagships as usedFl, programmeGroups, themes, themeColor, t } from '../lib/data.js'
 import { markColor } from '../lib/lens.js'
@@ -113,6 +111,18 @@ const sorted = computed(() => {
   return [...projects].sort(by)
 })
 onBeforeUnmount(hideTooltip)
+
+// key figures shown top right
+const headStats = (() => {
+  const ends = projects.map((p) => p.trl.end).sort((a, b) => a - b)
+  const gain = projects.reduce((s, p) => s + (p.trl.end - p.trl.start), 0) / projects.length
+  return [
+    { num: projects.length, label: 'projects' },
+    { num: ends[Math.floor(ends.length / 2)], label: 'median TRL at the end' },
+    { num: projects.filter((p) => p.trl.end >= 6).length, label: 'ended at TRL 6 or higher' },
+    { num: '+' + gain.toFixed(1), label: 'average TRL gain per project' },
+  ]
+})()
 </script>
 
 <style scoped>

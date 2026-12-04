@@ -1,21 +1,9 @@
 <template>
   <div class="page">
-    <section class="hero">
-      <div>
-        <h1>LFV in European ATM research</h1>
-        <p class="lead">
-          What LFV has researched in SESAR, Horizon and Trafikverket-funded projects since 2016, how the projects have built on each other,
-          and how they connect to the European ATM Master Plan and the coming Common Project 2.
-        </p>
-      </div>
-      <div class="stats small">
-        <span><strong>{{ stats.count }}</strong> research projects</span>
-        <span><strong>{{ money(stats.lfvEc) }}</strong> EU funding to LFV</span>
-        <span><strong>{{ stats.firstYear }}–{{ stats.lastYear }}</strong> · {{ stats.completed }} completed, {{ stats.ongoing }} ongoing</span>
-        <span><strong>{{ stats.sdosCovered }}/10</strong> Master Plan objectives addressed</span>
-        <span><strong>{{ stats.partners }}</strong> partner organisations</span>
-      </div>
-    </section>
+    <PageHead title="LFV in European ATM research" :stats="headStats">
+      What LFV has researched in SESAR, Horizon and Trafikverket-funded projects since 2016, how the projects have built on each other,
+      and how they connect to the European ATM Master Plan and the coming Common Project 2.
+    </PageHead>
 
     <section class="filters card">
       <div class="filter-row">
@@ -60,6 +48,7 @@
 import { ref, computed } from 'vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import MultiSelect from '../components/MultiSelect.vue'
+import PageHead from '../components/PageHead.vue'
 import { projects, sdos, themes, themeById, themeColor, programmeGroups, programmeGroupById, stats, t } from '../lib/data.js'
 import { money, statusLabel } from '../lib/format.js'
 
@@ -70,6 +59,13 @@ const sort = ref('new')
 const grp = ref([])
 const st = ref('')
 
+const headStats = [
+  { num: stats.count, label: 'research projects' },
+  { num: money(stats.lfvEc), label: 'EU funding to LFV' },
+  { num: `${stats.firstYear}–${stats.lastYear}`, label: `${stats.completed} completed, ${stats.ongoing} ongoing` },
+  { num: `${stats.sdosCovered}/10`, label: 'Master Plan objectives addressed' },
+  { num: stats.partners, label: 'partner organisations' },
+]
 const themeOptions = themes.map((th) => ({ id: th.id, label: t(th.name), color: themeColor(th.id) }))
 const groupOptions = programmeGroups.map((g) => ({ id: g.id, label: g.label }))
 const statusOptions = [{ id: '', label: 'All' }, { id: 'completed', label: statusLabel('completed') }, { id: 'ongoing', label: statusLabel('ongoing') }]
@@ -102,15 +98,6 @@ const list = computed(() => {
 </script>
 
 <style scoped>
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 40px; align-items: center; margin-bottom: 18px; }
-.lead { color: var(--text-2); font-size: 1.05rem; max-width: 780px; margin: 8px 0 0; }
-.stats { display: grid; gap: 3px; color: var(--text-2); padding-left: 20px; border-left: 2px solid var(--border); white-space: nowrap; }
-.stats strong { color: var(--text); font-weight: 700; display: inline-block; min-width: 74px; }
-@media (max-width: 820px) {
-  .hero { grid-template-columns: 1fr; }
-  .stats { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-left: 0; border-left: none; white-space: normal; }
-  .stats strong { min-width: 0; }
-}
 .filters { padding: 12px 14px; display: grid; gap: 8px; margin-bottom: 12px; }
 .filter-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .search { flex: 1 1 220px; }

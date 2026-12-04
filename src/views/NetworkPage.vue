@@ -1,10 +1,7 @@
 <template>
   <div class="page">
-    <header class="page-head">
-      <h1>Project network</h1>
-      <p>Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another;
-        dashed lines show thematically related projects. Arrange them by start year, by year and theme, by theme, around the Master Plan SDOs, or by the organisation that coordinated them. Drag to rearrange, scroll to zoom, click to open a project.</p>
-    </header>
+    <PageHead title="Project network" :stats="headStats">Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another;
+        dashed lines show thematically related projects. Arrange them by start year, by year and theme, by theme, around the Master Plan SDOs, or by the organisation that coordinated them. Drag to rearrange, scroll to zoom, click to open a project.</PageHead>
 
     <div class="toolbar">
       <div class="seg" role="group" aria-label="Arrange">
@@ -62,6 +59,7 @@
 </template>
 
 <script setup>
+import PageHead from '../components/PageHead.vue'
 import { ref, shallowRef, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
 import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide, forceX, forceY, select, zoom, drag } from 'd3'
@@ -262,6 +260,14 @@ onMounted(() => {
 watch(showStandalone, build)
 watch(layoutMode, applyLayout)
 onBeforeUnmount(() => { sim?.stop(); ro?.disconnect(); hideTooltip() })
+
+// key figures shown top right
+const headStats = [
+  { num: projects.length, label: 'projects' },
+  { num: lineageEdges.length, label: '"builds on" links' },
+  { num: relatedEdges.length, label: 'related links' },
+  { num: standaloneCount, label: 'projects without links' },
+]
 </script>
 
 <style scoped>

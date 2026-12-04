@@ -1,27 +1,31 @@
 <template>
   <div class="lens">
     <div class="lens-row">
-      <span class="lbl tiny muted">Colour = theme · click to highlight</span>
-      <button v-for="th in themes" :key="th.id" class="chip" :class="{ active: lens.themes.includes(th.id), faded: lens.themes.length && !lens.themes.includes(th.id) }"
-        :aria-pressed="lens.themes.includes(th.id)" @click="toggleLens(th.id)">
-        <span class="dot" :style="{ background: themeColor(th.id) }" />{{ t(th.name) }}
+      <MultiSelect :model-value="lens.themes" label="Highlight theme" :options="themeOptions" @update:model-value="set" />
+      <button v-for="id in lens.themes" :key="id" class="chip active" title="Remove" @click="toggleLens(id)">
+        <span class="dot" :style="{ background: themeColor(id) }" />{{ shortName(id) }} ×
       </button>
       <button v-if="lens.themes.length" class="clear tiny" @click="clearLens">Clear</button>
+      <span class="lbl tiny muted">Colour = theme</span>
+      <div v-if="$slots.default" class="legend"><slot /></div>
     </div>
-    <div v-if="$slots.default" class="legend"><slot /></div>
   </div>
 </template>
 
 <script setup>
+import MultiSelect from './MultiSelect.vue'
 import { lens, toggleLens, clearLens } from '../lib/lens.js'
-import { themes, themeColor, t } from '../lib/data.js'
+import { themes, themeById, themeColor, t } from '../lib/data.js'
+
+const themeOptions = themes.map((th) => ({ id: th.id, label: t(th.name), color: themeColor(th.id) }))
+const shortName = (id) => t(themeById[id].short) || t(themeById[id].name)
+const set = (v) => lens.themes.splice(0, lens.themes.length, ...v)
 </script>
 
 <style scoped>
-.lens { display: grid; gap: 8px; margin-bottom: 12px; }
-.lens-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.lbl { margin-right: 4px; }
-.chip.faded { opacity: 0.55; }
-.chip.faded .dot { background: var(--off) !important; }
+.lens { margin-bottom: 12px; }
+.lens-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.lbl { margin-left: auto; }
+.legend { display: inline-flex; gap: 14px; align-items: center; }
 .clear { background: none; border: none; color: var(--accent); cursor: pointer; }
 </style>

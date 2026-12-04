@@ -1,10 +1,7 @@
 <template>
   <div class="page">
-    <header class="page-head">
-      <h1>Partners</h1>
-      <p>The organisations LFV has worked with most often across its {{ projects.length }} projects ({{ partnerIndex.length }} partners in total,
-        from the CORDIS participant lists). Click a partner to see the shared projects.</p>
-    </header>
+    <PageHead title="Partners" :stats="headStats">The organisations LFV has worked with most often across its {{ projects.length }} projects (from the CORDIS participant lists,
+        plus the partners named for Trafikverket-funded projects). Click a partner to see the shared projects.</PageHead>
 
     <div class="toolbar">
       <input v-model="q" class="input search" type="search" placeholder="Find a partner…" aria-label="Find a partner" />
@@ -70,6 +67,7 @@
 </template>
 
 <script setup>
+import PageHead from '../components/PageHead.vue'
 import { ref, computed, onBeforeUnmount } from 'vue'
 import { projects, projectById, partnerIndex, themeColor } from '../lib/data.js'
 import { years } from '../lib/format.js'
@@ -97,6 +95,17 @@ const max = computed(() => Math.max(1, ...shown.value.map((o) => o.projects.leng
 const selOrg = computed(() => partnerIndex.find((o) => o.key === sel.value))
 const selProjects = computed(() => (selOrg.value?.projects ?? []).map((id) => projectById[id]).sort((a, b) => a.start - b.start))
 onBeforeUnmount(hideTooltip)
+
+// key figures shown top right
+const headStats = (() => {
+  const top = partnerIndex[0]
+  return [
+    { num: partnerIndex.length, label: 'partner organisations' },
+    { num: countries.length, label: 'countries' },
+    { num: partnerIndex.filter((o) => o.projects.length >= 5).length, label: 'partners in 5+ projects' },
+    { num: top.projects.length, label: `projects with ${top.name}`, title: 'Most frequent partner' },
+  ]
+})()
 </script>
 
 <style scoped>
