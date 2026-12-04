@@ -163,7 +163,7 @@ const headStats = (() => {
   return [
     { num: `${sdoSet.size}/${sdos.length}`, label: 'SDOs addressed' },
     { num: projects.filter((p) => p.derived.sdos.length).length, label: 'projects linked to an SDO' },
-    { num: `${links.filter((l) => l.basis === 'official').length} / ${links.filter((l) => l.basis === 'assessed').length}`, label: 'official / assessed links', title: 'Project–SDO action links: official (via SESAR solutions) and assessed' },
+    { num: `${new Set(links.map((l) => l.action)).size}/${sdos.flatMap((s) => s.actions).length}`, label: 'SDO actions addressed' },
     { num: `${cp2Hit.size}/${cp2Subs.length}`, label: 'CP2 sub-functionalities reached' },
   ]
 })()

@@ -9,10 +9,10 @@
         <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">Group by programme</button>
         <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">Group by theme</button>
       </div>
+      <ColorLens class="inline">
+          <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>builds on</span>
+      </ColorLens>
     </div>
-    <ColorLens>
-        <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>builds on</span>
-    </ColorLens>
 
     <div ref="wrap" class="chart card">
       <svg :width="W" :height="H" class="tl" role="img" aria-label="Timeline of LFV research projects">

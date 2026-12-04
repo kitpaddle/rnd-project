@@ -45,8 +45,8 @@ const links = [
   { to: '/atm-plan', label: 'ATM Master Plan' },
   { to: '/network', label: 'Network' },
   { to: '/funding', label: 'Funding' },
-  { to: '/partners', label: 'Partners' },
   { to: '/trl', label: 'TRL' },
+  { to: '/partners', label: 'Partners' },
 ]
 const isActive = (to) => (to === '/' ? route.path === '/' || route.path.startsWith('/project') : route.path.startsWith(to))
 

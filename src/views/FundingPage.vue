@@ -167,8 +167,7 @@ onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
 const headStats = [
   { num: money(totalProject), label: `EU funding, ${euProjects.length} EU projects` },
   { num: money(stats.lfvEc), label: `to LFV (${pct(stats.lfvEc / totalProject)})` },
-  { num: pct(median), label: 'median LFV share per project' },
-  { num: top.acronym, label: `largest LFV share (${pct(top.lfvShare)})` },
+  { num: money(stats.lfvEc / euProjects.filter((p) => p.lfvEc).length), label: 'average to LFV per project', title: 'EU funding to LFV divided by the EU projects where CORDIS reports an LFV contribution' },
   { num: cofunded.length, label: 'also co-funded by Trafikverket' },
 ]
 </script>

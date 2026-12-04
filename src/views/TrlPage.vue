@@ -7,9 +7,9 @@
       <div class="head-row">
         <h2>Where projects ended up</h2>
         <div class="seg" role="group" aria-label="Rows">
-          <button :class="{ active: rows === 'topic' }" @click="rows = 'topic'">By topic</button>
           <button :class="{ active: rows === 'theme' }" @click="rows = 'theme'">By theme</button>
           <button :class="{ active: rows === 'programme' }" @click="rows = 'programme'">By programme</button>
+          <button :class="{ active: rows === 'topic' }" @click="rows = 'topic'">By topic</button>
         </div>
       </div>
       <p class="small muted">Number of projects reaching each TRL at the end of the project.<template v-if="rows === 'topic'"> A project is counted under every topic it touches, so the topic totals add up to more than {{ projects.length }}.</template></p>
@@ -77,7 +77,7 @@ import { markColor } from '../lib/lens.js'
 import ColorLens from '../components/ColorLens.vue'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
-const rows = ref('topic')
+const rows = ref('theme')
 const sortBy = ref('start')
 const usedFlagships = usedFl()
 

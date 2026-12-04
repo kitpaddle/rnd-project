@@ -27,5 +27,6 @@ const set = (v) => lens.themes.splice(0, lens.themes.length, ...v)
 .lens-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .lbl { margin-left: auto; }
 .legend { display: inline-flex; gap: 14px; align-items: center; }
+.lens.inline { margin-bottom: 0; flex: 1 1 auto; }
 .clear { background: none; border: none; color: var(--accent); cursor: pointer; }
 </style>

@@ -4,15 +4,17 @@
         dashed lines show thematically related projects. Arrange them by start year, by year and theme, by theme, around the Master Plan SDOs, or by the organisation that coordinated them. Drag to rearrange, scroll to zoom, click to open a project.</PageHead>
 
     <div class="toolbar">
-      <div class="seg" role="group" aria-label="Arrange">
-        <button v-for="m in modes" :key="m.id" :class="{ active: layoutMode === m.id }" :title="m.title" @click="layoutMode = m.id">{{ m.label }}</button>
-      </div>
-      <label class="check small"><input v-model="showStandalone" type="checkbox" /> Show projects without links ({{ standaloneCount }})</label>
+      <label class="arrange small"><span class="muted">Arrange</span>
+        <select v-model="layoutMode" class="input" aria-label="Arrange projects">
+          <option v-for="m in modes" :key="m.id" :value="m.id" :title="m.title">{{ m.label }}</option>
+        </select>
+      </label>
+      <label class="check small"><input v-model="showStandalone" type="checkbox" /> Unlinked projects ({{ standaloneCount }})</label>
+      <ColorLens class="inline">
+          <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" /></svg>builds on</span>
+          <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" stroke-dasharray="4 3" /></svg>related</span>
+      </ColorLens>
     </div>
-    <ColorLens>
-        <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" /></svg>builds on</span>
-        <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" stroke-dasharray="4 3" /></svg>related</span>
-    </ColorLens>
 
     <div ref="wrap" class="net card">
       <svg ref="svgEl" :width="W" :height="H" role="img" aria-label="Network of LFV research projects">
@@ -281,6 +283,7 @@ const headStats = [
 .guide .lane-sep { stroke: var(--border); }
 .guide .gutter { fill: var(--surface-2); opacity: 0.5; }
 .guide .tlabel { font-size: 11.5px; font-weight: 600; fill: var(--text-2); }
+.arrange { display: inline-flex; align-items: center; gap: 8px; }
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-bottom: 12px; }
 .check { display: inline-flex; gap: 6px; align-items: center; color: var(--text-2); cursor: pointer; }
 .net { overflow: hidden; }
