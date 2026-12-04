@@ -27,7 +27,7 @@
         </section>
 
         <section class="block card pad lfv">
-          <h2>What LFV did</h2>
+          <h2>LFV's role</h2>
           <div class="prose" v-html="md(t(p.lfv_role))" />
         </section>
 
