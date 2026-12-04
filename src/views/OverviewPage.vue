@@ -8,19 +8,24 @@
           and how they connect to the European ATM Master Plan and the coming Common Project 2.
         </p>
       </div>
-      <div class="tiles">
-        <div class="tile card"><div class="tile-num">{{ stats.count }}</div><div class="tile-lbl">research projects</div></div>
-        <div class="tile card"><div class="tile-num">{{ money(stats.lfvEc) }}</div><div class="tile-lbl">EU funding to LFV</div></div>
-        <div class="tile card"><div class="tile-num">{{ stats.firstYear }}–{{ stats.lastYear }}</div><div class="tile-lbl">{{ stats.completed }} completed · {{ stats.ongoing }} ongoing</div></div>
-        <div class="tile card"><div class="tile-num">{{ stats.sdosCovered }}/10</div><div class="tile-lbl">Master Plan deployment objectives addressed</div></div>
-        <div class="tile card"><div class="tile-num">{{ stats.partners }}</div><div class="tile-lbl">partner organisations</div></div>
+      <div class="stats small">
+        <span><strong>{{ stats.count }}</strong> research projects</span>
+        <span><strong>{{ money(stats.lfvEc) }}</strong> EU funding to LFV</span>
+        <span><strong>{{ stats.firstYear }}–{{ stats.lastYear }}</strong> · {{ stats.completed }} completed, {{ stats.ongoing }} ongoing</span>
+        <span><strong>{{ stats.sdosCovered }}/10</strong> Master Plan objectives addressed</span>
+        <span><strong>{{ stats.partners }}</strong> partner organisations</span>
       </div>
     </section>
 
     <section class="filters card">
       <div class="filter-row">
         <input v-model="q" class="input search" type="search" placeholder="Search projects, topics, places…" aria-label="Search projects" />
-        <select v-model="sdo" class="input" aria-label="Filter by SDO">
+        <MultiSelect v-model="th_" label="Theme" :options="themeOptions" />
+        <MultiSelect v-model="grp" label="Programme" :options="groupOptions" />
+        <div class="seg" role="group" aria-label="Status">
+          <button v-for="s in statusOptions" :key="s.id" :class="{ active: st === s.id }" @click="st = s.id">{{ s.label }}</button>
+        </div>
+        <select v-model="sdo" class="input sdo-sel" aria-label="Filter by SDO">
           <option value="">All SDOs</option>
           <option v-for="s in sdos" :key="s.id" :value="s.id">SDO {{ s.number }} – {{ t(s.name) }}</option>
         </select>
@@ -33,18 +38,12 @@
           <option value="az">A–Z</option>
         </select>
       </div>
-      <div class="filter-row chips">
-        <span class="flabel tiny muted">Theme</span>
-        <button v-for="th in themes" :key="th.id" class="chip" :class="{ active: th_.includes(th.id) }" @click="toggle(th_, th.id)">
-          <span class="dot" :style="{ background: themeColor(th.id) }" />{{ t(th.name) }}
+      <div v-if="anyFilter" class="filter-row active-row">
+        <button v-for="id in th_" :key="id" class="chip active" title="Remove" @click="th_ = th_.filter((x) => x !== id)">
+          <span class="dot" :style="{ background: themeColor(id) }" />{{ t(themeById[id].short || themeById[id].name) }} ×
         </button>
-      </div>
-      <div class="filter-row chips">
-        <span class="flabel tiny muted">Programme</span>
-        <button v-for="g in programmeGroups" :key="g.id" class="chip" :class="{ active: grp.includes(g.id) }" @click="toggle(grp, g.id)">{{ g.short }}</button>
-        <span class="flabel tiny muted sep">Status</span>
-        <button v-for="s in ['completed', 'ongoing']" :key="s" class="chip" :class="{ active: st.includes(s) }" @click="toggle(st, s)">{{ statusLabel(s) }}</button>
-        <button v-if="anyFilter" class="clear tiny" @click="clear">Clear filters</button>
+        <button v-for="id in grp" :key="id" class="chip active" title="Remove" @click="grp = grp.filter((x) => x !== id)">{{ programmeGroupById[id].short }} ×</button>
+        <button class="clear tiny" @click="clear">Clear all</button>
       </div>
     </section>
 
@@ -58,21 +57,24 @@
 </template>
 
 <script setup>
-import { ref, computed, reactive } from 'vue'
+import { ref, computed } from 'vue'
 import ProjectCard from '../components/ProjectCard.vue'
-import { projects, sdos, themes, themeColor, programmeGroups, stats, t } from '../lib/data.js'
+import MultiSelect from '../components/MultiSelect.vue'
+import { projects, sdos, themes, themeById, themeColor, programmeGroups, programmeGroupById, stats, t } from '../lib/data.js'
 import { money, statusLabel } from '../lib/format.js'
 
 const q = ref('')
 const sdo = ref('')
-const th_ = reactive([])
+const th_ = ref([])
 const sort = ref('new')
-const grp = reactive([])
-const st = reactive([])
+const grp = ref([])
+const st = ref('')
 
-const toggle = (arr, v) => { const i = arr.indexOf(v); i >= 0 ? arr.splice(i, 1) : arr.push(v) }
-const anyFilter = computed(() => q.value || th_.length || sdo.value || grp.length || st.length)
-const clear = () => { q.value = ''; th_.splice(0); sdo.value = ''; grp.splice(0); st.splice(0) }
+const themeOptions = themes.map((th) => ({ id: th.id, label: t(th.name), color: themeColor(th.id) }))
+const groupOptions = programmeGroups.map((g) => ({ id: g.id, label: g.label }))
+const statusOptions = [{ id: '', label: 'All' }, { id: 'completed', label: statusLabel('completed') }, { id: 'ongoing', label: statusLabel('ongoing') }]
+const anyFilter = computed(() => q.value || th_.value.length || sdo.value || grp.value.length || st.value)
+const clear = () => { q.value = ''; th_.value = []; sdo.value = ''; grp.value = []; st.value = '' }
 
 const haystack = Object.fromEntries(projects.map((p) => [p.id, [
   p.acronym, p.titleText, p.summaryShort, t(p.description?.long), t(p.lfv_role), p.programme,
@@ -83,10 +85,10 @@ const list = computed(() => {
   const needle = q.value.trim().toLowerCase()
   const out = projects.filter((p) =>
     (!needle || haystack[p.id].includes(needle)) &&
-    (!th_.length || th_.includes(p.theme)) &&
+    (!th_.value.length || th_.value.includes(p.theme)) &&
     (!sdo.value || p.derived.sdos.includes(sdo.value)) &&
-    (!grp.length || grp.includes(p.group)) &&
-    (!st.length || st.includes(p.status)))
+    (!grp.value.length || grp.value.includes(p.group)) &&
+    (!st.value || st.value === p.status))
   const by = {
     new: (a, b) => b.start - a.start,
     old: (a, b) => a.start - b.start,
@@ -100,19 +102,21 @@ const list = computed(() => {
 </script>
 
 <style scoped>
-.hero { display: grid; gap: 22px; margin-bottom: 22px; }
+.hero { display: grid; gap: 12px; margin-bottom: 18px; }
 .lead { color: var(--text-2); font-size: 1.05rem; max-width: 780px; margin: 8px 0 0; }
-.tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
-.tile { padding: 14px 16px; }
-.tile-num { font-size: 1.6rem; font-weight: 750; letter-spacing: -0.02em; }
-.tile-lbl { color: var(--text-2); font-size: 0.82rem; line-height: 1.3; }
-.filters { padding: 14px 16px; display: grid; gap: 10px; margin-bottom: 12px; }
+.stats { display: flex; flex-wrap: wrap; gap: 4px 0; color: var(--text-2); }
+.stats > span { padding: 0 14px; border-left: 1px solid var(--border); }
+.stats > span:first-child { padding-left: 0; border-left: none; }
+.stats strong { color: var(--text); font-weight: 700; }
+.filters { padding: 12px 14px; display: grid; gap: 8px; margin-bottom: 12px; }
 .filter-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-.search { flex: 1 1 260px; }
-.flabel { min-width: 68px; }
-.flabel.sep { margin-left: 10px; min-width: auto; }
+.search { flex: 1 1 220px; }
+.sdo-sel { max-width: 200px; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { border: none; background: none; padding: 6px 12px; cursor: pointer; color: var(--text-2); font-size: 0.85rem; }
+.seg button.active { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.active-row { padding-top: 8px; border-top: 1px solid var(--border); }
 .clear { margin-left: auto; background: none; border: none; color: var(--accent); cursor: pointer; }
 .result-line { margin: 6px 2px 10px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
 </style>
