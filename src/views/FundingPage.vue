@@ -6,12 +6,12 @@
     <section class="card pad">
       <div class="head-row">
         <h2>{{ L(viewTitle) }}</h2>
-      </div>
-      <div class="toolbar">
-        <div class="seg" role="group" :aria-label="L('Chart')">
-          <button v-for="v in views" :key="v.id" :class="{ active: view === v.id }" @click="view = v.id">{{ L(v.label) }}</button>
+        <div class="toolbar">
+          <ColorLens v-if="view !== 'programme'" class="inline lens-right" />
+          <div class="seg" role="group" :aria-label="L('Chart')">
+            <button v-for="v in views" :key="v.id" :class="{ active: view === v.id }" @click="view = v.id">{{ L(v.label) }}</button>
+          </div>
         </div>
-        <ColorLens v-if="view !== 'programme'" class="inline" />
       </div>
       <p v-if="view === 'scatter'" class="small muted">{{ L('Circle area = EU funding for the whole project. {n} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({list}).', { n: missing.length, list: missing.map((p) => p.acronym).join(', ') }) }}</p>
       <p v-else class="small muted">{{ L(viewNote) }}</p>
@@ -305,7 +305,10 @@ svg { display: block; font-family: var(--font); }
 .pt.dim { opacity: 0.25; }
 .pt circle.off { fill-opacity: 0.5; }
 .plabel { font-size: 11px; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
-.toolbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: flex-end; margin-left: auto; }
+.head-row { margin-bottom: 8px; }
+.lens-right { flex: 0 1 auto; }
+.lens-right :deep(.lbl) { display: none; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); flex-wrap: wrap; }
 .seg button { border: none; background: none; padding: 6px 12px; cursor: pointer; color: var(--text-2); font-size: 0.85rem; }
 .seg button.active { background: var(--accent-soft); color: var(--text); font-weight: 600; }
