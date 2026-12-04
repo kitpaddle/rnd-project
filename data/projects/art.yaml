@@ -4,6 +4,7 @@ id: art
 acronym: ART
 title:
   en: ART – Advanced Air Mobility regional services
+  sv: "ART – regionala tjänster med avancerad luftmobilitet"
 status: completed
 theme: new-users
 period:
@@ -20,6 +21,7 @@ description:
     en: Models advanced air mobility for regional services in Västra Götaland, Skåne and Stockholm – how drone services
       can use airspace and be prioritised (e.g. emergency versus non-critical) – with an interactive simulation tool in
       stakeholder workshops.
+    sv: "Modellerar avancerad luftmobilitet för regionala tjänster i Västra Götaland, Skåne och Stockholm – hur drönartjänster kan använda luftrummet och prioriteras (t.ex. blåljus mot icke-kritiska tjänster) – med ett interaktivt simuleringsverktyg i workshoppar med intressenter."
   long:
     en: |
       ART models advanced air mobility (AAM) in and near cities for regional services in three regions, to understand
@@ -31,25 +33,34 @@ description:
       The starting point is the UTM CITY simulation, which already contains a model of the Norrköping–Linköping region.
       In ART it is updated for new regulations such as the U-space regulation (EU) 2021/664, in particular article 18f on
       the role of local and regional authorities.
+    sv: |
+      ART modellerar avancerad luftmobilitet (AAM) i och nära städer för regionala tjänster i tre regioner, för att förstå hur tjänster med stora och små drönare kan möjliggöras: hur luftrummet används och prioriteringar som blåljusverksamhet mot icke-kritiska tjänster i stadsmiljö. Företag, stadsplanerare, utförare av samhällstjänster och regional styrning av luftrummet utforskar modellen i workshoppar, med stöd av ett interaktivt verktyg som simulerar tjänster och luftrum.
+
+      Utgångspunkten är simuleringen från UTM CITY, som redan innehåller en modell av regionen Norrköping–Linköping. I ART uppdateras den för nya regelverk som U-space-förordningen (EU) 2021/664, särskilt artikel 18f om lokala och regionala myndigheters roll.
 summary:
   short:
     en: ART extended the UTM City simulator to three Swedish regions and the U-space regulation, as a tool for regional
       planning of drone services. No final report is published yet.
+    sv: "ART utvidgade UTM City-simulatorn till tre svenska regioner och U-space-förordningen, som verktyg för regional planering av drönartjänster. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV leads the project and the development of the simulation tool used in the regional workshops.
+  sv: "LFV leder projektet och utvecklingen av det simuleringsverktyg som används i de regionala workshopparna."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 2
   end: 4
   note:
     en: Simulation tool used with stakeholders (assessed).
+    sv: "Simuleringsverktyg som används med intressenter (bedömt)."
 flagships:
 - u-space-uam
 sesar_solutions: []
@@ -58,21 +69,25 @@ sdo_assessed:
   rationale:
     en: ART prepares regions to take part in deploying U-space airspace and services under regulation 2021/664 – the
       services of SDO 10.2.
+    sv: "ART förbereder regionerna för att delta i införandet av U-space-luftrum och U-space-tjänster enligt förordning 2021/664 – tjänsterna i SDO 10.2."
 cp1: []
 development_priorities: []
 builds_on:
 - project: utm-city
   how:
     en: Uses and extends the UTM CITY simulation and its Norrköping–Linköping model to three more regions.
+    sv: "Använder och utvidgar simuleringen från UTM CITY och dess modell av Norrköping–Linköping till ytterligare tre regioner."
 related:
 - project: corus-xuam
   note:
     en: CORUS-XUAM extended the U-space concept of operations to urban air mobility and demonstrated it in Sweden;
       ART applies such concepts in regional planning.
+    sv: "CORUS-XUAM utvidgade U-space-konceptet till urban luftmobilitet och demonstrerade det i Sverige; ART tillämpar sådana koncept i regional planering."
 - project: ensure
   note:
     en: ENSURE's ATM–U-space interface and dynamic airspace reconfiguration decide how regional drone services can share
       airspace near controlled airports.
+    sv: "ENSURE:s gränssnitt mellan ATM och U-space och dynamiska omkonfigurering av luftrummet avgör hur regionala drönartjänster kan dela luftrum nära kontrollerade flygplatser."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5158

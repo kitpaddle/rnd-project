@@ -4,6 +4,7 @@ id: edis
 acronym: EDIS
 title:
   en: EDIS – electric aircraft and drones in the service of society
+  sv: "EDIS – elflyg och drönare i samhällets tjänst"
 status: completed
 theme: new-users
 period:
@@ -21,17 +22,20 @@ description:
   short:
     en: Demonstrated a long-range, high-speed electric drone (eVTOL) on four real missions for society – such as rescue
       services and power-grid work – including an airborne ground-penetrating radar.
+    sv: "Demonstrerade en eldriven drönare (eVTOL) med lång räckvidd och hög hastighet i fyra verkliga uppdrag för samhället – som räddningstjänst och arbete i elnätet – bland annat med en luftburen markradar."
   long:
     en: |
       EDIS took drone technology from airports out into society. It used electric drones/eVTOL with long range and very
       high speed, opening new uses in rescue services and routine work, for example in the power industry, where
       helicopters or snowmobiles are used today. Beyond the drone itself, the demonstrations raised questions about
       flying beyond visual line of sight (BVLOS), navigation, communication, permits and airspace.
+    sv: "EDIS tog drönartekniken från flygplatserna ut i samhället. Projektet använde eldrivna drönare/eVTOL med lång räckvidd och mycket hög hastighet, vilket öppnar för nya användningsområden inom räddningstjänsten och för rutinuppdrag, till exempel i elkraftsbranschen, där helikopter eller snöskoter används i dag. Utöver själva drönaren väckte demonstrationerna frågor om flygning bortom synhåll (BVLOS), navigering, kommunikation, tillstånd och luftrum."
 summary:
   short:
     en: All four missions were carried out with satisfactory results, and a ground-penetrating radar was adapted for
       airborne use. The technology is ready; the main obstacle to large-scale use is that regulation is not yet adapted
       to drone operations.
+    sv: "Alla fyra uppdragen genomfördes med tillfredsställande resultat, och en markradar anpassades för luftburen användning. Tekniken finns; det största hindret för storskalig användning är att regelverket ännu inte är anpassat för drönarverksamhet."
   long:
     en: |
       The project developed a high-performance drone able to carry out four very different missions of public importance
@@ -39,28 +43,37 @@ summary:
       adapted for airborne use with Guideline Geo. One conclusion from the missions was the value of being on site
       quickly. The project concluded that many public-service tasks could be done faster, cheaper and more safely with
       such drones, and laid a basis for research on drones, electric aviation and services for rural areas.
+    sv: "Projektet tog fram en högpresterande drönare som kunde utföra fyra helt olika samhällsviktiga uppdrag i verklig miljö och under realistiska förhållanden. En markradar (GPR) vidareutvecklades och anpassades för luftburen användning tillsammans med Guideline Geo. En slutsats från uppdragen var värdet av att snabbt vara på plats. Projektet drog slutsatsen att många samhällsuppdrag skulle kunna utföras snabbare, billigare och säkrare med sådana drönare, och lade en grund för forskning om drönare, elflyg och tjänster för landsbygden."
 lfv_role:
   en: LFV led the project, planned the missions and handled the airspace and permit questions for BVLOS flights.
+  sv: "LFV ledde projektet, planerade uppdragen och hanterade luftrums- och tillståndsfrågorna för flygningar bortom synhåll."
 conclusions:
   overall:
     en: Long-range electric drones can perform demanding public-service missions today; regulation is the bottleneck.
+    sv: "Eldrivna drönare med lång räckvidd kan redan i dag utföra krävande samhällsuppdrag; regelverket är flaskhalsen."
   worked:
   - point:
       en: All four missions completed with satisfactory results.
+      sv: "Alla fyra uppdragen genomfördes med tillfredsställande resultat."
     why:
       en: Existing cutting-edge technology was combined in a new constellation, with airborne GPR.
+      sv: "Befintlig spetsteknik kombinerades på ett nytt sätt, med luftburen markradar."
   did_not_work:
   - point:
       en: No route to broad, large-scale use yet.
+      sv: "Ingen väg till bred, storskalig användning än."
     why:
       en: Regulation for unmanned aviation is not yet adapted to such operations, and permits are cumbersome.
+      sv: "Regelverket för obemannad luftfart är ännu inte anpassat för sådan verksamhet, och tillståndsprocessen är omständlig."
   recommendations:
   - en: Develop regulation and permit processes for BVLOS drone services.
+    sv: "Utveckla regelverk och tillståndsprocesser för drönartjänster bortom synhåll."
 trl:
   start: 4
   end: 6
   note:
     en: Demonstrations in real environments under realistic conditions (assessed).
+    sv: "Demonstrationer i verklig miljö under realistiska förhållanden (bedömt)."
 flagships:
 - u-space-uam
 - green-deal
@@ -74,10 +87,12 @@ related:
   note:
     en: Both study drones and eVTOL for emergency and public services; AiRMOUR from the cities' side, EDIS through
       demonstration missions.
+    sv: "Båda studerar drönare och eVTOL för räddningstjänst och samhällstjänster; AiRMOUR utifrån städernas perspektiv, EDIS genom demonstrationsuppdrag."
 - project: corus-xuam
   note:
     en: CORUS-XUAM demonstrated integrated drone and eVTOL operations with manned traffic, the airspace side of what EDIS
       flew.
+    sv: "CORUS-XUAM demonstrerade integrerad drift med drönare och eVTOL tillsammans med bemannad trafik – luftrumssidan av det EDIS flög."
 documents:
 - title: Slutrapport EDIS – Elflyg och Drönare I Samhällets tjänst (final report, Swedish)
   type: final-report

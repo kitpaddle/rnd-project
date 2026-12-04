@@ -4,6 +4,7 @@ id: ai-atc-phd
 acronym: AI-assisted ATC (PhD)
 title:
   en: AI-assisted air traffic control – industrial PhD project
+  sv: "AI-stödd flygtrafikledning – industridoktorandprojekt"
 status: completed
 theme: automation
 period:
@@ -19,31 +20,38 @@ description:
   short:
     en: Industrial PhD project exploring how artificial intelligence can automate en-route air traffic control, to reduce
       controller workload and make air traffic services more efficient.
+    sv: "Industridoktorandprojekt som undersöker hur artificiell intelligens kan automatisera flygtrafikledning i underväg för att minska flygledarnas arbetsbelastning och effektivisera flygtrafiktjänsten."
   long:
     en: |
       The project focused on en-route control because it is well suited for higher automation: en-route control and the
       information it uses are already digital, and the service is rule-based and centrally controlled. The aim was to
       create AI tools that reduce controller workload.
+    sv: "Projektet fokuserade på underväg eftersom den lämpar sig väl för högre automation: undervägskontrollen och informationen den använder är redan digital, och tjänsten är regelbaserad och centralt styrd. Målet var att ta fram AI-verktyg som minskar flygledarens arbetsbelastning."
 summary:
   short:
     en: An industrial doctoral project at LFV on AI for en-route control. Trafikverket's register has no published
       results.
+    sv: "Ett industridoktorandprojekt på LFV om AI för undervägskontroll. Trafikverkets register har inga publicerade resultat."
   long:
     en: |
       Results from industrial PhD projects are normally published as academic papers and a thesis rather than as a report
       to Trafikverket; none is linked in the register.
+    sv: "Resultat från industridoktorandprojekt publiceras normalt som vetenskapliga artiklar och en avhandling snarare än som en rapport till Trafikverket; inga är länkade i registret."
 lfv_role:
   en: LFV employed the industrial PhD student and provided operational en-route expertise.
+  sv: "LFV anställde industridoktoranden och bidrog med operativ expertis från underväg."
 conclusions:
   pending: true
   pending_reason:
     en: No results are linked in Trafikverket's register (checked December 2026); the thesis and papers have not been
       identified yet.
+    sv: "Inga resultat är länkade i Trafikverkets register (kontrollerat december 2026); avhandlingen och artiklarna har ännu inte identifierats."
 trl:
   start: 1
   end: 3
   note:
     en: Research level (assessed).
+    sv: "Forskningsnivå (bedömt)."
 flagships:
 - ai
 - connected-automated-atm
@@ -56,18 +64,22 @@ related:
 - project: advanced-autoplanner
   note:
     en: Same aim – AI support for en-route control – in a parallel LFV project.
+    sv: "Samma mål – AI-stöd för undervägskontroll – i ett parallellt LFV-projekt."
 - project: advanced-autoplanner-2
   note:
     en: Same aim – AI support for en-route control – in a parallel LFV project.
+    sv: "Samma mål – AI-stöd för undervägskontroll – i ett parallellt LFV-projekt."
 - project: mahalo
   note:
     en: SESAR exploratory research on machine-learning conflict resolution for controllers, run with LFV in the same
       period.
+    sv: "Utforskande SESAR-forskning om konfliktlösning med maskininlärning för flygledare, genomförd med LFV under samma period."
 documents: []
 review:
   status: needs-review
   questions:
   - en: Which university hosted the PhD, and is the thesis published? It could replace the pending conclusions.
+    sv: "Vilket universitet var värd för doktoranden, och är avhandlingen publicerad? Den skulle kunna ersätta de utestående slutsatserna."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4330
 last_verified: '2026-12-04'

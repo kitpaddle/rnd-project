@@ -4,6 +4,7 @@ id: monad
 acronym: MONAD
 title:
   en: MONAD – monitoring and anomaly detection of data streams and decision processes in advanced digital ATS
+  sv: "MONAD – övervakning och avvikelsedetektering av dataströmmar och beslutsprocesser i avancerad digital ATS"
 status: ongoing
 theme: infrastructure
 period:
@@ -19,20 +20,25 @@ description:
   short:
     en: Uses AI and real-world data to detect and classify anomalies in air–ground surveillance data (ADS-B and ADS-C),
       to strengthen the cybersecurity of air traffic service systems.
+    sv: "Använder AI och verkliga data för att upptäcka och klassificera avvikelser i övervakningsdata mellan luft och mark (ADS-B och ADS-C), för att stärka cybersäkerheten i flygtrafiktjänstens system."
   long:
     en: |
       ADS-B and ADS-C are critical but vulnerable surveillance links. MONAD applies advanced AI techniques to real-world
       datasets to detect and classify anomalies in air–ground communication, so that potential security threats can be
       identified and handled pre-emptively, strengthening the integrity and security of ATS systems.
+    sv: "ADS-B och ADS-C är kritiska men sårbara övervakningslänkar. MONAD tillämpar avancerade AI-tekniker på verkliga datamängder för att upptäcka och klassificera avvikelser i kommunikationen mellan luft och mark, så att möjliga säkerhetshot kan identifieras och hanteras i förväg och ATS-systemens integritet och säkerhet stärks."
 summary:
   short:
     en: Ongoing. MONAD is developing AI-based anomaly detection for ADS-B and ADS-C data.
+    sv: "Pågår. MONAD utvecklar AI-baserad avvikelsedetektering för ADS-B- och ADS-C-data."
   long:
     en: |
       No public results yet. Cybersecurity of ATM datalinks (CPDLC, ADS-B, LDACS) was analysed earlier in Automation
       Programme II area C.
+    sv: "Inga publika resultat än. Cybersäkerheten i ATM-datalänkar (CPDLC, ADS-B, LDACS) analyserades tidigare inom Automationsprogrammet II område C."
 lfv_role:
   en: LFV leads the project and provides real surveillance data and the ATS system perspective.
+  sv: "LFV leder projektet och bidrar med verkliga övervakningsdata och ATS-systemperspektivet."
 conclusions:
   pending: true
 trl:
@@ -40,6 +46,7 @@ trl:
   end: 4
   note:
     en: Assessed from the project description.
+    sv: "Bedömt utifrån projektbeskrivningen."
 flagships:
 - virtualisation-cyber
 - ai
@@ -49,17 +56,20 @@ sdo_assessed:
   rationale:
     en: Detecting anomalies and threats in ADS-B/ADS-C surveillance data is the secured surveillance functionality of SDO
       9.1.
+    sv: "Att upptäcka avvikelser och hot i övervakningsdata från ADS-B/ADS-C är den skyddade övervakningsfunktionen i SDO 9.1."
 cp1: []
 development_priorities: []
 builds_on:
 - project: automation-programme-2
   how:
     en: Continues AP II area C's analysis of cyber risks in ATM datalinks such as ADS-B (assessed from content).
+    sv: "Fortsätter AP II område C:s analys av cyberrisker i ATM-datalänkar som ADS-B (bedömt utifrån innehållet)."
 related:
 - project: sec-airspace
   note:
     en: SEC-AIRSPACE (SESAR 3) works on cybersecurity risk assessment and training for future ATM; MONAD adds detection in
       operational surveillance data.
+    sv: "SEC-AIRSPACE (SESAR 3) arbetar med riskbedömning och utbildning inom cybersäkerhet för framtidens ATM; MONAD lägger till detektering i operativa övervakningsdata."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5415

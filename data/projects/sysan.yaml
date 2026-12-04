@@ -4,6 +4,7 @@ id: sysan
 acronym: SYSAN
 title:
   en: SYSAN – systematic analysis of the investigation of operational occurrences
+  sv: "SYSAN – systematisk analys av utredningen av operativa avvikelser"
 status: completed
 theme: programme-support
 period:
@@ -20,6 +21,7 @@ description:
   short:
     en: Used a scientific method to find "blind spots" in how LFV investigates operational occurrences, and turned them
       into improvement activities – with lessons for other transport modes.
+    sv: "Använde en vetenskaplig metod för att hitta \"blinda fläckar\" i hur LFV utreder operativa avvikelser och gjorde om dem till förbättringsaktiviteter – med lärdomar för andra trafikslag."
   long:
     en: |
       Air navigation service providers are "ultra-safe", and investigations have shifted from individual root causes to
@@ -27,11 +29,13 @@ description:
       not be examined, some recommendations avoided, not implemented or not followed up. Taking a Safety-II perspective –
       investigation work as done versus as imagined – SYSAN analysed the investigation process step by step with
       investigators to identify weak areas and actions, and to test the method's usefulness for other transport modes.
+    sv: "Flygtrafiktjänstleverantörer är \"ultrasäkra\", och utredningarna har gått från individuella grundorsaker till organisatoriska faktorer. Men utredningar utsätts för samma slags tryck som det operativa arbetet: vissa frågor granskas kanske inte, vissa rekommendationer undviks, genomförs inte eller följs inte upp. Med ett Safety-II-perspektiv – utredningsarbetet som det faktiskt görs jämfört med som det föreställs – analyserade SYSAN utredningsprocessen steg för steg tillsammans med utredare för att identifiera svaga områden och åtgärder, och för att pröva metodens användbarhet för andra trafikslag."
 summary:
   short:
     en: Workshops with experienced investigators produced 16 discussion cards on blind spots – such as fragmentation,
       resistance to and uncomfortable recommendations, focusing on what is easy to understand, and resources – and 18
       targeted activities for LFV.
+    sv: "Workshoppar med erfarna utredare gav 16 diskussionskort om blinda fläckar – som fragmentering, motstånd mot och obekväma rekommendationer, fokus på det som är lätt att förstå och resurser – och 18 riktade aktiviteter för LFV."
   long:
     en: |
       The blind spots covered fragmentation (ownership of technical systems, a market shared by several ANSPs in Sweden,
@@ -40,28 +44,37 @@ summary:
       on what one understands or can find facts about, focusing on symptoms, resources and workload, prioritisation,
       minimum safety levels, and information sharing and secrecy. The eight highest-priority cards were turned into 18
       activities.
+    sv: "De blinda fläckarna omfattade fragmentering (ägande av tekniska system, en marknad som delas av flera flygtrafiktjänstleverantörer i Sverige, internationella regler, interna förhållanden), motstånd mot rekommendationer, relationsmässigt eller organisatoriskt obekväma rekommendationer, \"stoppregeln\" mellan analys och rekommendationer, fokus på de egna intresseområdena eller på det man förstår eller kan hitta fakta om, fokus på symptom, resurser och arbetsbelastning, prioritering, miniminivåer för säkerhet samt informationsspridning och sekretess. De åtta högst prioriterade korten gjordes om till 18 aktiviteter."
 lfv_role:
   en: LFV ran the study with its own occurrence investigators.
+  sv: "LFV genomförde studien med sina egna händelseutredare."
 conclusions:
   overall:
     en: The method made blind spots in safety investigations visible and actionable.
+    sv: "Metoden gjorde blinda fläckar i säkerhetsutredningarna synliga och möjliga att åtgärda."
   worked:
   - point:
       en: Concrete, prioritised improvement activities.
+      sv: "Konkreta, prioriterade förbättringsaktiviteter."
     why:
       en: Investigators themselves worked through discussion cards and ranked them.
+      sv: "Utredarna arbetade själva igenom diskussionskorten och rangordnade dem."
   did_not_work:
   - point:
       en: Effects of the activities were not evaluated within the project.
+      sv: "Aktiviteternas effekter utvärderades inte inom projektet."
     why:
       en: The short project ended once the activities were defined.
+      sv: "Det korta projektet avslutades när aktiviteterna hade definierats."
   recommendations:
   - en: Apply the method in other transport modes' investigation work.
+    sv: "Tillämpa metoden i andra trafikslags utredningsverksamhet."
 trl:
   start: 1
   end: 2
   note:
     en: Safety management method; no technology.
+    sv: "Metod för säkerhetsstyrning; ingen teknik."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -80,6 +93,7 @@ review:
   status: needs-review
   questions:
   - en: None of the eight themes fits safety management well; "Programme support" is a stand-in. Keep it, or add a theme?
+    sv: "Inget av de åtta temana passar säkerhetsstyrning bra; \"Programstöd\" är en ersättare. Behålla det, eller lägga till ett tema?"
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4327
 - Rapport projekt SYSAN (LFV, 2020)

@@ -4,6 +4,7 @@ id: island
 acronym: ISLAND
 title:
   en: ISLAND – Intelligent Suite for Local and Network Demand and Capacity Balancing
+  sv: "ISLAND – intelligenta verktyg för lokal och nätverksövergripande balansering av efterfrågan och kapacitet"
 status: completed
 theme: network
 period:
@@ -18,11 +19,13 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: 'SESAR 3 industrial research project on creating airspace capacity on demand: dynamic airspace configuration,
       virtual-centre delegation between air traffic control centres, digital INAP applications and network-wide
       monitoring, with high automation and AI.'
+    sv: "Industriellt SESAR 3-forskningsprojekt om luftrumskapacitet vid behov: dynamisk luftrumskonfiguration, delegering mellan flygledningscentraler i virtuella centraler, digitala INAP-tillämpningar och nätverksövergripande övervakning, med hög automation och AI."
   long:
     en: 'ISLAND, coordinated by EUROCONTROL, addressed the need for air traffic services that follow traffic demand
       and continue despite disruption. It combined advanced dynamic airspace configuration, virtualisation models,
@@ -30,11 +33,13 @@ description:
       learning. Its virtual-centre solution **0332** continued PJ.10-W2-93: delegating air traffic services between
       ATSUs, validated both with the "Y" architecture (one shared ATM data service) and the "U" architecture (two
       independent ADSPs exchanging data).'
+    sv: "ISLAND, koordinerat av EUROCONTROL, angrep behovet av flygtrafiktjänst som följer trafikefterfrågan och fortsätter trots störningar. Det kombinerade avancerad dynamisk luftrumskonfiguration, virtualiseringsmodeller, digitala verktyg för integrerad nätverksstyrning och ATC-planering (INAP) och övervakning av nätverket, med AI och maskininlärning. Dess lösning för virtuella centraler, **0332**, fortsatte PJ.10-W2-93: delegering av flygtrafiktjänst mellan flygtrafikledningsenheter, validerad både med \"Y-arkitekturen\" (en gemensam ATM-datatjänst) och \"U-arkitekturen\" (två oberoende ADSP som utbyter data)."
 summary:
   short:
     en: ISLAND confirmed that virtual-centre delegation between control centres is technically feasible and operationally
       sound with two different architectures. COOPANS (LFV) and Thales led the exercise validating delegation between
       Malmö and Stockholm ATCCs with a new "Interpartition" function in TopSky.
+    sv: "ISLAND bekräftade att delegering mellan flygledningscentraler i virtuella centraler är tekniskt genomförbar och operativt sund med två olika arkitekturer. COOPANS (LFV) och Thales ledde övningen som validerade delegering mellan ATCC Malmö och Stockholm med en ny \"Interpartition\"-funktion i TopSky."
   long:
     en: In the UK "Y architecture" exercise (NATS, Indra), controllers managed delegated or combined sectors safely,
       with no capacity loss under simulated ATSU failure, around 7% more flights per controller-hour and lower fuel
@@ -42,41 +47,52 @@ summary:
       radar tracks, lists, OLDI and CPDLC data across platforms, and the Interpartition function worked reliably
       also in degraded or isolated conditions, with controllers reporting full confidence and minimal extra workload.
       Solution 0332 is listed under SDO 6.1 in the ATM Master Plan 2025 and underpins the CP2 virtualisation functionality.
+    sv: "I den brittiska övningen med \"Y-arkitekturen\" (NATS, Indra) hanterade flygledarna delegerade eller sammanslagna sektorer säkert, utan kapacitetsförlust vid simulerat bortfall av en enhet, med omkring 7 % fler flygningar per flygledartimme och lägre bränsleförbrukning. I övningen med \"U-arkitekturen\" (COOPANS/LFV, Thales) synkroniserade två oberoende ADSP färdplaner, radarspår, listor, OLDI- och CPDLC-data mellan plattformarna, och Interpartition-funktionen fungerade tillförlitligt även i degraderade eller isolerade lägen, där flygledarna uppgav fullt förtroende och minimal extra arbetsbelastning. Lösning 0332 finns under SDO 6.1 i ATM-masterplanen 2025 och ligger till grund för CP2:s virtualiseringsfunktion."
 lfv_role:
   en: 'LFV was a partner (EU contribution approx. €164,000) and, as COOPANS (LFV), the first-named author of the
     solution 0332 validation report. **Exercise #02, led by COOPANS and Thales**, was a technical real-time simulation
     of business continuity with the virtual-centre "U architecture" in Thales TopSky ATC One: the new Interpartition
     function was used to synchronise flight data and delegate airspace **between Malmö and Stockholm ATCCs** (ESMM/ESOS),
     with controllers and ATSEP taking part.'
+  sv: "LFV var partner (EU-bidrag ca 164 000 €) och, som COOPANS (LFV), förstanamn bland författarna till valideringsrapporten för lösning 0332. **Övning #02, ledd av COOPANS och Thales**, var en teknisk realtidssimulering av driftskontinuitet med virtuell central enligt \"U-arkitekturen\" i Thales TopSky ATC One: den nya Interpartition-funktionen användes för att synkronisera färddata och delegera luftrum **mellan ATCC Malmö och Stockholm** (ESMM/ESOS), med flygledare och ATSEP som deltagare."
 conclusions:
   overall:
     en: Virtual-centre delegation works with both a shared and a split data-service architecture, preserving capacity
       in contingencies and giving productivity and fuel benefits – a solid basis for industrialisation.
+    sv: "Delegering i virtuella centraler fungerar med både gemensam och delad arkitektur för datatjänsten, bevarar kapaciteten vid störningar och ger vinster i produktivitet och bränsle – en stabil grund för industrialisering."
   worked:
   - point:
       en: Delegation between independent ATM data service providers worked reliably (U architecture).
+      sv: "Delegering mellan oberoende leverantörer av ATM-datatjänster fungerade tillförlitligt (U-arkitektur)."
     why:
       en: The Interpartition function kept flight plans, tracks, OLDI and CPDLC data synchronised between the Malmö
         and Stockholm platforms, also in degraded modes.
+      sv: "Interpartition-funktionen höll färdplaner, spår, OLDI- och CPDLC-data synkroniserade mellan plattformarna i Malmö och Stockholm, även i degraderade lägen."
   - point:
       en: No capacity was lost under simulated centre failure (Y architecture).
+      sv: "Ingen kapacitet förlorades vid simulerat bortfall av en central (Y-arkitektur)."
     why:
       en: Delegated or combined sectors were handled within safe workload limits, with about 7% more flights per
         controller-hour.
+      sv: "Delegerade eller sammanslagna sektorer hanterades inom säkra gränser för arbetsbelastning, med omkring 7 % fler flygningar per flygledartimme."
   did_not_work:
   - point:
       en: Delegation across states requires agreements that research cannot provide.
+      sv: "Delegering mellan stater kräver överenskommelser som forskningen inte kan ge."
     why:
       en: The exercise assumed that all legal, regulatory and military aspects of transferring ATS between States/ANSPs
         had been agreed – without that, the solution is not applicable.
+      sv: "Övningen förutsatte att alla juridiska, regelmässiga och militära aspekter av att överföra flygtrafiktjänst mellan stater/leverantörer var överenskomna – utan det är lösningen inte tillämpbar."
   recommendations:
   - en: Continue to industrialisation of virtual-centre delegation, addressing State, regulator and military agreements
       for cross-border delegation.
+    sv: "Fortsätt mot industrialisering av delegering i virtuella centraler och hantera överenskommelser med stater, tillsynsmyndigheter och militären för gränsöverskridande delegering."
 trl:
   start: 4
   end: 6
   note:
     en: Solution 0332 TRL4 → TRL6.
+    sv: "Lösning 0332 TRL4 → TRL6."
 flagships:
 - virtualisation-cyber
 - capacity-dynamic-airspace
@@ -95,9 +111,11 @@ builds_on:
 - project: pj10-w2-prosa
   how:
     en: Solution 0332 continues PJ.10-W2-93 delegation of ATS between centres.
+    sv: "Lösning 0332 fortsätter PJ.10-W2-93:s delegering av flygtrafiktjänst mellan centraler."
 - project: pj32-w3-vc
   how:
     en: Builds on the ATFCM and cross-border delegation work in PJ32.
+    sv: "Bygger på arbetet med ATFCM och gränsöverskridande delegering i PJ32."
 related: []
 documents:
 - title: VALR – Solution 0332 (virtual centre, incl. the COOPANS Malmö–Stockholm exercise)

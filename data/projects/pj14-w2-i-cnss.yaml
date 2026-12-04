@@ -5,6 +5,7 @@ id: pj14-w2-i-cnss
 acronym: PJ14-W2 I-CNSS
 title:
   en: Integrated Communication, Navigation and Surveillance System
+  sv: "Integrerat system för kommunikation, navigering och övervakning (PJ14-W2 I-CNSS)"
 status: completed
 theme: infrastructure
 period:
@@ -19,6 +20,7 @@ description:
     en: SESAR 2020 Wave 2 project moving CNS from analogue, fragmented systems towards integrated, digital and network-centric
       services – future communication infrastructure and LDACS, satellite datalinks, alternative positioning, GBAS,
       and new surveillance techniques.
+    sv: "SESAR 2020 Wave 2-projekt som för CNS från analoga, splittrade system mot integrerade, digitala och nätverkscentrerade tjänster – framtidens kommunikationsinfrastruktur och LDACS, satellitdatalänkar, alternativ positionering, GBAS och nya övervakningstekniker."
   long:
     en: |
       PJ14-W2, led by Leonardo, aimed to bring most of its solutions to TRL6, with a transversal solution (76)
@@ -28,41 +30,52 @@ description:
       and timing (81), dual-frequency multi-constellation GBAS (79), and cooperative and non-cooperative surveillance
       evolutions (84), including multi-sensor data fusion, secured surveillance and surveillance for multiple remote
       towers.
+    sv: "PJ14-W2, lett av Leonardo, skulle föra de flesta av sina lösningar till TRL6, med en tvärgående lösning (76) som stod för den integrerade bilden av CNS och spektrum, prestandabaserade koncept, färdplan och civil–militära aspekter. Bland huvudlösningarna fanns tjänster i framtidens kommunikationsinfrastruktur (77), datalänken LDACS mellan luft och mark (60), framtidens satellitkommunikation (107), hyperuppkopplad ATM (61), alternativ positionering, navigering och tid (81), GBAS med dubbla frekvenser och flera satellitsystem (79) och utveckling av samverkande och icke-samverkande övervakning (84), bland annat datafusion från flera sensorer, skyddad övervakning och övervakning för multipla fjärrstyrda torn."
 summary:
   short:
     en: PJ14-W2 brought many CNS enablers to TRL6 – several of which (77, 79a, 84b, 84c, 107) are now listed under
       SDO 6.2, 7 and 9 of the ATM Master Plan 2025. LFV participated formally, with no EU funding of its own.
+    sv: "PJ14-W2 förde många CNS-möjliggörare till TRL6 – av vilka flera (77, 79a, 84b, 84c, 107) nu finns under SDO 6.2, 7 och 9 i ATM-masterplanen 2025. LFV deltog formellt, utan egen EU-finansiering."
   long:
     en: |
       Some 27 data packs document the progress of communication, navigation and surveillance solutions, from TRL2
       concepts such as hyper-connected ATM to TRL6 results such as future communication infrastructure services,
       GAST-D GBAS and secured surveillance. They form the technical basis of the Master Plan's CNS deployment
       objectives (SDO 7 multilink connectivity, SDO 9 CNS optimisation) and the CP2 multilink proposal.
+    sv: "Ett tjugosjutal datapaket dokumenterar utvecklingen av lösningar för kommunikation, navigering och övervakning, från koncept på TRL2 som hyperuppkopplad ATM till resultat på TRL6 som tjänster i framtidens kommunikationsinfrastruktur, GBAS GAST-D och skyddad övervakning. De utgör den tekniska grunden för masterplanens införandemål för CNS (SDO 7 multilänkuppkoppling, SDO 9 optimering av CNS) och CP2-förslaget om multilänk."
 lfv_role:
   en: |
     LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents do not
     describe LFV-specific tasks.
+  sv: "LFV finns i CORDIS som deltagare utan eget EU-bidrag (0 €). De publika dokumenten beskriver inga uppgifter specifikt för LFV."
 conclusions:
   overall:
     en: PJ14-W2 delivered much of the CNS technology base for the Master Plan 2025 and CP2. LFV's involvement was
       formal.
+    sv: "PJ14-W2 levererade en stor del av den tekniska CNS-grunden för masterplanen 2025 och CP2. LFV:s medverkan var formell."
   worked:
   - point:
       en: Several CNS solutions reached TRL6 and entered the Master Plan's deployment objectives.
+      sv: "Flera CNS-lösningar nådde TRL6 och kom in i masterplanens införandemål."
     why:
       en: A transversal integrated-CNS solution kept communication, navigation, surveillance and spectrum work coherent.
+      sv: "En tvärgående lösning för integrerad CNS höll arbetet med kommunikation, navigering, övervakning och spektrum samstämt."
   did_not_work:
   - point:
       en: No documented LFV contribution.
+      sv: "Inget dokumenterat bidrag från LFV."
     why:
       en: LFV participated formally without its own budget.
+      sv: "LFV deltog formellt utan egen budget."
   recommendations:
   - en: Deploy multilink connectivity and CNS rationalisation (SDO 7, SDO 9, CP2 F).
+    sv: "Inför multilänkuppkoppling och rationalisering av CNS (SDO 7, SDO 9, CP2 F)."
 trl:
   start: 2
   end: 6
   note:
     en: Solutions from TRL2 to TRL6.
+    sv: "Lösningar från TRL2 till TRL6."
 flagships:
 - connected-automated-atm
 - air-ground-integration
@@ -72,6 +85,7 @@ sdo_assessed:
   rationale:
     en: The project's future communication infrastructure (PJ.14-W2-77) is listed under SDO 7.1; LFV's specific
       contribution is not documented, so the link is recorded at project level.
+    sv: "Projektets framtida kommunikationsinfrastruktur (PJ.14-W2-77) finns under SDO 7.1; LFV:s konkreta bidrag är inte dokumenterat, så kopplingen anges på projektnivå."
 cp1: []
 development_priorities:
 - IR-2-01
@@ -80,9 +94,11 @@ builds_on:
 - project: pj14-eecns
   how:
     en: Continues the Wave 1 CNS strategy and enablers towards TRL6.
+    sv: "Fortsätter CNS-strategin och möjliggörarna från Wave 1 mot TRL6."
 - project: pj17-swim-ti
   how:
     en: The SWIM purple profile for air–ground exchange starts from the Wave 1 PJ.17-01 and PJ.17-07 technical specifications.
+    sv: "SWIM:s purple profile för utbyte mellan luft och mark utgår från de tekniska specifikationerna PJ.17-01 och PJ.17-07 i Wave 1."
 related: []
 documents:
 - title: PJ14-W2 Final Project Report
@@ -94,6 +110,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - https://cordis.europa.eu/project/id/874478
 - PJ.14-W2 Final Project Report (D1.2)

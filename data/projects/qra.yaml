@@ -4,6 +4,7 @@ id: qra
 acronym: QRA
 title:
   en: Quantitative Risk Assessment (QRA) for drone operations
+  sv: "Kvantitativ riskbedömning (QRA) för drönaroperationer"
 status: completed
 theme: new-users
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Quantitative, computable risk assessment for drone operations, as an alternative to the qualitative pen-and-paper
       SORA method that blocks automation of approvals.
+    sv: "Kvantitativ, beräkningsbar riskbedömning för drönaroperationer, som alternativ till den kvalitativa pappersbaserade SORA-metoden som hindrar automatisering av tillstånd."
   long:
     en: |
       Risk assessment is the core of approving drone operations. EU rules accept the SORA method (Specific Operations
@@ -26,20 +28,25 @@ description:
       can be filled in with pen and paper and needs no calculations or simulations – easy for operators today, but it
       closes the door to automation and adapts poorly to a future with many, often autonomous, drones over cities and
       rural areas. QRA works on quantitative risk assessment instead.
+    sv: "Riskbedömning är kärnan i godkännandet av drönaroperationer. EU:s regler accepterar SORA-metoden (Specific Operations Risk Assessment), som utgår från ursprungliga mark- och luftriskklasser och sänker dem med riskreducerande åtgärder. SORA kan fyllas i med papper och penna och kräver inga beräkningar eller simuleringar – enkelt för operatörerna i dag, men det stänger dörren för automatisering och passar dåligt för en framtid med många, ofta autonoma, drönare över städer och landsbygd. QRA arbetar i stället med kvantitativ riskbedömning."
 summary:
   short:
     en: QRA worked on quantitative risk models for drone operations. No final report is published yet.
+    sv: "QRA arbetade med kvantitativa riskmodeller för drönaroperationer. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet. Quantitative risk assessment
       for drones was also a planned topic in Automation Programme II part II.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än. Kvantitativ riskbedömning för drönare var också ett planerat tema i Automationsprogrammet II del II."
 lfv_role:
   en: LFV leads the project.
+  sv: "LFV leder projektet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 3
@@ -54,15 +61,18 @@ builds_on:
   how:
     en: PBN4UTM developed a quantitative method for estimating and minimising the ground risk of drone operations, the
       kind of computable risk model QRA pursues (assessed).
+    sv: "PBN4UTM tog fram en kvantitativ metod för att uppskatta och minimera markrisken med drönaroperationer, den typ av beräkningsbar riskmodell som QRA eftersträvar (bedömt)."
 related:
 - project: airmour
   note:
     en: AiRMOUR contributed an air-risk method for medical drone operations, illustrated for the Stockholm area.
+    sv: "AiRMOUR bidrog med en metod för luftrisk vid medicinska drönaroperationer, illustrerad för Stockholmsområdet."
 documents: []
 review:
   status: needs-review
   questions:
   - en: Did QRA build directly on PBN4UTM's risk method (same research group)? The link is assessed from content.
+    sv: "Byggde QRA direkt på PBN4UTM:s riskmetod (samma forskargrupp)? Kopplingen är bedömd utifrån innehållet."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5205
 - Resultat Automationsprogrammet II del I och inriktning del II (LFV, 2022)

@@ -4,6 +4,7 @@ id: safeland
 acronym: SAFELAND
 title:
   en: SAFELAND – Safe landing through enhanced ground support
+  sv: "SAFELAND – säker landning med förbättrat stöd från marken"
 status: completed
 theme: new-users
 period:
@@ -19,49 +20,65 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: 'SESAR exploratory research project on single-pilot operations: if the only pilot becomes incapacitated,
       a remote pilot on the ground takes over and lands the aircraft – what does that mean for ATC?'
+    sv: "Utforskande SESAR-forskningsprojekt om enpilotsoperationer: om den enda piloten blir oförmögen tar en fjärrpilot på marken över och landar flygplanet – vad innebär det för flygtrafikledningen?"
   long:
     en: SAFELAND developed a concept of operations where ground station operators monitor single-pilot aircraft
       and take control if the pilot is incapacitated, after which the aircraft is treated like an RPAS. Using human-centred
       design, it evaluated the concept from the ATM perspective with real-time simulations combining a controller
       working position and a cockpit simulator.
+    sv: "SAFELAND utvecklade ett koncept där operatörer vid markstationer övervakar flygplan med en pilot och tar över styrningen om piloten blir oförmögen, varefter flygplanet behandlas som ett RPAS. Med människocentrerad design utvärderades konceptet ur ATM-perspektiv i realtidssimuleringar som kombinerade en flygledarposition och en cockpitsimulator."
 summary:
   short:
     en: SAFELAND assessed what single-pilot operations with ground take-over would mean for air traffic control.
       LFV adapted the controller working position simulator and provided the controllers for the real-time simulation.
+    sv: "SAFELAND bedömde vad enpilotsoperationer med övertagande från marken skulle innebära för flygtrafikledningen. LFV anpassade simulatorn för flygledarpositionen och bidrog med flygledarna till realtidssimuleringen."
   long:
     en: The real-time simulation at DLR in May 2022 involved five LFV controllers and five SWISS pilots acting as
       ground station operators, in incapacitation scenarios during approach and cruise. The results informed the
       final concept and the evaluation of new systems.
+    sv: "Realtidssimuleringen hos DLR i maj 2022 omfattade fem flygledare från LFV och fem piloter från SWISS som agerade operatörer vid markstationen, i scenarier där piloten blev oförmögen under inflygning och marschflygning. Resultaten låg till grund för det slutliga konceptet och utvärderingen av nya system."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €229,000). The **controller working position simulator was operated by LFV controllers**, and **five LFV air traffic controllers** took part in the real-time simulation (DLR, May 2022); LFV also reviewed the final results report as ATM expert.
 
     According to LFV's Wave 2 report to Trafikverket, LFV also took part in developing the SAFELAND concept of operations – three concept variants evaluated with external experts, of which the most promising was refined and validated – as an ANSP end-user.
+  sv: |
+    LFV var partner (EU-bidrag ca 229 000 €). **Simulatorn för flygledarpositionen sköttes av LFV:s flygledare**, och **fem av LFV:s flygledare** deltog i realtidssimuleringen (DLR, maj 2022); LFV granskade också den slutliga resultatrapporten som ATM-expert.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket deltog LFV även i utvecklingen av SAFELAND:s koncept – tre konceptvarianter som utvärderades med externa experter, av vilka den mest lovande förfinades och validerades – som slutanvändare i rollen som flygtrafiktjänstleverantör.
 conclusions:
   overall:
     en: Ground take-over of an incapacitated single-pilot aircraft is conceivable from an ATC perspective but needs
       clear procedures and roles before single-pilot operations can be considered.
+    sv: "Att ta över ett enpilotsflygplan från marken när piloten blir oförmögen är tänkbart ur flygtrafikledningens perspektiv men kräver tydliga procedurer och roller innan enpilotsoperationer kan övervägas."
   worked:
   - point:
       en: An integrated simulation of controllers, cockpit and ground station was achieved.
+      sv: "En integrerad simulering av flygledare, cockpit och markstation genomfördes."
     why:
       en: LFV controllers and SWISS pilots worked through incapacitation scenarios in approach and cruise.
+      sv: "LFV:s flygledare och piloter från SWISS arbetade igenom scenarier med oförmögen pilot under inflygning och marschflygning."
   did_not_work:
   - point:
       en: Exploratory scope only.
+      sv: "Bara utforskande omfattning."
     why:
       en: The concept was evaluated in simulation with few participants; regulation and certification remain open.
+      sv: "Konceptet utvärderades i simulering med få deltagare; regelverk och certifiering är öppna frågor."
   recommendations:
   - en: Continue research on single-pilot operations and ground support (e.g. EvoFLIGHT).
+    sv: "Fortsätt forskningen om enpilotsoperationer och stöd från marken (t.ex. EvoFLIGHT)."
 trl:
   start: 1
   end: 2
   note:
     en: Exploratory research.
+    sv: "Utforskande forskning."
 flagships:
 - air-ground-integration
 - u-space-uam
@@ -75,12 +92,15 @@ related:
 - project: pj13-w2-erica
   note:
     en: Monthly exchange in the SESAR RPAS Projects Collaboration Panel.
+    sv: "Månatligt utbyte i SESAR:s samarbetspanel för RPAS-projekt."
 - project: corus-xuam
   note:
     en: Monthly exchange in the SESAR RPAS Projects Collaboration Panel.
+    sv: "Månatligt utbyte i SESAR:s samarbetspanel för RPAS-projekt."
 - project: pj14-w2-i-cnss
   note:
     en: SAFELAND compared its C2-link needs with the PJ14-W2 communication solutions (rated complementary).
+    sv: "SAFELAND jämförde sina behov av lednings- och kontrollänk med kommunikationslösningarna i PJ14-W2 (bedömdes som kompletterande)."
 documents:
 - title: Final Project result report
   type: deliverable

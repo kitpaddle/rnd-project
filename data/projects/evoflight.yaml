@@ -5,6 +5,7 @@ id: evoflight
 acronym: EvoFLIGHT
 title:
   en: EvoFLIGHT – load-aware in-cockpit guidance towards highly automated ATC in TMAs and on the airport surface
+  sv: "EvoFLIGHT – belastningsmedveten vägledning i cockpit mot högt automatiserad flygtrafikledning i TMA och på flygplatsens markområde"
 status: ongoing
 theme: automation
 period:
@@ -18,22 +19,27 @@ description:
   short:
     en: SESAR 3 industrial research project (2026–2029) on cockpit automation and AI assistants enabling single-pilot
       operations, integrated with ATC through advanced CPDLC.
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) om automation och AI-assistenter i cockpit som möjliggör enpilotsoperationer, integrerade med flygtrafikledningen via avancerad CPDLC."
   long:
     en: 'EvoFLIGHT, led by DLR, develops certifiable, load-aware in-cockpit guidance for multi-crew and single-pilot
       operations: AI-based pilot state monitoring, trajectory prediction, fault-tolerant control and automated take-off
       and landing; adaptive assistants allocating ATM tasks; and a Flight-Deck ATM Assistant with multimodal CPDLC/voice,
       tactical trajectory management and what-if clearance analysis. It also extends ATS B2 CPDLC to tactical taxi
       and departure clearances with push-to-load and automates QNH transmission.'
+    sv: "EvoFLIGHT, lett av DLR, utvecklar certifierbar, belastningsmedveten vägledning i cockpit för drift med flera piloter och enpilotsoperationer: AI-baserad övervakning av pilotens tillstånd, trajektorieprognoser, feltolerant styrning och automatisk start och landning; adaptiva assistenter som fördelar ATM-uppgifter; och en ATM-assistent för cockpit med multimodal CPDLC/röst, taktisk trajektoriehantering och what-if-analys av klareringar. Projektet utvidgar också ATS B2 CPDLC till taktiska klareringar för taxning och avgång med push-to-load och automatiserar överföringen av QNH."
 summary:
   short:
     en: Ongoing research on AI-assisted cockpits and their interaction with ATC in TMAs and on the ground. LFV is
       a partner; no public results yet.
+    sv: "Pågående forskning om AI-stödda cockpitar och deras samspel med flygtrafikledningen i TMA och på marken. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-10 and runs until 2029-09. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i oktober 2026 och pågår till september 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €380,144). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 380 144 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -41,6 +47,7 @@ trl:
   end: 4
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - air-ground-integration
 - ai
@@ -49,6 +56,7 @@ sdo_assessed:
 - action: '5.2'
   rationale:
     en: Extends CPDLC-based air–ground synchronisation (SDO 5.2) to tactical taxi and departure clearances.
+    sv: "Utvidgar synkroniseringen mellan luft och mark via CPDLC (SDO 5.2) till taktiska klareringar för taxning och avgång."
 cp1: []
 development_priorities:
 - IR-5-01
@@ -59,6 +67,7 @@ related:
   note:
     en: 'Assessed: both address single-pilot operations and pilot incapacitation; no public EvoFLIGHT documents
       yet.'
+    sv: "Bedömt: båda handlar om enpilotsoperationer och pilotens oförmåga; inga publika EvoFLIGHT-dokument än."
 documents: []
 sources:
 - https://cordis.europa.eu/project/id/101290769

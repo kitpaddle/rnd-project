@@ -4,6 +4,7 @@ id: pbn4utm
 acronym: PBN4UTM
 title:
   en: Performance-based navigation for unmanned traffic management (PBN4UTM)
+  sv: "Prestandabaserad navigering för trafikledning av obemannat flyg (PBN4UTM)"
 status: completed
 theme: new-users
 period:
@@ -21,16 +22,19 @@ description:
   short:
     en: Algorithms that bring the performance-based navigation idea from conventional aviation to drone traffic –
       sectorising airspace by drone capability, risk-aware routing, and strategic deconfliction with payment mechanisms.
+    sv: "Algoritmer som för över idén om prestandabaserad navigering från konventionellt flyg till drönartrafik – sektorindelning av luftrummet efter drönarnas förmåga, riskmedveten ruttplanering och strategisk konfliktlösning med betalningsmekanismer."
   long:
     en: |
       PBN4UTM's main topic was optimising geofencing for performance-based navigation in UTM: dividing airspace into zones
       with different rules for drones' navigation capability, and safe, efficient route planning. A second theme was
       economic mechanisms for agent-based strategic flow planning. It built on the earlier Trafikverket project UTM-OK.
+    sv: "PBN4UTM:s huvudämne var att optimera geofencing för prestandabaserad navigering i UTM: att dela in luftrummet i zoner med olika regler för drönarnas navigeringsförmåga, och säker och effektiv ruttplanering. Ett andra tema var ekonomiska mekanismer för agentbaserad strategisk flödesplanering. Projektet byggde på det tidigare Trafikverksprojektet UTM-OK."
 summary:
   short:
     en: The project produced a modular set of algorithms – sectorisation by conflict-resolution performance, zones with a
       single altitude reference, risk-aware routing minimising people exposed on the ground, payment-based strategic
       deconfliction and large-scale operations planning (pandemic test deliveries).
+    sv: "Projektet tog fram en modulär uppsättning algoritmer – sektorindelning efter förmåga att lösa konflikter, zoner med en gemensam höjdreferens, riskmedveten ruttplanering som minimerar antalet exponerade personer på marken, betalningsbaserad strategisk konfliktlösning och planering av storskaliga operationer (leveranser av provtagningssatser under en pandemi)."
   long:
     en: |
       Each algorithm can be used alone or combined. Sectorisation lets cheaper, less capable drones fly in less busy
@@ -42,30 +46,43 @@ summary:
 
       The LiU research group also took part in the SESAR-funded projects AiRMOUR, Metropolis 2 and CORUS-XUAM to coordinate
       and disseminate the results.
+    sv: |
+      Varje algoritm kan användas för sig eller kombineras. Sektorindelningen låter billigare, mindre kapabla drönare flyga i mindre trafikerade områden medan hög navigeringsprestanda krävs i täta stadskärnor. Höjdmedveten zonindelning hanterar dilemmat med gemensam höjdreferens (CARS) som diskuteras av EUROCONTROL och EASA genom att ge varje zon en referenshöjd. En kvantitativ metod uppskattar och minimerar risken för oinblandade personer på marken – vilket behövs för att digitalisera ruttplanering och riskbedömning. Strategisk konfliktlösning låter operatörerna påverka sina flygningars prioritet genom betalningar som uppmuntrar ärliga bud.
+
+      LiU:s forskargrupp deltog också i de SESAR-finansierade projekten AiRMOUR, Metropolis 2 och CORUS-XUAM för att samordna och sprida resultaten.
 lfv_role:
   en: LFV owned the project and worked closely with Linköping University's research group, providing operational and
     regulatory input.
+  sv: "LFV ägde projektet och arbetade nära Linköpings universitets forskargrupp, med operativt och regelmässigt underlag."
 conclusions:
   overall:
     en: PBN principles can make future drone airspace safer and more inclusive; the project supplied algorithms for
       several missing pieces of a UTM system.
+    sv: "PBN-principer kan göra framtidens drönarluftrum säkrare och mer inkluderande; projektet levererade algoritmer för flera saknade delar av ett UTM-system."
   worked:
   - point:
       en: Algorithms for several missing UTM components, implemented and evaluated.
+      sv: "Algoritmer för flera saknade UTM-komponenter, implementerade och utvärderade."
     why:
       en: A modular approach allowed each problem to be solved separately and then combined.
+      sv: "Ett modulärt angreppssätt gjorde att varje problem kunde lösas separat och sedan kombineras."
   - point:
       en: Results tied to current European regulation and debate.
+      sv: "Resultat kopplade till gällande europeiska regler och debatten."
     why:
       en: The team followed U-space regulations and EUROCONTROL/EASA discussions (e.g. CARS) closely and took part in SESAR
         projects.
+      sv: "Teamet följde U-space-reglerna och diskussionerna hos EUROCONTROL/EASA (t.ex. CARS) noga och deltog i SESAR-projekt."
   did_not_work:
   - point:
       en: Results remain algorithms and simulations rather than an operational system.
+      sv: "Resultaten är fortfarande algoritmer och simuleringar snarare än ett operativt system."
     why:
       en: The project targeted research questions, not integration into U-space services.
+      sv: "Projektet inriktades på forskningsfrågor, inte på integrering i U-space-tjänster."
   recommendations:
   - en: Combine the algorithms into U-space service prototypes and test them with operators.
+    sv: "Kombinera algoritmerna i prototyper av U-space-tjänster och testa dem med operatörer."
 trl:
   start: 1
   end: 3
@@ -78,6 +95,7 @@ sdo_assessed:
   rationale:
     en: Strategic deconfliction, risk-aware route planning and geo-awareness zoning are building blocks of the U-space
       services deployed under SDO 10.2.
+    sv: "Strategisk konfliktlösning, riskmedveten ruttplanering och zonindelning för geomedvetenhet är byggstenar i de U-space-tjänster som införs enligt SDO 10.2."
 cp1: []
 development_priorities: []
 builds_on:
@@ -85,17 +103,21 @@ builds_on:
   url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3783
   how:
     en: Builds on UTM-OK's results on drone airspace capacity.
+    sv: "Bygger på UTM-OK:s resultat om kapaciteten i drönarluftrummet."
 related:
 - project: corus-xuam
   note:
     en: The LiU research group took part in CORUS-XUAM to coordinate and share results; PBN4UTM's zoning relates to the
       geofencing in the CORUS concept of operations.
+    sv: "LiU:s forskargrupp deltog i CORUS-XUAM för att samordna och dela resultat; PBN4UTM:s zonindelning hänger ihop med geofencingen i CORUS-konceptet."
 - project: airmour
   note:
     en: The LiU research group also took part in AiRMOUR; both address safe drone operations for medical deliveries.
+    sv: "LiU:s forskargrupp deltog också i AiRMOUR; båda handlar om säker drönardrift för medicinska leveranser."
 - project: utm-city
   note:
     en: Parallel LFV–LiU work on drone airspace design in cities.
+    sv: "Parallellt arbete mellan LFV och LiU om utformning av drönarluftrum i städer."
 documents:
 - title: Performance-Based Navigation for Unmanned Traffic Management (PBN4UTM) – final report
   type: final-report

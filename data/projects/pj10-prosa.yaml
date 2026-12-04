@@ -4,6 +4,7 @@ id: pj10-prosa
 acronym: PJ10 PROSA
 title:
   en: Controller Tools and Team Organisation for the Provision of Separation in Air Traffic Management
+  sv: "Flygledarverktyg och teamorganisation för separation inom flygtrafikledning (PJ10 PROSA)"
 status: completed
 theme: automation
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project on separation management – better conflict detection and resolution tools for
       controllers, new ways of organising controller teams, controller validations not tied to geography, and integration
       of IFR drones (RPAS) into controlled airspace.
+    sv: "SESAR 2020 Wave 1-projekt om separationshantering – bättre verktyg för konfliktdetektering och konfliktlösning för flygledare, nya sätt att organisera flygledarteam, behörigheter som inte är knutna till geografi och integrering av drönare som flyger IFR (RPAS) i kontrollerat luftrum."
   long:
     en: |
       The air traffic controller is the key actor in tactical traffic management. PJ10 PROSA, led
@@ -43,12 +46,21 @@ description:
         flying IFR in non-segregated controlled airspace.
       - **10-06 – generic (non-geographical) controller validations (NGCV):** what controllers would
         need to work any sector of a given type rather than one specific sector.
+    sv: |
+      Flygledaren är nyckelaktören i den taktiska trafikledningen. PJ10 PROSA, lett av DFS med mer än femtio partner, ville ge flygledarna mer automatiserat stöd så att deras kapacitet frigörs för de situationer där mänskligt omdöme är avgörande, och ifrågasatte invanda arbetssätt: att flygledare arbetar i fasta par och i ett visst luftrum. Projektet omfattade flera SESAR-lösningar:
+
+      - **10-01a/b/c – teamorganisation:** planering över flera sektorer (en planerare som stöder två eller tre exekutiva flygledare), flygningscentrerad flygtrafikledning och samverkande kontroll utan samordning vid varje sektorgräns.
+      - **10-02a – förbättrade verktyg för konfliktdetektering och konfliktlösning (CD&R)**, som taktiska flygledarverktyg (TCT), konfliktdetektering på medellång sikt (MTCD) och överensstämmelseövervakning.
+      - **10-02b – avancerad separationshantering:** systemgenererade förslag på lösningar, så att CD&R-verktygen går från information mot beslutsstöd.
+      - **10-05 – integrering av IFR-RPAS:** procedurer och teknik för fjärrstyrda luftfartyg som flyger IFR i icke-segregerat kontrollerat luftrum.
+      - **10-06 – generiska (icke-geografiska) flygledarbehörigheter (NGCV):** vad flygledare skulle behöva för att arbeta i vilken sektor som helst av en viss typ i stället för i en specifik sektor.
 summary:
   short:
     en: PROSA matured conflict detection and resolution tools to V3, validated multi-sector planning and collaborative
       control, and explored IFR drone integration and non-geographical controller validations. LFV contributed to
       four solutions, including an RPAS simulation at LFV's facility in Malmö-Sturup and the first NGCV validation
       together with NATS and Skyguide.
+    sv: "PROSA mognade verktyg för konfliktdetektering och konfliktlösning till V3, validerade planering över flera sektorer och samverkande kontroll och utforskade integrering av IFR-drönare och icke-geografiska flygledarbehörigheter. LFV bidrog till fyra lösningar, bland annat en RPAS-simulering i LFV:s anläggning på Malmö-Sturup och den första NGCV-valideringen tillsammans med NATS och Skyguide."
   long:
     en: |
       Across dozens of real-time and fast-time simulations, the project brought the improved
@@ -63,6 +75,10 @@ summary:
       integration (10-05) was judged feasible in medium-complexity en-route and TMA airspace, but
       did not fully complete V2 – contingency procedures and communication latency remained open – and
       the work moved to PJ13 ERICA in Wave 2.
+    sv: |
+      I dussintals simuleringar i realtid och snabbare än realtid förde projektet de förbättrade verktygen för separationshantering i 10-02a1 (TCT, MTCD, överensstämmelseövervakning) till V3, med förbehållet att verktygens parametrar måste anpassas till varje operativ miljö. Planering över flera sektorer med en planerare och två exekutiva flygledare nådde V3 i underväg och utökad TMA, medan flygningscentrerad flygtrafikledning och samverkande kontroll nådde V2 och fortsatte i Wave 2.
+
+      De mer utforskande lösningarna slutförde V1: avancerad separationshantering (10-02b) visade möjlig nytta för mänsklig prestation, säkerhet och kapacitet, och NGCV-workshoppen (10-06) visade att flygledare i okända sektorer har svårt utan extra stöd. Integrering av IFR-RPAS (10-05) bedömdes genomförbar i undervägs- och TMA-luftrum med medelhög komplexitet, men slutförde inte V2 helt – nödprocedurer och kommunikationsfördröjning var olösta – och arbetet flyttades till PJ13 ERICA i Wave 2.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €662,000), largely working within COOPANS, and is
@@ -87,62 +103,90 @@ lfv_role:
 
     LFV controllers also took part in debriefings of the multi-sector planning validation (10-01a),
     where Stockholm TMA was cited as an example of multi-sector planning already in 24-hour operation.
+  sv: |
+    LFV var partner (EU-bidrag ca 662 000 €), till stor del inom COOPANS, och nämns i de publika valideringsrapporterna för fyra lösningar:
+
+    - **Integrering av IFR-RPAS (10-05).** COOPANS realtidssimulering på V2-nivå (EXE-10.05-V2-004, mars 2019) genomfördes vid **LFV:s forskningscenter i Malmö (Sturup)** på en NARSIM-simulator kopplad till en verklig fjärrpilotstation. LFV:s torn-/TMA-flygledare ledde en Skeldar V-200 RPAS (flugen av en fjärrpilot från Saab/NATMIG) i icke-segregerat TMA-luftrum i sydöstra Sverige (Östergötland), med scenarier för upptäck och undvik och förlorad länk.
+    - **Icke-geografiska flygledarbehörigheter (10-06).** LFV genomförde den gemensamma V1-valideringen tillsammans med NATS och Skyguide (Genève, oktober 2018): en tvådagars workshop med undervägs- och TMA-flygledare med realtidssimulering, pappersbaserade spel och radaruppspelning. LFV:s personal var lösningsmedlemmar och godkände valideringsrapporten.
+    - **Avancerad separationshantering (10-02b).** LFV var en av COOPANS-partnerna (med IAA, Croatia Control och Naviair) i Thales realtidssimulering på V1-nivå av systemgenererade förslag på konfliktlösningar för övre luftrum, och bidrog med en human factors-expert från Linköpings universitet.
+    - **Förbättrade CD&R-verktyg (10-02a1).** COOPANS/Thales V3-övning (EXE-10.02a-V3-VALP-002b, maj 2019) utvärderade Thales taktiska flygledarverktyg (TCT) i en modell av **Stockholms TMA** (Arlanda och Bromma, trafik från 2018 och 2024).
+
+    LFV:s flygledare deltog också i utvärderingssamtalen i valideringen av planering över flera sektorer (10-01a), där Stockholms TMA nämndes som exempel på planering över flera sektorer som redan används dygnet runt.
 conclusions:
   overall:
     en: PROSA delivered mature, deployable controller tools for conflict detection (V3) and validated new team structures,
       while showing that the more radical ideas – drones in controlled airspace and controllers without sector-specific
       knowledge – need more procedures and tool support. Several of these threads continued directly into Wave 2.
+    sv: "PROSA levererade mogna, införbara flygledarverktyg för konfliktdetektering (V3) och validerade nya teamstrukturer, men visade att de mer radikala idéerna – drönare i kontrollerat luftrum och flygledare utan sektorspecifik kunskap – kräver fler procedurer och mer verktygsstöd. Flera av dessa spår fortsatte direkt i Wave 2."
   worked:
   - point:
       en: Improved separation management tools (10-02a1) reached V3.
+      sv: "De förbättrade verktygen för separationshantering (10-02a1) nådde V3."
     why:
       en: TCT, MTCD and conformance monitoring were shown to work coherently together and deliver the expected benefits,
         building on SESAR 1 work. In the Stockholm TMA exercise, the TCT conflict detection function was judged
         operationally feasible and controllers rated it beneficial.
+      sv: "TCT, MTCD och överensstämmelseövervakning visades fungera väl tillsammans och ge den väntade nyttan, med SESAR 1-arbetet som grund. I övningen för Stockholms TMA bedömdes TCT:s konfliktdetektering operativt genomförbar och flygledarna ansåg den värdefull."
   - point:
       en: IFR RPAS integration in a TMA was judged feasible by controllers and remote pilots.
+      sv: "Integrering av IFR-RPAS i en TMA bedömdes genomförbar av flygledare och fjärrpiloter."
     why:
       en: In the Malmö-Sturup simulation, all collision-avoidance warnings and manoeuvres during close encounters
         were deemed safe and appropriate by controllers, the remote pilot and the technical analysis, using a DAA
         system based on the MIDCAS project.
+      sv: "I simuleringen på Malmö-Sturup bedömdes alla kollisionsvarningar och undanmanövrer vid nära möten som säkra och lämpliga av flygledarna, fjärrpiloten och den tekniska analysen, med ett DAA-system baserat på projektet MIDCAS."
   - point:
       en: Multi-sector planning (1 planner – 2 executives) reached V3 in en-route/extended TMA.
+      sv: "Planering över flera sektorer (1 planerare – 2 exekutiva) nådde V3 i underväg och utökad TMA."
     why:
       en: Validations showed it to be feasible and acceptable without degrading the ATC service; the concept is
         already proven in operation, e.g. in Stockholm TMA.
+      sv: "Valideringarna visade att den är genomförbar och acceptabel utan att försämra flygtrafiktjänsten; konceptet är redan beprövat i drift, t.ex. i Stockholms TMA."
   - point:
       en: The conflict-resolution advisory algorithm (10-02b) needed very few changes.
+      sv: "Algoritmen för förslag på konfliktlösningar (10-02b) behövde mycket få ändringar."
     why:
       en: Parameters were agreed in workshops with COOPANS controllers before the simulation, so the algorithm behaved
         as intended in the tested upper-airspace environment.
+      sv: "Parametrarna bestämdes i workshoppar med COOPANS flygledare före simuleringen, så algoritmen betedde sig som avsett i den testade miljön i övre luftrum."
   did_not_work:
   - point:
       en: RPAS contingency procedures were not mature, and 10-05 did not fully reach V2.
+      sv: "Nödprocedurerna för RPAS var inte mogna, och 10-05 nådde inte helt V2."
     why:
       en: Non-nominal situations (e.g. loss of command-and-control link) added controller workload with possible
         capacity impact, communication latency requirements were undefined, and the low-performance Skeldar V-200
         made detect-and-avoid particularly demanding.
+      sv: "Icke-nominella situationer (t.ex. förlorad lednings- och kontrollänk) ökade flygledarens arbetsbelastning med möjlig påverkan på kapaciteten, kraven på kommunikationsfördröjning var odefinierade och den lågpresterande Skeldar V-200 gjorde upptäck och undvik särskilt krävande."
   - point:
       en: The TCT "what-else probe" was not operationally acceptable (Stockholm TMA exercise).
+      sv: "TCT:s \"what-else probe\" var inte operativt acceptabel (övningen för Stockholms TMA)."
     why:
       en: Controllers lacked trust in its outputs because of low stability; all six exercise objectives were only
         partially met due to the difference in performance between the two TCT functions.
+      sv: "Flygledarna litade inte på dess resultat på grund av låg stabilitet; alla sex övningsmålen uppfylldes bara delvis på grund av skillnaden i prestanda mellan de två TCT-funktionerna."
   - point:
       en: Generic controllers struggled in unfamiliar sectors (10-06).
+      sv: "Generiska flygledare hade svårt i okända sektorer (10-06)."
     why:
       en: Visual scanning and task prioritisation differ per sector, making situational awareness hard to maintain
         without additional support – with a trade-off between more flexible rostering and individual controller
         efficiency.
+      sv: "Visuell avsökning och prioritering av uppgifter skiljer sig mellan sektorer, vilket gör lägesuppfattningen svår att upprätthålla utan extra stöd – med en avvägning mellan mer flexibel schemaläggning och den enskilda flygledarens effektivitet."
   recommendations:
   - en: Tune separation-tool parameters to each operational setting before deployment.
+    sv: "Anpassa separationsverktygens parametrar till varje operativ miljö före införande."
   - en: 'For RPAS: handle DAA-equipped RPAS like manned traffic, mature contingency procedures, include realistic
       communication latency and test more platforms and airspace classes (continued in PJ13 ERICA).'
+    sv: "För RPAS: hantera DAA-utrustade RPAS som bemannad trafik, mogna nödprocedurerna, ta med realistisk kommunikationsfördröjning och testa fler plattformar och luftrumsklasser (fortsatte i PJ13 ERICA)."
   - en: Continue Flight Centric ATC, collaborative control and NGCV in Wave 2 (PJ10-W2 PROSA).
+    sv: "Fortsätt med flygningscentrerad flygtrafikledning, samverkande kontroll och NGCV i Wave 2 (PJ10-W2 PROSA)."
 trl:
   start: 2
   end: 6
   note:
     en: 'LFV-related solutions: 10-02a1 V2 → V3; 10-05 V1 → V2 (partial); 10-02b and 10-06 to V1.'
+    sv: "LFV-relaterade lösningar: 10-02a1 V2 → V3; 10-05 V1 → V2 (delvis); 10-02b och 10-06 till V1."
 flagships:
 - connected-automated-atm
 - capacity-dynamic-airspace
@@ -171,12 +215,14 @@ sdo_assessed:
     en: SDO 10.1 covers system support and procedures for integrating IFR RPAS in airspace A–C with DAA systems.
       PJ.10-05 is the Wave 1 origin of this work; its direct successor PJ.13-W2-115 (PJ13 ERICA) is listed under
       10.1.
+    sv: "SDO 10.1 omfattar systemstöd och procedurer för att integrera IFR-RPAS i luftrum A–C med DAA-system. PJ.10-05 är ursprunget i Wave 1 till det arbetet; dess direkta efterföljare PJ.13-W2-115 (PJ13 ERICA) finns under 10.1."
 - action: '6.1'
   solution: PJ.10-06
   rationale:
     en: Non-geographical controller validations are a prerequisite for flexible use of staff across centres in a
       virtual centre. The concept continued as PJ.10-W2-73 IFAV and IFAV3 (solution 0377), which is listed under
       SDO 6.1.
+    sv: "Icke-geografiska flygledarbehörigheter är en förutsättning för flexibel användning av personal mellan centraler i en virtuell central. Konceptet fortsatte som PJ.10-W2-73 IFAV och IFAV3 (lösning 0377), som finns under SDO 6.1."
 cp1: []
 development_priorities:
 - IR-3-04
@@ -186,10 +232,12 @@ builds_on:
   how:
     en: The CD&R tools of 10-02a extend SESAR 1 work on tactical controller tools and MTCD in en-route (P04.07.02)
       and TMA (P05.07.02).
+    sv: "CD&R-verktygen i 10-02a utvidgar SESAR 1-arbetet med taktiska flygledarverktyg och MTCD i underväg (P04.07.02) och TMA (P05.07.02)."
 - external: MIDCAS
   how:
     en: The detect-and-avoid system used in the Malmö-Sturup RPAS simulation was based on the results of the MIDCAS
       project.
+    sv: "Systemet för upptäck och undvik i RPAS-simuleringen på Malmö-Sturup byggde på resultaten från projektet MIDCAS."
 related: []
 documents:
 - title: Final Project Report
@@ -222,6 +270,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
+    sv: "Ingen ytterligare information tillgänglig; texten behålls som den bygger på publika dokument."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

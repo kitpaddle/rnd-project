@@ -1,5 +1,6 @@
 # Mall för ett projekt. Kopiera till <id>.yaml. Filer som börjar med _ läses inte in.
-# Texter är { en, sv } – ENGELSKA är huvudspråk (källorna är på engelska); sv läggs till senare.
+# Texter är { en, sv } – ENGELSKA är huvudspråk (källorna är på engelska); lägg till sv för varje text
+# (scripts/i18n-tool.py export/apply hjälper till).
 # Fält märkta (valfritt) kan utelämnas.
 
 id: exempel-projekt            # = filnamnet, små bokstäver och bindestreck. Används i URL:en.

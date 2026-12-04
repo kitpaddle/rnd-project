@@ -4,6 +4,7 @@ id: pj34-w3-aura
 acronym: PJ34-W3 AURA
 title:
   en: AURA – ATM U-space Interface
+  sv: "AURA – gränssnitt mellan ATM och U-space (PJ34-W3)"
 status: completed
 theme: new-users
 period:
@@ -17,53 +18,66 @@ description:
   short:
     en: 'SESAR 2020 Wave 3 project laying the foundations for integrating drones and other new entrants with ATM:
       the concept of operations and SWIM-based information exchange between U-space services and ATM.'
+    sv: "SESAR 2020 Wave 3-projekt som lade grunden för att integrera drönare och andra nya användare med ATM: konceptet och det SWIM-baserade informationsutbytet mellan U-space-tjänster och ATM."
   long:
     en: AURA, led by Indra, involved drone operators, U-space service providers, data service providers, ATM providers
       and authorities. It identified requirements for U-space–ATM information exchange through SWIM and validated
       selected U-space services. Solution 2 addressed collaborative interfaces between ATM and U-space, including
       dynamic airspace reconfiguration (DAR) and handling of manned aircraft in urgency, VFR incursions and intrusions
       into U-space airspace.
+    sv: "AURA, lett av Indra, involverade drönaroperatörer, leverantörer av U-space-tjänster, leverantörer av datatjänster, ATM-leverantörer och myndigheter. Projektet identifierade krav på informationsutbyte mellan U-space och ATM via SWIM och validerade utvalda U-space-tjänster. Lösning 2 behandlade samverkansgränssnitt mellan ATM och U-space, bland annat dynamisk omkonfigurering av luftrummet (DAR) och hantering av bemannade luftfartyg i brådskande läge, VFR-intrång och intrång i U-space-luftrum."
 summary:
   short:
     en: AURA took the ATM–U-space interface concept to its first maturity steps, later continued in ENSURE. LFV
       contributed with Linköping University's and LFV's "UTM City" platform and operational controllers in an exercise
       on urgent and intruding manned traffic.
+    sv: "AURA tog konceptet för gränssnittet mellan ATM och U-space genom de första mognadsstegen, som sedan fortsatte i ENSURE. LFV bidrog med Linköpings universitets och LFV:s plattform \"UTM City\" och operativa flygledare i en övning om brådskande och inträngande bemannad trafik."
   long:
     en: Exercise 6 of Solution 2, led by SINTEF with LFV, used the UTM City real-time visualisation platform with
       three operative controllers and a UAM safety expert to explore urgent corridors for manned flights (e.g. HEMS),
       VFR incursions and manned aircraft intruding U-space airspace near an airfield in an urban control zone. Experts
       highlighted increased workload and need for easy, automated HMI for urgent DAR requests, and the need for
       clearer responsibilities for the DAR manager. The concept continued to TRL7 in ENSURE.
+    sv: "Övning 6 i lösning 2, ledd av SINTEF med LFV, använde visualiseringsplattformen UTM City i realtid med tre operativa flygledare och en säkerhetsexpert för UAM för att utforska brådskande korridorer för bemannade flygningar (t.ex. ambulanshelikopter), VFR-intrång och bemannade luftfartyg som tränger in i U-space-luftrum nära ett flygfält i en kontrollzon i stadsmiljö. Experterna lyfte fram ökad arbetsbelastning och behovet av ett enkelt, automatiserat gränssnitt för brådskande DAR-förfrågningar, och behovet av tydligare ansvar för den DAR-ansvarige. Konceptet fortsatte till TRL7 i ENSURE."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €174,000). In Solution 2, **exercise 6 (led by SINTEF, with LFV)**
     used **UTM City, a simulation platform developed by Linköping University and LFV**, with three operational controllers
     and a UAM safety expert assessing urgent manned flights, VFR incursions and intrusions into U-space airspace
     in a control zone – referencing today's HEMS load at Bromma.
+  sv: "LFV var partner (EU-bidrag ca 174 000 €). I lösning 2 använde **övning 6 (ledd av SINTEF, med LFV)** **UTM City, en simuleringsplattform utvecklad av Linköpings universitet och LFV**, där tre operativa flygledare och en säkerhetsexpert för UAM bedömde brådskande bemannade flygningar, VFR-intrång och intrång i U-space-luftrum i en kontrollzon – med hänvisning till dagens belastning från ambulanshelikoptrar på Bromma."
 conclusions:
   overall:
     en: AURA showed that ATM and U-space must be tightly linked through automated interfaces, especially for urgent
       situations; it set the concept that ENSURE later took to TRL7.
+    sv: "AURA visade att ATM och U-space måste vara tätt kopplade genom automatiserade gränssnitt, särskilt i brådskande situationer; projektet lade fast det koncept som ENSURE senare förde till TRL7."
   worked:
   - point:
       en: UTM City made future mixed traffic tangible for controllers.
+      sv: "UTM City gjorde framtidens blandade trafik konkret för flygledarna."
     why:
       en: Interactive visualisation on touch tables let controllers and experts explore U-space scenarios and their
         resilience quickly.
+      sv: "Interaktiv visualisering på pekbord lät flygledare och experter snabbt utforska U-space-scenarier och deras motståndskraft."
   did_not_work:
   - point:
       en: Workload and responsibilities in urgent situations were unresolved.
+      sv: "Arbetsbelastning och ansvar i brådskande situationer var olösta."
     why:
       en: Controllers expected higher workload and data-entry needs; the "grey area" taken by the DAR manager needed
         clearer definition, and how to automate urgent DARs was not answered.
+      sv: "Flygledarna räknade med högre arbetsbelastning och mer datainmatning; den \"gråzon\" som den DAR-ansvarige tar behövde definieras tydligare, och hur brådskande DAR ska automatiseras besvarades inte."
   recommendations:
   - en: Provide an automated, easy-to-use HMI for urgent DAR requests and consider predetermined volumes on commonly
       flown routes.
+    sv: "Ta fram ett automatiserat, lättanvänt gränssnitt för brådskande DAR-förfrågningar och överväg förutbestämda volymer på ofta flugna rutter."
   - en: Plan migration to high U-space traffic gradually, considering timing and economics.
+    sv: "Planera övergången till hög U-space-trafik stegvis, med hänsyn till tidpunkt och ekonomi."
 trl:
   start: 1
   end: 2
   note:
     en: Solution 2 to V1.
+    sv: "Lösning 2 till V1."
 flagships:
 - u-space-uam
 sesar_solutions:
@@ -76,10 +90,16 @@ sdo_assessed:
   rationale:
     en: AURA defined the ATM–U-space interface and DAR that ENSURE matured to TRL7 (ENSURE 0394/0395, listed under
       SDO 10.3).
+    sv: "AURA definierade gränssnittet mellan ATM och U-space och DAR, som ENSURE mognade till TRL7 (ENSURE 0394/0395, listade under SDO 10.3)."
 cp1: []
 development_priorities:
 - IR-6-01
-builds_on: []
+builds_on:
+- project: utm-city
+  how:
+    en: Exercise 6 used UTM City, the simulation platform LFV and Linköping University developed in the Trafikverket-funded
+      UTM-CITY project.
+    sv: "Övning 6 använde UTM City, den simuleringsplattform som LFV och Linköpings universitet utvecklade i det Trafikverksfinansierade projektet UTM-CITY."
 related: []
 documents:
 - title: Final Project Report

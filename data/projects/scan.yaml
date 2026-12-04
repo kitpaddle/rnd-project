@@ -5,6 +5,7 @@ id: scan
 acronym: SCAN
 title:
   en: SCAN – CNS infrastructure and services for higher-airspace and space transport operations
+  sv: "SCAN – CNS-infrastruktur och tjänster för operationer i högre luftrum och rymdtransporter"
 status: ongoing
 theme: new-users
 period:
@@ -18,21 +19,26 @@ description:
   short:
     en: SESAR 3 industrial research project (2026–2029) assessing and adapting CNS infrastructure and services,
       including non-barometric altimetry, for higher airspace operations above FL600 and space transport vehicles.
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) som bedömer och anpassar CNS-infrastruktur och tjänster, bland annat icke-barometrisk höjdmätning, för operationer i högre luftrum över FL600 och rymdfarkoster."
   long:
     en: SCAN, coordinated by EUROCONTROL with 22 partners, builds on CNS studies and flight trials in ECHO 2 to
       propose technical components and services for diverse vehicles in higher airspace, engage airspace users,
       ANSPs, industry and authorities on benefits and acceptability, and set out a path for standardisation and
       regulation for European higher-airspace operations – including non-barometric altimetry, since barometric
       altitude is unreliable above FL600.
+    sv: "SCAN, koordinerat av EUROCONTROL med 22 partner, bygger på CNS-studier och flygförsök i ECHO 2 för att föreslå tekniska komponenter och tjänster för olika farkoster i högre luftrum, föra dialog med luftrumsanvändare, flygtrafiktjänstleverantörer, industri och myndigheter om nytta och acceptans och staka ut en väg för standardisering och reglering av europeiska operationer i högre luftrum – bland annat icke-barometrisk höjdmätning, eftersom barometrisk höjd är otillförlitlig över FL600."
 summary:
   short:
     en: Ongoing follow-up of ECHO 2 on CNS for higher airspace operations. LFV is a partner; no public results yet.
+    sv: "Pågående uppföljning av ECHO 2 om CNS för operationer i högre luftrum. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-07 and runs until 2029-06. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i juli 2026 och pågår till juni 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €254,710). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 254 710 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -40,6 +46,7 @@ trl:
   end: 4
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - air-ground-integration
 - connected-automated-atm
@@ -48,6 +55,7 @@ sdo_assessed:
 - action: '9.4'
   rationale:
     en: Addresses surveillance and CNS needs for higher airspace, related to SDO 9 CNS optimisation.
+    sv: "Behandlar behoven av övervakning och CNS i högre luftrum, kopplat till SDO 9 om optimering av CNS."
 cp1: []
 development_priorities:
 - IR-3-08
@@ -56,6 +64,7 @@ builds_on:
 - project: echo-2
   how:
     en: Builds on the CNS infrastructure studies and flight trials of ECHO 2.
+    sv: "Bygger på studierna av CNS-infrastruktur och flygförsöken i ECHO 2."
 related: []
 documents: []
 sources:

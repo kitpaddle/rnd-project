@@ -4,6 +4,7 @@ id: etra
 acronym: ETRA
 title:
   en: Risk analysis using eye-movement measurement (ETRA)
+  sv: "Riskanalys med hjälp av mätning av ögonrörelser (ETRA)"
 status: completed
 theme: remote-virtual
 period:
@@ -20,16 +21,19 @@ description:
   short:
     en: Method for objective risk analysis using eye tracking – how tower controllers spread their attention between
       strips, radar, the out-of-the-window view and weather – as input to safety assessments of new technology.
+    sv: "Metod för objektiv riskanalys med ögonrörelsemätning – hur tornflygledare fördelar sin uppmärksamhet mellan strippar, radar, utsikten genom fönstret och vädret – som underlag för säkerhetsbedömningar av ny teknik."
   long:
     en: |
       Digitalisation, such as remote and digital towers, changes how controllers gather information. ETRA explored using
       eye-tracking data, visual scan patterns and visual safety metrics to produce objective data for the safety
       assessment of new operational environments.
+    sv: "Digitalisering, som fjärrstyrda och digitala torn, förändrar hur flygledare hämtar in information. ETRA undersökte hur ögonrörelsedata, visuella avsökningsmönster och visuella säkerhetsmått kan ge objektiva data för säkerhetsbedömningen av nya operativa miljöer."
 summary:
   short:
     en: ETRA built a process model of how a tower controller maintains situational awareness, derived visual safety
       metrics (head-down time, runway and radar check-ups, monitoring time, repetition of work patterns) and tested them
       in interviews and a field study at Linköping City Airport.
+    sv: "ETRA byggde en processmodell av hur en tornflygledare upprätthåller sin lägesuppfattning, tog fram visuella säkerhetsmått (tid med blicken nere, kontroller av banan och radarn, övervakningstid, upprepning av arbetsmönster) och testade dem i intervjuer och en fältstudie på Linköping City Airport."
   long:
     en: |
       Failure modes were assumed for each step of the process model, giving a list of ways in which work patterns could
@@ -39,24 +43,32 @@ summary:
       patterns from three controllers in the field at Linköping City Airport, using a tool that recognises areas of
       interest in video automatically. Recurring scan patterns could be detected and quantified; the variance in how
       controllers guided their attention was itself an important finding.
+    sv: "Felmoder antogs för varje steg i processmodellen, vilket gav en lista över hur arbetsmönster kan försämra flygledarens förmåga att upptäcka och hantera hot; ur den togs de visuella säkerhetsmåtten fram. Tre studier validerade angreppssättet: öppna intervjuer med tre flygledare, strukturerade intervjuer där två flygledare rekonstruerade sina arbetsmönster utifrån video med ögonrörelsemätning från simulatorn, och en sekvensanalys av avsökningsmönster från tre flygledare i fält på Linköping City Airport, med ett verktyg som automatiskt känner igen intresseområden i video. Återkommande avsökningsmönster kunde upptäckas och kvantifieras; variationen i hur flygledarna styrde sin uppmärksamhet var i sig ett viktigt resultat."
 lfv_role:
   en: LFV ran the project and the field study at Linköping City Airport with its tower controllers.
+  sv: "LFV drev projektet och fältstudien på Linköping City Airport med sina tornflygledare."
 conclusions:
   overall:
     en: Eye tracking can give objective indicators of tower controllers' safety performance; the metrics need larger
       studies before use in safety cases.
+    sv: "Ögonrörelsemätning kan ge objektiva indikatorer på tornflygledares säkerhetsprestanda; måtten behöver större studier innan de används i säkerhetsbevisningar."
   worked:
   - point:
       en: Recurring scan patterns could be detected and quantified automatically from video.
+      sv: "Återkommande avsökningsmönster kunde upptäckas och kvantifieras automatiskt från video."
     why:
       en: Automatic area-of-interest recognition made the field analysis practical.
+      sv: "Automatisk igenkänning av intresseområden gjorde fältanalysen praktiskt genomförbar."
   did_not_work:
   - point:
       en: Small samples.
+      sv: "Små urval."
     why:
       en: Only a handful of controllers took part in each study.
+      sv: "Bara ett fåtal flygledare deltog i varje studie."
   recommendations:
   - en: Collect baseline data from more controllers and towers (taken up in Safe Tower Baseline).
+    sv: "Samla in referensdata från fler flygledare och torn (togs upp i Safe Tower Baseline)."
 trl:
   start: 1
   end: 3
@@ -73,6 +85,7 @@ related:
   note:
     en: Remote tower centres change how controllers scan their environment; ETRA's metrics address the safety assessment
       of such changes.
+    sv: "Fjärrtornscentraler förändrar hur flygledare avsöker sin omgivning; ETRA:s mått gäller säkerhetsbedömningen av sådana förändringar."
 documents:
 - title: Final report ETRA
   type: final-report

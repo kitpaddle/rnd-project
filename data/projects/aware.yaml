@@ -4,6 +4,7 @@ id: aware
 acronym: AWARE
 title:
   en: AWARE – Achieving Human–Machine Collaboration with Artificial Situational Awareness
+  sv: "AWARE – samarbete mellan människa och maskin med artificiell lägesuppfattning"
 status: completed
 theme: automation
 period:
@@ -18,65 +19,84 @@ funding:
   fudinfo_id: '5501'
   note:
     en: 'Trafikverket co-funds LFV''s work in the SESAR 3 exploratory research project AWARE.'
+    sv: "Trafikverket samfinansierar LFV:s arbete i det utforskande SESAR 3-projektet AWARE."
 description:
   short:
     en: SESAR 3 exploratory research project developing an AI assistant with "artificial situational awareness"
       that recognises the controller's intent and supports them adaptively, from advice to executing actions.
+    sv: "Utforskande SESAR 3-projekt som utvecklar en AI-assistent med \"artificiell lägesuppfattning\" som känner igen flygledarens avsikter och ger anpassat stöd, från råd till att utföra åtgärder."
   long:
     en: AWARE, coordinated by FTTS, aimed to let AI anticipate controllers' needs by understanding their intent
       and situation awareness (including eye-tracking). The artificial situational awareness (ASA) system was integrated
       with Tern's Polaris ATM system and tested in advisory, execution and always-execution modes against unassisted
       control, in en-route traffic up to very high complexity.
+    sv: "AWARE, koordinerat av FTTS, skulle låta AI förutse flygledarnas behov genom att förstå deras avsikter och lägesuppfattning (bland annat med ögonrörelsemätning). Systemet för artificiell lägesuppfattning (ASA) integrerades med Terns ATM-system Polaris och testades i lägena råd, utförande och alltid utförande mot kontroll utan stöd, i undervägstrafik upp till mycket hög komplexitet."
 summary:
   short:
     en: AWARE showed that an AI assistant can support controllers in very complex en-route traffic without loss
       of throughput and with some fuel savings. The validations were held at LFV's research centre in Malmö with
       Swedish airspace scenarios.
+    sv: "AWARE visade att en AI-assistent kan stödja flygledare i mycket komplex undervägstrafik utan förlorad kapacitet och med viss bränslebesparing. Valideringarna hölls på LFV:s forskningscenter i Malmö med scenarier i svenskt luftrum."
   long:
     en: Four exercises – a concept workshop and human-in-the-loop simulations – ran on the Polaris platform at LFV.
       The ASA system was stable and integrated reliably; controllers kept the same throughput in all support modes
       under very high complexity, and all assisted modes reduced average CO2 and fuel burn compared with no support,
       most in always-execution mode. Effects differed by mode and performance area without a uniform trend towards
       more automation being better.
+    sv: "Fyra övningar – en konceptworkshop och simuleringar med människan i loopen – genomfördes på Polaris-plattformen hos LFV. ASA-systemet var stabilt och integrerades tillförlitligt; flygledarna behöll samma trafikvolym i alla stödlägen vid mycket hög komplexitet, och alla lägen med stöd minskade den genomsnittliga CO2-utsläppen och bränsleförbrukningen jämfört med inget stöd, mest i läget alltid utförande. Effekterna skilde sig mellan lägen och prestandaområden utan någon enhetlig trend att mer automation är bättre."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €218,000). **The validation exercises were conducted at LFV**,
     with the ASA system integrated with the ATC simulator at **LFV Research Centre in Malmö in February 2026**,
     using Swedish airspace (Malmö ACC/ESMM) scenarios. LFV controllers took part (e.g. in the concept workshop with
     IFATCA and UkSATSE controllers), and LFV contributed to the intent-to-task mapping and dissemination.
+  sv: "LFV var partner (EU-bidrag ca 218 000 €). **Valideringsövningarna genomfördes hos LFV**, med ASA-systemet integrerat med flygledningssimulatorn på **LFV:s forskningscenter i Malmö i februari 2026**, med scenarier i svenskt luftrum (Malmö ACC/ESMM). LFV:s flygledare deltog (t.ex. i konceptworkshoppen med flygledare från IFATCA och UkSATSE), och LFV bidrog till kopplingen mellan avsikter och uppgifter och till spridningen av resultaten."
 conclusions:
   overall:
     en: AI with artificial situational awareness can be integrated without harming capacity and with environmental
       gains, but more automation is not automatically better – each support mode has different effects.
+    sv: "AI med artificiell lägesuppfattning kan integreras utan att skada kapaciteten och med miljövinster, men mer automation är inte automatiskt bättre – varje stödläge har olika effekter."
   worked:
   - point:
       en: No loss of throughput even in very high complexity.
+      sv: "Ingen förlorad kapacitet ens vid mycket hög komplexitet."
     why:
       en: All ASA support modes kept traffic handling identical to the unassisted baseline.
+      sv: "Alla stödlägen i ASA gav samma trafikhantering som referensen utan stöd."
   - point:
       en: Fuel burn and CO2 decreased with AI support.
+      sv: "Bränsleförbrukning och CO2 minskade med AI-stöd."
     why:
       en: All assisted groups reduced average emissions, most in always-execution mode.
+      sv: "Alla grupper med stöd minskade de genomsnittliga utsläppen, mest i läget alltid utförande."
   - point:
       en: Integration at LFV in Malmö went smoothly.
+      sv: "Integrationen hos LFV i Malmö gick smidigt."
     why:
       en: Remote integration sessions before the on-site setup meant smoke tests passed immediately.
+      sv: "Integrationssessioner på distans före installationen på plats gjorde att röktesterna gick igenom direkt."
   did_not_work:
   - point:
       en: No clear trend that more automation gives more benefit.
+      sv: "Ingen tydlig trend att mer automation ger mer nytta."
     why:
       en: Results differed between support modes and performance areas.
+      sv: "Resultaten skilde sig mellan stödlägen och prestandaområden."
   - point:
       en: Cost-efficiency gains could not be measured.
+      sv: "Vinster i kostnadseffektivitet kunde inte mätas."
     why:
       en: The fixed traffic sample and run length did not allow differences in flights per controller-hour.
+      sv: "Det fasta trafikurvalet och körningarnas längd gav inga skillnader i flygningar per flygledartimme."
   recommendations:
   - en: Further investigate which support mode suits which task and traffic situation, and how to avoid out-of-the-loop
       effects.
+    sv: "Undersök vidare vilket stödläge som passar vilken uppgift och trafiksituation, och hur man undviker att flygledaren hamnar utanför loopen."
 trl:
   start: 1
   end: 2
   note:
     en: Exploratory research towards TRL2.
+    sv: "Utforskande forskning mot TRL2."
 flagships:
 - ai
 - connected-automated-atm
@@ -86,6 +106,7 @@ sdo_assessed:
   rationale:
     en: SDO 4.2 covers automation support such as attention guidance for controllers; AWARE's intent-aware AI assistant
       is a next step of this.
+    sv: "SDO 4.2 omfattar automationsstöd som uppmärksamhetsstyrning för flygledare; AWARE:s AI-assistent som förstår avsikter är ett nästa steg i den riktningen."
 cp1: []
 development_priorities:
 - IR-3-06
@@ -94,15 +115,19 @@ builds_on:
 - project: mahalo
   how:
     en: MAHALO findings on ML transparency, trust and workload were taken into AWARE.
+    sv: "Resultat från MAHALO om transparens, förtroende och arbetsbelastning med maskininlärning togs in i AWARE."
 - external: AISA
   how:
     en: SESAR ER project; AWARE extends its knowledge-graph machine situational awareness with ATCO intent and goals.
+    sv: "Utforskande SESAR-projekt; AWARE utvidgar dess maskinella lägesuppfattning baserad på kunskapsgrafer med flygledarens avsikter och mål."
 - external: BEST
   how:
     en: SESAR ER project; its ATM ontologies are reused to store data with semantics.
+    sv: "Utforskande SESAR-projekt; dess ATM-ontologier återanvänds för att lagra data med semantik."
 - external: AUTOPACE
   how:
     en: SESAR ER project; its conclusions on out-of-the-loop effects are used as input.
+    sv: "Utforskande SESAR-projekt; dess slutsatser om effekter av att hamna utanför loopen används som underlag."
 related: []
 documents:
 - title: Exploratory Research Report

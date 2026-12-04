@@ -4,6 +4,7 @@ id: cola-2
 acronym: COLA II
 title:
   en: COLA II – alertness monitoring in operational air traffic control
+  sv: "COLA II – övervakning av vakenhet i operativ flygtrafikledning"
 status: completed
 theme: automation
 period:
@@ -19,31 +20,38 @@ description:
   short:
     en: Follow-on to COLA measuring how low pandemic workload and adapted rosters affect controller fatigue, extending
       the study to the Stockholm-Arlanda tower and testing contactless fatigue monitoring through eye blinks.
+    sv: "Fortsättning på COLA som mäter hur den låga arbetsbelastningen under pandemin och anpassade scheman påverkar flygledares trötthet, utvidgar studien till tornet på Stockholm-Arlanda och testar kontaktlös trötthetsmätning via blinkningar."
   long:
     en: |
       COLA II had four aims: quantify how the low workload during the pandemic affected controller fatigue; test in
       practice whether a fatigue-adapted roster reduces fatigue, as COLA's data suggested; study fatigue in a tower
       environment (Stockholm-Arlanda); and develop a contactless method for monitoring fatigue using blink rate and
       frequency instead of conventional measures. All field studies used COLA's design so the results can be compared.
+    sv: "COLA II hade fyra mål: kvantifiera hur den låga arbetsbelastningen under pandemin påverkade flygledarnas trötthet; pröva i praktiken om ett trötthetsanpassat schema minskar tröttheten, som COLA:s data antydde; studera trötthet i en tornmiljö (Stockholm-Arlanda); och utveckla en kontaktlös metod för att övervaka trötthet med blinkhastighet och blinkfrekvens i stället för traditionella mått. Alla fältstudier använde COLA:s upplägg så att resultaten kan jämföras."
 summary:
   short:
     en: COLA II ran field studies of controller fatigue in en-route and at the Arlanda tower and tested contactless
       fatigue measurement. No final report is published yet.
+    sv: "COLA II genomförde fältstudier av flygledares trötthet i underväg och i tornet på Arlanda och testade kontaktlös trötthetsmätning. Ingen slutrapport är publicerad än."
   long:
     en: |
       The project is listed as ongoing in Trafikverket's register, which has no published results yet.
+    sv: "Projektet anges som pågående i Trafikverkets register, som ännu inte har några publicerade resultat."
 lfv_role:
   en: LFV runs the study with its own operational controllers, including at the Stockholm-Arlanda tower.
+  sv: "LFV genomför studien med sina egna operativa flygledare, bland annat i tornet på Stockholm-Arlanda."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 3
   note:
     en: Contactless fatigue monitoring aims at an early prototype (assessed).
+    sv: "Kontaktlös trötthetsövervakning siktar på en tidig prototyp (bedömt)."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -54,6 +62,7 @@ builds_on:
 - project: cola
   how:
     en: Uses COLA's study design and baseline, adding a tower environment, adapted rosters and contactless monitoring.
+    sv: "Använder COLA:s studieupplägg och referensmätning och lägger till en tornmiljö, anpassade scheman och kontaktlös övervakning."
 related: []
 documents: []
 sources:

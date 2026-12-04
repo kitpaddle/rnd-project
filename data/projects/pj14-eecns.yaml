@@ -5,6 +5,7 @@ id: pj14-eecns
 acronym: PJ14 EECNS
 title:
   en: Essential and Efficient Communication, Navigation and Surveillance Integrated System
+  sv: "Väsentligt och effektivt integrerat system för kommunikation, navigering och övervakning (PJ14 EECNS)"
 status: completed
 theme: infrastructure
 period:
@@ -19,6 +20,7 @@ description:
     en: SESAR 2020 Wave 1 project on the communication, navigation and surveillance (CNS) infrastructure needed
       for future ATM – an integrated CNS strategy and roadmap, future air–ground datalinks, GNSS-based navigation
       and new surveillance techniques, with spectrum efficiency in mind.
+    sv: "SESAR 2020 Wave 1-projekt om den infrastruktur för kommunikation, navigering och övervakning (CNS) som framtidens ATM behöver – en integrerad CNS-strategi och färdplan, framtida datalänkar mellan luft och mark, GNSS-baserad navigering och nya övervakningstekniker, med effektiv användning av frekvensspektrum."
   long:
     en: |
       CNS systems underpin all of ATM. PJ14, led by Leonardo, worked at European level to avoid fragmentation and
@@ -27,43 +29,54 @@ description:
       spectrum. Solutions in the communication domain addressed the future communication infrastructure (e.g.
       LDACS, SATCOM); in navigation, GNSS evolutions such as GBAS and ionosphere threat mitigation; and in
       surveillance, new and more efficient techniques.
+    sv: "CNS-systemen är grunden för all ATM. PJ14, lett av Leonardo, arbetade på europeisk nivå för att undvika splittring och säkerställa interoperabilitet med ICAO:s globala plan för flygtrafiktjänst. En tvärgående lösning (PJ14-01-01) tog fram strategin och färdplanen för CNS:s utveckling med en samlad bild av kommunikation, navigering, övervakning och spektrum. Lösningarna inom kommunikation gällde framtidens kommunikationsinfrastruktur (t.ex. LDACS, SATCOM); inom navigering GNSS-utveckling som GBAS och hantering av jonosfäriska hot; och inom övervakning nya och effektivare tekniker."
 summary:
   short:
     en: PJ14 delivered the first integrated CNS strategy and roadmap for SESAR and matured several communication,
       navigation and surveillance enablers to V1–V3. LFV participated formally within COOPANS, with no EU funding
       of its own.
+    sv: "PJ14 levererade SESAR:s första integrerade CNS-strategi och färdplan och mognade flera möjliggörare för kommunikation, navigering och övervakning till V1–V3. LFV deltog formellt inom COOPANS, utan egen EU-finansiering."
   long:
     en: |
       Across some seventeen data packs, PJ14 progressed the future communication infrastructure, navigation
       (including GBAS and ionospheric threat mitigation, with Scandinavian monitoring data) and surveillance
       solutions, and set out an integrated performance approach and robustness analysis for CNS. The work continued
       in PJ14-W2 I-CNSS, whose results now underpin SDO 7 and SDO 9 of the ATM Master Plan 2025.
+    sv: "Genom ett sjuttontal datapaket utvecklade PJ14 framtidens kommunikationsinfrastruktur, navigering (bland annat GBAS och hantering av jonosfäriska hot, med skandinaviska övervakningsdata) och övervakningslösningar, och lade fast ett integrerat prestandaangreppssätt och en robusthetsanalys för CNS. Arbetet fortsatte i PJ14-W2 I-CNSS, vars resultat nu ligger till grund för SDO 7 och SDO 9 i ATM-masterplanen 2025."
 lfv_role:
   en: |
     LFV appears in CORDIS as a participant with no EU contribution of its own (€0). The public documents list LFV
     only among the COOPANS members and do not describe LFV-specific tasks.
+  sv: "LFV finns i CORDIS som deltagare utan eget EU-bidrag (0 €). De publika dokumenten nämner LFV bara bland COOPANS-medlemmarna och beskriver inga uppgifter specifikt för LFV."
 conclusions:
   overall:
     en: PJ14 laid the European CNS roadmap that later shaped the Master Plan's CNS deployment objectives. LFV's
       involvement was formal.
+    sv: "PJ14 lade den europeiska CNS-färdplan som senare formade masterplanens införandemål för CNS. LFV:s medverkan var formell."
   worked:
   - point:
       en: An integrated CNS evolution strategy and roadmap at European level.
+      sv: "En integrerad strategi och färdplan för CNS:s utveckling på europeisk nivå."
     why:
       en: A transversal solution kept communication, navigation, surveillance and spectrum aspects aligned and interoperable
         with the ICAO GANP.
+      sv: "En tvärgående lösning höll aspekterna kommunikation, navigering, övervakning och spektrum samordnade och interoperabla med ICAO GANP."
   did_not_work:
   - point:
       en: No documented LFV contribution.
+      sv: "Inget dokumenterat bidrag från LFV."
     why:
       en: LFV participated formally within COOPANS without its own budget.
+      sv: "LFV deltog formellt inom COOPANS utan egen budget."
   recommendations:
   - en: Continue towards TRL6 for the main CNS enablers in Wave 2 (PJ14-W2 I-CNSS).
+    sv: "Fortsätt mot TRL6 för de viktigaste CNS-möjliggörarna i Wave 2 (PJ14-W2 I-CNSS)."
 trl:
   start: 1
   end: 6
   note:
     en: Various CNS solutions at V1–V3 / TRL2–TRL6.
+    sv: "Olika CNS-lösningar på V1–V3 / TRL2–TRL6."
 flagships:
 - connected-automated-atm
 - air-ground-integration
@@ -73,6 +86,7 @@ sdo_assessed:
   rationale:
     en: PJ14's future communication infrastructure work is the precursor of the multilink air–ground connectivity
       in SDO 7 (continued as PJ.14-W2-77, listed under 7.1).
+    sv: "PJ14:s arbete med framtidens kommunikationsinfrastruktur är föregångare till multilänkuppkopplingen mellan luft och mark i SDO 7 (fortsatte som PJ.14-W2-77, listad under 7.1)."
 cp1: []
 development_priorities:
 - IR-2-01
@@ -89,6 +103,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - https://cordis.europa.eu/project/id/734168
 - PJ14 Final Project Report

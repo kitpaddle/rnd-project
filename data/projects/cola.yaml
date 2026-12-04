@@ -4,6 +4,7 @@ id: cola
 acronym: COLA
 title:
   en: Controller Alertness Study (COLA)
+  sv: "Controller Alertness Study (COLA)"
 status: completed
 theme: automation
 period:
@@ -20,17 +21,20 @@ description:
   short:
     en: Field study of fatigue among operational air traffic controllers – how shift type, rostering and workload affect
       fatigue over three-week measurement periods.
+    sv: "Fältstudie av trötthet bland operativa flygledare – hur typ av pass, schemaläggning och arbetsbelastning påverkar tröttheten under tre veckor långa mätperioder."
   long:
     en: |
       Fatigue is one of the most safety-critical factors in air traffic control, but little was known about how shift
       work and changing workload combine in the field. With traffic low and stable during COVID-19, COLA could separate
       task factors from individual ones. Controllers measured their fatigue (a reaction-time task and a short
       questionnaire) before, during and after every shift for three weeks, away from the working position.
+    sv: "Trötthet är en av de mest säkerhetskritiska faktorerna i flygtrafikledning, men man visste lite om hur skiftarbete och varierande arbetsbelastning samverkar i fält. Med låg och stabil trafik under covid-19 kunde COLA skilja uppgiftsfaktorer från individuella. Flygledarna mätte sin trötthet (en reaktionstidsuppgift och ett kort frågeformulär) före, under och efter varje pass i tre veckor, avskilt från arbetspositionen."
 summary:
   short:
     en: COLA developed a simple, precise software method for measuring fatigue in the field and showed how fatigue
       develops over different shift types, sleep phases and times of day, and how rostering factors affect it –
       guidance for better ATC rosters.
+    sv: "COLA tog fram en enkel och exakt mjukvarubaserad metod för att mäta trötthet i fält och visade hur tröttheten utvecklas över olika passtyper, sömnfaser och tider på dygnet och hur schemafaktorer påverkar den – vägledning för bättre scheman inom flygtrafikledning."
   long:
     en: |
       The method with three measurements per shift over three weeks worked and can be reused (it is used in HCL Aurora
@@ -38,32 +42,43 @@ summary:
       differently depending on shift type, sleep phases and time of day, and how rotation scheme and time between shifts
       matter – together with existing shift recommendations, guidance on an ideal ATC roster. A literature review of
       fatigue research was published separately.
+    sv: "Metoden med tre mätningar per pass under tre veckor fungerade och kan återanvändas (den används i HCL Aurora och OWL). Deltagandet var högt i början men minskade över tid. Resultaten visar hur tröttheten utvecklas olika beroende på passtyp, sömnfaser och tid på dygnet, och hur rotationsschema och tid mellan pass spelar in – tillsammans med befintliga rekommendationer för skiftarbete en vägledning för ett idealt schema. En litteraturöversikt om trötthetsforskning publicerades separat."
 lfv_role:
   en: LFV ran the study with its own operational controllers.
+  sv: "LFV genomförde studien med sina egna operativa flygledare."
 conclusions:
   overall:
     en: Fine-grained field measurement of controller fatigue is practical and gives concrete input to rostering.
+    sv: "Detaljerad fältmätning av flygledares trötthet är praktiskt genomförbar och ger konkret underlag till schemaläggningen."
   worked:
   - point:
       en: A reusable field method for measuring fatigue.
+      sv: "En återanvändbar fältmetod för att mäta trötthet."
     why:
       en: Short, simple measurements outside the working position fitted into operational shifts.
+      sv: "Korta, enkla mätningar utanför arbetspositionen fick plats i de operativa passen."
   - point:
       en: Rarely available fine-grained results on shifts and fatigue.
+      sv: "Sällsynt detaljerade resultat om pass och trötthet."
     why:
       en: Repeated measurements every shift over several weeks.
+      sv: "Upprepade mätningar varje pass under flera veckor."
   did_not_work:
   - point:
       en: Participation fell during the measurement period.
+      sv: "Deltagandet minskade under mätperioden."
     why:
       en: The reason is unknown; operational factors may have played a part.
+      sv: "Orsaken är okänd; operativa faktorer kan ha spelat in."
   recommendations:
   - en: Measure fatigue under higher workload and in a tower environment (taken up in COLA II).
+    sv: "Mät trötthet vid högre arbetsbelastning och i tornmiljö (togs upp i COLA II)."
 trl:
   start: 1
   end: 2
   note:
     en: Human-factors research; method and evidence rather than technology.
+    sv: "Human factors-forskning; metod och kunskap snarare än teknik."
 flagships:
 - connected-automated-atm
 sesar_solutions: []

@@ -4,6 +4,7 @@ id: i4kv
 acronym: I4Kv
 title:
   en: Injection of 4K video – real-time mixed reality overlays for ATC simulators
+  sv: "Injektering av 4K-video – blandad verklighet i realtid för flygledningssimulatorer"
 status: completed
 theme: remote-virtual
 period:
@@ -20,6 +21,7 @@ description:
   short:
     en: Demonstrator that overlays new graphics on large real-time video streams in existing simulators – runway contours
       in fog, labels next to moving aircraft, attention guidance – without changing the simulator software.
+    sv: "Demonstrator som lägger ny grafik över stora videoströmmar i realtid i befintliga simulatorer – banans konturer i dimma, etiketter intill rörliga luftfartyg, uppmärksamhetsstyrning – utan att ändra simulatorns programvara."
   long:
     en: |
       Real-time video is increasingly important in air traffic control, for example from digital towers, and opens
@@ -27,39 +29,50 @@ description:
       highlighting them. I4Kv investigated the technical questions, opportunities and obstacles for systems that overlay
       graphics on large video streams in real time ("mixed reality"), by building a working demonstrator on top of
       existing simulators.
+    sv: "Realtidsvideo blir allt viktigare i flygtrafikledningen, till exempel från digitala torn, och öppnar för att förstärka det flygledaren ser – som att känna igen djur eller drönare på en flygplats och markera dem. I4Kv undersökte de tekniska frågorna, möjligheterna och hindren för system som i realtid lägger grafik över stora videoströmmar (\"blandad verklighet\"), genom att bygga en fungerande demonstrator ovanpå befintliga simulatorer."
 summary:
   short:
     en: The demonstrator overlays video objects on the simulator's screens in real time without significant changes to the
       simulator software – drawing runway contours in fog (3D), labels by aircraft and extra cues on the radar display.
       It became a tool for evaluating AI-based attention guidance and for training.
+    sv: "Demonstratorn lägger videoobjekt över simulatorns skärmar i realtid utan betydande ändringar i simulatorns programvara – ritar banans konturer i dimma (3D), etiketter vid luftfartyg och extra markeringar på radarskärmen. Den blev ett verktyg för att utvärdera AI-baserad uppmärksamhetsstyrning och för utbildning."
   long:
     en: |
       The chosen technique makes it easy to overlay objects on the simulator's various screens without interfering with
       its software. The system became an important resource for evaluating and validating AI solutions for attention
       guidance and can be used in LFV's research projects and controller training.
+    sv: "Den valda tekniken gör det lätt att lägga objekt över simulatorns olika skärmar utan att röra dess programvara. Systemet blev en viktig resurs för att utvärdera och validera AI-lösningar för uppmärksamhetsstyrning och kan användas i LFV:s forskningsprojekt och i utbildningen av flygledare."
 lfv_role:
   en: LFV ran the project and built the demonstrator on its tower simulators.
+  sv: "LFV drev projektet och byggde demonstratorn på sina tornsimulatorer."
 conclusions:
   overall:
     en: Real-time overlays on existing simulator video are technically straightforward and give a test bed for attention
       guidance.
+    sv: "Överlagring i realtid på befintlig simulatorvideo är tekniskt enkel och ger en testmiljö för uppmärksamhetsstyrning."
   worked:
   - point:
       en: Overlays without changing simulator software.
+      sv: "Överlagring utan ändringar i simulatorns programvara."
     why:
       en: Video was augmented after rendering, on the existing screens.
+      sv: "Videon förstärktes efter renderingen, på de befintliga skärmarna."
   did_not_work:
   - point:
       en: Operational value not yet tested.
+      sv: "Det operativa värdet är ännu inte testat."
     why:
       en: The short project focused on the technical demonstrator.
+      sv: "Det korta projektet fokuserade på den tekniska demonstratorn."
   recommendations:
   - en: Use the system to evaluate AI-based attention guidance and in training.
+    sv: "Använd systemet för att utvärdera AI-baserad uppmärksamhetsstyrning och i utbildning."
 trl:
   start: 2
   end: 4
   note:
     en: Working demonstrator in a simulator environment (assessed).
+    sv: "Fungerande demonstrator i simulatormiljö (bedömt)."
 flagships:
 - virtualisation-cyber
 - ai
@@ -68,6 +81,7 @@ sdo_assessed:
 - action: '4.2'
   rationale:
     en: The demonstrator is a test bed for attention guidance (AG), one of the controller-support capabilities in SDO 4.2.
+    sv: "Demonstratorn är en testmiljö för uppmärksamhetsstyrning (AG), en av förmågorna för flygledarstöd i SDO 4.2."
 cp1: []
 development_priorities: []
 builds_on: []
@@ -76,6 +90,7 @@ related:
   note:
     en: PJ05-W2 validated new HMI interaction modes for the tower; I4Kv provides a way to test visual augmentation of
       tower video.
+    sv: "PJ05-W2 validerade nya interaktionssätt i tornet; I4Kv ger ett sätt att testa visuell förstärkning av tornvideo."
 documents:
 - title: I4Kv – Injektering 4K-video, rapport 2020 (Swedish)
   type: final-report

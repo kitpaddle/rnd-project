@@ -4,6 +4,7 @@ id: concerto
 acronym: CONCERTO
 title:
   en: CONCERTO – Dynamic Collaboration to Generalise Eco-friendly Trajectories
+  sv: "CONCERTO – dynamiskt samarbete för att göra miljövänliga trajektorier till standard"
 status: completed
 theme: network
 period:
@@ -18,10 +19,12 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: SESAR 3 industrial research project on reducing aviation's climate impact in daily operations – both CO2
       and non-CO2 effects such as contrails – without major changes to legacy ATM and airline systems.
+    sv: "Industriellt SESAR 3-forskningsprojekt om att minska flygets klimatpåverkan i den dagliga driften – både CO2 och andra effekter som kondensationsstrimmor – utan stora ändringar i befintliga ATM- och flygbolagssystem."
   long:
     en: 'CONCERTO, led by Thales, pursued two ambitions: keep reducing CO2 emissions, and introduce management of
       non-CO2 climate effects (contrails, NOx) in daily operations, generating data for European environmental dashboards.
@@ -29,54 +32,69 @@ description:
       trajectories for CO2 and non-CO2 effects with weather forecasts and climate models, while respecting sector
       capacities and complexity, in a pre-tactical collaborative process between airspace users and ANSP flow management
       positions.'
+    sv: "CONCERTO, lett av Thales, hade två ambitioner: att fortsätta minska CO2-utsläppen och att införa hantering av klimateffekter utöver CO2 (kondensationsstrimmor, NOx) i den dagliga driften, med data till europeiska miljööversikter. Lösning 2 (SESAR-lösning 405), \"Traffic Flow Optimizer based on Total Climate Effect\", optimerar flygvägar för CO2 och andra klimateffekter med väderprognoser och klimatmodeller, med hänsyn till sektorernas kapacitet och komplexitet, i en förtaktisk samverkansprocess mellan luftrumsanvändare och flygtrafiktjänstleverantörernas flödesplaneringspositioner."
 summary:
   short:
     en: CONCERTO showed that climate-optimised re-routing can cut total climate impact by about 22% per rerouted
       flight with a fuel penalty of under 1%. LFV took part, with a shadow-mode exercise covering Malmö ACC among
       the north-European ANSPs.
+    sv: "CONCERTO visade att klimatoptimerad omdirigering kan minska den totala klimatpåverkan med omkring 22 % per omdirigerad flygning med under 1 % mer bränsle. LFV deltog med en skuggdriftsövning som omfattade Malmö ACC bland de nordeuropeiska flygtrafiktjänstleverantörerna."
   long:
     en: Five exercises – fast-time simulations, shadow-mode trials at flight plan providers and ANSPs, and a live
       trial – took Solution 2 to TRL4 (target was TRL6). Fuel burn per rerouted flight rose by only about 0.75%,
       while non-CO2 CO2-equivalent fell by 25% and total CO2-equivalent by 22% per rerouted flight (2.2% fleet-wide),
       with negligible effects on flight time, cost, capacity and complexity; flow managers saw no workload increase.
       A live trial failed because requested flight-level changes were refused due to airspace constraints.
+    sv: "Fem övningar – snabbare-än-realtidssimuleringar, skuggdrift hos färdplansleverantörer och flygtrafiktjänstleverantörer och ett skarpt försök – förde lösning 2 till TRL4 (målet var TRL6). Bränsleförbrukningen per omdirigerad flygning ökade bara med omkring 0,75 %, medan CO2-ekvivalenterna från andra effekter än CO2 minskade med 25 % och de totala CO2-ekvivalenterna med 22 % per omdirigerad flygning (2,2 % för hela flottan), med försumbar påverkan på flygtid, kostnad, kapacitet och komplexitet; flödesplanerarna märkte ingen ökad arbetsbelastning. Ett skarpt försök misslyckades eftersom begärda ändringar av flygnivå nekades på grund av luftrumsbegränsningar."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €129,000) and co-author of the Solution 2 validation report, within
     a group of north-European ANSPs (Borealis alliance members). A shadow-mode exercise covered **Malmö ACC (ESMM)**
     together with Estonian airspace with two flow management positions, and capacity checks confirmed that climate-optimised
     flows stayed within declared capacity for Malmö and Copenhagen.
+  sv: "LFV var partner (EU-bidrag ca 129 000 €) och medförfattare till valideringsrapporten för lösning 2, i en grupp nordeuropeiska flygtrafiktjänstleverantörer (medlemmar i Borealis-alliansen). En skuggdriftsövning omfattade **Malmö ACC (ESMM)** tillsammans med estniskt luftrum med två flödesplaneringspositioner, och kapacitetskontroller bekräftade att de klimatoptimerade flödena höll sig inom deklarerad kapacitet för Malmö och Köpenhamn."
 conclusions:
   overall:
     en: Climate-optimised trajectories are technically feasible and fit ANSP and airline workflows, with large non-CO2
       benefits at small fuel cost – but real operations need airspace flexibility to accept the changes.
+    sv: "Klimatoptimerade trajektorier är tekniskt genomförbara och passar in i flygtrafiktjänstleverantörernas och flygbolagens arbetsflöden, med stor nytta utöver CO2 till liten bränslekostnad – men i verklig drift krävs flexibilitet i luftrummet för att ändringarna ska accepteras."
   worked:
   - point:
       en: Total climate impact fell substantially at a small fuel cost.
+      sv: "Den totala klimatpåverkan minskade kraftigt till liten bränslekostnad."
     why:
       en: About –22% total CO2-equivalent per rerouted flight with +0.75% fuel, using contrail and climate-change-function
         models with weather forecasts.
+      sv: "Omkring –22 % totala CO2-ekvivalenter per omdirigerad flygning med +0,75 % bränsle, med modeller för kondensationsstrimmor och klimatpåverkan och väderprognoser."
   - point:
       en: No impact on capacity or controller/FMP workload.
+      sv: "Ingen påverkan på kapacitet eller på flygledarnas och flödesplanerarnas arbetsbelastning."
     why:
       en: Optimised flows remained within declared sector capacity (e.g. Malmö, Copenhagen) and FMPs reported clear
         roles and adequate support.
+      sv: "De optimerade flödena höll sig inom deklarerad sektorkapacitet (t.ex. Malmö, Köpenhamn) och flödesplanerarna rapporterade tydliga roller och tillräckligt stöd."
   did_not_work:
   - point:
       en: The live airline trial was unsuccessful.
+      sv: "Det skarpa försöket med flygbolag misslyckades."
     why:
       en: Requested flight-level changes were not accepted because of airspace constraints.
+      sv: "Begärda ändringar av flygnivå godtogs inte på grund av luftrumsbegränsningar."
   - point:
       en: Target TRL6 was not reached (TRL4).
+      sv: "Målet TRL6 nåddes inte (TRL4)."
     why:
       en: Exercises were limited in scope – few FMPs, standard sectorisation, few eligible flights and contrail
         conditions.
+      sv: "Övningarna hade begränsad omfattning – få flödesplaneringspositioner, standardsektorering, få lämpliga flygningar och få tillfällen med förutsättningar för kondensationsstrimmor."
   recommendations:
   - en: Continue towards TRL6 with wider geographical scope and operational acceptance of climate-driven level changes.
+    sv: "Fortsätt mot TRL6 med större geografisk omfattning och operativ acceptans för klimatdrivna nivåändringar."
 trl:
   start: 2
   end: 4
   note:
     en: Solution 2 (405) TRL2 → TRL4 (target TRL6 not reached).
+    sv: "Lösning 2 (405) TRL2 → TRL4 (målet TRL6 nåddes inte)."
 flagships:
 - green-deal
 - capacity-dynamic-airspace
@@ -91,6 +109,7 @@ sdo_assessed:
   rationale:
     en: SDO 5.3 targets optimising the environmental performance of the network through dynamic flow constraints;
       climate-optimised flow management directly serves this.
+    sv: "SDO 5.3 syftar till att optimera nätverkets miljöprestanda genom dynamiska flödesrestriktioner; klimatoptimerad flödesplanering tjänar direkt detta."
 cp1: []
 development_priorities:
 - IR-3-07
@@ -100,20 +119,25 @@ builds_on:
   how:
     en: CONCERTO's Solution 0404 is described as the successor of Wave 2 solution PJ.09-W2-44 (DCB for dynamic airspace
       configuration) and reuses its OSED requirements.
+    sv: "CONCERTO:s lösning 0404 beskrivs som efterföljare till Wave 2-lösningen PJ.09-W2-44 (DCB för dynamisk luftrumskonfiguration) och återanvänder dess OSED-krav."
 - project: pj06-tobefree
   how:
     en: Solution 405 relies on the Wave 1 free-route work (PJ.06-01) so that flights can be re-planned around climate-sensitive
       'ECO areas'.
+    sv: "Lösning 405 bygger på arbetet med fri ruttplanering i Wave 1 (PJ.06-01) så att flygningar kan planeras om runt klimatkänsliga \"ECO-områden\"."
 - external: ATM4E
   how:
     en: SESAR exploratory research on algorithmic climate change functions (aCCFs); Solution 405 builds on its results.
+    sv: "Utforskande SESAR-forskning om algoritmiska klimatpåverkansfunktioner (aCCF); lösning 405 bygger på dess resultat."
 - external: FlyATM4E
   how:
     en: SESAR exploratory research on climate-optimised flight planning; Solution 405 builds on its results.
+    sv: "Utforskande SESAR-forskning om klimatoptimerad färdplanering; lösning 405 bygger på dess resultat."
 related:
 - project: network-tbo
   note:
     en: Coordination with NETWORK-TBO Solution 1, which Solution 0404 could integrate with.
+    sv: "Samordning med NETWORK-TBO:s lösning 1, som lösning 0404 skulle kunna integreras med."
 documents:
 - title: VALR (Solution 2) – climate-optimised traffic flows
   type: deliverable

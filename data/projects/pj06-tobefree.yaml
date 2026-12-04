@@ -4,6 +4,7 @@ id: pj06-tobefree
 acronym: PJ06 ToBeFREE
 title:
   en: ToBeFREE – Trajectory-based Free Routing
+  sv: "ToBeFREE – trajektoriebaserad fri ruttplanering"
 status: completed
 theme: network
 period:
@@ -19,47 +20,60 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project validating free route airspace in high and very high complexity en-route airspace,
       including cross-border, to cut fuel, emissions and congestion.
+    sv: "SESAR 2020 Wave 1-projekt som validerade luftrum med fri ruttplanering i undervägsluftrum med hög och mycket hög komplexitet, även över gränser, för att minska bränsle, utsläpp och trängsel."
   long:
     en: Free route airspace lets airspace users plan trajectories without reference to a fixed route network. PJ06
       validated structurally limited free routing in high and very high complexity en-route airspace, with solutions
       for optimised traffic management in cross-border free routing (PJ06-01) and performance-based free routing
       in lower airspace (PJ06-02).
+    sv: "Luftrum med fri ruttplanering låter luftrumsanvändarna planera trajektorier utan att följa ett fast nät av luftleder. PJ06 validerade strukturellt begränsad fri ruttplanering i undervägsluftrum med hög och mycket hög komplexitet, med lösningar för optimerad trafikhantering vid gränsöverskridande fri ruttplanering (PJ06-01) och prestandabaserad fri ruttplanering i lägre luftrum (PJ06-02)."
 summary:
   short:
     en: PJ06 validated free routing in complex, cross-border en-route airspace. LFV (COOPANS) was a project member
       of Solution PJ06-01 and co-author of its concept and assessment documents.
+    sv: "PJ06 validerade fri ruttplanering i komplext, gränsöverskridande undervägsluftrum. LFV (COOPANS) var projektmedlem i lösning PJ06-01 och medförfattare till dess koncept- och bedömningsdokument."
   long:
     en: Free routing in high-complexity cross-border airspace was developed and validated to V3 in Solution PJ06-01,
       supporting the CP1 free route functionality.
+    sv: "Fri ruttplanering i gränsöverskridande luftrum med hög komplexitet utvecklades och validerades till V3 i lösning PJ06-01, till stöd för CP1:s funktion för fri ruttplanering."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €70,000) and, as COOPANS (LFV), a **project member of Solution
     PJ06-01**, co-authoring its OSED, safety, human performance and performance assessment documents. The public
     documents do not describe an LFV validation exercise.
+  sv: "LFV var partner (EU-bidrag ca 70 000 €) och, som COOPANS (LFV), **projektmedlem i lösning PJ06-01**, medförfattare till dess OSED och dokument om säkerhet, mänsklig prestation och prestanda. De publika dokumenten beskriver ingen valideringsövning hos LFV."
 conclusions:
   overall:
     en: Free routing works also in complex cross-border airspace with the right controller support – a key CP1 functionality
       now widely deployed.
+    sv: "Fri ruttplanering fungerar även i komplext gränsöverskridande luftrum med rätt stöd för flygledarna – en central CP1-funktion som nu är brett införd."
   worked:
   - point:
       en: Free routing validated in high and very high complexity airspace.
+      sv: "Fri ruttplanering validerades i luftrum med hög och mycket hög komplexitet."
     why:
       en: Solution PJ06-01 reached V3 with cross-border validation.
+      sv: "Lösning PJ06-01 nådde V3 med gränsöverskridande validering."
   did_not_work:
   - point:
       en: No documented LFV exercise.
+      sv: "Ingen dokumenterad övning hos LFV."
     why:
       en: LFV contributed to documents as a project member.
+      sv: "LFV bidrog till dokumenten som projektmedlem."
   recommendations:
   - en: Deploy free route airspace widely (CP1 AF3).
+    sv: "Inför luftrum med fri ruttplanering brett (CP1 AF3)."
 trl:
   start: 4
   end: 6
   note:
     en: PJ06-01 V2 → V3.
+    sv: "PJ06-01 V2 → V3."
 flagships:
 - capacity-dynamic-airspace
 - green-deal

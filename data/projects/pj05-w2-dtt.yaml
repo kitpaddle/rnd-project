@@ -4,6 +4,7 @@ id: pj05-w2-dtt
 acronym: PJ05-W2 DTT
 title:
   en: Digital Technologies for Tower
+  sv: "Digital teknik för torn (PJ05-W2 DTT)"
 status: completed
 theme: remote-virtual
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR 2020 Wave 2 project bringing the remote tower centre – with flexible allocation of aerodromes to remote
       tower modules – to a level ready for industrialisation, and validating new HMI interaction modes for airport
       towers.
+    sv: "SESAR 2020 Wave 2-projekt som tog fjärrtornscentralen – med flexibel fördelning av flygplatser mellan moduler för fjärrstyrt torn – till en nivå redo för industrialisering, och validerade nya interaktionssätt i tornet."
   long:
     en: |
       PJ05-W2, led by DLR, had two technical work packages:
@@ -34,11 +37,17 @@ description:
         across modules and staff.
       - **Solution 97 – HMI interaction modes for the airport tower**, such as speech recognition and other
         new interaction technologies, aiming to reduce head-down time and workload.
+    sv: |
+      PJ05-W2, lett av DLR, hade två tekniska arbetspaket:
+
+      - **Lösning 35 – multipelt fjärrstyrt torn och fjärrtornscentral** (SDM-0210, mycket flexibel fördelning av flygplatser mellan moduler för fjärrstyrt torn): tjänsten för varje fjärrstyrd flygplats kan dynamiskt tilldelas valfri modul i centralen, med en arbetsledare och planeringsverktyg som balanserar arbetsbelastningen mellan moduler och personal.
+      - **Lösning 97 – interaktionssätt i flygplatstornet**, som taligenkänning och annan ny interaktionsteknik, med målet att minska tiden med blicken nere och arbetsbelastningen.
 summary:
   short:
     en: PJ05-W2 took the remote tower centre with flexible allocation of aerodromes to V3 – ready for industrialisation
       and listed under SDO 6.2. LFV/COOPANS validated it with four Swedish airports – Kiruna, Visby, Linköping and
       Malmö – and co-authored the final project report.
+    sv: "PJ05-W2 förde fjärrtornscentralen med flexibel fördelning av flygplatser till V3 – redo för industrialisering och listad under SDO 6.2. LFV/COOPANS validerade den med fyra svenska flygplatser – Kiruna, Visby, Linköping och Malmö – och var medförfattare till projektets slutrapport."
   long:
     en: |
       Five exercises – real-time simulations and passive shadow-mode trials by COOPANS, Austro Control/PANSA,
@@ -47,6 +56,7 @@ summary:
       a module, and always knew which aerodrome was shown where. Balancing workload in this way allows high
       traffic levels without reducing aerodrome capacity. Solution 35 reached V3 and is listed under SDO 6.2
       in the ATM Master Plan 2025.
+    sv: "Fem övningar – realtidssimuleringar och passiva skuggdriftsförsök av COOPANS, Austro Control/PANSA, Avinor, Hungarocontrol, ENAV och DFS – visade att flygledarna kunde arbeta med flexibel fördelning av flygplatser, antingen genom att lämna över en flygplats till en annan modul eller genom att flytta dess position inom en modul, och alltid visste vilken flygplats som visades var. Att balansera arbetsbelastningen på detta sätt möjliggör höga trafiknivåer utan att flygplatsernas kapacitet minskar. Lösning 35 nådde V3 och finns under SDO 6.2 i ATM-masterplanen 2025."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €476,000) as LFV/COOPANS and co-authored the final project
@@ -57,36 +67,51 @@ lfv_role:
     "My control at Malmö airport").
 
     According to LFV's Wave 2 report to Trafikverket, LFV was **solution lead for Solution 35** and responsible for its deliveries and validation; its exercise tested allocation of aerodromes within one multiple remote tower module and transfers between two modules.
+  sv: |
+    LFV var partner (EU-bidrag ca 476 000 €) som LFV/COOPANS och medförfattare till projektets slutrapport. I lösning 35 omfattade COOPANS realtidssimulering (EXE-PJ05-W2-35-V3-2.2, på Saab/NATMIG:s plattform) fyra svenska flygplatser – **Kiruna (ESNQ), Visby (ESSV), Linköping/Saab (ESSL) och Malmö/Sturup (ESMS)** – med kust-, inlands- och fjällkaraktär, kombinerade tre åt gången. Vid överlämningar mellan moduler bekräftade flygledarna kontrollen uttryckligen med flygplatsens namn (t.ex. "My control at Malmö airport").
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket var LFV **lösningsansvarig för lösning 35** och ansvarade för dess leveranser och validering; dess övning testade fördelning av flygplatser inom en modul för multipelt fjärrstyrt torn och överlämningar mellan två moduler.
 conclusions:
   overall:
     en: Flexible allocation of aerodromes within a remote tower centre is mature and ready for industrialisation;
       transfers still need more automation and clearer procedures.
+    sv: "Flexibel fördelning av flygplatser inom en fjärrtornscentral är mogen och redo för industrialisering; överlämningarna behöver fortfarande mer automation och tydligare procedurer."
   worked:
   - point:
       en: Controllers always knew which aerodrome they were controlling, even when positions changed.
+      sv: "Flygledarna visste alltid vilken flygplats de ledde, även när positionerna ändrades."
     why:
       en: Explicit transfer phraseology using the aerodrome name (in the COOPANS exercise) and pilots opening calls
         with the aerodrome name (DFS) helped maintain situational awareness.
+      sv: "Uttrycklig fraseologi vid överlämning med flygplatsens namn (i COOPANS övning) och piloter som inledde anropen med flygplatsens namn (DFS) hjälpte till att upprätthålla lägesuppfattningen."
   - point:
       en: Flexible allocation balanced workload without reducing aerodrome capacity.
+      sv: "Flexibel fördelning balanserade arbetsbelastningen utan att flygplatsernas kapacitet minskade."
     why:
       en: Aerodromes could be moved between modules or another module opened when traffic increased.
+      sv: "Flygplatser kunde flyttas mellan moduler eller en ny modul öppnas när trafiken ökade."
   did_not_work:
   - point:
       en: Transfers of aerodromes were too manual on some platforms.
+      sv: "Överlämningar av flygplatser var för manuella på vissa plattformar."
     why:
       en: Controllers trusted the transfer functions but asked for more automation or clearer procedures.
+      sv: "Flygledarna litade på överlämningsfunktionerna men efterfrågade mer automation eller tydligare procedurer."
   - point:
       en: Abnormal situations were not covered in all exercises.
+      sv: "Onormala situationer täcktes inte i alla övningar."
     why:
       en: In the COOPANS and DLR exercises abnormal situations were not part of the validation.
+      sv: "I COOPANS och DLR:s övningar ingick onormala situationer inte i valideringen."
   recommendations:
   - en: Automate aerodrome transfers further and clarify transfer procedures before deployment.
+    sv: "Automatisera överlämningen av flygplatser ytterligare och förtydliga procedurerna före införande."
 trl:
   start: 4
   end: 6
   note:
     en: Solution 35 V2 → V3.
+    sv: "Lösning 35 V2 → V3."
 flagships:
 - virtualisation-cyber
 - capacity-dynamic-airspace
@@ -103,6 +128,7 @@ builds_on:
 - project: pj05-remote-tower
   how:
     en: Solution 35 continues PJ.05-03 (remote tower centre) from V2 to V3, with dynamic allocation of aerodromes.
+    sv: "Lösning 35 fortsätter PJ.05-03 (fjärrtornscentral) från V2 till V3, med dynamisk fördelning av flygplatser."
 related: []
 documents:
 - title: Final Project Report

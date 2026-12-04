@@ -4,6 +4,7 @@ id: pj27-iopvld
 acronym: PJ27 IOPVLD
 title:
   en: Flight Object Interoperability VLD Demonstration
+  sv: "Mycket stor demonstration av interoperabilitet för flight object (PJ27 IOP)"
 status: completed
 theme: infrastructure
 period:
@@ -19,43 +20,56 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR very large demonstration of flight object interoperability (IOP) – sharing a common, consistent flight
       object between ATC centres for seamless cross-border coordination.
+    sv: "Mycket stor SESAR-demonstration av interoperabilitet för flight object (IOP) – att dela ett gemensamt, konsekvent flight object mellan ATC-centraler för sömlös gränsöverskridande samordning."
   long:
     en: PJ27 demonstrated ground–ground flight object interoperability between ATC systems of different ANSPs and
       vendors, building on the EUROCAE ED-133 standard, to show that a shared flight object can replace bilateral
       coordination messages and support seamless cross-border operations.
+    sv: "PJ27 demonstrerade interoperabilitet för flight object mark–mark mellan ATC-system från olika flygtrafiktjänstleverantörer och leverantörer, baserat på standarden EUROCAE ED-133, för att visa att ett delat flight object kan ersätta bilaterala samordningsmeddelanden och stödja sömlös gränsöverskridande drift."
 summary:
   short:
     en: PJ27 demonstrated flight object interoperability between ATC centres. No public deliverables are available
       on CORDIS; LFV had a small share.
+    sv: "PJ27 demonstrerade interoperabilitet för flight object mellan ATC-centraler. Inga publika leveranser finns på CORDIS; LFV hade en liten andel."
   long:
     en: No public deliverables are available on CORDIS for this project.
+    sv: "Inga publika leveranser finns på CORDIS för det här projektet."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €32,000). No public documents describe LFV-specific tasks.
+  sv: "LFV var partner (EU-bidrag ca 32 000 €). Inga publika dokument beskriver uppgifter specifikt för LFV."
 conclusions:
   overall:
     en: Flight object interoperability is a prerequisite for seamless cross-border ATC; detailed public results
       are not available.
+    sv: "Interoperabilitet för flight object är en förutsättning för sömlös gränsöverskridande flygtrafikledning; detaljerade publika resultat finns inte."
   worked:
   - point:
       en: Demonstration of flight object exchange between ATC systems.
+      sv: "Demonstration av utbyte av flight object mellan ATC-system."
     why:
       en: Based on the CORDIS project description.
+      sv: "Baserat på projektbeskrivningen i CORDIS."
   did_not_work:
   - point:
       en: No public deliverables.
+      sv: "Inga publika leveranser."
     why:
       en: Results cannot be verified from public sources.
+      sv: "Resultaten kan inte bekräftas med publika källor."
   recommendations:
   - en: Continue IOP deployment (cf. CP1 AF5 iSWIM and ATC–ATC coordination in SDO 5.7).
+    sv: "Fortsätt införandet av IOP (jfr CP1 AF5 iSWIM och samordning mellan ATC-enheter i SDO 5.7)."
 trl:
   start: 6
   end: 7
   note:
     en: Very large demonstration.
+    sv: "Mycket stor demonstration."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -63,6 +77,7 @@ sdo_assessed:
 - action: '5.7'
   rationale:
     en: Flight object interoperability underpins seamless ATC–ATC coordination (SDO 5.7).
+    sv: "Interoperabilitet för flight object är grunden för sömlös samordning mellan ATC-enheter (SDO 5.7)."
 cp1:
 - AF5
 development_priorities:
@@ -72,6 +87,7 @@ related:
 - project: pj18-4dtm
   note:
     en: 'Assessed: both work on Flight Object interoperability (PCP AF5) between ATC centres.'
+    sv: "Bedömt: båda arbetar med interoperabilitet för flight object (PCP AF5) mellan ATC-centraler."
 documents:
 - title: LFV SESAR 2020 Wave 1 – final report to Trafikverket (LFV's work in all its Wave 1 projects)
   type: other
@@ -83,6 +99,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

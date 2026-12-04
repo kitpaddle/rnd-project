@@ -4,6 +4,7 @@ id: pj32-w3-vc
 acronym: PJ32-W3 VC
 title:
   en: Virtual Centre
+  sv: "Virtuell central (PJ32-W3 VC)"
 status: completed
 theme: remote-virtual
 period:
@@ -19,10 +20,12 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR 2020 Wave 3 project on the air traffic flow and capacity management (ATFCM) side of delegating airspace
       between air traffic control centres in a virtual centre, complementing the ATC work in PJ10-W2-93.
+    sv: "SESAR 2020 Wave 3-projekt om flödes- och kapacitetsplaneringens (ATFCM) sida av att delegera luftrum mellan flygledningscentraler i en virtuell central, som komplement till ATC-arbetet i PJ10-W2-93."
   long:
     en: |
       Delegating airspace from one air traffic service unit (ATSU) to another – to balance load, to
@@ -36,11 +39,16 @@ description:
       The validation consisted of five real-time simulations – load balancing within one ANSP, between
       neighbouring ANSPs, between distant ANSPs across ECAC, and civil–military delegation combined with
       contingency – plus a fast-time simulation of the network-wide benefits of capacity on demand.
+    sv: |
+      Att delegera luftrum från en flygtrafikledningsenhet (ATSU) till en annan – för att jämna ut belastningen, hantera en störning eller spara resurser nattetid – är inte bara en fråga för flygledarna. Flödesplaneringspositioner (FMP) och lokala flödesplanerare (LTM) måste avgöra när en delegering är meningsfull, samordna den med angränsande enheter och nätverksförvaltaren och planera sektorkonfigurationerna därefter. PJ32-W3 VC, lett av EUROCONTROL, definierade dessa ATFCM-processer och procedurer (lösning PJ32-W3-01) och deras påverkan på ATC-systemen. Projektet utvecklade också den tekniska infrastruktur som behövdes för valideringarna av virtuella centraler i PJ10-W2-93.
+
+      Valideringen bestod av fem realtidssimuleringar – lastutjämning inom en leverantör, mellan angränsande leverantörer, mellan avlägsna leverantörer i ECAC-området och civil–militär delegering kombinerad med störningshantering – samt en snabbare-än-realtidssimulering av nätverksnyttan med kapacitet vid behov.
 summary:
   short:
     en: PJ32 showed that delegating air traffic and flow management services between centres is operationally feasible
       and acceptable, and took the ATFCM solution to V2. LFV controllers and traffic managers took part in a Copenhagen–Malmö
       exercise that combined delegation, dynamic sectorisation and flow measures across the Swedish–Danish border.
+    sv: "PJ32 visade att det är operativt genomförbart och acceptabelt att delegera flygtrafiktjänst och flödesplanering mellan centraler, och förde ATFCM-lösningen till V2. LFV:s flygledare och flödesplanerare deltog i en övning Köpenhamn–Malmö som kombinerade delegering, dynamisk sektorisering och flödesåtgärder över den svensk-danska gränsen."
   long:
     en: |
       Across the exercises, delegation was demonstrated as operationally feasible and acceptable and was
@@ -53,6 +61,10 @@ summary:
       a V3 campaign. Practical feasibility factors – licensing and endorsement, controller availability,
       demand accuracy, system and data compatibility, and political and social factors – raised concerns
       and were recommended for further study.
+    sv: |
+      I övningarna visades delegering vara operativt genomförbar och acceptabel och sågs som ytterligare ett verktyg för att hantera efterfrågan och kapacitet. Övningarna tydde på kapacitetsvinster genom mer flexibel schemaläggning, bättre kostnadseffektivitet genom optimerad användning av flygledare och flödesplanerare och lägre ATFCM-förseningar på nätverksnivå. Delegering över nationsgränser vidgade urvalet av sektorkombinationer för att lösa ett visst problem.
+
+      Lösningen validerade de allra flesta V2-kriterierna, och resten ska hanteras i en V3-kampanj. Praktiska förutsättningar – licenser och behörigheter, tillgång på flygledare, träffsäkerhet i efterfrågan, kompatibilitet mellan system och data samt politiska och sociala faktorer – väckte farhågor och rekommenderades för vidare studier.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €147,500) and an author of the solution's maturity
@@ -63,56 +75,74 @@ lfv_role:
     delegation), PJ10-W2-93 (delegation of ATS) and PJ09-W2-44 (dynamic airspace configuration) – to
     find the best sector configuration across the border while taking short-term ATFCM measures (STAM)
     into account.
+  sv: "LFV var partner (EU-bidrag ca 147 500 €) och en av författarna till lösningens mognadsrapport. LFV deltog i **EXE-103**, den gränsöverskridande övningen mellan Köpenhamn och **Malmö ACC** som Naviair ledde inom COOPANS (oktober 2022, i Thales lokaler i Rungis, med verklig trafik inspelad i simulatorn). LFV:s flygledare och lokala flödesplanerare arbetade i fyra Malmösektorer tillsammans med fyra Köpenhamnssektorer och kombinerade tre SESAR-lösningar – PJ32-W3-01 (ATFCM för delegering), PJ10-W2-93 (delegering av flygtrafiktjänst) och PJ09-W2-44 (dynamisk luftrumskonfiguration) – för att hitta den bästa sektorkonfigurationen över gränsen med hänsyn till kortsiktiga ATFCM-åtgärder (STAM)."
 conclusions:
   overall:
     en: Delegation of air traffic and flow management services between centres works and adds flexibility to demand
       and capacity management, but its practical rollout depends on licensing, compatible systems and data, and
       clearer roles for supervisors and flow managers.
+    sv: "Delegering av flygtrafiktjänst och flödesplanering mellan centraler fungerar och ger mer flexibilitet i hanteringen av efterfrågan och kapacitet, men det praktiska införandet beror på licenser, kompatibla system och data och tydligare roller för arbetsledare och flödesplanerare."
   worked:
   - point:
       en: Delegation proved operationally feasible and acceptable to controllers and flow managers.
+      sv: "Delegering visade sig operativt genomförbar och acceptabel för flygledare och flödesplanerare."
     why:
       en: In the Copenhagen–Malmö exercise, controllers compared it to a regular split/collapse of internal sectors,
         and the planned configuration schedule was shown on the controller working positions with a warning five
         minutes before each change.
+      sv: "I övningen Köpenhamn–Malmö jämförde flygledarna den med en vanlig delning/sammanslagning av interna sektorer, och den planerade konfigurationsplanen visades på flygledarnas arbetsplatser med en varning fem minuter före varje ändring."
   - point:
       en: Cross-border delegation widened the set of possible sector configurations.
+      sv: "Gränsöverskridande delegering vidgade uppsättningen möjliga sektorkonfigurationer."
     why:
       en: With eight elementary sectors (four per side) instead of the planned three, more combinations were available
         to match traffic and staffing in both centres.
+      sv: "Med åtta elementära sektorer (fyra på varje sida) i stället för de planerade tre fanns fler kombinationer för att matcha trafik och bemanning i båda centralerna."
   - point:
       en: Indicated capacity and cost-efficiency benefits.
+      sv: "Tecken på vinster i kapacitet och kostnadseffektivitet."
     why:
       en: More flexible rostering and optimised use of controllers and FMPs, and – according to the fast-time simulation
         – lower ATFCM delays at network level for airspace users.
+      sv: "Mer flexibel schemaläggning och optimerad användning av flygledare och flödesplanerare, och – enligt snabbare-än-realtidssimuleringen – lägre ATFCM-förseningar på nätverksnivå för luftrumsanvändarna."
   did_not_work:
   - point:
       en: One of three objectives in the Copenhagen–Malmö exercise was not met, and dynamic airspace configuration
         was not exercised.
+      sv: "Ett av tre mål i övningen Köpenhamn–Malmö uppfylldes inte, och dynamisk luftrumskonfiguration prövades inte."
     why:
       en: Only elementary sectors were used instead of dynamic configurations, and real sector occupancy and capacity
         figures were not used – they must be known and shared by all partners in a real delegation.
+      sv: "Bara elementära sektorer användes i stället för dynamiska konfigurationer, och verkliga siffror för sektorbeläggning och kapacitet användes inte – de måste vara kända och delas av alla partner vid en verklig delegering."
   - point:
       en: Flow managers found unfamiliar airspace harder to evaluate.
+      sv: "Flödesplanerarna hade svårare att bedöma okänt luftrum."
     why:
       en: They missed the experience-based knowledge of their own airspace – underlying airports, SID/STAR points,
         navaids – and needed more system support and information exchange with the other side.
+      sv: "De saknade den erfarenhetsbaserade kunskapen om sitt eget luftrum – underliggande flygplatser, SID/STAR-punkter, navigeringshjälpmedel – och behövde mer systemstöd och informationsutbyte med andra sidan."
   - point:
       en: Feasibility concerns remained.
+      sv: "Frågor om genomförbarheten kvarstod."
     why:
       en: Licensing and endorsement of controllers and FMPs, controller availability, demand accuracy and system/data
         compatibility were raised as open issues.
+      sv: "Licenser och behörigheter för flygledare och flödesplanerare, tillgång på flygledare, träffsäkerhet i efterfrågan och kompatibilitet mellan system och data togs upp som öppna frågor."
   recommendations:
   - en: Give the supervisor, not a regular FMP, the decision to initiate or accept a delegation.
+    sv: "Låt arbetsledaren, inte en vanlig flödesplanerare, besluta om att inleda eller godta en delegering."
   - en: Send counter-proposals from the receiving unit to the delegating unit as well as to the Network Manager,
       and increase information exchange between FMPs and LTMs.
+    sv: "Skicka motförslag från den mottagande enheten till både den delegerande enheten och nätverksförvaltaren, och öka informationsutbytet mellan flödesplaneringspositioner och lokala flödesplanerare."
   - en: Validate further with more ATSUs, more diverse traffic and fully operational systems including NM, and study
       licensing and political/social feasibility.
+    sv: "Validera vidare med fler flygtrafikledningsenheter, mer varierad trafik och fullt operativa system inklusive nätverksförvaltaren, och studera licenser och politisk/social genomförbarhet."
 trl:
   start: 2
   end: 4
   note:
     en: Solution PJ32-W3-01 V1 → V2 (most V2 criteria met).
+    sv: "Lösning PJ32-W3-01 V1 → V2 (de flesta V2-kriterier uppfyllda)."
 flagships:
 - virtualisation-cyber
 - capacity-dynamic-airspace
@@ -128,6 +158,7 @@ sdo_assessed:
     en: PJ32-W3-01 defines the flow and capacity management procedures needed to decide on and coordinate delegation
       between ATSUs in a virtual centre – the operational counterpart of PJ.10-W2-93, which is listed under SDO
       6.1.
+    sv: "PJ32-W3-01 definierar de procedurer för flödes- och kapacitetsplanering som behövs för att besluta om och samordna delegering mellan flygtrafikledningsenheter i en virtuell central – den operativa motsvarigheten till PJ.10-W2-93, som finns under SDO 6.1."
 cp1: []
 development_priorities:
 - IR-3-05
@@ -136,6 +167,7 @@ builds_on:
   how:
     en: Complements Solution PJ.10-W2-93 by adding the ATFCM aspects of airspace delegation, and provided the virtual-centre
       validation infrastructure for its exercises.
+    sv: "Kompletterar lösning PJ.10-W2-93 med ATFCM-aspekterna av luftrumsdelegering, och tillhandahöll valideringsinfrastrukturen för virtuella centraler till dess övningar."
 related: []
 documents:
 - title: PJ32-W3 Solution Data Pack V2 (incl. the Copenhagen–Malmö exercise EXE-103)

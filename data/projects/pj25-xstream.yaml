@@ -4,6 +4,7 @@ id: pj25-xstream
 acronym: PJ25 XSTREAM
 title:
   en: xStream – Cross-border SESAR trials for enhanced arrival management
+  sv: "xStream – gränsöverskridande SESAR-försök med förbättrad ankomstplanering (PJ25)"
 status: completed
 theme: trajectories
 period:
@@ -19,46 +20,59 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR very large demonstration of cross-border extended arrival management (E-AMAN) through live trials
       with ANSPs, the Network Manager and airlines.
+    sv: "Mycket stor SESAR-demonstration av gränsöverskridande utökad ankomstplanering (E-AMAN) genom skarpa försök med flygtrafiktjänstleverantörer, nätverksförvaltaren och flygbolag."
   long:
     en: xStream demonstrated extended arrival management across borders through operational live trials involving
       ANSP flow management positions and controllers (DFS, DSNA, Skyguide, NATS, EUROCONTROL/MUAC, COOPANS), the
       Network Manager and airlines, including handling of multiple AMAN constraints and integration of out-of-area
       inbound flights.
+    sv: "xStream demonstrerade utökad ankomstplanering över gränser genom skarpa operativa försök med flödesplaneringspositioner och flygledare hos flygtrafiktjänstleverantörerna (DFS, DSNA, Skyguide, NATS, EUROCONTROL/MUAC, COOPANS), nätverksförvaltaren och flygbolag, bland annat hantering av restriktioner från flera AMAN och integrering av inkommande flygningar från andra områden."
 summary:
   short:
     en: xStream showed cross-border arrival management in live operations. COOPANS took part with operational staff;
       LFV's specific role is not detailed publicly.
+    sv: "xStream visade gränsöverskridande ankomstplanering i skarp drift. COOPANS deltog med operativ personal; LFV:s konkreta roll redovisas inte publikt."
   long:
     en: Live trials demonstrated the operational feasibility of cross-border arrival management with NM support.
       The resulting solutions PJ.25-01/02 are listed under SDO 2.4 in the ATM Master Plan 2025.
+    sv: "Skarpa försök visade att gränsöverskridande ankomstplanering med stöd från nätverksförvaltaren är operativt genomförbar. De resulterande lösningarna PJ.25-01/02 finns under SDO 2.4 i ATM-masterplanen 2025."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €83,000) within COOPANS, which provided operational staff (FMPs
     and controllers) to the live trials. The public documents do not say which COOPANS members were involved.
+  sv: "LFV var partner (EU-bidrag ca 83 000 €) inom COOPANS, som bidrog med operativ personal (flödesplanerare och flygledare) till de skarpa försöken. De publika dokumenten anger inte vilka COOPANS-medlemmar som deltog."
 conclusions:
   overall:
     en: Cross-border arrival management works in live operations and is now part of the Master Plan's deployment
       priorities.
+    sv: "Gränsöverskridande ankomstplanering fungerar i skarp drift och ingår nu i masterplanens införandeprioriteringar."
   worked:
   - point:
       en: Cross-border E-AMAN was demonstrated in live trials.
+      sv: "Gränsöverskridande E-AMAN demonstrerades i skarpa försök."
     why:
       en: ANSPs, NM and airlines coordinated on real scheduled flights.
+      sv: "Flygtrafiktjänstleverantörer, nätverksförvaltaren och flygbolag samordnade sig kring verkliga reguljära flygningar."
   did_not_work:
   - point:
       en: LFV's role is not documented.
+      sv: "LFV:s roll är inte dokumenterad."
     why:
       en: COOPANS is credited collectively.
+      sv: "COOPANS redovisas samlat."
   recommendations:
   - en: Deploy cross-border arrival management (SDO 2.4).
+    sv: "Inför gränsöverskridande ankomstplanering (SDO 2.4)."
 trl:
   start: 6
   end: 7
   note:
     en: Very large demonstration.
+    sv: "Mycket stor demonstration."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -67,6 +81,7 @@ sdo_assessed:
   rationale:
     en: xStream produced the cross-border E-AMAN solutions PJ.25-01/02 listed under SDO 2.4; LFV's specific contribution
       is not documented, so the link is recorded at project level.
+    sv: "xStream tog fram de gränsöverskridande E-AMAN-lösningarna PJ.25-01/02 som finns under SDO 2.4; LFV:s konkreta bidrag är inte dokumenterat, så kopplingen anges på projektnivå."
 cp1:
 - AF1
 development_priorities:
@@ -84,6 +99,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

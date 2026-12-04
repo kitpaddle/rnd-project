@@ -4,6 +4,7 @@ id: pj13-w2-erica
 acronym: PJ13-W2 ERICA
 title:
   en: Enable RPAS Insertion in Controlled Airspace
+  sv: "RPAS i kontrollerat luftrum (PJ13-W2 ERICA)"
 status: completed
 theme: new-users
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR 2020 Wave 2 project enabling remotely piloted aircraft (RPAS) flying IFR to operate in controlled
       airspace (classes A–C) alongside manned traffic – with a European detect-and-avoid system, short-term "accommodation"
       procedures and long-term "integration".
+    sv: "SESAR 2020 Wave 2-projekt som gör det möjligt för fjärrstyrda luftfartyg (RPAS) som flyger IFR att operera i kontrollerat luftrum (klass A–C) tillsammans med bemannad trafik – med ett europeiskt system för upptäck och undvik, kortsiktiga procedurer för att ta emot dem och långsiktig integrering."
   long:
     en: |
       Large remotely piloted aircraft are today largely confined to segregated airspace. To let them fly
@@ -39,12 +42,19 @@ description:
         and without impact on existing systems.
       - **PJ.13-W2-117 – IFR RPAS integration:** the longer-term measures and technical enablers for full
         integration of RPAS in general air traffic.
+    sv: |
+      Stora fjärrstyrda luftfartyg är i dag i stort sett hänvisade till segregerat luftrum. För att de ska kunna flyga bland bemannad trafik måste de bete sig förutsägbart i nominella situationer och nödsituationer, får inte störa andra luftrumsanvändare, måste fungera med befintliga säkerhetsnät och behöver gemensamma standarder och procedurer. ERICA, lett av Leonardo med ett femtiotal partner, angrep detta med tre lösningar:
+
+      - **PJ.13-W2-111 – upptäck och undvik (DAA) för IFR-RPAS** i luftrum A–C, med både kollisionsundvikande (CA) och att hålla väl undan (RWC), för det europeiska DAA-systemet (EUDAAS) och det gemensamma amerikansk-europeiska ACAS Xu.
+      - **PJ.13-W2-115 – att ta emot IFR-RPAS:** arbetssätt som låter RPAS av typen MALE (medelhöjd, lång uthållighet) passera undervägsluftrum som IFR-trafik i allmän flygtrafik med bara små anpassningar och utan påverkan på befintliga system.
+      - **PJ.13-W2-117 – integrering av IFR-RPAS:** de mer långsiktiga åtgärderna och tekniska möjliggörarna för full integrering av RPAS i allmän flygtrafik.
 summary:
   short:
     en: ERICA took RPAS accommodation (115) to V3, detect-and-avoid (111) to V3-ongoing and full integration (117)
       to V2. LFV and Saab ran a joint simulation in Malmö-Sturup – on an LFV-developed NARSIM platform in Stockholm
       TMA airspace with LFV controllers – which found the European DAA system acceptable to controllers and remote
       pilots.
+    sv: "ERICA förde mottagandet av RPAS (115) till V3, upptäck och undvik (111) till V3 pågående och full integrering (117) till V2. LFV och Saab genomförde en gemensam simulering på Malmö-Sturup – på en NARSIM-plattform som LFV utvecklat, i luftrummet Stockholm TMA med LFV:s flygledare – som visade att det europeiska DAA-systemet var acceptabelt för flygledare och fjärrpiloter."
   long:
     en: |
       Solution 115 completed all its activities and reached V3, delivering an operating method for MALE
@@ -55,6 +65,10 @@ summary:
       EUDAAS and flight demonstrations of ACAS Xu – and reached V3-ongoing. Solution 117 validated RPAS
       integration in seven exercises across Italy, Poland, Spain, France, Hungary and Sweden and reached V2.
       The work continued in the SESAR 3 project IRINA.
+    sv: |
+      Lösning 115 genomförde alla sina aktiviteter och nådde V3, och levererade ett arbetssätt för MALE-RPAS som passerar undervägsluftrum, med rekommendationer om färdplaner, procedurer vid förlorad lednings- och kontrollänk, nödsituationer, regelverk och säkerhet. Den finns under SDO 10.1 i ATM-masterplanen 2025.
+
+      Lösning 111 genomförde större delen av sin validering – bland annat simuleringar av EUDAAS snabbare än realtid och i realtid samt flygdemonstrationer av ACAS Xu – och nådde V3 pågående. Lösning 117 validerade integrering av RPAS i sju övningar i Italien, Polen, Spanien, Frankrike, Ungern och Sverige och nådde V2. Arbetet fortsatte i SESAR 3-projektet IRINA.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €333,000) within COOPANS and co-authored the Solution 117
@@ -73,58 +87,85 @@ lfv_role:
 
     LFV also provided Swedish operational input to the accommodation concept (Solution 115), e.g. on
     civil–military airspace segregation in Sweden.
+  sv: |
+    LFV var partner (EU-bidrag ca 333 000 €) inom COOPANS och medförfattare till valideringsrapporten för lösning 117. LFV:s huvudsakliga bidrag var en gemensam realtidssimulering med Saab (NATMIG) för både lösning 111 (EXE-111-002) och lösning 117 (EXE-117-010):
+
+    - Genomförd **16 maj–6 juni 2022 vid LFV:s forskningscenter i Malmö (Sturup)** på en **NARSIM-simulator som LFV/COOPANS tillhandahöll och vidareutvecklade** för ändamålet, kopplad till Saabs RPAS-simulatorer och fjärrpilotstation med en integrerad EUDAAS-prototyp.
+    - Det simulerade luftrummet var **Stockholm TMA och Stockholm ACC (ESOS) sektor 3 och 8**, där RPAS flög Arlandas SID, STAR och brytpunkter i luftleder, blandat med konventionell trafik i luftrum klass C.
+    - **LFV:s flygledare** och Saabs fjärrpiloter bedömde hålla väl undan och kollisionsundvikande, förlorad radiokommunikation och förlorad lednings- och kontrollänk, fraseologi och hur RPAS visades i gränssnittet. ATC-systemet anpassades med en markering för "obemannad" luftfartygstyp och en ny varning för förlorad länk (transponderkod 7400).
+
+    LFV bidrog också med svenskt operativt underlag till konceptet för att ta emot RPAS (lösning 115), t.ex. om civil–militär segregering av luftrum i Sverige.
 conclusions:
   overall:
     en: ERICA showed that IFR RPAS can be accommodated in en-route airspace today with minor adaptations, and that
       a European detect-and-avoid system is acceptable to controllers and remote pilots. Full integration still
       depends on maturing DAA procedures, contingency handling and regulation.
+    sv: "ERICA visade att IFR-RPAS redan i dag kan tas emot i undervägsluftrum med små anpassningar, och att ett europeiskt system för upptäck och undvik är acceptabelt för flygledare och fjärrpiloter. Full integrering beror fortfarande på att DAA-procedurer, hantering av avvikelser och regelverk mognar."
   worked:
   - point:
       en: Controllers and remote pilots found the European DAA system (EUDAAS) acceptable.
+      sv: "Flygledare och fjärrpiloter bedömde det europeiska DAA-systemet (EUDAAS) som acceptabelt."
     why:
       en: In the LFV/Saab simulation both groups judged that remain-well-clear and collision avoidance contributed
         to safety, combined manoeuvring during collision avoidance was acceptable, and RWC did not trigger outside
         separation minima.
+      sv: "I LFV:s och Saabs simulering bedömde båda grupperna att hålla väl undan och kollisionsundvikande bidrog till säkerheten, att kombinerade manövrer vid kollisionsundvikande var acceptabla och att RWC inte utlöstes utanför separationsminima."
   - point:
       en: Small HMI and phraseology changes made RPAS easy to handle for controllers.
+      sv: "Små ändringar i gränssnitt och fraseologi gjorde RPAS lätta att hantera för flygledarna."
     why:
       en: Appending "unmanned" to the call sign at first contact, a "U" in the radar label and a dedicated link-loss
         warning (7400) improved situational awareness and were technically easy to implement.
+      sv: "Att lägga till \"unmanned\" efter anropssignalen vid första kontakt, ett \"U\" i radaretiketten och en särskild varning för förlorad länk (7400) förbättrade lägesuppfattningen och var tekniskt enkelt att införa."
   - point:
       en: RPAS accommodation (115) reached V3.
+      sv: "Mottagandet av RPAS (115) nådde V3."
     why:
       en: It relied on minor operational adaptations without impacting existing ATM or RPAS systems, within current
         regulation.
+      sv: "Det byggde på små operativa anpassningar utan påverkan på befintliga ATM- eller RPAS-system, inom gällande regelverk."
   - point:
       en: RPAS fitted into conventional traffic flows.
+      sv: "RPAS passade in i konventionella trafikflöden."
     why:
       en: Using published Arlanda SIDs/STARs and standard phraseology, the RPAS was integrated seamlessly in Stockholm
         TMA; no controller actions suggested it exceeded human capabilities.
+      sv: "Med publicerade SID/STAR för Arlanda och standardfraseologi integrerades RPAS sömlöst i Stockholms TMA; inga åtgärder från flygledarna tydde på att det översteg mänsklig förmåga."
   did_not_work:
   - point:
       en: No procedure existed for loss or degradation of DAA during flight.
+      sv: "Det fanns ingen procedur för förlorad eller försämrad DAA under flygning."
     why:
       en: Neither Solution 111 nor 117 defined one; LFV controllers and remote pilots recommended that an RPA should
         not take off without a functional DAA system.
+      sv: "Varken lösning 111 eller 117 definierade någon; LFV:s flygledare och fjärrpiloterna rekommenderade att ett RPA inte bör starta utan ett fungerande DAA-system."
   - point:
       en: Detect-and-avoid (111) did not complete V3.
+      sv: "Upptäck och undvik (111) slutförde inte V3."
     why:
       en: Most, but not all, planned validation activities were completed, so the solution ended at V3-ongoing.
+      sv: "De flesta, men inte alla, planerade valideringsaktiviteter genomfördes, så lösningen slutade på V3 pågående."
   - point:
       en: The simulation results have limited generalisability.
+      sv: "Simuleringsresultaten är begränsat generaliserbara."
     why:
       en: Only a few controllers and remote pilots took part, only two RPA types were simulated, and the airspace
         was limited to one TMA.
+      sv: "Bara några få flygledare och fjärrpiloter deltog, bara två RPA-typer simulerades och luftrummet begränsades till en TMA."
   recommendations:
   - en: Refine remain-well-clear phraseology to be as short as possible, and make a specific RPAS depiction on the
       controller HMI a requirement.
+    sv: "Förfina fraseologin för att hålla väl undan så att den blir så kort som möjligt, och gör en särskild visning av RPAS i flygledarens gränssnitt till ett krav."
   - en: Train remote pilots on their changed responsibility when losing well clear (ICAO Annex 2).
+    sv: "Utbilda fjärrpiloter i deras förändrade ansvar när de inte längre håller väl undan (ICAO Annex 2)."
   - en: Define procedures for DAA loss and continue integration work, including airspace D–G (continued in IRINA).
+    sv: "Definiera procedurer för förlorad DAA och fortsätt integreringsarbetet, även i luftrum D–G (fortsatte i IRINA)."
 trl:
   start: 2
   end: 6
   note:
     en: 115 → V3; 111 → V3 ongoing; 117 → V2.
+    sv: "115 → V3; 111 → V3 pågående; 117 → V2."
 flagships:
 - air-ground-integration
 - u-space-uam
@@ -147,6 +188,7 @@ sdo_assessed:
   rationale:
     en: SDO 10.1 requires IFR RPAS in airspace A–C to have DAA systems performing at least as well as TCAS II. Solution
       111 developed and validated exactly such a system (EUDAAS, ACAS Xu).
+    sv: "SDO 10.1 kräver att IFR-RPAS i luftrum A–C har DAA-system som presterar minst lika bra som TCAS II. Lösning 111 utvecklade och validerade just ett sådant system (EUDAAS, ACAS Xu)."
 cp1: []
 development_priorities:
 - IR-5-03
@@ -156,6 +198,7 @@ builds_on:
   how:
     en: Continues PJ.10-05 IFR RPAS integration from Wave 1 – including the RPAS simulation at LFV in Malmö-Sturup
       – which recommended continuing in PJ13.
+    sv: "Fortsätter integreringen av IFR-RPAS i PJ.10-05 från Wave 1 – inklusive RPAS-simuleringen hos LFV på Malmö-Sturup – som rekommenderade att arbetet fortsatte i PJ13."
 related: []
 documents:
 - title: Final Project Report
@@ -184,6 +227,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Involvement in Solution 115 beyond Swedish operational input unknown; kept as is.
+    sv: "Medverkan i lösning 115 utöver svenskt operativt underlag är okänd; texten behålls som den är."
 sources:
 - LFV SESAR 2020 Wave 2 final report to Trafikverket (LFV, 2024)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4809

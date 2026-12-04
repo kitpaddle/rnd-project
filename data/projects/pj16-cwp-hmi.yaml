@@ -4,6 +4,7 @@ id: pj16-cwp-hmi
 acronym: PJ16 CWP HMI
 title:
   en: Controller Working Position / Human Machine Interface – CWP/HMI
+  sv: "Flygledarens arbetsplats och gränssnitt (PJ16 CWP/HMI)"
 status: completed
 theme: automation
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: 'SESAR 2020 Wave 1 project on the controller working position: separating the controller''s workstation
       from the data centre that produces the data (the virtual centre), and new ways for controllers to interact
       with the system, such as speech recognition and attention guidance.'
+    sv: "SESAR 2020 Wave 1-projekt om flygledarens arbetsplats: att frikoppla flygledarens arbetsstation från datacentret som tar fram data (den virtuella centralen), och nya sätt för flygledare att interagera med systemet, som taligenkänning och uppmärksamhetsstyrning."
   long:
     en: |
       Europe's ATM systems are fragmented, with country-specific architectures where each centre's
@@ -39,12 +42,18 @@ description:
       - **PJ.16-04 – workstation and controller productivity:** new interaction modes at the controller
         working position – multi-touch inputs, automatic speech recognition (ASR), attention guidance,
         user profile management and virtualisation of the working position (thin clients).
+    sv: |
+      Europas ATM-system är splittrade, med landsspecifika arkitekturer där varje centrals arbetsplatser är knutna till dess eget system. PJ16, lett av Thales med ett fyrtiotal partner, skulle sänka kostnaderna för att utveckla och driva ATM-system och använda flygledarna – den mest värdefulla resursen – mer flexibelt. Projektet hade två lösningar:
+
+      - **PJ.16-03 – rationalisering av infrastrukturen med teknik för virtuella centraler.** En virtuell central är en eller flera flygtrafikledningsenheter (ATSU) som använder datatjänster från en leverantör av ATM-datatjänster (ADSP), geografiskt frikopplade genom standardiserade tjänstegränssnitt. En ATSU kan använda flera ADSP och en ADSP kan betjäna flera ATSU. Lösningen utformade arkitektur, infrastruktur och tjänster, samordnat med PJ.15-09 på den operativa sidan.
+      - **PJ.16-04 – arbetsstation och flygledarens produktivitet:** nya interaktionssätt vid flygledarens arbetsplats – multitouch, automatisk taligenkänning (ASR), uppmärksamhetsstyrning, hantering av användarprofiler och virtualisering av arbetsplatsen (tunna klienter).
 summary:
   short:
     en: PJ16 took the virtual centre technology from concept to TRL6 – an agreed concept, a target architecture
       and a set of ATM data services – and brought five new HMI interaction modes to TRL4. LFV took part through
       COOPANS in the virtual centre validations, including a demonstration in Malmö in October 2019, and in the
       speech recognition and attention guidance work.
+    sv: "PJ16 förde tekniken för virtuella centraler från koncept till TRL6 – ett överenskommet koncept, en målarkitektur och en uppsättning ATM-datatjänster – och förde fem nya interaktionssätt till TRL4. LFV deltog via COOPANS i valideringarna av den virtuella centralen, bland annat en demonstration i Malmö i oktober 2019, och i arbetet med taligenkänning och uppmärksamhetsstyrning."
   long:
     en: |
       PJ.16-03 delivered an agreed definition of the virtual centre concept, a target architecture
@@ -58,6 +67,10 @@ summary:
       situational awareness. All five interaction modes reached TRL4; multi-touch input was judged ready
       for industrialisation, and CWP virtualisation was absorbed into the virtual centre concept. ASR and
       attention guidance continued to TRL6 in PJ10-W2 PROSA (Solution 96).
+    sv: |
+      PJ.16-03 levererade en överenskommen definition av konceptet virtuell central, en målarkitektur som erkänns av ATM-samhället och 25 ADSP-tjänster, av vilka en del validerades tekniskt på TRL4 och TRL6 i övningar av DFS, COOPANS, Skyguide, FSP-alliansen och EUROCONTROL. Arbetet gav direkt tekniskt underlag till Europeiska kommissionens studie av luftrumsarkitekturen och fortsatte i Wave 2 som lösning PJ.10-W2-93 – där de öppna tjänsterna mellan ATSU och ADSP blev grunden för att delegera flygtrafiktjänst mellan centraler.
+
+      PJ.16-04 visade att avancerad gränssnittsteknik kan minska flygledarnas arbetsbelastning och öka lägesuppfattningen. Alla fem interaktionssätten nådde TRL4; multitouch bedömdes redo för industrialisering, och virtualiseringen av arbetsplatsen gick upp i konceptet för virtuella centraler. ASR och uppmärksamhetsstyrning fortsatte till TRL6 i PJ10-W2 PROSA (lösning 96).
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €152,000) and participated within COOPANS, which
@@ -71,50 +84,71 @@ lfv_role:
       among the partners; COOPANS took part in the joint ASR exercise with Thales, DLR, ANS CR and
       Integra in February and May 2019.
     - **Attention guidance (PJ.16-04-03).** COOPANS, represented by LFV, is listed among the partners.
+  sv: |
+    LFV var partner (EU-bidrag ca 152 000 €) och deltog inom COOPANS, som skrev under och är medägare till projektets slutrapport. Enligt de publika lösningssammanfattningarna:
+
+    - **Virtuell central (PJ.16-03).** COOPANS – med LFV, Austro Control, IAA och Naviair som bidragande partner – genomförde en av de fem övningarna på TRL4 (september 2018) och en av de två övningarna på TRL6 (oktober 2019). Projektet höll en demonstration av den virtuella centralen i **Malmö i oktober 2019**.
+    - **Taligenkänning (PJ.16-04-02).** COOPANS (Austro Control, Croatia Control, LFV) anges bland partnerna; COOPANS deltog i den gemensamma ASR-övningen med Thales, DLR, ANS CR och Integra i februari och maj 2019.
+    - **Uppmärksamhetsstyrning (PJ.16-04-03).** COOPANS, företrätt av LFV, anges bland partnerna.
 conclusions:
   overall:
     en: The virtual centre moved from idea to a validated architecture and service set that now underpins delegation
       of air traffic services between centres. The new HMI interaction modes showed real workload and situational
       awareness benefits, but needed integration in one prototype and further maturing before deployment.
+    sv: "Den virtuella centralen gick från idé till en validerad arkitektur och tjänsteuppsättning som nu ligger till grund för delegering av flygtrafiktjänst mellan centraler. De nya interaktionssätten gav verklig nytta för arbetsbelastning och lägesuppfattning, men behövde integreras i en prototyp och mogna mer före införande."
   worked:
   - point:
       en: The virtual centre concept reached TRL6 with an agreed definition and target architecture.
+      sv: "Konceptet med virtuell central nådde TRL6 med en överenskommen definition och målarkitektur."
     why:
       en: The work was coordinated with PJ.15-09 on the operational side and validated by several ANSP groups on
         different platforms; it produced 25 ADSP services and new enablers in the European ATM architecture, and
         informed the Airspace Architecture Study.
+      sv: "Arbetet samordnades med PJ.15-09 på den operativa sidan och validerades av flera grupper av flygtrafiktjänstleverantörer på olika plattformar; det gav 25 ADSP-tjänster och nya möjliggörare i den europeiska ATM-arkitekturen, och låg till grund för studien av luftrumsarkitekturen."
   - point:
       en: Advanced HMI technologies reduced workload and improved situational awareness at TRL4.
+      sv: "Avancerad gränssnittsteknik minskade arbetsbelastningen och förbättrade lägesuppfattningen på TRL4."
     why:
       en: Mature technologies from other domains – speech recognition, touch input, eye-tracking-based attention
         guidance – were applied to ATM tasks and tested in several exercises; multi-touch input was judged ready
         for industrialisation.
+      sv: "Mogna tekniker från andra områden – taligenkänning, touch, uppmärksamhetsstyrning baserad på ögonrörelsemätning – tillämpades på ATM-uppgifter och testades i flera övningar; multitouch bedömdes redo för industrialisering."
   did_not_work:
   - point:
       en: Several virtual centre services were only partly validated.
+      sv: "Flera tjänster i den virtuella centralen validerades bara delvis."
     why:
       en: Services such as operational supervision and airspace status distribution needed further development and
         testing against concrete delegation use cases – work handed over to Wave 2 Solution 93.
+      sv: "Tjänster som operativ tillsyn och spridning av luftrumsstatus behövde mer utveckling och testning mot konkreta användningsfall för delegering – arbete som lämnades över till lösning 93 i Wave 2."
   - point:
       en: The HMI technologies were validated separately, and tower working positions were not covered.
+      sv: "Gränssnittsteknikerna validerades var för sig, och tornets arbetsplatser omfattades inte."
     why:
       en: Each interaction mode had its own exercises; an integrated prototype combining ASR, touch input, attention
         guidance and user profiles was recommended, and tower CWP work was left to Wave 2 (PJ.05-97).
+      sv: "Varje interaktionssätt hade egna övningar; en integrerad prototyp som kombinerar ASR, touch, uppmärksamhetsstyrning och användarprofiler rekommenderades, och arbetet med tornets arbetsplats lämnades till Wave 2 (PJ.05-97)."
   - point:
       en: Regulatory and organisational questions for the virtual centre remained open.
+      sv: "Frågor om regelverk och organisation för den virtuella centralen var fortfarande öppna."
     why:
       en: Changes in regulation, operational rules and procedures are needed to define the roles and responsibilities
         of the ATSUs and ADSPs involved.
+      sv: "Ändringar i regelverk, operativa regler och procedurer behövs för att definiera roller och ansvar för de ATSU och ADSP som ingår."
   recommendations:
   - en: Continue the virtual centre services in Wave 2 Solution PJ.10-W2-93, based on the PJ.15-09 use cases.
+    sv: "Fortsätt med den virtuella centralens tjänster i lösning PJ.10-W2-93 i Wave 2, baserat på användningsfallen i PJ.15-09."
   - en: Integrate ASR, multi-touch input, attention guidance and user profile management in one CWP prototype for
       a combined validation.
+    sv: "Integrera ASR, multitouch, uppmärksamhetsstyrning och hantering av användarprofiler i en prototyp av arbetsplatsen för en samlad validering."
   - en: Take ASR and attention guidance to TRL6 (PJ.10-W2-96) and investigate tower CWP interaction (PJ.05-97).
+    sv: "För ASR och uppmärksamhetsstyrning till TRL6 (PJ.10-W2-96) och undersök interaktionen vid tornets arbetsplats (PJ.05-97)."
 trl:
   start: 1
   end: 6
   note:
     en: PJ.16-03 TRL0 → TRL6; all five PJ.16-04 interaction modes TRL0 → TRL4.
+    sv: "PJ.16-03 TRL0 → TRL6; alla fem interaktionssätten i PJ.16-04 TRL0 → TRL4."
 flagships:
 - virtualisation-cyber
 - connected-automated-atm
@@ -137,11 +171,13 @@ sdo_assessed:
   rationale:
     en: PJ.16-03 developed the virtual centre technology and ADSP services on which delegation between centres is
       built; its successor PJ.10-W2-93 is listed under SDO 6.1.
+    sv: "PJ.16-03 utvecklade tekniken för virtuella centraler och de ADSP-tjänster som delegering mellan centraler bygger på; efterföljaren PJ.10-W2-93 finns under SDO 6.1."
 - action: '4.2'
   solution: PJ.16-04-02
   rationale:
     en: SDO 4.2 covers automatic speech recognition, user profile management and attention guidance. PJ.16-04 took
       ASR and attention guidance to TRL4; the successor PJ.10-W2-96 is listed under 4.2.
+    sv: "SDO 4.2 omfattar automatisk taligenkänning, hantering av användarprofiler och uppmärksamhetsstyrning. PJ.16-04 förde ASR och uppmärksamhetsstyrning till TRL4; efterföljaren PJ.10-W2-96 finns under 4.2."
 cp1: []
 development_priorities:
 - IR-3-01
@@ -151,6 +187,7 @@ related:
 - project: pj15-coser
   note:
     en: PJ.16-03 (technical side) was coordinated with PJ.15-09 (operational side) on delegation in a virtual centre.
+    sv: "PJ.16-03 (teknisk sida) samordnades med PJ.15-09 (operativ sida) om delegering i en virtuell central."
 documents:
 - title: Final Project Report (incl. solution summary slides)
   type: final-report
@@ -166,6 +203,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
+    sv: "Ingen ytterligare information tillgänglig; texten behålls som den bygger på publika dokument."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

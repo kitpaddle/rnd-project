@@ -4,6 +4,7 @@ id: pj03a-sumo
 acronym: PJ03a SUMO
 title:
   en: SUMO – Integrated Surface Management
+  sv: "SUMO – integrerad styrning av markrörelser"
 status: completed
 theme: airport
 period:
@@ -17,41 +18,53 @@ description:
   short:
     en: 'SESAR 2020 Wave 1 project on airport surface management: routing and guidance with A-SMGCS, navigation
       in low visibility, enhanced visual operations and RPAS surface operations.'
+    sv: "SESAR 2020 Wave 1-projekt om styrning av markrörelser på flygplatser: vägval och vägledning med A-SMGCS, navigering i dålig sikt, förbättrade visuella operationer och RPAS på flygplatsens markområde."
   long:
     en: 'PJ03a, led by ENAV, addressed four solutions: enhanced guidance assistance to aircraft and vehicles combined
       with routing (03a-01), enhanced navigation accuracy in low visibility (03a-03), enhanced visual operations
       with EVS/SVS (03a-04), and surface operations by RPAS (03a-09).'
+    sv: "PJ03a, lett av ENAV, behandlade fyra lösningar: förbättrad vägledning för luftfartyg och fordon kombinerad med vägval (03a-01), förbättrad navigeringsnoggrannhet i dålig sikt (03a-03), förbättrade visuella operationer med EVS/SVS (03a-04) och RPAS på flygplatsens markområde (03a-09)."
 summary:
   short:
     en: PJ03a advanced airport surface management solutions. LFV participated formally within COOPANS with no EU
       funding of its own.
+    sv: "PJ03a utvecklade lösningar för styrning av markrörelser på flygplatser. LFV deltog formellt inom COOPANS utan egen EU-finansiering."
   long:
     en: The solutions progressed A-SMGCS routing and planning, low-visibility navigation, enhanced vision systems
       and RPAS integration on the airport surface; Stockholm-Arlanda appears only as reference data in the cost-benefit
       analysis.
+    sv: "Lösningarna utvecklade vägval och planering i A-SMGCS, navigering i dålig sikt, förbättrade visionssystem och integrering av RPAS på flygplatsens markområde; Stockholm-Arlanda förekommer bara som referensdata i kostnads–nyttoanalysen."
 lfv_role:
   en: LFV appears in CORDIS as a participant with no EU contribution of its own (€0); the public documents do not
     describe LFV tasks.
+  sv: "LFV finns i CORDIS som deltagare utan eget EU-bidrag (0 €); de publika dokumenten beskriver inga uppgifter för LFV."
 conclusions:
   overall:
     en: PJ03a matured airport surface solutions; LFV's involvement was formal.
+    sv: "PJ03a mognade lösningar för markrörelser på flygplatser; LFV:s medverkan var formell."
   worked:
   - point:
       en: Surface routing and guidance concepts were matured.
+      sv: "Koncept för vägval och vägledning på marken mognades."
     why:
       en: A-SMGCS routing and planning functions were validated.
+      sv: "Funktionerna för vägval och planering i A-SMGCS validerades."
   did_not_work:
   - point:
       en: No documented LFV contribution.
+      sv: "Inget dokumenterat bidrag från LFV."
     why:
       en: Formal participation without budget.
+      sv: "Formellt deltagande utan budget."
   recommendations:
   - en: Continue surface management and runway safety work (PJ02-W2, SDO 1).
+    sv: "Fortsätt arbetet med markrörelser och bansäkerhet (PJ02-W2, SDO 1)."
 trl:
   start: 2
   end: 6
   note:
     en: Various solutions V1–V3.
+    sv: "Olika lösningar V1–V3."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -68,6 +81,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - https://cordis.europa.eu/project/id/734153
 - PJ03a Final Project Report

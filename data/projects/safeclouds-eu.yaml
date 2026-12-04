@@ -4,6 +4,7 @@ id: safeclouds-eu
 acronym: SafeClouds.eu
 title:
   en: SafeClouds.eu – Data-driven research addressing aviation safety intelligence
+  sv: "SafeClouds.eu – datadriven forskning för flygsäkerhetsunderrättelser"
 status: completed
 theme: automation
 period:
@@ -17,45 +18,60 @@ description:
   short:
     en: Horizon 2020 research project using big data and machine learning on airline, ANSP and authority data to
       find safety risks and unknown hazards in aviation.
+    sv: "Horizon 2020-forskningsprojekt som använder stora datamängder och maskininlärning på data från flygbolag, flygtrafiktjänstleverantörer och myndigheter för att hitta säkerhetsrisker och okända faror inom flyget."
   long:
     en: SafeClouds.eu, coordinated by Innaxis with airlines, ANSPs, universities, EUROCONTROL and AESA, built a
       secure large-scale data infrastructure combining flight data, ATM data and other sources, and applied descriptive
       and predictive analytics to safety issues such as unstable approaches and loss of separation, with techniques
       for knowledge discovery and information representation.
+    sv: "SafeClouds.eu, koordinerat av Innaxis med flygbolag, flygtrafiktjänstleverantörer, universitet, EUROCONTROL och AESA, byggde en säker, storskalig datainfrastruktur som kombinerar flygdata, ATM-data och andra källor, och tillämpade beskrivande och prediktiv analys på säkerhetsfrågor som instabila inflygningar och separationsunderskridanden, med tekniker för kunskapsutvinning och informationsrepresentation."
 summary:
   short:
     en: SafeClouds.eu showed how pooled operational data and machine learning can strengthen aviation safety intelligence.
       LFV was a data-providing ANSP partner, with Stockholm-Arlanda used in analyses.
+    sv: "SafeClouds.eu visade hur samlade operativa data och maskininlärning kan stärka flygsäkerhetsunderrättelserna. LFV var en partner som flygtrafiktjänstleverantör och leverantör av data, och Stockholm-Arlanda användes i analyserna."
   long:
     en: The project prepared and integrated heterogeneous data sources, developed historical and predictive analytics
       and visual information representations, and identified potential unknown hazards, demonstrating the value
       of data-driven safety analysis across organisations.
+    sv: "Projektet förberedde och integrerade heterogena datakällor, utvecklade historisk och prediktiv analys och visuella informationsrepresentationer och identifierade möjliga okända faror, vilket visade värdet av datadriven säkerhetsanalys över organisationsgränser."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €358,000) as one of the ANSPs providing operational data; Swedish data (including Stockholm-Arlanda) appear in the data preparation, analytics and information representation work. The public documents do not detail LFV's specific analyses.
 
     As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
+  sv: |
+    LFV var partner (EU-bidrag ca 358 000 €) som en av de flygtrafiktjänstleverantörer som bidrog med operativa data; svenska data (bland annat från Stockholm-Arlanda) förekommer i arbetet med dataförberedelse, analys och informationsrepresentation. De publika dokumenten redovisar inte LFV:s konkreta analyser.
+
+    Som i det mesta av LFV:s SESAR-deltagande består LFV:s bidrag främst av operativ expertis – ATM-specialister som stöder konceptutvecklingen – och när valideringar ingår genomförs de oftast på LFV:s forskningscenter i Malmö. (Allmän beskrivning av LFV:s roll; projektspecifika uppgifter beskrivs inte i publika dokument.)
 conclusions:
   overall:
     en: Data sharing between airlines, ANSPs and authorities enables new safety insights, but requires secure infrastructure
       and careful data preparation.
+    sv: "Datadelning mellan flygbolag, flygtrafiktjänstleverantörer och myndigheter ger nya säkerhetsinsikter, men kräver säker infrastruktur och noggrann dataförberedelse."
   worked:
   - point:
       en: A secure, large-scale data infrastructure for safety analytics was built.
+      sv: "En säker, storskalig datainfrastruktur för säkerhetsanalys byggdes."
     why:
       en: Partners pooled operational data under strict governance.
+      sv: "Partnerna samlade operativa data under strikt styrning."
   did_not_work:
   - point:
       en: LFV's specific analyses are not documented publicly.
+      sv: "LFV:s konkreta analyser är inte publikt dokumenterade."
     why:
       en: LFV appears mainly as a data-providing partner.
+      sv: "LFV framträder främst som en partner som levererar data."
   recommendations:
   - en: Continue data-driven safety intelligence across organisations.
+    sv: "Fortsätt med datadrivna flygsäkerhetsunderrättelser över organisationsgränser."
 trl:
   start: 2
   end: 4
   note:
     en: Research.
+    sv: "Forskning."
 flagships:
 - ai
 sesar_solutions: []
@@ -68,6 +84,7 @@ builds_on:
   how:
     en: Its runway-occupancy real-time simulation reused the Vienna traffic samples and eDEP set-up from the PJ02-03
       simulations.
+    sv: "Dess realtidssimulering av beläggningstid på banan återanvände trafikurvalen från Wien och eDEP-uppställningen från simuleringarna i PJ02-03."
 related: []
 documents:
 - title: Data preparation
@@ -79,6 +96,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: LFV-specific tasks unknown; general LFV role added (operational ATM expertise).
+    sv: "LFV:s konkreta uppgifter är okända; en allmän beskrivning av LFV:s roll har lagts till (operativ ATM-expertis)."
 sources:
 - https://cordis.europa.eu/project/id/724100
 - SafeClouds.eu D3.1 Data preparation

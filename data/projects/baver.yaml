@@ -5,6 +5,7 @@ id: baver
 acronym: BÄVER
 title:
   en: BÄVER – better weather services for unmanned aviation
+  sv: "BÄVER – bättre vädertjänster för obemannat flyg"
 status: ongoing
 theme: new-users
 period:
@@ -22,6 +23,7 @@ description:
   short:
     en: Two-year project by LFV, SMHI and Lund University on what weather services drones need to fly safely, robustly
       and cost-effectively in the lower airspace – and how weather services can be developed to meet those needs.
+    sv: "Tvåårigt projekt av LFV, SMHI och Lunds universitet om vilka vädertjänster drönare behöver för att flyga säkert, robust och kostnadseffektivt i det lägre luftrummet – och hur vädertjänsterna kan utvecklas för att möta behoven."
   long:
     en: |
       More and more drone services need weather information for the lower airspace that today's aviation weather services
@@ -29,17 +31,21 @@ description:
       current supply, and proposes solutions – first for drones, but also for manned aviation in the lower airspace.
       Lund University has flown drones with temperature and humidity sensors to test whether such observations can feed
       SMHI's data assimilation for higher-resolution forecasts.
+    sv: "Allt fler drönartjänster behöver väderinformation för det lägre luftrummet som dagens flygvädertjänster inte ger. Genom workshoppar, analyser och konceptuella lösningar kartlägger BÄVER användarnas behov, luckorna och dagens utbud, och föreslår lösningar – först för drönare, men också för bemannat flyg i det lägre luftrummet. Lunds universitet har flugit drönare med temperatur- och fuktsensorer för att testa om sådana observationer kan användas i SMHI:s dataassimilering för prognoser med högre upplösning."
 summary:
   short:
     en: Ongoing. Workshops show that icing risk is operators' biggest concern, followed by low-level winds and convective
       weather; users want material that supports quick decisions and an understanding of the overall weather situation.
+    sv: "Pågår. Workshopparna visar att isbildning är operatörernas största oro, följt av vindar på låg höjd och konvektivt väder; användarna vill ha underlag som stöder snabba beslut och en förståelse av den övergripande vädersituationen."
   long:
     en: |
       At the project's second workshop (June 2026) the results of its studies were shared. Icing was the biggest concern
       for drone operators, followed by low-level winds and convective weather. The project ends after the turn of the year
       2026/27; a research application for a continuation has been submitted.
+    sv: "Vid projektets andra workshop (juni 2026) presenterades resultaten från studierna. Isbildning var drönaroperatörernas största oro, följt av vindar på låg höjd och konvektivt väder. Projektet avslutas efter årsskiftet 2026/27; en forskningsansökan om en fortsättning har lämnats in."
 lfv_role:
   en: LFV leads the project and represents the airspace and air navigation perspective.
+  sv: "LFV leder projektet och står för luftrums- och flygtrafiktjänstperspektivet."
 conclusions:
   pending: true
 trl:
@@ -47,6 +53,7 @@ trl:
   end: 3
   note:
     en: Needs analysis, gap analysis and conceptual solutions, with test flights of sensor drones (assessed).
+    sv: "Behovsanalys, gapanalys och konceptuella lösningar, med testflygningar med sensordrönare (bedömt)."
 flagships:
 - u-space-uam
 sesar_solutions: []
@@ -55,6 +62,7 @@ sdo_assessed:
   rationale:
     en: Weather information is one of the U-space services (alongside network identification, geo-awareness and flight
       authorisation) deployed under SDO 10.2; BÄVER works on what that service must contain for drone operators.
+    sv: "Väderinformation är en av U-space-tjänsterna (tillsammans med nätverksidentifiering, geomedvetenhet och flygtillstånd) som införs enligt SDO 10.2; BÄVER arbetar med vad den tjänsten måste innehålla för drönaroperatörer."
 cp1: []
 development_priorities: []
 builds_on: []
@@ -79,6 +87,7 @@ review:
   questions:
   - en: BÄVER is not in Trafikverket's FUD-info register yet. Is the case number TRV 2024/98997 (from SMHI's
       presentation) correct?
+    sv: "BÄVER finns ännu inte i Trafikverkets FUD-info-register. Stämmer diarienumret TRV 2024/98997 (från SMHI:s presentation)?"
 sources:
 - https://www.smhi.se/nyheter/nyheter/2025-02-03-nytt-forskningsprojekt-ska-utveckla-battre-vadertjanster-for-obemannat-flyg
 - https://www.smhi.se/nyheter/nyheter/2026-06-10-erfarenhetsutbyte-visar-vag-for-vadertjanster-anpassade-for-dronare

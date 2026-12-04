@@ -4,6 +4,7 @@ id: pj09-w2-dnms
 acronym: PJ09-W2 DNMS
 title:
   en: Digital Network Management Services
+  sv: "Digitala tjänster för nätverksstyrning (PJ09-W2 DNMS)"
 status: completed
 theme: network
 period:
@@ -19,10 +20,12 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: 'SESAR 2020 Wave 2 project on network management: dynamic airspace configuration (DAC) integrated with demand–capacity
       balancing, better network traffic prediction, and collaborative network performance management.'
+    sv: "SESAR 2020 Wave 2-projekt om nätverksstyrning: dynamisk luftrumskonfiguration (DAC) integrerad med balansering av efterfrågan och kapacitet, bättre trafikprognoser för nätverket och samverkande styrning av nätverkets prestanda."
   long:
     en: |
       PJ09-W2, led by EUROCONTROL, had three solutions:
@@ -35,11 +38,20 @@ description:
       - **49** – collaborative network performance management.
 
       Solutions 45 and 49 were cancelled after one year because of COVID-19.
+    sv: |
+      PJ09-W2, lett av EUROCONTROL, hade tre lösningar:
+
+      - **PJ.09-W2-44 – dynamiska luftrumskonfigurationer (DAC):** finare och mer flexibla luftrumskonfigurationer för civila och militära användare, sektorutformningar som konfigureras dynamiskt utifrån prognostiserad trafik och användarnas önskade trajektorier i luftrum med fri ruttplanering, integrerade med balansering av efterfrågan och kapacitet (DCB) och integrerad nätverksstyrning och ATC-planering (INAP) i en samverkande process;
+      - **45** – förbättrade trafikprognoser för nätverket och gemensam representation av komplexitet;
+      - **49** – samverkande styrning av nätverkets prestanda.
+
+      Lösningarna 45 och 49 avbröts efter ett år på grund av covid-19.
 summary:
   short:
     en: Dynamic airspace configuration (Solution 44) reached V3 through seven exercises with ten ANSPs including
       LFV; its wrap-up exercise used Danish and Swedish airspace. Solution 44 is listed under SDO 3.1 and the CP2
       proposal (B.1).
+    sv: "Dynamisk luftrumskonfiguration (lösning 44) nådde V3 genom sju övningar med tio flygtrafiktjänstleverantörer, bland dem LFV; den avslutande övningen använde danskt och svenskt luftrum. Lösning 44 finns under SDO 3.1 och i CP2-förslaget (B.1)."
   long:
     en: |
       Seven validation exercises combining fast-time, real-time and shadow-mode simulations, with ENAIRE, DSNA,
@@ -49,43 +61,56 @@ summary:
       data ran on Croatian/Austrian airspace, with a wrap-up exercise on Danish/Swedish airspace carried out jointly
       with PJ32. DAC is now in the ATM Master Plan 2025 (SDO 3.1) and the CP2 proposal (B.1 Dynamic airspace
       configuration).
+    sv: "Sju valideringsövningar som kombinerade simuleringar snabbare än realtid, i realtid och i skuggdrift, med ENAIRE, DSNA, NATS, ENAV, Skyguide, Croatia Control, Naviair, LFV, Austro Control och PANSA samt EUROCONTROL, validerade DAC över ECAC-området – planering av konfigurationer, samordning med dynamiska rörliga områden, integrering med nätverksförvaltarens tjänster och stöd i flygledarens arbetsplats. En agil skuggdriftsövning med förproduktionsdata från nätverksförvaltaren kördes i kroatiskt/österrikiskt luftrum, och en avslutande övning i danskt/svenskt luftrum genomfördes tillsammans med PJ32. DAC finns nu i ATM-masterplanen 2025 (SDO 3.1) och CP2-förslaget (B.1 Dynamisk luftrumskonfiguration)."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €35,000) and one of the ten ANSPs in the Solution 44 validation. The
     wrap-up exercise of EXE-PJ.09-W2-44-V3-VALP-006 used **Danish/Swedish airspace** and was run as part of PJ32
     – the Copenhagen–Malmö cross-border exercise (October 2022) in which LFV controllers and local traffic managers
     combined dynamic airspace configuration with delegation of air traffic services.
+  sv: "LFV var partner (EU-bidrag ca 35 000 €) och en av de tio flygtrafiktjänstleverantörerna i valideringen av lösning 44. Den avslutande delen av EXE-PJ.09-W2-44-V3-VALP-006 använde **danskt/svenskt luftrum** och genomfördes som en del av PJ32 – den gränsöverskridande övningen Köpenhamn–Malmö (oktober 2022) där LFV:s flygledare och lokala flödesplanerare kombinerade dynamisk luftrumskonfiguration med delegering av flygtrafiktjänst."
 conclusions:
   overall:
     en: Dynamic airspace configuration integrated with demand–capacity balancing reached V3 and is now on the path
       to deployment; the wider network prediction and performance solutions were cut short by COVID-19.
+    sv: "Dynamisk luftrumskonfiguration integrerad med balansering av efterfrågan och kapacitet nådde V3 och är nu på väg mot införande; de bredare lösningarna för nätverksprognoser och prestanda avbröts i förtid av covid-19."
   worked:
   - point:
       en: DAC reached V3 across many airspaces.
+      sv: "DAC nådde V3 i många luftrum."
     why:
       en: Seven exercises with ten ANSPs used complementary techniques – fast-time, real-time and shadow mode with
         NM pre-operational data.
+      sv: "Sju övningar med tio flygtrafiktjänstleverantörer använde kompletterande tekniker – snabbare än realtid, realtid och skuggdrift med förproduktionsdata från nätverksförvaltaren."
   - point:
       en: The cross-border wrap-up on Danish/Swedish airspace was judged a success.
+      sv: "Den gränsöverskridande avslutande övningen i danskt/svenskt luftrum bedömdes som en framgång."
     why:
       en: Combined with PJ32, it produced a detailed description of how DAC integrates with demand and capacity
         measures across borders.
+      sv: "Tillsammans med PJ32 gav den en detaljerad beskrivning av hur DAC integreras med åtgärder för efterfrågan och kapacitet över gränser."
   did_not_work:
   - point:
       en: Solutions 45 and 49 were cancelled.
+      sv: "Lösningarna 45 och 49 avbröts."
     why:
       en: Both were stopped after one year as a result of COVID-19.
+      sv: "Båda stoppades efter ett år till följd av covid-19."
   - point:
       en: Dynamic configurations were not fully exercised in the cross-border case.
+      sv: "Dynamiska konfigurationer prövades inte fullt ut i det gränsöverskridande fallet."
     why:
       en: In the Copenhagen–Malmö exercise only elementary sectors were used (see PJ32-W3 VC).
+      sv: "I övningen Köpenhamn–Malmö användes bara elementära sektorer (se PJ32-W3 VC)."
   recommendations:
   - en: Deploy DAC with DCB integration (SDO 3.1 / CP2 B.1) and consider licensing and cross-border aspects.
+    sv: "Inför DAC med integrerad DCB (SDO 3.1 / CP2 B.1) och beakta behörighets- och gränsfrågor."
 trl:
   start: 4
   end: 6
   note:
     en: Solution 44 V2 → V3.
+    sv: "Lösning 44 V2 → V3."
 flagships:
 - capacity-dynamic-airspace
 - civil-military
@@ -104,10 +129,12 @@ builds_on:
 - project: pj09-dcb
   how:
     en: Continues the Wave 1 Advanced DCB work (INAP, local DCB, network prediction).
+    sv: "Fortsätter arbetet med avancerad DCB i Wave 1 (INAP, lokal DCB, nätverksprognoser)."
 related:
 - project: pj32-w3-vc
   note:
     en: Solution 44's Danish/Swedish wrap-up exercise was run jointly with PJ32 (EXE-103, Copenhagen–Malmö).
+    sv: "Den avslutande övningen för lösning 44 i danskt/svenskt luftrum genomfördes tillsammans med PJ32 (EXE-103, Köpenhamn–Malmö)."
 documents:
 - title: Final Project Report
   type: final-report

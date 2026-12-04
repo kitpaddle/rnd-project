@@ -4,6 +4,7 @@ id: albatross
 acronym: ALBATROSS
 title:
   en: ALBATROSS – The most energy-efficient flying bird
+  sv: "ALBATROSS – den mest energieffektiva flygande fågeln"
 status: completed
 theme: trajectories
 period:
@@ -17,55 +18,69 @@ description:
   short:
     en: SESAR very large demonstration of "greener flights" – showing how ATC and airlines can cut fuel waste and
       CO2 today through smarter use of existing processes, with live trials across Europe including Stockholm-Arlanda.
+    sv: "Mycket stor SESAR-demonstration av \"grönare flygningar\" – som visar hur flygtrafikledning och flygbolag kan minska bränsleslöseri och CO2 redan i dag genom smartare användning av befintliga processer, med skarpa försök i hela Europa, bland annat på Stockholm-Arlanda."
   long:
     en: 'ALBATROSS, coordinated by Airbus with airlines, ANSPs, airports and research partners, ran eight groups
       of demonstrations of "smart innovation": gate-to-gate optimised flights, dynamic route availability, energy-optimised
       descents (LNAS), AI/ML TMA optimisation, PBN-to-ILS approaches, and more. The Swedish cluster combined Novair
       flight data with LFV operations at Arlanda and Gothenburg.'
+    sv: "ALBATROSS, koordinerat av Airbus med flygbolag, flygtrafiktjänstleverantörer, flygplatser och forskningspartner, genomförde åtta grupper av demonstrationer av \"smart innovation\": optimerade flygningar från gate till gate, dynamisk ruttillgänglighet, energioptimerade inflygningar (LNAS), optimering av TMA med AI/ML, PBN-till-ILS-inflygningar med mera. Det svenska klustret kombinerade Novairs flygdata med LFV:s verksamhet på Arlanda och i Göteborg."
 summary:
   short:
     en: ALBATROSS showed measurable CO2 savings from optimised operations. In the Swedish cluster, Novair and LFV
       analysed about 1,000 flights into Arlanda and Gothenburg against an "ideal minimum" fuel burn, quantifying
       how ATC clearances and closed-loop arrivals affect efficiency.
+    sv: "ALBATROSS visade mätbara CO2-besparingar från optimerad drift. I det svenska klustret analyserade Novair och LFV omkring 1 000 flygningar till Arlanda och Göteborg mot en \"ideal minimal\" bränsleförbrukning och kvantifierade hur flygtrafikledningens klareringar och inflygningar med sluten slinga påverkar effektiviteten."
   long:
     en: Across Europe, the demonstrations defined and executed "greener flights" in different environments. In Sweden
       (EXE-02A/B), a large dataset correlating fuel burn, airport conditions and actual ATC clearances allowed detailed
       measurement of arrival inefficiencies – e.g. for closed-loop arrivals into Stockholm-Arlanda the average excess
       fuel due to vertical inefficiency fell by 24 kg, and the vertical inefficiency could more than double between
       the best and worst number of clearances. The work was generalised into a method for assessing arrival efficiency.
+    sv: "I hela Europa definierade och genomförde demonstrationerna \"grönare flygningar\" i olika miljöer. I Sverige (EXE-02A/B) gjorde en stor datamängd som kopplade samman bränsleförbrukning, flygplatsförhållanden och faktiska klareringar det möjligt att mäta ineffektivitet vid ankomster i detalj – för inflygningar med sluten slinga till Stockholm-Arlanda minskade till exempel det genomsnittliga extra bränslet på grund av vertikal ineffektivitet med 24 kg, och den vertikala ineffektiviteten kunde mer än fördubblas mellan bästa och sämsta antal klareringar. Arbetet generaliserades till en metod för att bedöma effektiviteten vid ankomster."
 lfv_role:
   en: 'LFV was a partner (EU contribution approx. €61,000) and co-author of the demonstration report. LFV and Novair
     ran the **Swedish cluster (EXE-02A "Novair/LFV TMA optimisation, Stockholm Arlanda")**: post-operations analysis
     of TMA descents and fuel burn, referenced to each flight''s ideal minimum, together with Novair''s analysis
     of fuel efficiency related to ATC constraints and clearances (about 1,000 flights to Stockholm and Gothenburg,
     2022).'
+  sv: "LFV var partner (EU-bidrag ca 61 000 €) och medförfattare till demonstrationsrapporten. LFV och Novair genomförde **det svenska klustret (EXE-02A \"Novair/LFV TMA optimisation, Stockholm Arlanda\")**: analys i efterhand av inflygningar i TMA och bränsleförbrukning, med varje flygnings ideala minimum som referens, tillsammans med Novairs analys av bränsleeffektivitet kopplad till flygtrafikledningens restriktioner och klareringar (omkring 1 000 flygningar till Stockholm och Göteborg, 2022)."
 conclusions:
   overall:
     en: Significant fuel and CO2 savings are available with today's technology through better use of existing processes
       – and precise data on ATC clearances makes them measurable.
+    sv: "Betydande bränsle- och CO2-besparingar finns att hämta med dagens teknik genom bättre användning av befintliga processer – och exakta data om klareringar gör dem mätbara."
   worked:
   - point:
       en: Arrival inefficiencies at Arlanda were quantified precisely.
+      sv: "Ineffektiviteten vid ankomster till Arlanda kvantifierades exakt."
     why:
       en: Correlating airline fuel data with actual ATC clearances showed, for example, 24 kg less excess fuel for
         closed-loop arrivals.
+      sv: "Genom att koppla flygbolagets bränsledata till faktiska klareringar syntes till exempel 24 kg mindre extra bränsle för inflygningar med sluten slinga."
   - point:
       en: A reusable method for assessing arrival efficiency was produced.
+      sv: "En återanvändbar metod för att bedöma effektiviteten vid ankomster togs fram."
     why:
       en: The Swedish analysis was generalised to other terrains and airports.
+      sv: "Den svenska analysen generaliserades till annan terräng och andra flygplatser."
   did_not_work:
   - point:
       en: The Swedish exercise changed scope significantly from the plan.
+      sv: "Den svenska övningen ändrade omfattning betydligt jämfört med planen."
     why:
       en: It became a post-operations analysis rather than the originally planned set-up.
+      sv: "Den blev en analys i efterhand i stället för det upplägg som ursprungligen planerades."
   recommendations:
   - en: Use clearance-level fuel analysis to target ATC procedures that waste fuel, e.g. by favouring closed-loop
       arrivals.
+    sv: "Använd bränsleanalys på klareringsnivå för att hitta flygtrafikledningsprocedurer som slösar bränsle, till exempel genom att prioritera inflygningar med sluten slinga."
 trl:
   start: 6
   end: 7
   note:
     en: Very large demonstration with live trials.
+    sv: "Mycket stor demonstration med skarpa försök."
 flagships:
 - green-deal
 - connected-automated-atm
@@ -75,6 +90,7 @@ sdo_assessed:
   rationale:
     en: SDO 2.5 targets optimised descent operations to reduce environmental impact; the Arlanda analysis quantifies
       the descent inefficiencies this addresses.
+    sv: "SDO 2.5 syftar till optimerade inflygningar som minskar miljöpåverkan; Arlanda-analysen kvantifierar den ineffektivitet i inflygningarna som åtgärden ska angripa."
 cp1: []
 development_priorities:
 - IR-3-07
@@ -83,11 +99,13 @@ builds_on:
   how:
     en: Draws on the PJ18 4DTM work on EPP/ADS-C-based trajectory prediction (Solution 18-06), cited from the PJ18
       final report.
+    sv: "Bygger på PJ18 4DTM:s arbete med trajektorieprognoser baserade på EPP/ADS-C (lösning 18-06), med hänvisning till PJ18:s slutrapport."
 related:
 - project: pj18-w2-4d-skyways
   note:
     en: Listed in the PJ18-W2 trajectory management document as a related demonstration of EPP/ADS-C trajectory
       sharing.
+    sv: "Listas i PJ18-W2:s dokument om trajektoriehantering som en närliggande demonstration av delning av trajektorier via EPP/ADS-C."
 documents:
 - title: Demo Report
   type: deliverable

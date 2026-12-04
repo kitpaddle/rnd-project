@@ -4,6 +4,7 @@ id: remote-baggage-screening
 acronym: Remote baggage screening
 title:
   en: Remote baggage screening and CSRA monitoring
+  sv: "Fjärrstyrd bagagescanning och CSRA-övervakning"
 status: completed
 theme: airport
 period:
@@ -21,6 +22,7 @@ description:
   short:
     en: Tests whether small airports can help each other by interpreting baggage X-ray images remotely and monitoring the
       critical part of the security restricted area (CSRA) from a distance.
+    sv: "Testar om små flygplatser kan hjälpa varandra genom att tolka röntgenbilder av bagage på distans och övervaka den känsliga delen av behörighetsområdet (CSRA) på avstånd."
   long:
     en: |
       Small airports face nearly the same rules as large ones on far smaller passenger numbers. Following LFV's 2017
@@ -28,44 +30,57 @@ description:
       allow airports to interpret baggage X-ray images for each other over long distances and to monitor CSRA remotely,
       and how the technology is best used – applying digital technology proven in remote towers to other airport
       functions.
+    sv: "Små flygplatser har nästan samma regler som stora men långt färre passagerare. Efter LFV:s förstudie 2017 om fjärrstyrning av flygplatsfunktioner testade projektet om dagens infrastruktur och teknik gör det möjligt för flygplatser att tolka röntgenbilder av bagage åt varandra över långa avstånd och att övervaka CSRA på distans, och hur tekniken bäst används – med digital teknik som beprövats i fjärrstyrda torn tillämpad på andra flygplatsfunktioner."
 summary:
   short:
     en: A real-time simulation at Hemavan Tärnaby Airport (November 2021) with six certified operators showed that remote
       image interpretation of checked baggage from two airports can be acceptable if peaks are smoothed, communication
       improved and feedback added. The pandemic stopped parts of the project.
+    sv: "En realtidssimulering på Hemavan Tärnaby Airport (november 2021) med sex certifierade operatörer visade att bildtolkning på distans av incheckat bagage från två flygplatser kan vara acceptabel om topparna jämnas ut, kommunikationen förbättras och återkoppling läggs till. Pandemin stoppade delar av projektet."
   long:
     en: |
       The simulation compared today's operation with remote interpretation of image flows from two airports with varying
       overlap and intensity. Workload with two simultaneous flows could be acceptable if load peaks are evened out,
       communication is improved and mechanisms for feedback and learning are added. Because of the pandemic not all parts
       were carried out and the project was delayed; CSRA monitoring was not fully tested.
+    sv: "Simuleringen jämförde dagens drift med tolkning på distans av bildflöden från två flygplatser med varierande överlapp och intensitet. Arbetsbelastningen med två samtidiga flöden kunde vara acceptabel om belastningstopparna jämnas ut, kommunikationen förbättras och mekanismer för återkoppling och lärande läggs till. På grund av pandemin genomfördes inte alla delar och projektet försenades; CSRA-övervakningen testades inte fullt ut."
 lfv_role:
   en: LFV led the project and ran the real-time simulation with the airport's certified security operators.
+  sv: "LFV ledde projektet och genomförde realtidssimuleringen med flygplatsens certifierade säkerhetsoperatörer."
 conclusions:
   overall:
     en: Remote baggage image interpretation between airports is technically feasible and can give the intended savings;
       the concept needs refinement and CSRA still needs testing.
+    sv: "Bildtolkning av bagage på distans mellan flygplatser är tekniskt genomförbar och kan ge de besparingar man söker; konceptet behöver förfinas och CSRA behöver fortfarande testas."
   worked:
   - point:
       en: Remote interpretation of two airports' baggage image flows was workable.
+      sv: "Tolkning på distans av två flygplatsers bildflöden från bagage fungerade."
     why:
       en: Existing infrastructure and remote tower-style digital technology were sufficient.
+      sv: "Befintlig infrastruktur och digital teknik av samma slag som i fjärrstyrda torn räckte."
   did_not_work:
   - point:
       en: CSRA monitoring and some planned parts were not carried out.
+      sv: "CSRA-övervakningen och vissa planerade delar genomfördes inte."
     why:
       en: The pandemic delayed and limited the project.
+      sv: "Pandemin försenade och begränsade projektet."
   - point:
       en: Workload peaks were a problem.
+      sv: "Belastningstoppar var ett problem."
     why:
       en: Overlapping flows from two airports created peaks without load balancing.
+      sv: "Överlappande flöden från två flygplatser skapade toppar utan lastutjämning."
   recommendations:
   - en: Extend remote and autonomous functions to all parts of baggage screening and include CSRA.
+    sv: "Utvidga fjärrstyrda och autonoma funktioner till alla delar av bagagescanningen och ta med CSRA."
 trl:
   start: 4
   end: 5
   note:
     en: Real-time simulation with certified operators at an airport (assessed).
+    sv: "Realtidssimulering med certifierade operatörer på en flygplats (bedömt)."
 flagships:
 - virtualisation-cyber
 - multimodality-passenger
@@ -78,11 +93,13 @@ builds_on:
   url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3789
   how:
     en: Tests in practice one of the functions the pre-study found most promising for remote operation.
+    sv: "Prövar i praktiken en av de funktioner som förstudien fann mest lovande för fjärrstyrning."
 related:
 - project: pj04-w2-tam
   note:
     en: PJ04-W2 worked on collaborative management at regional airports and landside integration; remote shared
       functions are another way to cut regional airport costs.
+    sv: "PJ04-W2 arbetade med samverkande styrning på regionala flygplatser och integrering av landsidan; delade funktioner på distans är ett annat sätt att sänka kostnaderna för regionala flygplatser."
 documents:
 - title: Valideringsprojekt fjärrstyrd bagagescanning & CSRA-övervakning (final report, Swedish)
   type: final-report

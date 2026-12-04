@@ -4,6 +4,7 @@ id: pj17-swim-ti
 acronym: PJ17 SWIM-TI
 title:
   en: SWIM-TI – SWIM Technical Infrastructure
+  sv: "SWIM-TI – teknisk infrastruktur för SWIM"
 status: completed
 theme: infrastructure
 period:
@@ -19,46 +20,64 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project on the technical infrastructure for System Wide Information Management (SWIM),
       including the air–ground "purple profile" and ground–ground profiles.
+    sv: "SESAR 2020 Wave 1-projekt om den tekniska infrastrukturen för systemövergripande informationshantering (SWIM), bland annat \"purple profile\" för luft–mark och profilerna för mark–mark."
   long:
     en: SWIM aims to give every ATM stakeholder the right, commonly understood information at the right time. PJ17
       developed the SWIM technical infrastructure profiles and services building on SESAR 1, supporting interoperability
       at semantic, syntactic and technical levels.
+    sv: "SWIM ska ge varje ATM-aktör rätt, gemensamt förstådd information i rätt tid. PJ17 utvecklade profilerna och tjänsterna i SWIM:s tekniska infrastruktur med SESAR 1 som grund, till stöd för interoperabilitet på semantisk, syntaktisk och teknisk nivå."
 summary:
   short:
-    en: PJ17 matured SWIM technical infrastructure. LFV participated formally within COOPANS with no EU funding
-      of its own.
+    en: PJ17 matured SWIM technical infrastructure. CORDIS shows no EU funding to LFV, but LFV's report to Trafikverket
+      shows that LFV worked on the SWIM runtime registry (Solution PJ.17-08).
+    sv: "PJ17 mognade SWIM:s tekniska infrastruktur. CORDIS visar ingen EU-finansiering till LFV, men LFV:s rapport till Trafikverket visar att LFV arbetade med SWIM:s registertjänst för körtid (lösning PJ.17-08)."
   long:
     en: The project advanced SWIM-TI profiles, including the air–ground purple profile (continued in PJ14-W2), which
       underpin CP1 AF5 iSWIM.
+    sv: "Projektet utvecklade SWIM-TI-profilerna, bland annat purple profile för luft–mark (som fortsatte i PJ14-W2), som ligger till grund för CP1 AF5 iSWIM."
 lfv_role:
   en: |
     LFV appears in CORDIS as a participant with no EU contribution of its own (€0), and the CORDIS documents list LFV only among COOPANS members.
 
     LFV's Wave 1 final report to Trafikverket (2021) shows that LFV nevertheless worked on **Solution PJ.17-08, the SWIM runtime registry** – a registry federation for discovering services and selecting the best provider at run time (e.g. by cost, quality or response time, or for fail-over). LFV identified functional and non-functional requirements, developed user stories (operational requirements were missing, so the solution had to define the operational need) and a technical specification of the registry architecture. The operational need showed that handling services' operational status (up or down) mattered more than dynamic selection and binding, so the work focused on that. Deliverables were a functional requirements definition (TRL 2) and a technical specification (TS-IRS, TRL 4). The work was funded nationally by Trafikverket.
+  sv: |
+    LFV finns i CORDIS som deltagare utan eget EU-bidrag (0 €), och CORDIS-dokumenten nämner LFV bara bland COOPANS-medlemmarna.
+
+    LFV:s slutrapport för Wave 1 till Trafikverket (2021) visar att LFV ändå arbetade med **lösning PJ.17-08, SWIM:s registertjänst för körtid** – en federation av register för att hitta tjänster och välja den bästa leverantören under drift (t.ex. efter kostnad, kvalitet eller svarstid, eller vid reservdrift). LFV identifierade funktionella och icke-funktionella krav, tog fram användarberättelser (operativa krav saknades, så lösningen fick själv definiera det operativa behovet) och en teknisk specifikation av registrets arkitektur. Det operativa behovet visade att det var viktigare att hantera tjänsternas driftstatus (uppe eller nere) än dynamiskt val och koppling, så arbetet inriktades på det. Leveranserna var en funktionell kravdefinition (TRL 2) och en teknisk specifikation (TS-IRS, TRL 4). Arbetet finansierades nationellt av Trafikverket.
 conclusions:
   overall:
-    en: SWIM technical infrastructure is a backbone for data sharing in ATM; LFV's involvement was formal.
+    en: SWIM technical infrastructure is a backbone for data sharing in ATM; LFV contributed requirements and a technical
+      specification for the SWIM runtime registry, funded nationally by Trafikverket.
+    sv: "SWIM:s tekniska infrastruktur är en ryggrad för datadelning inom ATM; LFV bidrog med krav och en teknisk specifikation för SWIM:s registertjänst för körtid, finansierat nationellt av Trafikverket."
   worked:
   - point:
       en: SWIM-TI profiles were matured.
+      sv: "SWIM-TI-profilerna mognades."
     why:
       en: Building on SESAR 1 for CP1 AF5 deployment.
+      sv: "Med SESAR 1 som grund, för införandet av CP1 AF5."
   did_not_work:
   - point:
-      en: No documented LFV contribution.
+      en: LFV's work is not visible in the EU records.
+      sv: "LFV:s arbete syns inte i EU:s register."
     why:
-      en: Formal participation without budget.
+      en: LFV took part without EU funding of its own; its work on PJ.17-08 is documented only in its report to
+        Trafikverket.
+      sv: "LFV deltog utan eget EU-bidrag; arbetet med PJ.17-08 finns bara dokumenterat i LFV:s rapport till Trafikverket."
   recommendations:
   - en: Deploy iSWIM (CP1 AF5) and continue the purple profile (PJ14-W2).
+    sv: "Inför iSWIM (CP1 AF5) och fortsätt med purple profile (PJ14-W2)."
 trl:
   start: 2
   end: 6
   note:
     en: Various SWIM-TI profiles.
+    sv: "Olika SWIM-TI-profiler."
 flagships:
 - virtualisation-cyber
 - connected-automated-atm
@@ -81,6 +100,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

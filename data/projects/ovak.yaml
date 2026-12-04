@@ -4,6 +4,7 @@ id: ovak
 acronym: OVaK
 title:
   en: Objective verification of competence using advanced automation
+  sv: "Objektiv verifiering av kompetens med hjälp av avancerad automation (OVaK)"
 status: completed
 theme: automation
 period:
@@ -21,6 +22,7 @@ description:
   short:
     en: Proof of concept for recording and analysing controllers' eye movements and system interactions, so that
       competence checks in area control can become more objective and need fewer instructors and pseudo-pilots.
+    sv: "Konceptbevis för att spela in och analysera flygledares ögonrörelser och systeminteraktion, så att kompetenskontroller i områdeskontroll kan bli mer objektiva och kräva färre instruktörer och pseudopiloter."
   long:
     en: |
       Training and competence checks for controllers are costly: the controller is taken out of service and assessed in
@@ -28,11 +30,13 @@ description:
       checks more objective and individual. A controller's gaze sequences show how they gather information for
       decisions – and can also feed machine learning. OVaK built a concept to record and analyse gaze patterns for
       training and competence verification in area control.
+    sv: "Utbildning och kompetenskontroller för flygledare är kostsamma: flygledaren tas ur tjänst och bedöms i simuleringar av instruktörer med pseudopiloter. Ögonrörelsemätning, uppmärksamhetsstyrning och taligenkänning skulle kunna göra kontrollerna mer objektiva och individuella. En flygledares blicksekvenser visar hur hen hämtar in information inför beslut – och kan också användas för maskininlärning. OVaK tog fram ett koncept för att spela in och analysera blickmönster för utbildning och kompetensverifiering i områdeskontroll."
 summary:
   short:
     en: OVaK built a pipeline that collects, pre-processes and analyses eye-tracking and HMI interaction data from
       simulations, and recorded 15 controllers solving conflicts in NARSIM. Retrospective think-aloud interviews turned
       gaze data into explicit work patterns; full analysis of the data was left to a follow-up.
+    sv: "OVaK byggde en kedja som samlar in, förbehandlar och analyserar data från ögonrörelsemätning och interaktion med gränssnittet i simuleringar, och spelade in 15 flygledare som löste konflikter i NARSIM. Retrospektiva tänka högt-intervjuer omvandlade blickdata till explicita arbetsmönster; den fullständiga analysen av data lämnades till ett uppföljningsprojekt."
   long:
     en: |
       The project established a technical pipeline for interaction and eye-tracking data from human-in-the-loop
@@ -41,29 +45,39 @@ summary:
       interviews in which controllers watched and commented on their own work showed that retrospective think-aloud can
       turn observed behaviour into explicit work-pattern sequences of scanning, decisions and actions, and make
       differences between controllers visible.
+    sv: "Projektet etablerade en teknisk kedja för interaktions- och ögonrörelsedata från simuleringar med människan i loopen och samlade in data från 15 flygledare (14 användbara loggar) som utförde konfliktdetektering och konfliktlösning i NARSIM. Visuell analys som kombinerar interaktiv visualisering och datautvinning prövades. Workshoppar och intervjuer där flygledarna såg och kommenterade sitt eget arbete visade att retrospektivt tänka högt kan omvandla observerat beteende till explicita sekvenser av avsökning, beslut och handlingar, och synliggöra skillnader mellan flygledare."
 lfv_role:
   en: LFV led the project and provided controllers, scenarios and the NARSIM simulator; Linköping University developed
     the visual analytics.
+  sv: "LFV ledde projektet och bidrog med flygledare, scenarier och NARSIM-simulatorn; Linköpings universitet utvecklade den visuella analysen."
 conclusions:
   overall:
     en: The data pipeline for objective competence assessment works; whether it can replace parts of instructor-led
       checks has not yet been shown.
+    sv: "Datakedjan för objektiv kompetensbedömning fungerar; om den kan ersätta delar av de instruktörsledda kontrollerna har ännu inte visats."
   worked:
   - point:
       en: A working pipeline and a sizeable dataset from 15 controllers.
+      sv: "En fungerande datakedja och en betydande datamängd från 15 flygledare."
     why:
       en: The project concentrated on building collection, pre-processing and analysis tools first.
+      sv: "Projektet koncentrerade sig först på att bygga verktyg för insamling, förbehandling och analys."
   - point:
       en: Differences between controllers' work patterns became explainable.
+      sv: "Skillnader mellan flygledarnas arbetsmönster blev förklarbara."
     why:
       en: Controllers annotated their own gaze recordings in retrospective think-aloud interviews.
+      sv: "Flygledarna kommenterade sina egna blickinspelningar i retrospektiva tänka högt-intervjuer."
   did_not_work:
   - point:
       en: The collected data was not analysed in full.
+      sv: "De insamlade data analyserades inte fullt ut."
     why:
       en: The analysis was out of scope and left for a follow-up project.
+      sv: "Analysen låg utanför ramen och lämnades till ett uppföljningsprojekt."
   recommendations:
   - en: Analyse the full dataset in a follow-up and test the approach in real competence checks.
+    sv: "Analysera hela datamängden i ett uppföljningsprojekt och pröva metoden i verkliga kompetenskontroller."
 trl:
   start: 1
   end: 3
@@ -80,9 +94,11 @@ related:
   note:
     en: IFAV3 (SESAR 3) develops competence estimation and a common competence scheme for more flexible controller
       deployment – OVaK explores objective data for assessing that competence.
+    sv: "IFAV3 (SESAR 3) utvecklar kompetensbedömning och ett gemensamt kompetenssystem för mer flexibel placering av flygledare – OVaK utforskar objektiva data för att bedöma den kompetensen."
 - project: pj33-w3-falco
   note:
     en: FALCO worked on flexible controller endorsements; objective competence verification would support them.
+    sv: "FALCO arbetade med flexibla flygledarbehörigheter; objektiv kompetensverifiering skulle stödja dem."
 documents:
 - title: Objektiv verifiering av kompetens (OVaK) – final report
   type: final-report

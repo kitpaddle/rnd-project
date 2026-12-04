@@ -4,6 +4,7 @@ id: vld3-w2-sort
 acronym: VLD3-W2 SORT
 title:
   en: Safely Optimized Runway Throughput
+  sv: "Säkert optimerad bankapacitet (VLD3-W2 SORT)"
 status: completed
 theme: airport
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR very large demonstration bridging runway-throughput solutions from Wave 1 towards deployment, with
       demonstrations at London Heathrow, Vienna, Zurich and Stockholm-Arlanda – where an integrated arrival and
       departure runway sequencer was run in shadow mode with live traffic.
+    sv: "Mycket stor SESAR-demonstration som tog lösningar för bankapacitet från Wave 1 närmare införande, med demonstrationer på London Heathrow, Wien, Zürich och Stockholm-Arlanda – där en integrerad sekvenserare för ankomster och avgångar kördes i skuggdrift med verklig trafik."
   long:
     en: |
       Capacity-constrained airports must increase runway throughput while maintaining or improving runway
@@ -36,11 +39,19 @@ description:
         runway occupancy time classification;
       - **Stockholm-Arlanda:** an Integrated Runway Sequence Function (IRSF) combining arrival and departure
         management, demonstrated in shadow mode with live traffic.
+    sv: |
+      Flygplatser med begränsad kapacitet måste öka kapaciteten på banorna och samtidigt bibehålla eller förbättra bansäkerheten. SORT, lett av NLR, tog fyra koncept från PJ02 i Wave 1 närmare införande genom demonstrationer:
+
+      - **Heathrow:** typspecifik parvis separation med fokus på beläggningstid på banan inom tidsbaserad separation;
+      - **Wien:** en anordning som påskyndar avklingningen av virvelturbulens;
+      - **Zürich:** ROCAT – minskad övervakningsseparation för luftfartyg efter varandra på finalen med en reviderad klassificering av beläggningstid på banan;
+      - **Stockholm-Arlanda:** en integrerad banssekvenseringsfunktion (IRSF) som kombinerar ankomst- och avgångsplanering, demonstrerad i skuggdrift med verklig trafik.
 summary:
   short:
     en: SORT demonstrated runway-throughput solutions at four major airports. At Stockholm-Arlanda, LFV ran the
       integrated arrival–departure sequencer in shadow mode with live traffic over long periods without failures;
       it showed a potential capacity gain of 12.5% – from 40 to 45 landings per hour.
+    sv: "SORT demonstrerade lösningar för bankapacitet på fyra stora flygplatser. På Stockholm-Arlanda körde LFV den integrerade sekvenseraren för ankomster och avgångar i skuggdrift med verklig trafik under långa perioder utan fel; den visade en möjlig kapacitetsökning med 12,5 % – från 40 till 45 landningar per timme."
   long:
     en: |
       At Arlanda (WP5), the IRSF optimised the combined sequence of arrivals and departures for each runway and
@@ -54,6 +65,10 @@ summary:
 
       Other SORT demonstrations covered pairwise separations at Heathrow, a wake decay enhancing device in
       Vienna and reduced separation (ROCAT) in Zurich.
+    sv: |
+      På Arlanda (WP5) optimerade IRSF den kombinerade sekvensen av ankomster och avgångar för varje bana och fördelade flygningar mellan banorna, både på parallella banor i blandad drift och i de bankonfigurationer som används i daglig drift. Enligt Arlandas miljötillstånd hanterar flygplatsen omkring fyrtio ankomster per timme plus upp till fem landningar per timme på avgångsbanan – som är svår att använda utan tidig planering av sekvensen. I halvautomatiskt eller automatiskt läge planerar IRSF in de fem landningarna i luckor mellan avgångarna, vilket ger en beräknad kapacitetsökning på 12,5 % (jämfört med 5,1 % i den tidigare V3-simuleringen). Den förbättrade också förutsägbarheten, även för undervägsflygledarna, och föreslog inga farliga lösningar. Vinster i taxningstid kunde inte mätas eftersom ingen markradar användes.
+
+      Andra demonstrationer i SORT omfattade parvisa separationer på Heathrow, en anordning för snabbare avklingning av virvelturbulens i Wien och minskad separation (ROCAT) i Zürich.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €490,000) and co-author of the demonstration report. LFV, with
@@ -64,46 +79,64 @@ lfv_role:
     SESAR Innovation Days 2022 in Budapest.
 
     According to LFV's Wave 2 report to Trafikverket, the shadow-mode trial ran in three venues – the Stockholm and Malmö ATCC buildings, plus a pre-recorded trial in Swedavia's tower building at Arlanda – with over 50 sessions from early March to late May 2022. The platform combined LFV-COOPANS's AVVIP simulator, SINTEF's Integrated Runway Sequence Function and an enhanced DMAN from Swedavia that LFV developed further to show both arrivals and departures.
+  sv: |
+    LFV var partner (EU-bidrag ca 490 000 €) och medförfattare till demonstrationsrapporten. LFV genomförde tillsammans med Swedavia och SINTEF **demonstrationen av den integrerade banssekvenseringsfunktionen på Stockholm-Arlanda (WP5)** som ett skarpt försök i skuggdrift med verklig trafik och inspelade data, baserat på valideringen på V3-nivå i PJ02 EARTH. Resultaten presenterades vid en öppen dag i **Malmö den 9 juni 2022**, i en film med återkoppling från LFV, Swedavia och SINTEF, i en vetenskaplig artikel om integrerad banssekvensering för Arlanda och vid SESAR Innovation Days 2022 i Budapest.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket genomfördes skuggdriftsförsöket på tre platser – ATCC-byggnaderna i Stockholm och Malmö, plus ett försök med inspelade data i Swedavias tornbyggnad på Arlanda – med över 50 pass från början av mars till slutet av maj 2022. Plattformen kombinerade LFV-COOPANS simulator AVVIP, SINTEF:s integrerade banssekvenseringsfunktion och en förbättrad DMAN från Swedavia som LFV vidareutvecklade för att visa både ankomster och avgångar.
 conclusions:
   overall:
     en: 'The Arlanda demonstration confirmed in live conditions what the V3 simulation had shown: integrated runway
       sequencing is stable, safe and brings capacity, efficiency and predictability benefits – with even larger
       potential if operating constraints were relaxed.'
+    sv: "Arlanda-demonstrationen bekräftade under verkliga förhållanden det som V3-simuleringen hade visat: integrerad banssekvensering är stabil och säker och ger vinster i kapacitet, effektivitet och förutsägbarhet – med ännu större potential om driftbegränsningarna lättades."
   worked:
   - point:
       en: The IRSF ran without problems or crashes over long demonstration periods with live data.
+      sv: "IRSF kördes utan problem eller krascher under långa demonstrationsperioder med verkliga data."
     why:
       en: The system was stable and confirmed the results previously obtained in the V3 real-time simulation.
+      sv: "Systemet var stabilt och bekräftade resultaten från realtidssimuleringen på V3-nivå."
   - point:
       en: Potential runway capacity at Arlanda rose by 12.5% (40 → 45 landings per hour).
+      sv: "Arlandas möjliga bankapacitet ökade med 12,5 % (40 → 45 landningar per timme)."
     why:
       en: The IRSF plans the five permitted landings on the departure runway into departure gaps early, which is
         hard to do manually.
+      sv: "IRSF planerar tidigt in de fem tillåtna landningarna på avgångsbanan i luckor mellan avgångarna, något som är svårt att göra manuellt."
   - point:
       en: Predictability improved, also for en-route controllers.
+      sv: "Förutsägbarheten förbättrades, även för undervägsflygledarna."
     why:
       en: The integrated sequence was set early, and variable taxi times based on visibility, surface and traffic
         conditions were added.
+      sv: "Den integrerade sekvensen fastställdes tidigt, och varierande taxningstider baserade på sikt, banförhållanden och trafik lades till."
   did_not_work:
   - point:
       en: Taxi-time benefits could not be demonstrated.
+      sv: "Vinster i taxningstid kunde inte visas."
     why:
       en: No ground radar was used in the demonstration set-up, so taxi times were uncertain and the objective was
         not met.
+      sv: "Ingen markradar användes i demonstrationens uppställning, så taxningstiderna var osäkra och målet uppfylldes inte."
   - point:
       en: Flight-time benefits in live traffic could not be measured reliably.
+      sv: "Vinster i flygtid i verklig trafik kunde inte mätas tillförlitligt."
     why:
       en: In shadow mode the IRSF's proposals were not applied to real flights, so actual landing times did not
         follow its plan.
+      sv: "I skuggdrift tillämpades inte IRSF:s förslag på verkliga flygningar, så de faktiska landningstiderna följde inte dess plan."
   recommendations:
   - en: Show the runway sequence in the radar label and provide TSAT including planned de-icing.
+    sv: "Visa banssekvensen i radaretiketten och tillhandahåll TSAT inklusive planerad avisning."
   - en: Allowing mixed-mode operations on Arlanda's parallel runways (e.g. via the environmental permit) would let
       the IRSF increase capacity and cut arrival flight time further.
+    sv: "Att tillåta blandad drift på Arlandas parallella banor (t.ex. via miljötillståndet) skulle låta IRSF öka kapaciteten och minska flygtiden vid ankomst ytterligare."
 trl:
   start: 6
   end: 7
   note:
     en: Pre-industrialisation demonstration of V3 solutions (PJ.02-08-01/02) in shadow mode.
+    sv: "Demonstration före industrialisering av V3-lösningar (PJ.02-08-01/02) i skuggdrift."
 flagships:
 - connected-automated-atm
 - green-deal
@@ -122,6 +155,7 @@ sdo_assessed:
   rationale:
     en: SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures; the Arlanda demonstration
       showed a potential 12.5% gain from integrated arrival–departure sequencing.
+    sv: "SDO 2.6 omfattar nya förmågor för att öka banornas kapacitet för ankomster och avgångar; Arlanda-demonstrationen visade en möjlig ökning med 12,5 % från integrerad sekvensering av ankomster och avgångar."
 cp1:
 - AF1
 - AF2
@@ -132,6 +166,7 @@ builds_on:
   how:
     en: Demonstrates in live traffic at Arlanda the Integrated Runway Sequence Function that LFV-COOPANS validated
       to V3 in PJ02-08.
+    sv: "Demonstrerar i verklig trafik på Arlanda den integrerade banssekvenseringsfunktion som LFV-COOPANS validerade till V3 i PJ02-08."
 related: []
 documents:
 - title: DEMOR-VLD3-W2 (demonstration report, incl. the Stockholm-Arlanda IRSF demonstration)

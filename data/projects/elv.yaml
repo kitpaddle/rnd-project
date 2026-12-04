@@ -4,6 +4,7 @@ id: elv
 acronym: ELV
 title:
   en: ELV – establishing airspace for validation (Green Fly Way to LARC)
+  sv: "ELV – etablering av luftrum för validering (Green Fly Way till LARC)"
 status: completed
 theme: new-users
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Airspace expertise for the drone and new-aviation test environments at Östersund (Green Fly Way) and the LFV
       test arena (LARC) at Örnsköldsvik – procedures, safety analysis and airspace corridors between them.
+    sv: "Luftrumskompetens för testmiljöerna för drönare och nya luftfartyg i Östersund (Green Fly Way) och LFV:s testarena (LARC) i Örnsköldsvik – procedurer, flygsäkerhetsanalys och luftrumskorridorer mellan dem."
   long:
     en: |
       ELV supported the development and validation environments at Östersund (the Green Fly Way project) and LFV's test
@@ -27,24 +29,30 @@ description:
       platforms, and permits for segregated airspace for unmanned test flights. The project would develop new procedures
       and airspace packages optimised for testing, taking other traffic into account, and airspace corridors between the
       two sites so tests and demonstrations could be coordinated.
+    sv: "ELV stödde utvecklings- och valideringsmiljöerna i Östersund (projektet Green Fly Way) och LFV:s testarena LARC i Örnsköldsvik med luftrumskompetens: gällande regelverk, operativ flygtrafiktjänst, flygsäkerhetsanalys, att identifiera var regelverket behöver utvecklas, säkra rutiner för test av olika flygande plattformar och tillstånd för avgränsat luftrum för obemannade testflygningar. Projektet skulle ta fram nya procedurer och luftrumspaket optimerade för testverksamheten, med hänsyn till övrig trafik, och luftrumskorridorer mellan orterna så att tester och demonstrationer kunde samordnas."
 summary:
   short:
     en: ELV provided airspace procedures and corridors for test flights of unmanned and new aircraft between Östersund and
       Örnsköldsvik. No final report is published in the register.
+    sv: "ELV tog fram luftrumsprocedurer och korridorer för testflygningar med obemannade och nya luftfartyg mellan Östersund och Örnsköldsvik. Ingen slutrapport är publicerad i registret."
   long:
     en: |
       Trafikverket's register lists the project as completed but has no published results.
+    sv: "Trafikverkets register anger projektet som avslutat men har inga publicerade resultat."
 lfv_role:
   en: LFV led the project as the airspace and air traffic services expert for the two test sites.
+  sv: "LFV ledde projektet som expert på luftrum och flygtrafiktjänst för de två testplatserna."
 conclusions:
   pending: true
   pending_reason:
     en: No final report is published in Trafikverket's register (checked December 2026).
+    sv: "Ingen slutrapport är publicerad i Trafikverkets register (kontrollerat december 2026)."
 trl:
   start: 3
   end: 5
   note:
     en: Procedures and airspace for real test flights (assessed).
+    sv: "Procedurer och luftrum för verkliga testflygningar (bedömt)."
 flagships:
 - u-space-uam
 - capacity-dynamic-airspace
@@ -56,6 +64,7 @@ builds_on:
 - project: larc-test-arena
   how:
     en: Adds airspace procedures and corridors to the LARC test arena established at Örnsköldsvik.
+    sv: "Lägger till luftrumsprocedurer och korridorer till testarenan LARC som etablerades i Örnsköldsvik."
 related: []
 documents: []
 sources:

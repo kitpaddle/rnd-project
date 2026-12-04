@@ -4,6 +4,7 @@ id: pj18-4dtm
 acronym: PJ18 4DTM
 title:
   en: 4D Trajectory Management
+  sv: "4D-trajektoriehantering (PJ18 4DTM)"
 status: completed
 theme: trajectories
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: 'SESAR 2020 Wave 1 project laying the groundwork for trajectory-based operations (TBO): a single, shared
       and up-to-date view of every flight''s planned 4D trajectory – civil and military – supported by better aeronautical
       and meteorological information.'
+    sv: "SESAR 2020 Wave 1-projekt som lade grunden för trajektoriebaserad drift (TBO): en enda, gemensam och aktuell bild av varje flygnings planerade 4D-trajektorie – civil och militär – med stöd av bättre flyg- och väderinformation."
   long:
     en: |
       Trajectory information shared between airlines, the Network Manager and air traffic control is
@@ -40,11 +43,20 @@ description:
       - **18-02c – extended flight plan (eFPL) distribution to ATC.**
       - **18-04 and 18-06 – AIM and MET services** and improved trajectory prediction using aircraft
         data.
+    sv: |
+      Trajektorieinformation som delas mellan flygbolag, nätverksförvaltaren och flygtrafikledningen är ofta sen, ofullständig och inkonsekvent, och militära flygningar är inte integrerade i systemet. Det begränsar prognosernas träffsäkerhet och gör det svårt att upptäcka problem tidigt. PJ18 4DTM, lett av Indra med nästan femtio partner, angrep detta med flera lösningar:
+
+      - **18-01a/b – uppdragstrajektorie:** integrering av militära flygningar genom den förbättrade färdplanen för operativ flygtrafik (iOAT FPL) och en militär datalänkförmåga för TBO.
+      - **18-02a – trajektoriebaserad drift (TBO):** principer för att hantera referenstrajektorien (RBT) när färdplanen lämnats in, och nya arbetssätt och procedurer mellan luft och mark med CPDLC och ATS B1/B2 – europeiskt underlag till ICAO:s FF-ICE/2.
+      - **18-02b – interoperabilitet för flight object** mellan ATC-centraler och med nätverksförvaltaren.
+      - **18-02c – distribution av utökad färdplan (eFPL) till flygtrafikledningen.**
+      - **18-04 och 18-06 – AIM- och vädertjänster** och bättre trajektorieprognoser med data från luftfartygen.
 summary:
   short:
     en: PJ18 defined the principles of trajectory-based operations at V1 and delivered several AIM, MET and flight-plan
       services at TRL6. LFV, within COOPANS, was a point of contact for the TBO solution 18-02a, whose air–ground
       trajectory synchronisation work continued in PJ18-W2 4D Skyways.
+    sv: "PJ18 definierade principerna för trajektoriebaserad drift på V1 och levererade flera AIM-, väder- och färdplanstjänster på TRL6. LFV var inom COOPANS kontaktpunkt för TBO-lösningen 18-02a, vars arbete med synkronisering av trajektorier mellan luft och mark fortsatte i PJ18-W2 4D Skyways."
   long:
     en: |
       Solution 18-02a reached V1, defining reference business trajectory management and new air–ground
@@ -57,6 +69,10 @@ summary:
       and to reduce false conflicts; the aeronautical dataset service and the ground weather management
       and Cb-global services reached TRL6. Using aircraft-derived data in trajectory prediction was shown
       to be technically feasible, though it did not reach TRL6.
+    sv: |
+      Lösning 18-02a nådde V1 och definierade hanteringen av referenstrajektorien och nya utbyten mellan luft och mark. På grund av den mycket breda omfattningen rekommenderade den att trajektoriehanteringen delas upp i hanterbara paket; synkronisering av horisontella och vertikala revideringar mellan luft och mark påbörjades med expertgrupper och realtidssimuleringar och lämnades över till Wave 2 (lösning PJ18-W2-56).
+
+      Andra lösningar mognade längre: interoperabilitet för flight object validerades för bättre samordning mellan ATC-enheter vid FIR-gränser; distribution av utökad färdplan visades vara genomförbar och minska falska konflikter; tjänsten för flygdatauppsättningar samt tjänsterna för markbaserad väderhantering och Cb-global nådde TRL6. Att använda data från luftfartygen i trajektorieprognoser visades vara tekniskt genomförbart, men nådde inte TRL6.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €121,000) within COOPANS and co-owner of the final
@@ -66,42 +82,55 @@ lfv_role:
     workshops bringing together controllers, technical experts, system providers, airspace users, test
     pilots and manufacturers. COOPANS also took part in a trajectory prediction exercise (18-06a) with
     ENAV, Leonardo and DSNA; the documents do not say which COOPANS member was involved.
+  sv: "LFV var partner (EU-bidrag ca 121 000 €) inom COOPANS och medägare till projektets slutrapport. De publika dokumenten anger LFV (som COOPANS/LFV) som kontaktpunkt för **lösning 18-02a, trajektoriebaserad drift**, och LFV godkände dess TBO-konceptdokument på V1 (OSED), valideringsrapport och kostnads–nyttoanalys. Valideringen på V1 av 18-02a genomfördes som workshoppar med expertgrupper där flygledare, tekniska experter, systemleverantörer, luftrumsanvändare, testpiloter och tillverkare möttes. COOPANS deltog också i en övning om trajektorieprognoser (18-06a) med ENAV, Leonardo och DSNA; dokumenten anger inte vilken COOPANS-medlem som deltog."
 conclusions:
   overall:
     en: PJ18 established the TBO principles and several supporting information services, but showed that trajectory
       management is too large to mature in one step. Splitting it into packages – starting with air–ground trajectory
       synchronisation – shaped the TBO research that followed in Wave 2 and SESAR 3.
+    sv: "PJ18 lade fast TBO-principerna och flera stödjande informationstjänster, men visade att trajektoriehanteringen är för stor för att mogna i ett steg. Att dela upp den i paket – med början i synkroniseringen av trajektorier mellan luft och mark – formade den TBO-forskning som följde i Wave 2 och SESAR 3."
   worked:
   - point:
       en: TBO principles reached V1 and became European input to ICAO FF-ICE/2.
+      sv: "TBO-principerna nådde V1 och blev europeiskt underlag till ICAO FF-ICE/2."
     why:
       en: Expert groups combined ground (ATC, NM, system providers) and air (airlines, test pilots, manufacturers)
         expertise to define reference business trajectory management and air–ground exchanges.
+      sv: "Expertgrupper kombinerade kunskap från marken (flygtrafikledning, nätverksförvaltaren, systemleverantörer) och luften (flygbolag, testpiloter, tillverkare) för att definiera hanteringen av referenstrajektorien och utbytena mellan luft och mark."
   - point:
       en: Several services reached TRL6 – aeronautical dataset, ground weather management, Cb-global and eFPL distribution.
+      sv: "Flera tjänster nådde TRL6 – flygdatauppsättningar, markbaserad väderhantering, Cb-global och distribution av eFPL."
     why:
       en: They were developed as SWIM services with prototypes and validated technically; eFPL data improved ATC
         predictions and reduced false conflicts.
+      sv: "De utvecklades som SWIM-tjänster med prototyper och validerades tekniskt; eFPL-data förbättrade flygtrafikledningens prognoser och minskade falska konflikter."
   did_not_work:
   - point:
       en: The TBO solution could not be matured as a whole.
+      sv: "TBO-lösningen kunde inte mognas som helhet."
     why:
       en: The scope of trajectory management was too wide; the project recommended breaking it into manageable packages,
         and only the air–ground synchronisation part progressed towards V2.
+      sv: "Trajektoriehanteringens omfattning var för bred; projektet rekommenderade att den delas upp i hanterbara paket, och bara delen om synkronisering mellan luft och mark gick vidare mot V2."
   - point:
       en: Using aircraft-derived data in trajectory prediction did not reach TRL6.
+      sv: "Användningen av data från luftfartygen i trajektorieprognoser nådde inte TRL6."
     why:
       en: Despite working prototypes, limitations identified at the maturity gate prevented TRL6; further industrialisation
         was needed.
+      sv: "Trots fungerande prototyper hindrade begränsningar som upptäcktes vid mognadsgranskningen TRL6; mer industrialisering behövdes."
   recommendations:
   - en: Continue trajectory management in packages, starting with air–ground trajectory synchronisation via CPDLC
       (became PJ18-W2-56).
+    sv: "Fortsätt trajektoriehanteringen i paket, med början i synkronisering av trajektorier mellan luft och mark via CPDLC (blev PJ18-W2-56)."
   - en: Feed the TBO concept into ICAO FF-ICE/2 development.
+    sv: "För in TBO-konceptet i ICAO:s utveckling av FF-ICE/2."
 trl:
   start: 1
   end: 2
   note:
     en: 'LFV-related Solution 18-02a: V1 (other PJ18 services reached TRL6 without documented LFV involvement).'
+    sv: "LFV-relaterad lösning 18-02a: V1 (andra PJ18-tjänster nådde TRL6 utan dokumenterad medverkan från LFV)."
 flagships:
 - connected-automated-atm
 - air-ground-integration
@@ -116,6 +145,7 @@ sdo_assessed:
   rationale:
     en: 18-02a started the air–ground trajectory synchronisation via CPDLC clearances that became PJ18-W2-56 and
       then ATC-TBO solution 0469, which is listed under SDO 5.2.
+    sv: "18-02a påbörjade den synkronisering av trajektorier mellan luft och mark via CPDLC-klareringar som blev PJ18-W2-56 och sedan ATC-TBO-lösning 0469, som finns under SDO 5.2."
 cp1:
 - AF6
 development_priorities:
@@ -141,6 +171,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
+    sv: "Ingen ytterligare information tillgänglig; texten behålls som den bygger på publika dokument."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

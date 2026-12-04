@@ -4,6 +4,7 @@ id: airmour
 acronym: AiRMOUR
 title:
   en: AiRMOUR – Enabling sustainable air mobility in urban contexts via emergency and medical services
+  sv: "AiRMOUR – hållbar luftmobilitet i stadsmiljö genom akut- och sjukvårdstjänster"
 status: completed
 theme: new-users
 period:
@@ -19,62 +20,77 @@ funding:
   fudinfo_id: '4790'
   note:
     en: 'Trafikverket co-funded LFV''s work in AiRMOUR; LFV reported the results to Trafikverket in a Swedish summary report (2025).'
+    sv: "Trafikverket samfinansierade LFV:s arbete i AiRMOUR; LFV redovisade resultaten för Trafikverket i en sammanfattande rapport på svenska (2025)."
 description:
   short:
     en: Horizon 2020 project preparing cities, regions and emergency services for drone and eVTOL-based emergency
       medical services (EMS) – research, guidebooks, risk assessment and public acceptance, with demonstrations
       in partner cities.
+    sv: "Horizon 2020-projekt som förbereder städer, regioner och räddningstjänst för akutsjukvård med drönare och eVTOL – forskning, vägledningar, riskbedömning och allmänhetens acceptans, med demonstrationer i partnerstäder."
   long:
     en: 'AiRMOUR, coordinated by VTT with partners including Linköping University, LFV and Trafikverket, studied
       how urban air mobility can serve emergency and medical services: use cases and requirements, integration with
       other EMS modes, air risk and safety, legal environment, and public and stakeholder acceptance. It produced
       a multilingual guidebook (including Swedish) on managing UAM integration and held demonstration events.'
+    sv: "AiRMOUR, koordinerat av VTT med bland andra Linköpings universitet, LFV och Trafikverket som partner, studerade hur urban luftmobilitet kan stödja akut- och sjukvårdstjänster: användningsfall och krav, integrering med andra transportsätt inom akutsjukvården, luftrisk och säkerhet, regelverk samt allmänhetens och intressenternas acceptans. Projektet tog fram en flerspråkig vägledning (bland annat på svenska) om hur UAM kan införas och höll demonstrationer."
 summary:
   short:
     en: AiRMOUR delivered guidance for introducing drone-based emergency medical services in cities. LFV led the
       work on perceived UAM risk and safety, contributed an air-risk method illustrated for the Stockholm area,
       and co-authored the final report and legal overview.
+    sv: "AiRMOUR levererade vägledning för att införa akutsjukvård med drönare i städer. LFV ledde arbetet om upplevd risk och säkerhet för UAM, bidrog med en metod för luftrisk illustrerad för Stockholmsområdet och var medförfattare till slutrapporten och översikten över regelverket."
   long:
     en: The project found public acceptability of UAM for emergency services increasing as people learn about it,
       but a live demonstration surprisingly raised rather than lowered perceived risk. It recommends ongoing community
       engagement, public demonstrations and clear, accessible information for all stakeholders. An air-risk methodology
       quantified risk from commercial traffic for EMS UAM missions, with a Stockholm case covering Arlanda and Bromma
       CTRs.
+    sv: "Projektet fann att allmänhetens acceptans för UAM i akutsjukvården ökar i takt med att människor lär sig mer, men en livedemonstration ökade överraskande den upplevda risken i stället för att minska den. Projektet rekommenderar fortlöpande dialog med allmänheten, publika demonstrationer och tydlig, lättillgänglig information för alla intressenter. En metod för luftrisk kvantifierade risken från kommersiell trafik för UAM-uppdrag i akutsjukvården, med ett Stockholmsfall som omfattade Arlandas och Brommas kontrollzoner."
 lfv_role:
   en: LFV was a partner with a substantial share (EU contribution approx. €456,000). LFV **led deliverable D4.2
     on perceived UAM risks and safety mitigation strategies**, contributed to the **air-risk class assessment for
     SORA** with a **Stockholm case study** (Arlanda and Bromma CTRs, heliports), co-authored the overview of the
     legal environment for EMS scenarios and the public final report, and helped produce the Swedish version of the
     UAM guidebook.
+  sv: "LFV var partner med en betydande andel (EU-bidrag ca 456 000 €). LFV **ledde leveransen D4.2 om upplevda risker med UAM och strategier för att minska dem**, bidrog till **bedömningen av luftriskklass för SORA** med en **fallstudie för Stockholm** (Arlandas och Brommas kontrollzoner, helikopterflygplatser), var medförfattare till översikten över regelverket för akutsjukvårdsscenarierna och till den publika slutrapporten, och hjälpte till att ta fram den svenska versionen av UAM-vägledningen."
 conclusions:
   overall:
     en: Drone-based emergency medical services are gaining acceptance, but trust must be built carefully through
       engagement and clear information – demonstrations alone do not automatically reduce perceived risk.
+    sv: "Akutsjukvård med drönare får allt större acceptans, men förtroende måste byggas varsamt genom dialog och tydlig information – demonstrationer i sig minskar inte automatiskt den upplevda risken."
   worked:
   - point:
       en: Public acceptance of UAM for emergency services is growing.
+      sv: "Allmänhetens acceptans för UAM i akutsjukvården ökar."
     why:
       en: Engagement strategies tested at demonstration events showed opinions evolving quickly with trust and technology
         advances.
+      sv: "Strategier för dialog som testades vid demonstrationerna visade att åsikterna snabbt förändras när förtroendet och tekniken utvecklas."
   - point:
       en: A practical method quantified air risk around cities.
+      sv: "En praktisk metod kvantifierade luftrisken runt städer."
     why:
       en: Using public historical flight data, risk maps and expected fatality rates were computed for EMS missions,
         illustrated for Stockholm.
+      sv: "Med publika historiska flygdata beräknades riskkartor och förväntade dödsfall för akutsjukvårdsuppdrag, illustrerat för Stockholm."
   did_not_work:
   - point:
       en: A live demonstration increased perceived risk instead of lowering it.
+      sv: "En livedemonstration ökade den upplevda risken i stället för att minska den."
     why:
       en: Seeing the technology first-hand did not automatically reassure participants, contrary to the project
         hypothesis.
+      sv: "Att se tekniken på nära håll lugnade inte automatiskt deltagarna, tvärtemot projektets hypotes."
   recommendations:
   - en: Run ongoing community engagement and public demonstrations, and communicate clearly with all stakeholders
       when introducing EMS UAM.
+    sv: "För en fortlöpande dialog med allmänheten, genomför publika demonstrationer och kommunicera tydligt med alla intressenter när UAM införs i akutsjukvården."
 trl:
   start: 2
   end: 5
   note:
     en: Research and demonstrations of UAM for EMS.
+    sv: "Forskning och demonstrationer av UAM för akutsjukvård."
 flagships:
 - u-space-uam
 - multimodality-passenger
@@ -88,6 +104,7 @@ related:
 - project: corus-xuam
   note:
     en: AiRMOUR partners also worked in CORUS-XUAM; the CORUS ConOps is used as reference.
+    sv: "Partner i AiRMOUR arbetade även i CORUS-XUAM; CORUS ConOps används som referens."
 documents:
 - title: Public final report
   type: deliverable

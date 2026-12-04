@@ -4,6 +4,7 @@ id: pj19-ci
 acronym: PJ19 CI
 title:
   en: Content Integration
+  sv: "Innehållsintegrering (PJ19 CI)"
 status: completed
 theme: programme-support
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: 'SESAR 2020 Wave 1 transversal project that kept the whole SESAR programme coherent: the SESAR Concept of
       Operations, the European ATM architecture (EATMA), performance framework, validation targets and supporting
       reference material for all other projects.'
+    sv: "Tvärgående projekt i SESAR 2020 Wave 1 som höll ihop hela SESAR-programmet: SESAR:s operativa koncept, den europeiska ATM-arkitekturen (EATMA), prestandaramverk, valideringsmål och referensmaterial för alla andra projekt."
   long:
     en: |
       With dozens of parallel SESAR projects, someone has to make sure the results fit together. PJ19, led by
@@ -33,46 +36,63 @@ description:
       - the **Architecture Description Document** and the **European ATM Architecture (EATMA)** model and portal;
       - the **performance framework** and **validation targets** that solutions are measured against;
       - reports on services, information and terminology, and the integrated roadmap data set.
+    sv: |
+      Med dussintals parallella SESAR-projekt måste någon se till att resultaten passar ihop. PJ19, lett av EUROCONTROL, tog varje år fram programmets integrerande referensmaterial, bland annat:
+
+      - **SESAR:s operativa koncept (CONOPS)** – den gemensamma operativa bilden av hur framtidens ATM ska fungera;
+      - **arkitekturbeskrivningen** och modellen och portalen för **den europeiska ATM-arkitekturen (EATMA)**;
+      - **prestandaramverket** och de **valideringsmål** som lösningarna mäts mot;
+      - rapporter om tjänster, information och terminologi, och den integrerade färdplanens datamängd.
 summary:
   short:
     en: PJ19 delivered the yearly SESAR Concept of Operations, architecture and performance reference material for
       the whole SESAR 2020 programme. LFV/COOPANS was one of seven organisations in the work package that wrote
       the SESAR CONOPS 2017–2019.
+    sv: "PJ19 levererade det årliga referensmaterialet om SESAR:s operativa koncept, arkitektur och prestanda för hela SESAR 2020-programmet. LFV/COOPANS var en av sju organisationer i det arbetspaket som skrev SESAR CONOPS 2017–2019."
   long:
     en: |
       Each year from 2016 to 2019, PJ19 updated the CONOPS, EATMA, performance framework and validation targets,
       giving SESAR solution projects a common reference and the SESAR JU a consolidated view of the programme. The
       CONOPS was written by Work Package 2 ("ATM Operations") – Airbus, DFS, EUROCONTROL, LFV/COOPANS, NATS,
       Skyguide and Indra – and fed into the European ATM Master Plan. The work continued in PJ19-W2.
+    sv: "Varje år 2016–2019 uppdaterade PJ19 CONOPS, EATMA, prestandaramverket och valideringsmålen, vilket gav SESAR:s lösningsprojekt en gemensam referens och SESAR JU en samlad bild av programmet. CONOPS skrevs av arbetspaket 2 (\"ATM Operations\") – Airbus, DFS, EUROCONTROL, LFV/COOPANS, NATS, Skyguide och Indra – och matades in i den europeiska ATM-masterplanen. Arbetet fortsatte i PJ19-W2."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €331,000) as LFV/COOPANS. LFV/COOPANS was one of the seven
     organisations in **PJ19 Work Package 2 (ATM Operations)** that created and co-own the **SESAR Concept of
     Operations** editions 2017, 2018 and 2019, and contributed to the yearly architecture and EATMA material.
+  sv: "LFV var partner (EU-bidrag ca 331 000 €) som LFV/COOPANS. LFV/COOPANS var en av de sju organisationerna i **PJ19 arbetspaket 2 (ATM Operations)** som tog fram och är medägare till **SESAR:s operativa koncept** i utgåvorna 2017, 2018 och 2019, och bidrog till det årliga materialet om arkitektur och EATMA."
 conclusions:
   overall:
     en: PJ19 gave SESAR 2020 a common operational concept, architecture and performance yardstick, without which
       the solutions could not be integrated into the Master Plan. As a transversal project it produced reference
       material rather than validated solutions.
+    sv: "PJ19 gav SESAR 2020 ett gemensamt operativt koncept, en gemensam arkitektur och en gemensam måttstock för prestanda, utan vilka lösningarna inte hade kunnat integreras i masterplanen. Som tvärgående projekt tog det fram referensmaterial snarare än validerade lösningar."
   worked:
   - point:
       en: A shared, yearly updated Concept of Operations and architecture for the whole programme.
+      sv: "Ett gemensamt, årligen uppdaterat operativt koncept och en gemensam arkitektur för hela programmet."
     why:
       en: A dedicated content-integration project with operational partners such as LFV/COOPANS kept CONOPS, EATMA,
         performance framework and validation targets aligned year by year.
+      sv: "Ett särskilt projekt för innehållsintegrering med operativa partner som LFV/COOPANS höll CONOPS, EATMA, prestandaramverk och valideringsmål samordnade år för år."
   did_not_work:
   - point:
       en: No direct operational solutions or measurable performance gains of its own.
+      sv: "Inga egna direkta operativa lösningar eller mätbara prestandavinster."
     why:
       en: Its role was integration and reference material; benefits materialise through the other projects that
         use it.
+      sv: "Dess roll var integrering och referensmaterial; nyttan uppstår genom de andra projekt som använder det."
   recommendations:
   - en: Continue content integration, performance management and business case development in Wave 2 (PJ19-W2).
+    sv: "Fortsätt innehållsintegrering, prestandastyrning och utveckling av affärsfall i Wave 2 (PJ19-W2)."
 trl:
   start: 1
   end: 1
   note:
     en: Transversal project – no solution maturity of its own.
+    sv: "Tvärgående projekt – ingen egen lösningsmognad."
 flagships:
 - connected-automated-atm
 sesar_solutions: []

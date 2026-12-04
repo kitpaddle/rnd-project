@@ -4,6 +4,7 @@ id: elflysve
 acronym: ELFLYSVE
 title:
   en: ELFLYSVE – electric aviation in Sweden
+  sv: "ELFLYSVE – elflyg i Sverige"
 status: completed
 theme: airport
 period:
@@ -19,30 +20,37 @@ description:
   short:
     en: Multidisciplinary study of where and how electric aviation can be used in Sweden up to 2030 – future electric
       aircraft technologies, impact on airspace, and energy supply and infrastructure at airports.
+    sv: "Tvärvetenskaplig studie av var och hur elflyg kan användas i Sverige fram till 2030 – framtida elflygplansteknik, påverkan på luftrummet samt energiförsörjning och infrastruktur på flygplatserna."
   long:
     en: |
       ELFLYSVE brings together airports and air traffic management, electrification and mobility experts, electric
       aircraft developers and academic researchers to understand the applications and feasibility of electric aviation in
       Sweden until 2030. It models alternative electric aircraft technologies, assesses impacts on airspace, and studies
       energy supply and infrastructure at airports, aiming for more realistic future scenarios than earlier studies.
+    sv: "ELFLYSVE samlar flygplatser och flygtrafikledning, experter på elektrifiering och mobilitet, utvecklare av elflygplan och akademiska forskare för att förstå tillämpningarna och genomförbarheten för elflyg i Sverige fram till 2030. Projektet modellerar alternativa tekniker för elflygplan, bedömer påverkan på luftrummet och studerar energiförsörjning och infrastruktur på flygplatserna, med målet att ta fram mer realistiska framtidsscenarier än tidigare studier."
 summary:
   short:
     en: ELFLYSVE studied realistic scenarios for electric aviation in Sweden up to 2030. No final report is published yet.
+    sv: "ELFLYSVE studerade realistiska scenarier för elflyg i Sverige fram till 2030. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV leads the project and contributes the airspace and air traffic management perspective.
+  sv: "LFV leder projektet och står för luftrums- och flygtrafikledningsperspektivet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 2
   note:
     en: Scenario and feasibility study (assessed).
+    sv: "Scenario- och genomförbarhetsstudie (bedömt)."
 flagships:
 - green-deal
 sesar_solutions: []
@@ -54,6 +62,7 @@ builds_on:
   how:
     en: Widens MODELflyg's charging-infrastructure model to aircraft technology and airspace impacts (assessed from
       content).
+    sv: "Breddar MODELflygs modell för laddinfrastruktur till flygplansteknik och påverkan på luftrummet (bedömt utifrån innehållet)."
 related: []
 documents: []
 sources:

@@ -4,6 +4,7 @@ id: hcl-aurora
 acronym: HCL Aurora
 title:
   en: Lighting in digital ATS – HCL Aurora study
+  sv: "Belysning i digital ATS – HCL Aurora-studien"
 status: completed
 theme: remote-virtual
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Follow-on to HCL Baseline that collects data in remote tower services to deliver a concept and guidelines for how
       lighting in safety-critical control rooms should be regulated to maximise alertness, well-being and performance.
+    sv: "Fortsättning på HCL Baseline som samlar in data i fjärrtornsverksamheten för att ta fram ett koncept och riktlinjer för hur belysningen i säkerhetskritiska kontrollrum bör regleras för bästa vakenhet, välbefinnande och prestation."
   long:
     en: |
       LFV decided in the 1990s that en-route and approach control rooms should be daylight environments – a choice that
@@ -28,25 +30,31 @@ description:
       lighting. HCL Aurora collects data from operational units, testing the hypothesis that the right lighting improves
       alertness, attention, efficiency and endurance, and aims at guidelines that also apply to control rooms in shipping,
       rail and road.
+    sv: "LFV beslutade på 1990-talet att kontrollrummen för underväg och inflygning skulle vara dagsljusmiljöer – ett val som blev branschpraxis. Paradoxalt nog drog de traditionella tornen det kortaste strået: flygledarna får kompensera för soluppgång, solnedgång, väder och reflexer. Fjärrtornscentraler drivs i en kontrollerad miljö där skärmar och belysning kan optimeras. EU-regler kräver att tjänsteleverantörer hanterar stress och trötthet, som i hög grad beror på belysningen. HCL Aurora samlar in data från operativa enheter för att pröva hypotesen att rätt belysning förbättrar vakenhet, uppmärksamhet, effektivitet och uthållighet, och siktar på riktlinjer som också gäller kontrollrum inom sjöfart, järnväg och väg."
 summary:
   short:
     en: HCL Aurora studied human centric lighting in remote tower services. No final report is published yet.
+    sv: "HCL Aurora studerade människocentrerad belysning i fjärrtornsverksamheten. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet. COLA's fatigue measurement
       method was reused in HCL Aurora.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än. COLA:s metod för att mäta trötthet återanvändes i HCL Aurora."
 lfv_role:
   en: LFV runs the study in its remote tower services.
+  sv: "LFV genomför studien i sin fjärrtornsverksamhet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 3
   end: 5
   note:
     en: Lighting concept tested in operational units (assessed).
+    sv: "Belysningskoncept testat i operativa enheter (bedömt)."
 flagships:
 - virtualisation-cyber
 sesar_solutions: []
@@ -57,10 +65,12 @@ builds_on:
 - project: hcl-baseline
   how:
     en: Tests the human centric lighting concept developed in HCL Baseline in operational remote tower services.
+    sv: "Testar det koncept för människocentrerad belysning som togs fram i HCL Baseline i den operativa fjärrtornsverksamheten."
 related:
 - project: cola
   note:
     en: Reuses COLA's method for measuring fatigue.
+    sv: "Återanvänder COLA:s metod för att mäta trötthet."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4616

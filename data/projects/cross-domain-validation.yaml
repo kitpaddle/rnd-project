@@ -4,6 +4,7 @@ id: cross-domain-validation
 acronym: Cross-domain validation
 title:
   en: Cross Domain Validation Capabilities
+  sv: "Cross Domain Validation Capabilities"
 status: completed
 theme: programme-support
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Builds a federation of simulators so that air and ground traffic of different kinds – and scenarios across
       transport modes – can be simulated together for validation.
+    sv: "Bygger en federation av simulatorer så att luft- och marktrafik av olika slag – och scenarier över flera trafikslag – kan simuleras tillsammans för validering."
   long:
     en: |
       Simulation is central to validating operational work with new technology and human–machine collaboration, but ATM
@@ -26,24 +28,30 @@ description:
       tools so that more traffic areas can be simulated, by building a federation in which several simulators are
       integrated – enabling scenarios with different kinds of traffic in the air and on the ground, and across transport
       modes.
+    sv: "Simulering är central för att validera operativt arbete med ny teknik och samarbete mellan människa och maskin, men ATM-simulatorerna har begränsad kvalitet och klarar bara vissa trafiksituationer. Projektet utvecklar simuleringsverktygen så att fler trafikområden kan simuleras, genom att bygga en federation där flera simulatorer integreras – för scenarier med olika slags trafik i luften och på marken, och över flera trafikslag."
 summary:
   short:
     en: The project worked on a simulator federation for cross-domain validation. No final report is published yet.
+    sv: "Projektet arbetade med en federation av simulatorer för validering över flera domäner. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV leads the project and its simulation environments.
+  sv: "LFV leder projektet och dess simuleringsmiljöer."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 3
   end: 5
   note:
     en: Validation infrastructure (assessed).
+    sv: "Valideringsinfrastruktur (bedömt)."
 flagships:
 - connected-automated-atm
 - u-space-uam
@@ -58,6 +66,7 @@ review:
   status: needs-review
   questions:
   - en: Is "Programme support" the right theme for validation infrastructure?
+    sv: "Är \"Programstöd\" rätt tema för valideringsinfrastruktur?"
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5521
 last_verified: '2026-12-04'

@@ -5,6 +5,7 @@ id: haven
 acronym: HAVEN
 title:
   en: HAVEN – Highly Automated and Virtualised ATS Platform for En-route and TMA Operations
+  sv: "HAVEN – högt automatiserad och virtualiserad ATS-plattform för underväg och TMA"
 status: ongoing
 theme: remote-virtual
 period:
@@ -18,21 +19,26 @@ description:
   short:
     en: 'SESAR 3 industrial research project (2026–2029) demonstrating the next-generation ATS platform for en-route
       and TMA: AI, open architecture, cloud deployment and support for TBO, DCB and civil–military concepts.'
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) som demonstrerar nästa generations ATS-plattform för underväg och TMA: AI, öppen arkitektur, molndrift och stöd för TBO, DCB och civil–militära koncept."
   long:
     en: 'HAVEN, led by Thales with major ANSPs, has two technological solutions: TS-1, ATS platform support to advanced
       operational concepts (TBO, DCB, civil–military coordination) validated in real-time simulations with controllers;
       and TS-2, next-generation and deployment architecture for the new service delivery model, including transition
       packaging, interchangeability of third-party services and cloud-ready deployment.'
+    sv: "HAVEN, lett av Thales med stora flygtrafiktjänstleverantörer, har två tekniska lösningar: TS-1, stöd i ATS-plattformen för avancerade operativa koncept (TBO, DCB, civil–militär samordning) validerat i realtidssimuleringar med flygledare; och TS-2, nästa generations arkitektur och driftsättning för den nya leveransmodellen, inklusive paketering för övergången, utbytbarhet av tjänster från tredje part och driftsättning redo för molnet."
 summary:
   short:
     en: Ongoing work on the future en-route/TMA ATS platform and the new service delivery model. LFV has its largest
       2026 share here; no public results yet.
+    sv: "Pågående arbete med framtidens ATS-plattform för underväg/TMA och den nya leveransmodellen. LFV har sin största andel bland 2026 års projekt här; inga publika resultat än."
   long:
     en: The project started in 2026-09 and runs until 2029-08. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i september 2026 och pågår till augusti 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €536,633). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 536 633 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -40,6 +46,7 @@ trl:
   end: 6
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - virtualisation-cyber
 - connected-automated-atm
@@ -49,6 +56,7 @@ sdo_assessed:
 - action: '8.1'
   rationale:
     en: Develops the service-oriented, cloud-ready ATS platform that SDO 8.1 aims to deploy.
+    sv: "Utvecklar den tjänsteorienterade, molnklara ATS-plattform som SDO 8.1 syftar till att införa."
 cp1: []
 development_priorities:
 - IR-3-01
@@ -58,6 +66,7 @@ builds_on:
   how:
     en: Continues the virtual-centre and service-based architecture line (PJ16-03, PJ.10-W2-93) towards a next-generation
       ATS platform.
+    sv: "Fortsätter linjen med virtuella centraler och tjänstebaserad arkitektur (PJ16-03, PJ.10-W2-93) mot en ATS-plattform för nästa generation."
 related: []
 documents: []
 sources:

@@ -4,6 +4,7 @@ id: safe-integration-uas
 acronym: Safe Integration of UA
 title:
   en: Safe Integration of Unmanned Aircraft
+  sv: "Säker integrering av drönare i luftrummet (Safe Integration of Unmanned Aircraft)"
 status: completed
 theme: new-users
 period:
@@ -23,6 +24,7 @@ description:
     en: Innovation project with Saab Aeronautics, Linköping University, Vinnova and Brazilian aviation authorities to
       develop and demonstrate concepts and technology – including detect and avoid – for integrating large and small
       unmanned aircraft into airspace with manned traffic.
+    sv: "Innovationsprojekt med Saab Aeronautics, Linköpings universitet, Vinnova och brasilianska luftfartsmyndigheter för att utveckla och demonstrera koncept och teknik – bland annat upptäck och undvik – för att integrera stora och små obemannade luftfartyg i luftrum med bemannad trafik."
   long:
     en: |
       The overall aim was to develop and demonstrate concepts and technology for safe integration of both large and small
@@ -33,26 +35,35 @@ description:
 
       The project built on earlier work on drone integration such as MIDCAS, SweDEMO, UTM CITY, UTM Dubai and SESAR, and
       was carried out with aviation functions and authorities in Brazil.
+    sv: |
+      Det övergripande målet var att utveckla och demonstrera koncept och teknik för säker integrering av både stora och små obemannade luftfartygssystem (UAS, RPAS, drönare) i luftrum som delas med bemannade luftfartyg, enligt den civila luftfartens säkerhetskrav. LFV, LiU och Saab Aeronautics skulle systematiskt utvärdera funktioner för integrering, upptäck och undvik, visualisering, övervakning, styrning och uppföljning av obemannad och bemannad trafik, med särskilt fokus på upptäck och undvik och optimerad ruttplanering.
+
+      Projektet byggde på tidigare arbete med integrering av drönare som MIDCAS, SweDEMO, UTM CITY, UTM Dubai och SESAR, och genomfördes tillsammans med luftfartsfunktioner och myndigheter i Brasilien.
 summary:
   short:
     en: The project evaluated detect and avoid, visualisation and route planning for integrating unmanned aircraft with
       manned traffic. No final report is published in Trafikverket's register.
+    sv: "Projektet utvärderade upptäck och undvik, visualisering och ruttplanering för att integrera obemannade luftfartyg med bemannad trafik. Ingen slutrapport är publicerad i Trafikverkets register."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV led the Trafikverket-funded part, contributing air traffic management and integration expertise alongside
     Saab Aeronautics and Linköping University.
+  sv: "LFV ledde den del som Trafikverket finansierade och bidrog med expertis om flygtrafikledning och integrering tillsammans med Saab Aeronautics och Linköpings universitet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 3
   end: 5
   note:
     en: Concept and technology demonstration (assessed).
+    sv: "Demonstration av koncept och teknik (bedömt)."
 flagships:
 - air-ground-integration
 - u-space-uam
@@ -62,25 +73,30 @@ sdo_assessed:
   rationale:
     en: The project's focus on detect and avoid and integration of RPAS with manned traffic matches SDO 10.1 – system
       support and procedures for IFR RPAS with detect-and-avoid in airspace A–C.
+    sv: "Projektets fokus på upptäck och undvik och integrering av RPAS med bemannad trafik stämmer med SDO 10.1 – systemstöd och procedurer för IFR-RPAS med upptäck och undvik i luftrum A–C."
 cp1: []
 development_priorities: []
 builds_on:
 - project: utm-city
   how:
     en: The project description names UTM CITY among the earlier drone-integration work it builds on.
+    sv: "Projektbeskrivningen nämner UTM CITY bland det tidigare arbete med integrering av drönare som projektet bygger på."
 related:
 - project: pj13-w2-erica
   note:
     en: ERICA developed European detect-and-avoid and procedures for IFR RPAS in classes A–C, with Saab and LFV; this
       national project continues the same integration questions.
+    sv: "ERICA utvecklade europeisk upptäck och undvik och procedurer för IFR-RPAS i klass A–C, med Saab och LFV; det här nationella projektet fortsätter samma integreringsfrågor."
 - project: irina
   note:
     en: IRINA (SESAR 3) completes detect-and-avoid and ATM integration of IFR RPAS – the European track of the same work.
+    sv: "IRINA (SESAR 3) färdigställer upptäck och undvik och ATM-integrering av IFR-RPAS – det europeiska spåret av samma arbete."
 documents: []
 review:
   status: needs-review
   questions:
   - en: Is "SESAR" in the project description a reference to ERICA? If so, ERICA could be listed under "builds on".
+    sv: "Syftar \"SESAR\" i projektbeskrivningen på ERICA? I så fall kan ERICA anges under \"bygger på\"."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4877
 last_verified: '2026-12-04'

@@ -4,6 +4,7 @@ id: pj01-ead
 acronym: PJ01 EAD
 title:
   en: Enhanced Arrivals and Departures
+  sv: "Förbättrade ankomster och avgångar (PJ01 EAD)"
 status: completed
 theme: trajectories
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project on increasing the capacity of terminal manoeuvring areas (TMAs) safely, cost-effectively
       and sustainably – extended arrival management across centres and airports, use of arrival/departure information,
       dynamic routes for continuous climb and descent, and more.
+    sv: "SESAR 2020 Wave 1-projekt om att öka kapaciteten i terminalområden (TMA) på ett säkert, kostnadseffektivt och hållbart sätt – utökad ankomstplanering över centraler och flygplatser, användning av ankomst- och avgångsinformation, dynamiska rutter för kontinuerlig stigning och sjunkning med mera."
   long:
     en: |
       PJ01, led by NATS, aimed to improve the flow of arriving and departing traffic in extended TMAs, to
@@ -37,11 +40,19 @@ description:
       - **PJ.01-03A/B** – improved parallel operations and a dynamic E-TMA for advanced continuous climb and
         descent operations;
       - **PJ.01-05/06/07** – airborne spacing, rotorcraft and GA integration, and assisted visual separation.
+    sv: |
+      PJ01, lett av NATS, skulle förbättra flödet av ankommande och avgående trafik i utökade TMA för att öka kapaciteten och kostnadseffektiviteten, förbättra säkerheten och förutsägbarheten och spara bränsle. Bland de sju lösningarna fanns:
+
+      - **PJ.01-01 – utökad ankomstplanering (E-AMAN)** med överlappande AMAN-drift från flera flygplatser och samspel med balansering av efterfrågan och kapacitet, inklusive kontrollerade ankomsttider (CTA) för luftfartyg med i4D-förmåga;
+      - **PJ.01-02** – användning av information från ankomst- och avgångsplaneringen för att optimera trafiken i TMA;
+      - **PJ.01-03A/B** – förbättrad parallell drift och en dynamisk utökad TMA för avancerad kontinuerlig stigning och sjunkning;
+      - **PJ.01-05/06/07** – avståndshållning från luften, integrering av helikoptrar och allmänflyg samt assisterad visuell separation.
 summary:
   short:
     en: 'PJ01 matured extended arrival management and other TMA improvements, mostly to V2. LFV-COOPANS planned
       and ran two real-time simulations in Malmö-Sturup: E-AMAN advisories from Stockholm-Arlanda, Bromma, Helsinki
       and Tallinn in en-route sectors, and controlled times of arrival with a coupled business-jet simulator.'
+    sv: "PJ01 mognade utökad ankomstplanering och andra förbättringar i TMA, mestadels till V2. LFV-COOPANS planerade och genomförde två realtidssimuleringar på Malmö-Sturup: E-AMAN-råd från Stockholm-Arlanda, Bromma, Helsingfors och Tallinn i undervägssektorer, och kontrollerade ankomsttider med en kopplad simulator för affärsjet."
   long:
     en: |
       Solution 01-01 ran seven validation activities across NATS, DLR, EUROCONTROL, COOPANS and ENAV. The LFV
@@ -55,6 +66,10 @@ summary:
       Stockholm TMA with Arlanda and Bromma departures and arrivals, run by Austro Control (COOPANS) and ENAIRE
       with LFV as a solution member. The extended arrival management work later fed into CP1 AF1 deployment and
       ATC-TBO.
+    sv: |
+      Lösning 01-01 genomförde sju valideringsaktiviteter hos NATS, DLR, EUROCONTROL, COOPANS och ENAV. LFV:s simuleringar visade att E-AMAN med kontrollerade ankomsttider till flera flygplatser ger acceptabel arbetsbelastning, inte påverkar säkerheten negativt, bibehåller kapaciteten och tyder på bättre noggrannhet och förutsägbarhet över inflygningspunkterna än dagens metoder med tid att förlora/vinna; Thales Avionics analys tydde på bränslebesparingar med i4D/CTA. På annat håll i lösningen visade sig en E-AMAN-prototyp från NATS vara instabil, vilket visade att den tekniska mognaden var ojämn.
+
+      Lösning 01-03B (dynamisk utökad TMA för kontinuerlig stigning och sjunkning) omfattade en snabbare-än-realtidssimulering av Stockholms TMA med avgångar och ankomster på Arlanda och Bromma, genomförd av Austro Control (COOPANS) och ENAIRE med LFV som lösningsmedlem. Arbetet med utökad ankomstplanering fördes senare vidare i införandet av CP1 AF1 och i ATC-TBO.
 lfv_role:
   en: |
     LFV was a partner with one of its larger EU contributions (approx. €956,000), as LFV-COOPANS:
@@ -68,48 +83,69 @@ lfv_role:
       i4D-capable FMS, merging and sequencing to metering fixes (NILUG, TROSA) with 45% of flights i4D-capable.
     - **Solution member in 01-03B**, co-authoring the concept and validation documents for the Stockholm TMA
       continuous climb/descent fast-time simulation.
+  sv: |
+    LFV var partner med ett av sina större EU-bidrag (ca 956 000 €), som LFV-COOPANS:
+
+    - **E-AMAN med flera flygplatser (EXE-01.01-V2-VALP-004, 2018)** – en realtidssimulering som LFV-COOPANS planerade, samordnade och utvärderade med en AMAN-prototyp från Thales: två undervägssektorer som köhanterade trafiken till **Stockholm-Arlanda, Stockholm-Bromma, Helsingfors och Tallinn**, där icke-samordnade AMAN-råd testades med tid att förlora/vinna eller CTA.
+    - **E-AMAN och kontrollerade ankomsttider (EXE-01.01-V2-VALP-007, 2019)** – på COOPANS NARSIM-plattform vid **LFV:s forskningscenter i Malmö (Sturup)**, kopplad till en flygsimulator för Dassault Falcon 7X hos Thales Avionics i Toulouse med i4D-kapabelt FMS, med sammanflätning och sekvensering till inflygningspunkterna (NILUG, TROSA) där 45 % av flygningarna hade i4D-förmåga.
+    - **Lösningsmedlem i 01-03B**, medförfattare till koncept- och valideringsdokumenten för snabbare-än-realtidssimuleringen av kontinuerlig stigning/sjunkning i Stockholms TMA.
 conclusions:
   overall:
     en: Extended arrival management with controlled times of arrival into several airports works for controllers
       and maintains safety and capacity, with signs of better predictability and fuel savings – but more data, stable
       tools and clearer procedures for cancelling CTAs were needed.
+    sv: "Utökad ankomstplanering med kontrollerade ankomsttider till flera flygplatser fungerar för flygledarna och bibehåller säkerhet och kapacitet, med tecken på bättre förutsägbarhet och bränslebesparingar – men det behövdes mer data, stabila verktyg och tydligare procedurer för att avbryta CTA."
   worked:
   - point:
       en: E-AMAN with CTA into multiple airports kept workload acceptable and safety unaffected.
+      sv: "E-AMAN med CTA till flera flygplatser gav acceptabel arbetsbelastning och påverkade inte säkerheten."
     why:
       en: Controllers could choose the most appropriate method for each situation and fall back to conventional
         time-to-lose/gain when needed (LFV Malmö simulation).
+      sv: "Flygledarna kunde välja den lämpligaste metoden i varje situation och falla tillbaka på konventionell tid att förlora/vinna vid behov (LFV:s simulering i Malmö)."
   - point:
       en: Accuracy and predictability over metering fixes improved, and capacity was maintained.
+      sv: "Noggrannheten och förutsägbarheten över inflygningspunkterna förbättrades och kapaciteten bibehölls."
     why:
       en: Aircraft flying to a CTA arrived more precisely than with conventional sequencing; Thales Avionics' analysis
         also indicated fuel savings with i4D/CTA.
+      sv: "Luftfartyg som flög mot en CTA anlände mer exakt än med konventionell sekvensering; Thales Avionics analys tydde också på bränslebesparingar med i4D/CTA."
   did_not_work:
   - point:
       en: Not enough data for statistically valid accuracy results.
+      sv: "Inte tillräckligt med data för statistiskt säkra resultat om noggrannheten."
     why:
       en: The number of runs in the LFV simulation was too small; more runs were recommended.
+      sv: "Antalet körningar i LFV:s simulering var för litet; fler körningar rekommenderades."
   - point:
       en: Monitoring CTA flights took a lot of controller time.
+      sv: "Att övervaka CTA-flygningar tog mycket av flygledarnas tid."
     why:
       en: Controllers spent much attention on CTA flights; parallel lanes where CTA flights can fly undisturbed
         were suggested for heavy flows.
+      sv: "Flygledarna lade mycket uppmärksamhet på CTA-flygningar; parallella körfält där CTA-flygningar kan flyga ostört föreslogs för tunga flöden."
   - point:
       en: Tool maturity varied across the solution.
+      sv: "Verktygens mognad varierade inom lösningen."
     why:
       en: In another exercise (NATS), the E-AMAN prototype crashed repeatedly and produced illogical sequences,
         so no quantitative results could be produced there.
+      sv: "I en annan övning (NATS) kraschade E-AMAN-prototypen upprepade gånger och gav ologiska sekvenser, så inga kvantitativa resultat kunde tas fram där."
   recommendations:
   - en: Clarify procedures so that CTAs are cancelled when needed – controllers must never maintain a CTA at the
       expense of safety.
+    sv: "Förtydliga procedurerna så att CTA avbryts vid behov – flygledare får aldrig upprätthålla en CTA på bekostnad av säkerheten."
   - en: Display intermediate waypoint and predicted speed-change information from EPP to controllers, especially
       in free route airspace.
+    sv: "Visa mellanliggande brytpunkter och prognostiserade fartändringar från EPP för flygledarna, särskilt i luftrum med fri ruttplanering."
   - en: Test emergencies and unexpected traffic, and robustness of retaining RTA across aircraft types.
+    sv: "Testa nödlägen och oväntad trafik, och hur robust RTA är för olika luftfartygstyper."
 trl:
   start: 2
   end: 4
   note:
     en: PJ.01-01 V1 → V2 (TS-0305-B at V2; TS-0109/TS-0315 partly V1–V2); 01-03B to V2.
+    sv: "PJ.01-01 V1 → V2 (TS-0305-B på V2; TS-0109/TS-0315 delvis V1–V2); 01-03B till V2."
 flagships:
 - connected-automated-atm
 - capacity-dynamic-airspace
@@ -129,6 +165,7 @@ sdo_assessed:
     en: SDO 2.4 covers managing arrival constraints between different E-AMAN units across borders and integrating
       out-of-area inbound flights; PJ.01-01's overlapping AMAN operations for Stockholm, Helsinki and Tallinn address
       exactly this (cf. PJ.25-01/02 listed under 2.4).
+    sv: "SDO 2.4 omfattar hantering av ankomstrestriktioner mellan olika E-AMAN-enheter över gränser och integrering av inkommande flygningar från andra områden; PJ.01-01:s överlappande AMAN-drift för Stockholm, Helsingfors och Tallinn handlar om just detta (jfr PJ.25-01/02 under 2.4)."
 cp1:
 - AF1
 - AF6
@@ -139,6 +176,7 @@ related:
 - project: pj18-4dtm
   note:
     en: i4D/CTA and EPP trajectory information link PJ01's arrival management with the TBO work in PJ18.
+    sv: "i4D/CTA och trajektorieinformation från EPP kopplar PJ01:s ankomstplanering till TBO-arbetet i PJ18."
 documents:
 - title: Final Project Report
   type: final-report

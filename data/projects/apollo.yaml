@@ -5,6 +5,7 @@ id: apollo
 acronym: APOLLO
 title:
   en: APOLLO – Architecture, Planning, Monitoring and Lifecycle Oversight
+  sv: "APOLLO – arkitektur, planering, uppföljning och livscykelstyrning"
 status: ongoing
 theme: programme-support
 period:
@@ -18,22 +19,27 @@ description:
   short:
     en: SESAR 3 support project (2026–2029) maintaining the SESAR architecture and helping the SESAR 3 JU plan and
       monitor deployment of the ATM Master Plan.
+    sv: "Stödprojekt i SESAR 3 (2026–2029) som förvaltar SESAR-arkitekturen och hjälper SESAR 3 JU att planera och följa upp införandet av ATM-masterplanen."
   long:
     en: APOLLO, coordinated by EUROCONTROL with 14 organisations, produces and maintains the SESAR architecture,
       consolidates programme-level results, ensures alignment with international standards and regulation, and reports
       on solution maturity and progress on the Master Plan. It also supports strategic deployment planning and monitoring
       and can take on ad-hoc tasks such as airspace architecture studies, future Common Project proposals and updates
       of the SRIA.
+    sv: "APOLLO, koordinerat av EUROCONTROL med 14 organisationer, tar fram och förvaltar SESAR-arkitekturen, sammanställer resultat på programnivå, säkerställer överensstämmelse med internationella standarder och regelverk och rapporterar om lösningarnas mognad och om framstegen med masterplanen. Projektet stöder också strategisk planering och uppföljning av införandet och kan ta sig an särskilda uppdrag som studier av luftrumsarkitektur, förslag till framtida Common Projects och uppdateringar av SRIA."
 summary:
   short:
     en: Ongoing programme-support project for SESAR architecture and Master Plan deployment monitoring. LFV is a
       partner; no public results yet.
+    sv: "Pågående stödprojekt för SESAR-arkitekturen och uppföljningen av masterplanens införande. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-07 and runs until 2029-06. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i juli 2026 och pågår till juni 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €114,207). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 114 207 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -41,6 +47,7 @@ trl:
   end: 1
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -52,6 +59,7 @@ builds_on:
 - project: pj19-w2-ci
   how:
     en: Continues the programme-level architecture and content integration work of PJ19 and PJ19-W2.
+    sv: "Fortsätter PJ19:s och PJ19-W2:s arbete med arkitektur och innehållsintegrering på programnivå."
 related: []
 documents: []
 sources:

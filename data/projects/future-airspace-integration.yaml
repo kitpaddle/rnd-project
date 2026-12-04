@@ -4,6 +4,7 @@ id: future-airspace-integration
 acronym: ATM & future airspace integration
 title:
   en: ATM and future airspace integration
+  sv: "ATM och framtida luftrumsintegration"
 status: completed
 theme: network
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: How Swedish airspace and air traffic management must change to integrate new users by 2030 and 2050 – drones,
       eVTOL, electric and hydrogen-hybrid aircraft, airships and a growing space industry.
+    sv: "Hur svenskt luftrum och svensk flygtrafikledning måste förändras för att integrera nya användare till 2030 och 2050 – drönare, eVTOL, el- och vätgashybridflyg, luftskepp och en växande rymdindustri."
   long:
     en: |
       Aviation will change through fast technology development, new actors with new ways of operating, and transport
@@ -26,25 +28,31 @@ description:
       change things already by 2030, and the Swedish space industry needs more access to airspace. By 2050 the project
       expects very large changes: new users – unmanned services, eVTOL transport of people and goods, electric and
       hydrogen-hybrid aircraft, airships – fully integrated in airspace, with entirely new traffic flows and behaviour.
+    sv: "Luftfarten kommer att förändras genom snabb teknikutveckling, nya aktörer med nya arbetssätt och transportpolitiska mål om hållbara, tillgängliga och effektiva transporter. Obemannat flyg och elflyg väntas förändra mycket redan till 2030, och den svenska rymdindustrin behöver mer tillgång till luftrummet. Till 2050 räknar projektet med mycket stora förändringar: nya användare – obemannade tjänster, eVTOL-transporter av människor och gods, el- och vätgashybridflyg, luftskepp – helt integrerade i luftrummet, med helt nya trafikflöden och beteenden."
 summary:
   short:
     en: The project studied how ATM and airspace can integrate new types of airspace users towards 2030 and 2050. No final
       report is published yet.
+    sv: "Projektet studerade hur ATM och luftrummet kan integrera nya typer av luftrumsanvändare mot 2030 och 2050. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV leads the project as Sweden's air navigation service provider and airspace designer.
+  sv: "LFV leder projektet som Sveriges flygtrafiktjänstleverantör och luftrumsutformare."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 2
   note:
     en: Foresight and concept study (assessed).
+    sv: "Framtids- och konceptstudie (bedömt)."
 flagships:
 - capacity-dynamic-airspace
 - u-space-uam
@@ -59,13 +67,16 @@ related:
   note:
     en: ECHO 2 integrates higher-altitude operations and space launches with European ATM – one of the new user groups
       this project considers for Sweden.
+    sv: "ECHO 2 integrerar operationer på högre höjd och rymduppskjutningar med europeisk ATM – en av de nya användargrupper som projektet tar upp för Sverige."
 - project: irina
   note:
     en: IRINA integrates IFR RPAS into controlled airspace and starts on classes D–G.
+    sv: "IRINA integrerar RPAS som flyger IFR i kontrollerat luftrum och börjar med klasserna D–G."
 - project: ensure
   note:
     en: ENSURE's dynamic airspace reconfiguration between ATC and U-space is a mechanism for sharing airspace with new
       users.
+    sv: "ENSURE:s dynamiska omkonfigurering av luftrummet mellan flygtrafikledning och U-space är en mekanism för att dela luftrummet med nya användare."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5314

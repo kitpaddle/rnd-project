@@ -5,6 +5,7 @@ acronym: AI-PRAT
 title:
   en: AI-PRAT – AI language technology in air traffic services, a case study of function and certification for automated
     FIS
+  sv: "AI-PRAT – AI-språkteknologi inom flygtrafiktjänst, en fallstudie av funktion och certifiering för automatisk FIS"
 status: ongoing
 theme: automation
 period:
@@ -21,6 +22,7 @@ description:
     en: Explores AI speech technology for an automated flight information service (FIS) in uncontrolled airspace – speech
       recognition, language understanding, dialogue management and speech generation – and what certifying it would
       take.
+    sv: "Undersöker AI-baserad talteknologi för automatisk flyginformationstjänst (FIS) i okontrollerat luftrum – taligenkänning, språkförståelse, dialoghantering och talsyntes – och vad som krävs för att certifiera den."
   long:
     en: |
       AI-PRAT uses advances in AI for speech recognition, language understanding and speech generation. The AI-PRAT
@@ -28,16 +30,20 @@ description:
       management and text-to-speech. The case study is FIS to manned aircraft in uncontrolled airspace: evaluating
       automated communication between pilots and the service, where AI could replace or complement the human and free
       operational resources. An internal LFV pre-study in 2022 estimated the FIS workload at 26 full-time staff per year.
+    sv: "AI-PRAT använder framstegen inom AI för taligenkänning, språkförståelse och talgenerering. AI-PRAT-systemet, som siktar på automationsnivå 4–5, består av moduler för tal till text, text till koncept, dialoghantering och text till tal. Fallstudien gäller FIS till bemannat flyg i okontrollerat luftrum: att utvärdera automatiserad kommunikation mellan piloter och tjänsten, där AI skulle kunna ersätta eller komplettera människan och frigöra operativa resurser. En intern förstudie på LFV 2022 uppskattade arbetsbelastningen för FIS till 26 heltidstjänster per år."
 summary:
   short:
     en: Ongoing. AI-PRAT is building and evaluating an AI voice assistant for automated flight information service, and
       examining how such a function could be certified.
+    sv: "Pågår. AI-PRAT bygger och utvärderar en AI-röstassistent för automatisk flyginformationstjänst och undersöker hur en sådan funktion skulle kunna certifieras."
   long:
     en: |
       No public results yet. LFV lists AI-PRAT among its ongoing research projects in automation.
+    sv: "Inga publika resultat än. LFV listar AI-PRAT bland sina pågående forskningsprojekt inom automation."
 lfv_role:
   en: LFV leads the project and provides the operational FIS case and the certification perspective as the air
     navigation service provider.
+  sv: "LFV leder projektet och bidrar med det operativa FIS-fallet och certifieringsperspektivet som flygtrafiktjänstleverantör."
 conclusions:
   pending: true
 trl:
@@ -45,6 +51,7 @@ trl:
   end: 4
   note:
     en: Assessed from the project description (prototype modules evaluated in a case study).
+    sv: "Bedömt utifrån projektbeskrivningen (prototypmoduler utvärderade i en fallstudie)."
 flagships:
 - ai
 - connected-automated-atm
@@ -54,6 +61,7 @@ sdo_assessed:
   rationale:
     en: AI-PRAT develops automatic speech recognition and language understanding for ATS radio communication – the ASR
       capability that SDO 4.2 deploys to support the controller, here taken further towards automated FIS.
+    sv: "AI-PRAT utvecklar automatisk taligenkänning och språkförståelse för ATS-radiokommunikation – den ASR-förmåga som SDO 4.2 inför för att stödja flygledaren, här vidareutvecklad mot automatisk FIS."
 cp1: []
 development_priorities: []
 builds_on: []
@@ -62,6 +70,7 @@ related:
   note:
     en: PJ05-W2 validated speech recognition among new HMI interaction modes for the tower (Solution 97); AI-PRAT applies
       speech technology to flight information service.
+    sv: "PJ05-W2 validerade taligenkänning bland nya interaktionssätt i tornet (lösning 97); AI-PRAT tillämpar talteknologi på flyginformationstjänst."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5453

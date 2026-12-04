@@ -4,6 +4,7 @@ id: vdm
 acronym: VDM
 title:
   en: Interactive visual data analysis of system monitoring data in air traffic management (VDM)
+  sv: "Interaktiv visuell dataanalys av systemövervakningsdata inom flygtrafikledning (VDM)"
 status: completed
 theme: infrastructure
 period:
@@ -21,41 +22,52 @@ description:
   short:
     en: Pre-study of visual data mining on monitoring data from LFV's radar stations, to predict faults and move from fixed
       maintenance intervals towards predictive maintenance.
+    sv: "Förstudie av visuell datautvinning på övervakningsdata från LFV:s radarstationer, för att förutse fel och gå från fasta underhållsintervall mot prediktivt underhåll."
   long:
     en: |
       LFV's radar, radio and navigation sites across Sweden – and lately camera towers – produce large amounts of
       monitoring data, while maintenance is done at fixed intervals and when faults occur. Predictive maintenance based on
       data has shown value in rail, but little such work had been done for ATM systems. VDM explored visual data mining,
       which keeps the human in the loop, to find patterns in alarms and deviations.
+    sv: "LFV:s radar-, radio- och navigeringsanläggningar runt om i Sverige – och på senare tid kameratorn – ger stora mängder övervakningsdata, medan underhållet görs med fasta intervall och när fel uppstår. Prediktivt underhåll baserat på data har visat sig värdefullt inom järnvägen, men lite sådant arbete hade gjorts för ATM-system. VDM utforskade visuell datautvinning, som håller människan kvar i loopen, för att hitta mönster i larm och avvikelser."
 summary:
   short:
     en: The project built two visual interfaces for exploring radar system and weather data – one for single stations and
       one map-based for several stations. The hypothesis that cold, wet or windy weather precedes radar anomalies could be
       explored, but no consistent correlations were found.
+    sv: "Projektet byggde två visuella gränssnitt för att utforska radarsystem- och väderdata – ett för enskilda stationer och ett kartbaserat för flera stationer. Hypotesen att kallt, blött eller blåsigt väder föregår avvikelser i radarn kunde utforskas, men inga konsekventa samband hittades."
   long:
     en: |
       After mapping needs and available data, the project focused on radar messages and whether anomalies could be
       predicted, especially those linked to weather – icing or sticky snow might change the radar's rotation time before a
       stop alarm. Pre-processing and exploratory analysis were done with LFV experts.
+    sv: "Efter en kartläggning av behov och tillgängliga data inriktades projektet på radarmeddelanden och om avvikelser kunde förutses, särskilt sådana som är kopplade till väder – isbildning eller kladdig snö kan ändra radarns rotationstid innan ett stopplarm utlöses. Förbearbetning och utforskande analys gjordes med LFV:s experter."
 lfv_role:
   en: LFV led the pre-study and provided radar monitoring data and technical experts; Linköping University developed the
     visual analytics.
+  sv: "LFV ledde förstudien och bidrog med övervakningsdata från radar och tekniska experter; Linköpings universitet utvecklade den visuella analysen."
 conclusions:
   overall:
     en: Visual analytics makes radar monitoring data explorable, but the pre-study found no reliable weather predictors of
       faults.
+    sv: "Visuell analys gör radarövervakningsdata möjliga att utforska, men förstudien hittade inga tillförlitliga väderbaserade förebud om fel."
   worked:
   - point:
       en: Interfaces that let experts compare many factors across stations.
+      sv: "Gränssnitt som låter experter jämföra många faktorer mellan stationer."
     why:
       en: Time-series and spatio-temporal views were developed with LFV experts.
+      sv: "Vyer för tidsserier och för rum och tid utvecklades tillsammans med LFV:s experter."
   did_not_work:
   - point:
       en: No consistent correlations between weather and radar anomalies.
+      sv: "Inga konsekventa samband mellan väder och avvikelser i radarn."
     why:
       en: The data did not show the hypothesised relationship in the explored variables.
+      sv: "Data visade inte det antagna sambandet i de undersökta variablerna."
   recommendations:
   - en: Explore other variables and data sources before building predictive maintenance models.
+    sv: "Utforska andra variabler och datakällor innan modeller för prediktivt underhåll byggs."
 trl:
   start: 1
   end: 3
@@ -68,6 +80,7 @@ sdo_assessed:
   rationale:
     en: Data-driven, more cost-effective maintenance of CNS equipment is part of SDO 9.3 (efficiency measures for
       maintenance); VDM explored this for radar.
+    sv: "Datadrivet, mer kostnadseffektivt underhåll av CNS-utrustning ingår i SDO 9.3 (effektivare underhåll); VDM utforskade detta för radar."
 cp1: []
 development_priorities: []
 builds_on: []
@@ -82,6 +95,7 @@ review:
   status: needs-review
   questions:
   - en: SDO 9.3 is about ILS rationalisation and maintenance efficiency; is the link to radar maintenance close enough?
+    sv: "SDO 9.3 handlar om rationalisering av ILS och effektivare underhåll; är kopplingen till underhåll av radar tillräckligt nära?"
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4617
 - VDM final report (LFV, 2024)

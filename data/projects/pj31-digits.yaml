@@ -4,6 +4,7 @@ id: pj31-digits
 acronym: PJ31 DIGITS
 title:
   en: DIGITS – Initial Trajectory Information Sharing
+  sv: "DIGITS – inledande delning av trajektorieinformation (PJ31)"
 status: completed
 theme: trajectories
 period:
@@ -19,10 +20,12 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 very large demonstration of downlinked 4D trajectory data (ADS-C EPP, ATS-B2) from 91 commercial
       aircraft to ground ATM systems – the first certified airborne units supporting CP1/PCP AF6.
+    sv: "Mycket stor demonstration i SESAR 2020 av 4D-trajektoriedata (ADS-C EPP, ATS-B2) som skickades ned från 91 kommersiella flygplan till ATM-system på marken – de första certifierade luftburna enheterna till stöd för CP1/PCP AF6."
   long:
     en: DIGITS, coordinated by Airbus, demonstrated the ATM benefits of using aircraft-downlinked 4D trajectory
       data in ground systems under fully operational conditions. Airbus, Honeywell and Thales built the world's
@@ -30,53 +33,71 @@ description:
       2, in line with the Pilot Common Project AF6 (initial trajectory information sharing). Airlines – Air France,
       British Airways, easyJet, Iberia, Novair and Wizz Air – equipped 91 A320-family aircraft flying normal commercial
       schedules, while ANSPs, MUAC and EUROCONTROL connected ground systems in shadow mode or pre-operational use.
+    sv: "DIGITS, koordinerat av Airbus, demonstrerade nyttan för ATM av att använda 4D-trajektoriedata som skickas ned från luftfartygen i marksystemen under fullt operativa förhållanden. Airbus, Honeywell och Thales byggde världens första certifierade avionik som kan skicka ned data om utökad prognostiserad profil (EPP) via ADS-C enligt ATN Baseline 2, i linje med Pilot Common Projects AF6 (inledande delning av trajektorieinformation). Flygbolag – Air France, British Airways, easyJet, Iberia, Novair och Wizz Air – utrustade 91 flygplan i A320-familjen som flög normala reguljära tidtabeller, medan flygtrafiktjänstleverantörer, MUAC och EUROCONTROL kopplade upp marksystem i skuggdrift eller förproduktionsdrift."
 summary:
   short:
     en: DIGITS proved that certified aircraft can downlink their planned trajectories to ATC in daily operations,
       laying the ground for CP1 AF6 deployment and the TBO projects that followed. LFV was one of the COOPANS ANSPs
       controlling the DIGITS airspace.
+    sv: "DIGITS visade att certifierade luftfartyg kan skicka ned sina planerade trajektorier till flygtrafikledningen i daglig drift, vilket lade grunden för införandet av CP1 AF6 och de TBO-projekt som följde. LFV var en av de COOPANS-leverantörer som ledde trafiken i DIGITS-luftrummet."
   long:
     en: From 2019 to 2020, 91 forward- and retro-fitted aircraft flew normal commercial schedules with ATS-B2 avionics.
       DFS, ENAV and NATS connected shadow-mode systems via a DFS log-on server, EUROCONTROL connected gate-to-gate,
       and MUAC trained about 10% of its controllers to use the data in a pre-operational demonstration (TRL8). The
       data showed how downlinked EPP compares with flown trajectories, including flights to Stockholm-Arlanda, and
       fed the TBO solutions of 4D Skyways.
+    sv: "Från 2019 till 2020 flög 91 nybyggda och eftermonterade flygplan normala reguljära tidtabeller med ATS-B2-avionik. DFS, ENAV och NATS kopplade upp system i skuggdrift via en inloggningsserver hos DFS, EUROCONTROL kopplade upp från gate till gate, och MUAC utbildade omkring 10 % av sina flygledare att använda data i en förproduktionsdemonstration (TRL8). Data visade hur nedskickade EPP stämmer med flugna trajektorier, bland annat för flygningar till Stockholm-Arlanda, och matades in i TBO-lösningarna i 4D Skyways."
 lfv_role:
   en: |
     LFV participated as COOPANS/LFV (EU contribution approx. €67,000), with COOPANS represented in the project team. The demonstration report lists LFV among the five COOPANS ANSPs (LFV, Naviair, Austro Control, Croatia Control, IAA) in the operational stakeholder group "controlling DIGITS airspace". The public documents do not describe an LFV ground-system demonstration.
 
     As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
+  sv: |
+    LFV deltog som COOPANS/LFV (EU-bidrag ca 67 000 €), med COOPANS företrätt i projektgruppen. Demonstrationsrapporten anger LFV bland de fem COOPANS-leverantörerna (LFV, Naviair, Austro Control, Croatia Control, IAA) i den operativa intressentgruppen som "leder trafiken i DIGITS-luftrummet". De publika dokumenten beskriver ingen demonstration av marksystem hos LFV.
+
+    Som i det mesta av LFV:s SESAR-deltagande består LFV:s bidrag främst av operativ expertis – ATM-specialister som stöder konceptutvecklingen – och när valideringar ingår genomförs de oftast på LFV:s forskningscenter i Malmö. (Allmän beskrivning av LFV:s roll; projektspecifika uppgifter beskrivs inte i publika dokument.)
 conclusions:
   overall:
     en: DIGITS turned trajectory downlink from prototype to certified, in-service capability – a key step towards
       trajectory-based operations.
+    sv: "DIGITS gjorde nedlänkning av trajektorier till en certifierad förmåga i drift i stället för en prototyp – ett viktigt steg mot trajektoriebaserad drift."
   worked:
   - point:
       en: Certified ATS-B2 avionics were developed and flown on 91 commercial aircraft.
+      sv: "Certifierad ATS-B2-avionik togs fram och flögs i 91 kommersiella flygplan."
     why:
       en: Airbus, Honeywell and Thales built equipment to the released standards, and six airlines flew it on normal
         schedules, giving representative data.
+      sv: "Airbus, Honeywell och Thales byggde utrustning enligt de fastställda standarderna, och sex flygbolag flög den i normal trafik, vilket gav representativa data."
   - point:
       en: MUAC used downlinked trajectories in pre-operational service.
+      sv: "MUAC använde nedskickade trajektorier i förproduktionsdrift."
     why:
       en: Its SESAR 1 i4D platform was evolved to operational use, reaching TRL8.
+      sv: "Dess i4D-plattform från SESAR 1 vidareutvecklades till operativ användning och nådde TRL8."
   did_not_work:
   - point:
       en: Most ground systems ran only in shadow mode.
+      sv: "De flesta marksystem kördes bara i skuggdrift."
     why:
       en: Only MUAC used the data live, with about 10% of its controllers trained.
+      sv: "Bara MUAC använde data skarpt, med omkring 10 % av flygledarna utbildade."
   - point:
       en: No documented LFV ground demonstration.
+      sv: "Ingen dokumenterad demonstration på marken hos LFV."
     why:
       en: LFV took part via COOPANS as an ANSP in the DIGITS airspace; specific tasks are not described publicly.
+      sv: "LFV deltog via COOPANS som flygtrafiktjänstleverantör i DIGITS-luftrummet; konkreta uppgifter beskrivs inte publikt."
   recommendations:
   - en: Use downlinked EPP data in ground tools (conflict detection, trajectory prediction) – continued in 4D Skyways
       and ATC-TBO.
+    sv: "Använd nedskickade EPP-data i markverktyg (konfliktdetektering, trajektorieprognoser) – fortsatte i 4D Skyways och ATC-TBO."
 trl:
   start: 6
   end: 8
   note:
     en: Pre-operational demonstration (MUAC TRL8).
+    sv: "Förproduktionsdemonstration (MUAC TRL8)."
 flagships:
 - air-ground-integration
 - connected-automated-atm
@@ -85,6 +106,7 @@ sdo_assessed:
 - action: '5.1'
   rationale:
     en: Downlinked EPP data are the basis of the CD&R tools in SDO 5.1 (PJ.18-W2-53B).
+    sv: "Nedskickade EPP-data är grunden för CD&R-verktygen i SDO 5.1 (PJ.18-W2-53B)."
 cp1:
 - AF6
 development_priorities:
@@ -110,6 +132,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: LFV-specific tasks unknown; general LFV role added (operational ATM expertise).
+    sv: "LFV:s konkreta uppgifter är okända; en allmän beskrivning av LFV:s roll har lagts till (operativ ATM-expertis)."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

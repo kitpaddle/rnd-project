@@ -4,6 +4,7 @@ id: tma-kpis
 acronym: TMA KPIs
 title:
   en: Situation-adapted KPIs for the TMA
+  sv: "Situationsanpassade KPI:er för TMA"
 status: completed
 theme: programme-support
 period:
@@ -19,27 +20,33 @@ description:
   short:
     en: Key performance indicators for terminal airspace that compare actual operations with the best possible performance
       in the given situation – traffic, fleet, weather, environment, airspace and staffing constraints.
+    sv: "Nyckeltal för terminalområden som jämför den faktiska verksamheten med bästa möjliga prestanda i den givna situationen – trafik, flotta, väder, miljö, luftrums- och bemanningsbegränsningar."
   long:
     en: |
       Conventional KPIs compare performance with fixed targets. This project developed situation-adapted KPIs that give a
       benchmark of the best achievable performance in a given scenario (traffic demand, fleet mix, weather, environmental
       conditions, airspace restrictions, staffing limits, new technology), capturing the "moving target" to describe,
       measure and analyse real ATM performance realistically.
+    sv: "Konventionella nyckeltal jämför prestandan med fasta mål. Projektet tog fram situationsanpassade nyckeltal som ger en referens för bästa möjliga prestanda i ett givet scenario (trafikefterfrågan, flottans sammansättning, väder, miljövillkor, luftrumsbegränsningar, bemanningsbegränsningar, ny teknik), så att det \"rörliga målet\" kan fångas och den verkliga ATM-prestandan beskrivas, mätas och analyseras realistiskt."
 summary:
   short:
     en: The project worked on situation-adapted performance indicators for TMAs. No final report is published in the
       register.
+    sv: "Projektet arbetade med situationsanpassade prestandaindikatorer för TMA. Ingen slutrapport är publicerad i registret."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results. TMA performance analysis for
       Stockholm and Gothenburg was also part of Automation Programme II area B.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat. Analys av TMA-prestanda för Stockholm och Göteborg ingick också i Automationsprogrammet II område B."
 lfv_role:
   en: LFV leads the project.
+  sv: "LFV leder projektet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 3
@@ -56,9 +63,11 @@ related:
   note:
     en: PJ19-W2 managed performance and business cases across SESAR solutions; situation-adapted KPIs address how to
       measure such performance realistically.
+    sv: "PJ19-W2 styrde prestanda och affärsfall för SESAR-lösningarna; situationsanpassade KPI:er handlar om hur sådan prestanda kan mätas realistiskt."
 - project: automation-programme-2
   note:
     en: AP II area B evaluated and optimised TMA performance for Stockholm and Gothenburg.
+    sv: "AP II område B utvärderade och optimerade TMA-prestandan för Stockholm och Göteborg."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4385

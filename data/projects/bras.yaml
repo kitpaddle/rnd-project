@@ -4,6 +4,7 @@ id: bras
 acronym: BRAS
 title:
   en: BRAS – Basic Remote AFIS
+  sv: "BRAS – Basic Remote AFIS"
 status: completed
 theme: remote-virtual
 period:
@@ -22,6 +23,7 @@ description:
   short:
     en: New, cost-effective concept for remote aerodrome flight information service (AFIS) at small regional airports –
       cheaper camera solution, data transfer and a standard installation – validated with Hemavan Tärnaby as test site.
+    sv: "Nytt, kostnadseffektivt koncept för fjärrstyrd flygplatsinformationstjänst (AFIS) på små regionala flygplatser – billigare kameralösning, dataöverföring och en standardinstallation – validerat med Hemavan Tärnaby som testplats."
   long:
     en: |
       Small regional airports matter for regional infrastructure and preparedness but are very expensive to run for a few
@@ -33,11 +35,16 @@ description:
       be implemented at lower cost than remote ATC but where installation, operation and maintenance were still too
       expensive. Hemavan Tärnaby airport, in a mountain area with challenging weather and terrain, was the test site, with
       Storuman Municipality as airport owner.
+    sv: |
+      Små regionala flygplatser är viktiga för regional infrastruktur och beredskap men mycket dyra att driva för några få rörelser per dag, och kommuner och staten måste ge driftsbidrag. BRAS skulle ta fram tekniska system och arbetsmetoder för en flexiblare och mer kostnadseffektiv flygtrafiktjänst där, med kameratornet, dataöverföringen mellan flygplats och central och en standardinstallation för flera flygplatser som huvudområden.
+
+      Projektet tog avstamp i LFV:s och Saabs tidigare SESAR-arbete med fjärrstyrd AFIS (projekt LSD.02.05), vars resultat kunde införas till lägre kostnad än fjärrstyrd flygtrafikledning men där installation, drift och underhåll fortfarande var för dyra. Hemavan Tärnaby flygplats, i fjällmiljö med utmanande väder och terräng, var testplats, med Storumans kommun som flygplatsägare.
 summary:
   short:
     en: BRAS developed and operationally validated a camera solution for remote AFIS that would mean significant savings
       over today's remote tower technology, and validated concepts for centralising AFIS for several airports – which
       needs at least three connected airports to be economically competitive.
+    sv: "BRAS tog fram och validerade operativt en kameralösning för fjärrstyrd AFIS som skulle innebära stora besparingar jämfört med dagens fjärrtornsteknik, och validerade koncept för att centralisera AFIS för flera flygplatser – vilket kräver minst tre anslutna flygplatser för att vara ekonomiskt konkurrenskraftigt."
   long:
     en: |
       Activities, analyses, simulations and validations covered single (one operator, one airport) and multiple (one
@@ -46,36 +53,48 @@ summary:
       AFIS needs at least three connected airports to compete with airports running AFIS themselves, so an initiative from
       public or industrial actors is probably needed. The concept could also be used locally, for example when a tower
       building reaches the end of its life.
+    sv: "Aktiviteter, analyser, simuleringar och valideringar omfattade singeldrift (en operatör, en flygplats) och multipel drift (en operatör, flera flygplatser, upp till sex sekventiellt). Projektet fann inga regelmässiga hinder för konceptet och visade att de operativa behoven kan tillgodoses. Inledande kostnads–nyttoberäkningar tyder på att centraliserad AFIS behöver minst tre anslutna flygplatser för att konkurrera med att flygplatserna själva utför AFIS, så ett initiativ från offentliga eller industriella aktörer behövs troligen. Konceptet skulle också kunna användas lokalt, till exempel när en tornbyggnad har tjänat ut."
 lfv_role:
   en: LFV led the project, developed and validated the operational concepts with AFIS operators, and made the cost–benefit
     calculations; Saab/SDATS contributed the remote tower technology.
+  sv: "LFV ledde projektet, utvecklade och validerade de operativa koncepten med AFIS-operatörer och gjorde kostnads–nyttoberäkningarna; Saab/SDATS bidrog med fjärrtornstekniken."
 conclusions:
   overall:
     en: Remote AFIS can be made much cheaper with a basic camera solution; centralising it pays off only with several
       airports connected.
+    sv: "Fjärrstyrd AFIS kan bli mycket billigare med en enkel kameralösning; att centralisera tjänsten lönar sig bara med flera anslutna flygplatser."
   worked:
   - point:
       en: A cheaper camera solution was operationally validated.
+      sv: "En billigare kameralösning validerades operativt."
     why:
       en: The concept was designed for the minimum AFIS needs rather than full remote ATC.
+      sv: "Konceptet utformades för AFIS minimibehov i stället för full fjärrstyrd flygtrafikledning."
   - point:
       en: No regulatory obstacles were found.
+      sv: "Inga regelmässiga hinder hittades."
     why:
       en: The concept was analysed against current AFIS requirements from the start.
+      sv: "Konceptet analyserades mot gällande krav på AFIS från början."
   did_not_work:
   - point:
       en: Centralisation is not yet ready for implementation.
+      sv: "Centraliseringen är ännu inte redo att införas."
     why:
       en: Multiple sequential operation needs more validation on an implementation-near system, including non-nominal
         events, and at least three airports to be economic.
+      sv: "Multipel sekventiell drift behöver mer validering på ett system nära införande, inklusive icke-nominella händelser, och minst tre flygplatser för att bli ekonomisk."
   recommendations:
   - en: Test real hardware and run shadow operations in a real environment.
+    sv: "Testa verklig hårdvara och genomför skuggdrift i verklig miljö."
   - en: Study centralised and multiple sequential AFIS further before implementation.
+    sv: "Studera centraliserad och multipel sekventiell AFIS vidare före införande."
 trl:
   start: 4
   end: 5
   note:
     en: Concept validated in simulator environment; next step real hardware and shadow mode (assessed).
+    sv: "Konceptet validerat i simulatormiljö; nästa steg är verklig hårdvara och skuggdrift (bedömt)."
 flagships:
 - virtualisation-cyber
 - capacity-dynamic-airspace
@@ -85,6 +104,7 @@ sdo_assessed:
   rationale:
     en: BRAS studied one operator serving several small aerodromes from a centre, sequentially or simultaneously – the
       multiple remote tower operation of SDO 6.2, applied to AFIS.
+    sv: "BRAS studerade en operatör som betjänar flera små flygplatser från en central, sekventiellt eller samtidigt – den multipla fjärrtornsverksamheten i SDO 6.2, tillämpad på AFIS."
 cp1: []
 development_priorities: []
 builds_on:
@@ -92,14 +112,17 @@ builds_on:
   how:
     en: Continued the remote AFIS solution validated in SESAR 1, aiming to cut installation, operation and maintenance
       costs.
+    sv: "Fortsatte den lösning för fjärrstyrd AFIS som validerades i SESAR 1, med målet att sänka kostnaderna för installation, drift och underhåll."
 related:
 - project: pj05-remote-tower
   note:
     en: PJ05 took remote tower to multiple-airport and centre settings in SESAR 2020; BRAS applies the same idea to AFIS
       at Swedish regional airports.
+    sv: "PJ05 förde fjärrstyrt torn till miljöer med flera flygplatser och centraler i SESAR 2020; BRAS tillämpar samma idé på AFIS på svenska regionala flygplatser."
 - project: remote-baggage-screening
   note:
     en: Another remote airport function tested at Hemavan Tärnaby; the report sees synergies between them.
+    sv: "En annan fjärrstyrd flygplatsfunktion som testades på Hemavan Tärnaby; rapporten ser synergier mellan dem."
 documents:
 - title: Slutrapport BRAS (Basic Remote AFIS) (final report, Swedish)
   type: final-report

@@ -4,6 +4,7 @@ id: sec-airspace
 acronym: SEC-AIRSPACE
 title:
   en: SEC-AIRSPACE – Cyber security risk assessment in virtualised airspace scenarios
+  sv: "SEC-AIRSPACE – bedömning av cyberrisker i virtualiserade luftrumsscenarier"
 status: completed
 theme: infrastructure
 period:
@@ -18,53 +19,66 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: 'SESAR 3 exploratory research project on cybersecurity for future, virtualised ATM: updated risk assessment
       methods and people-analytics-based training, including training controllers to handle cyberattacks.'
+    sv: "Utforskande SESAR 3-projekt om cybersäkerhet för framtidens virtualiserade ATM: uppdaterade metoder för riskbedömning och utbildning baserad på personalanalys, bland annat utbildning av flygledare i att hantera cyberattacker."
   long:
     en: 'SEC-AIRSPACE developed two solutions: SOL-A, updating cybersecurity risk assessment methodologies for future
       aviation (e.g. virtualised services and remote towers), and SOL-B (0427), using people analytics to identify
       training needs, including an attack simulator to train air traffic controllers to recognise and respond to
       cyberattacks such as ADS-B spoofing.'
+    sv: "SEC-AIRSPACE utvecklade två lösningar: SOL-A, som uppdaterar metoderna för riskbedömning av cybersäkerhet för framtidens luftfart (t.ex. virtualiserade tjänster och fjärrstyrda torn), och SOL-B (0427), som använder personalanalys för att identifiera utbildningsbehov, bland annat med en attacksimulator för att utbilda flygledare i att känna igen och hantera cyberattacker som förfalskade ADS-B-data."
 summary:
   short:
     en: SEC-AIRSPACE brought cybersecurity risk assessment and cyber training for controllers to TRL1. The controller
       training validation was held at LFV – a pilot at Östgöta Kontrollcentral in Norrköping and the main exercise
       at Malmö ATCC.
+    sv: "SEC-AIRSPACE förde riskbedömning av cybersäkerhet och cyberutbildning för flygledare till TRL1. Valideringen av flygledarutbildningen hölls hos LFV – ett förtest på Östgöta Kontrollcentral i Norrköping och huvudövningen på ATCC Malmö."
   long:
     en: Four TRL1 exercises ran in late 2024 and early 2025. For controller cyber-training, a pilot study with four
       controllers at LFV Östgöta Kontrollcentral (Norrköping, October 2024) refined the set-up, and the main validation
       with eight controllers took place at LFV ATCC Malmö (February 2025) using an attack simulator; none of the
       participants had prior training on cyberattacks in ATM.
+    sv: "Fyra övningar på TRL1 genomfördes i slutet av 2024 och början av 2025. För cyberutbildningen av flygledare förfinade en förstudie med fyra flygledare på LFV:s Östgöta Kontrollcentral (Norrköping, oktober 2024) uppställningen, och huvudvalideringen med åtta flygledare genomfördes på LFV:s ATCC Malmö (februari 2025) med en attacksimulator; ingen av deltagarna hade tidigare utbildning om cyberattacker inom ATM."
 lfv_role:
   en: 'LFV was a partner (EU contribution approx. €63,000) and co-author of the exploratory research report. The
     **controller cyber-attack training validation was hosted by LFV**: a pilot study at **Östgöta Kontrollcentral,
     Norrköping** (22–23 October 2024, four controllers) and the main exercise at **ATCC Malmö** (3–7 February 2025,
     eight controllers), coordinated by Linköping University.'
+  sv: "LFV var partner (EU-bidrag ca 63 000 €) och medförfattare till rapporten om den utforskande forskningen. **Valideringen av flygledarnas utbildning i cyberattacker hölls hos LFV**: en förstudie på **Östgöta Kontrollcentral, Norrköping** (22–23 oktober 2024, fyra flygledare) och huvudövningen på **ATCC Malmö** (3–7 februari 2025, åtta flygledare), samordnade av Linköpings universitet."
 conclusions:
   overall:
     en: Controllers can be trained to handle cyberattacks with simulator-based exercises, and risk assessment methods
       must be updated for virtualised ATM – both at an early stage of maturity.
+    sv: "Flygledare kan utbildas i att hantera cyberattacker med simulatorbaserade övningar, och metoderna för riskbedömning måste uppdateras för virtualiserad ATM – båda i ett tidigt mognadsskede."
   worked:
   - point:
       en: The cyber-attack simulator training worked in an operational setting.
+      sv: "Utbildningen med cyberattacksimulator fungerade i en operativ miljö."
     why:
       en: Lessons from the Norrköping pilot (data loss, Wi-Fi, simulator commands) were fixed before the main Malmö
         exercise.
+      sv: "Lärdomar från förtestet i Norrköping (dataförlust, wifi, simulatorkommandon) åtgärdades före huvudövningen i Malmö."
   did_not_work:
   - point:
       en: Early maturity only (TRL1).
+      sv: "Bara tidig mognad (TRL1)."
     why:
       en: Results are exploratory; operational training programmes need further development.
+      sv: "Resultaten är utforskande; operativa utbildningsprogram behöver utvecklas vidare."
   recommendations:
   - en: Develop cyber-resilience training for controllers and update risk assessment for virtual centres and remote
       towers.
+    sv: "Utveckla utbildning i cyberresiliens för flygledare och uppdatera riskbedömningen för virtuella centraler och fjärrstyrda torn."
 trl:
   start: 1
   end: 1
   note:
     en: TRL0 → TRL1.
+    sv: "TRL0 → TRL1."
 flagships:
 - virtualisation-cyber
 sesar_solutions: []
@@ -73,6 +87,7 @@ sdo_assessed:
   rationale:
     en: SDO 9.2 covers secured surveillance able to detect threats; training controllers to recognise surveillance
       attacks such as ADS-B spoofing complements it.
+    sv: "SDO 9.2 omfattar skyddad övervakning som kan upptäcka hot; att utbilda flygledare i att känna igen attacker mot övervakningen, som förfalskade ADS-B-data, kompletterar den."
 cp1: []
 development_priorities:
 - IR-3-03
@@ -81,23 +96,29 @@ builds_on:
   how:
     en: Uses the SecRAM security catalogues and guidance maintained by PJ19's cyber-security team as the starting
       point for both solutions.
+    sv: "Använder SecRAM:s säkerhetskataloger och vägledning, som förvaltades av PJ19:s cybersäkerhetsgrupp, som utgångspunkt för båda lösningarna."
 - project: pj14-w2-i-cnss
   how:
     en: Open deliverables on SATCOM (Sol 107), LDACS (Sol 60), FCI (Sol 77) and multi-remote surveillance (Sol 84b)
       were used to detail the two use cases.
+    sv: "Öppna leveranser om SATCOM (lösn. 107), LDACS (lösn. 60), FCI (lösn. 77) och övervakning för multipla fjärrstyrda torn (lösn. 84b) användes för att detaljera de två användningsfallen."
 - project: pj05-w2-dtt
   how:
     en: Remote-tower deliverables were used to detail the 'virtualisation of air traffic services' use case; the
       plan notes LFV as a member of the PJ.05 consortium.
+    sv: "Leveranser om fjärrstyrda torn användes för att detaljera användningsfallet \"virtualisering av flygtrafiktjänster\"; planen anger LFV som medlem i PJ.05-konsortiet."
 - external: GAMMA
   how:
     en: FP7 project; its ATM security threat and vulnerability assessment was input to SOL-A.
+    sv: "FP7-projekt; dess bedömning av hot och sårbarheter för ATM-säkerhet var underlag till SOL-A."
 - external: HERMENEUT
   how:
     en: H2020 project on cascading cyber-attack effects and intangible assets; key results used as starting point.
+    sv: "H2020-projekt om kaskadeffekter av cyberattacker och immateriella tillgångar; de viktigaste resultaten användes som utgångspunkt."
 - external: DOGANA
   how:
     en: H2020 project on social-engineering mitigation; key results used as starting point for SOL-A.
+    sv: "H2020-projekt om att motverka social manipulation; de viktigaste resultaten användes som utgångspunkt för SOL-A."
 related: []
 documents:
 - title: Exploratory Research Report (ERR)

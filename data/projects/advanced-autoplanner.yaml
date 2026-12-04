@@ -4,6 +4,7 @@ id: advanced-autoplanner
 acronym: AAP
 title:
   en: Advanced Auto Planner – an AI assistant to air traffic controllers
+  sv: "Advanced Auto Planner – en AI-assistent för flygledare"
 status: completed
 theme: automation
 period:
@@ -21,6 +22,7 @@ description:
   short:
     en: Proof of concept of an AI model that autonomously handles one en-route sector in Swedish airspace – detecting
       conflicts and issuing heading, altitude and speed clearances in a simulator.
+    sv: "Konceptbevis för en AI-modell som självständigt hanterar en undervägssektor i svenskt luftrum – upptäcker konflikter och ger klareringar om kurs, höjd och fart i en simulator."
   long:
     en: |
       Advanced Auto Planner (AAP) asked whether artificial intelligence can help provide air traffic control. LFV and
@@ -29,11 +31,16 @@ description:
       without creating new ones, without overloading the radio frequency and with as few track miles as possible.
 
       The work followed a design-thinking method. The model ran against LFV's NARSIM air traffic control simulator.
+    sv: |
+      Advanced Auto Planner (AAP) undersökte om artificiell intelligens kan hjälpa till att utöva flygtrafikledning. LFV och IBM byggde en minsta fungerande produkt som i 4D (3D plus tid) identifierar varje luftfartyg när det kommer in i en svensk undervägssektor och leder det säkert till utpasseringspunkten enligt färdplanen – och löser konflikter utan att skapa nya, utan att överbelasta radiofrekvensen och med så kort flygsträcka som möjligt.
+
+      Arbetet följde en design thinking-metod. Modellen kördes mot LFV:s flygledningssimulator NARSIM.
 summary:
   short:
     en: The AI model resolved most conflicts safely and gave explainable clearances without overloading the frequency,
       but some separation losses occurred. The project recommended a time dimension, machine learning for ranking
       clearances, and a controller interface – which became Advanced Autoplanner 2.
+    sv: "AI-modellen löste de flesta konflikter säkert och gav förklarbara klareringar utan att överbelasta frekvensen, men vissa separationsunderskridanden inträffade. Projektet rekommenderade en tidsdimension, maskininlärning för att rangordna klareringar och ett gränssnitt för flygledare – vilket blev Advanced Autoplanner 2."
   long:
     en: |
       The model predicts future conflicts and searches a lattice of possible actions (altitude, heading, speed) under
@@ -45,42 +52,60 @@ summary:
       miles. The majority of conflicts were solved safely, but some separation losses were seen. The analysis traced them
       to a fixed climb rate in the trajectory prediction and to congestion and delay when the model searched for
       instructions or sent them to the simulator.
+    sv: |
+      Modellen förutser framtida konflikter och söker i ett gitter av möjliga åtgärder (höjd, kurs, fart) med tidiga begränsningar, så att den kan förklara både varför den ger en instruktion och varför den inte ger en annan (kontrafaktisk förklaring). Den hittar först säkra åtgärder och rangordnar dem sedan; i AAP var rangordningen en enkel viktning som experter hade bestämt.
+
+      I simuleringen hanterade modellen sektorn självständigt, utan att överbelasta frekvensen eller lägga till mycket flygsträcka. De flesta konflikter löstes säkert, men vissa separationsunderskridanden förekom. Analysen förklarade dem med en fast stighastighet i trajektorieprognosen och med köbildning och fördröjning när modellen sökte instruktioner eller skickade dem till simulatorn.
 lfv_role:
   en: LFV ran the project and provided the en-route sector, operational expertise and the NARSIM simulator; IBM
     supplied the AI model and the data-streaming platform.
+  sv: "LFV drev projektet och bidrog med undervägssektorn, operativ expertis och NARSIM-simulatorn; IBM levererade AI-modellen och plattformen för dataströmmar."
 conclusions:
   overall:
     en: AI can, in principle, plan clearances for an en-route sector and explain them, but trajectory prediction and
       real-time performance had to improve before controllers could use it.
+    sv: "AI kan i princip planera klareringar för en undervägssektor och förklara dem, men trajektorieprognosen och realtidsprestandan behövde förbättras innan flygledare kunde använda den."
   worked:
   - point:
       en: The model controlled a sector autonomously, without overloading the radio frequency or adding a large number
         of track miles.
+      sv: "Modellen styrde en sektor självständigt utan att överbelasta radiofrekvensen eller lägga till mycket flygsträcka."
     why:
       en: Actions were limited to configurable steps of heading, altitude and speed and ranked by a cost of change.
+      sv: "Åtgärderna begränsades till konfigurerbara steg i kurs, höjd och fart och rangordnades efter en kostnad för förändringen."
   - point:
       en: Clearances could be explained, including why an alternative was not chosen.
+      sv: "Klareringarna kunde förklaras, även varför ett alternativ inte valdes."
     why:
       en: The solver explored an explicit lattice of actions instead of a black-box model.
+      sv: "Lösaren undersökte ett explicit gitter av åtgärder i stället för en svart låda."
   did_not_work:
   - point:
       en: Some losses of separation occurred in the simulation runs.
+      sv: "Vissa separationsunderskridanden inträffade i simuleringarna."
     why:
       en: A fixed rate of climb was used in trajectory prediction, and congestion delayed the search for and sending
         of instructions.
+      sv: "En fast stighastighet användes i trajektorieprognosen, och köbildning fördröjde sökandet efter och utskicket av instruktioner."
   - point:
       en: The model only proposed clearances to execute immediately.
+      sv: "Modellen föreslog bara klareringar att utföra direkt."
     why:
       en: It had no time dimension, so it could not plan actions ahead.
+      sv: "Den saknade tidsdimension och kunde därför inte planera åtgärder framåt."
   recommendations:
   - en: Add a time dimension so the model can plan clearances for later execution.
+    sv: "Lägg till en tidsdimension så att modellen kan planera klareringar som utförs senare."
   - en: Use machine learning to rank safe actions, and add wind and restricted areas.
+    sv: "Använd maskininlärning för att rangordna säkra åtgärder, och lägg till vind och restriktionsområden."
   - en: Develop a controller interface and run human-in-the-loop simulations.
+    sv: "Utveckla ett gränssnitt för flygledare och genomför simuleringar med människan i loopen."
 trl:
   start: 2
   end: 3
   note:
     en: Proof of concept in a simulator (the follow-on project describes its starting point as TRL 3).
+    sv: "Konceptbevis i simulator (uppföljningsprojektet anger TRL 3 som utgångsläge)."
 flagships:
 - ai
 - connected-automated-atm
@@ -94,6 +119,7 @@ related:
   note:
     en: Both studied AI conflict resolution for en-route controllers with LFV's simulator at Malmö – AAP as a national
       proof of concept (2020), MAHALO as SESAR exploratory research on trust and acceptance (Swedish simulations 2022).
+    sv: "Båda studerade AI-stödd konfliktlösning för flygledare i underväg med LFV:s simulator i Malmö – AAP som nationellt konceptbevis (2020), MAHALO som utforskande SESAR-forskning om förtroende och acceptans (svenska simuleringar 2022)."
 documents:
 - title: Advanced Autoplanner – final report
   type: final-report
@@ -104,6 +130,7 @@ review:
   status: needs-review
   questions:
   - en: Is the related link to MAHALO right, or did the two projects share more (people, code, scenarios)?
+    sv: "Stämmer kopplingen till MAHALO, eller delade projekten mer (personer, kod, scenarier)?"
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4560
 - Advanced Autoplanner – final report (LFV, 2021)

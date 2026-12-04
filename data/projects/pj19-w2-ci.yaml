@@ -4,6 +4,7 @@ id: pj19-w2-ci
 acronym: PJ19-W2 CI
 title:
   en: Content Integration, Performance Management and Business Case Development
+  sv: "Innehållsintegrering, prestandastyrning och utveckling av affärsfall (PJ19-W2)"
 status: completed
 theme: programme-support
 period:
@@ -19,54 +20,70 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR 2020 Wave 2 transversal project integrating the programme's content – Operational Concept Document,
       architecture, service roadmap – and managing performance and business cases across all Wave 2 solutions.
+    sv: "Tvärgående projekt i SESAR 2020 Wave 2 som integrerade programmets innehåll – operativt konceptdokument, arkitektur, tjänstefärdplan – och styrde prestanda och affärsfall för alla lösningar i Wave 2."
   long:
     en: |
       PJ19-W2, led by EUROCONTROL, continued PJ19 and added performance management and business case development.
       Its yearly outputs included the **Operational Concept Document (OCD)**, the **Architecture Description
       Document** and EATMA guidance, the **service roadmap**, the eATM portal, **validation targets for Wave 2**, a
       **performance assessment and gap analysis**, and a performance framework companion document for U-space.
+    sv: "PJ19-W2, lett av EUROCONTROL, fortsatte PJ19 och lade till prestandastyrning och utveckling av affärsfall. Bland de årliga leveranserna fanns **det operativa konceptdokumentet (OCD)**, **arkitekturbeskrivningen** och vägledning för EATMA, **tjänstefärdplanen**, eATM-portalen, **valideringsmål för Wave 2**, en **prestandabedömning och gapanalys** och ett kompletterande dokument till prestandaramverket för U-space."
 summary:
   short:
     en: PJ19-W2 provided the operational concept, architecture and performance reference for SESAR 2020 Wave 2 and
       analysed the gap between expected and achieved performance. LFV/COOPANS co-authored the Operational Concept
       Document 2020.
+    sv: "PJ19-W2 gav det operativa konceptet, arkitekturen och prestandareferensen för SESAR 2020 Wave 2 och analyserade gapet mellan förväntad och uppnådd prestanda. LFV/COOPANS var medförfattare till det operativa konceptdokumentet 2020."
   long:
     en: |
       Between 2020 and 2023 the project kept the operational concept and architecture aligned with the solutions
       being validated, defined Wave 2 validation targets and produced a final performance assessment and gap
       analysis of how far SESAR solutions contribute to the Master Plan's performance ambitions – input to the
       European ATM Master Plan 2025.
+    sv: "Mellan 2020 och 2023 höll projektet det operativa konceptet och arkitekturen i linje med de lösningar som validerades, definierade valideringsmål för Wave 2 och tog fram en slutlig prestandabedömning och gapanalys av hur mycket SESAR-lösningarna bidrar till masterplanens prestandaambitioner – underlag till den europeiska ATM-masterplanen 2025."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €63,000) as LFV/COOPANS, co-author and co-owner of the **Operational
     Concept Document (OCD) 2020** and contributor to the yearly architecture, service roadmap and portal material.
 
     According to LFV's Wave 2 report to Trafikverket, LFV also **led work package P02.04 – Concept of Operations**, contributed to the analysis of change requests for the EATMA dataset updates DS21–DS23, and took part in maturity gate reviews of SESAR solutions.
+  sv: |
+    LFV var partner (EU-bidrag ca 63 000 €) som LFV/COOPANS, medförfattare och medägare till **det operativa konceptdokumentet (OCD) 2020** och bidrog till det årliga materialet om arkitektur, tjänstefärdplan och portal.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket **ledde LFV också arbetspaket P02.04 – operativt koncept**, bidrog till analysen av ändringsförslag för uppdateringarna DS21–DS23 av EATMA-datamängden och deltog i mognadsgranskningar av SESAR-lösningar.
 conclusions:
   overall:
     en: PJ19-W2 kept Wave 2 coherent and measurable, and its performance gap analysis fed the Master Plan 2025.
       As a transversal project it produced reference and assessment material rather than validated solutions.
+    sv: "PJ19-W2 höll ihop Wave 2 och gjorde den mätbar, och dess gapanalys av prestanda matades in i masterplanen 2025. Som tvärgående projekt tog det fram referens- och bedömningsmaterial snarare än validerade lösningar."
   worked:
   - point:
       en: A common operational concept and performance yardstick for Wave 2.
+      sv: "Ett gemensamt operativt koncept och en gemensam måttstock för prestanda i Wave 2."
     why:
       en: Yearly OCD, architecture and validation targets gave all solution projects a shared reference.
+      sv: "Årliga OCD, arkitektur och valideringsmål gav alla lösningsprojekt en gemensam referens."
   did_not_work:
   - point:
       en: No operational solutions of its own.
+      sv: "Inga egna operativa lösningar."
     why:
       en: Its benefits materialise through the projects and plans that use its material.
+      sv: "Nyttan uppstår genom de projekt och planer som använder materialet."
   recommendations:
   - en: Use the performance gap analysis to steer SESAR 3 research priorities (reflected in the Master Plan 2025).
+    sv: "Använd gapanalysen av prestanda för att styra forskningsprioriteringarna i SESAR 3 (återspeglas i masterplanen 2025)."
 trl:
   start: 1
   end: 1
   note:
     en: Transversal project – no solution maturity of its own.
+    sv: "Tvärgående projekt – ingen egen lösningsmognad."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -78,6 +95,7 @@ builds_on:
 - project: pj19-ci
   how:
     en: Continues PJ19's content integration (CONOPS → Operational Concept Document, architecture, performance framework).
+    sv: "Fortsätter PJ19:s innehållsintegrering (CONOPS → operativt konceptdokument, arkitektur, prestandaramverk)."
 related: []
 documents:
 - title: Operational Concept Document (OCD) 2020

@@ -4,6 +4,7 @@ id: paam
 acronym: PAAM
 title:
   en: PAAM – impact of Advanced Air Mobility
+  sv: "PAAM – påverkan från avancerad luftmobilitet"
 status: completed
 theme: new-users
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Study of the impact of future drone and advanced air mobility services – as described in the CORUS-XUAM concept –
       on society, from emergency services and healthcare to mapping, inspection and passenger transport.
+    sv: "Studie av hur framtida drönartjänster och tjänster med avancerad luftmobilitet – som de beskrivs i CORUS-XUAM-konceptet – påverkar samhället, från blåljusverksamhet och sjukvård till kartering, inspektion och persontransport."
   long:
     en: |
       Future drone services based on new technology and high automation are meant to use airspace efficiently and share
@@ -26,24 +28,30 @@ description:
       mapping and inspection of power lines, forests and roads, and passenger transport, improve access to services in
       cities, rural and sparsely populated areas, and, if done right, reduce environmental impact by replacing some road
       transport.
+    sv: "Framtida drönartjänster baserade på ny teknik och hög automation ska använda luftrummet effektivt och dela information bättre, som det beskrivs i projektet CORUS-XUAM. De skulle kunna användas för blåljusverksamhet och sjukvård, kartering och inspektion av kraftledningar, skog och vägar och för persontransporter, öka tillgången till service i städer, landsbygd och glesbygd och, om det görs rätt, minska miljöpåverkan genom att ersätta en del vägtransporter."
 summary:
   short:
     en: PAAM studied the societal impact of advanced air mobility services. No final report is published yet.
+    sv: "PAAM studerade samhällspåverkan från tjänster med avancerad luftmobilitet. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV leads the project.
+  sv: "LFV leder projektet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 2
   note:
     en: Impact study (assessed).
+    sv: "Konsekvensstudie (bedömt)."
 flagships:
 - u-space-uam
 - multimodality-passenger
@@ -56,10 +64,12 @@ builds_on:
   how:
     en: Takes the drone and urban air mobility services described in CORUS-XUAM's concept of operations as its starting
       point for studying their impact in Sweden.
+    sv: "Tar de drönar- och UAM-tjänster som beskrivs i CORUS-XUAM:s koncept som utgångspunkt för att studera deras påverkan i Sverige."
 related:
 - project: art
   note:
     en: Parallel LFV project on regional AAM services.
+    sv: "Parallellt LFV-projekt om regionala AAM-tjänster."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5181

@@ -4,6 +4,7 @@ id: pj02-earth
 acronym: PJ02 EARTH
 title:
   en: Increased Runway and Airport Throughput
+  sv: "Ökad kapacitet på banor och flygplatser (PJ02 EARTH)"
 status: completed
 theme: airport
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project on increasing runway and airport throughput – optimised wake separations, runway
       sequencing, new approach procedures and better access to secondary airports – without new runways and while
       preserving safety and the environment.
+    sv: "SESAR 2020 Wave 1-projekt om att öka kapaciteten på banor och flygplatser – optimerad virvelseparation, banssekvensering, nya inflygningsprocedurer och bättre tillgång till sekundära flygplatser – utan nya banor och med bibehållen säkerhet och miljöhänsyn."
   long:
     en: |
       More than twenty European airports were expected to operate at 80% or more of capacity for many hours a
@@ -39,11 +42,20 @@ description:
         Sequence Function (IRSF) combining arrival and departure management, its integration with a runway
         manager (RMAN), and runway occupancy time optimisation;
       - **PJ02-11 – enhanced terminal area for efficient curved operations** using GNSS and RF legs.
+    sv: |
+      Mer än tjugo europeiska flygplatser väntades till 2035 drivas på 80 % eller mer av sin kapacitet många timmar om dagen, samtidigt som nya banor ofta är omöjliga att bygga. EARTH, lett av EUROCONTROL med mer än femtio partner, behandlade separationer och procedurer för att öka kapaciteten på banor och flygplatser, med hänsyn till virvelturbulens, väder, miljö och buller. Bland lösningarna fanns:
+
+      - **PJ02-01/03 – optimering av virvelseparation** och minimiseparationer baserade på övervakningsprestanda;
+      - **PJ02-02/05 – förbättrade ankomstprocedurer** och oberoende helikopteroperationer;
+      - **PJ02-06 – tillgång till sekundära flygplatser** i dålig sikt;
+      - **PJ02-08 – trafikoptimering på flygplatser med en eller flera banor:** en integrerad banssekvenseringsfunktion (IRSF) som kombinerar ankomst- och avgångsplanering, dess integrering med en banhanterare (RMAN) och optimering av beläggningstiden på banan;
+      - **PJ02-11 – förbättrat terminalområde för effektiva kurvade operationer** med GNSS och RF-segment.
 summary:
   short:
     en: EARTH matured several runway throughput solutions to V3. LFV/COOPANS led Solution PJ02-08, whose Integrated
       Runway Sequence Function was validated at Stockholm-Arlanda and showed a 5.1% capacity gain, reaching V3 and
       readiness for industrialisation.
+    sv: "EARTH mognade flera lösningar för bankapacitet till V3. LFV/COOPANS ledde lösning PJ02-08, vars integrerade banssekvenseringsfunktion validerades för Stockholm-Arlanda och visade 5,1 % ökad kapacitet, nådde V3 och bedömdes redo för industrialisering."
   long:
     en: |
       PJ02-08's integrated arrival–departure sequencing reached V3 both for single-runway and multiple-runway
@@ -56,6 +68,10 @@ summary:
       In PJ02-11, where LFV-COOPANS was a point of contact, a V1 validation of curved GNSS approaches with a
       smooth baro-to-GNSS vertical transition showed lower pilot workload, better situational awareness and
       improved safety.
+    sv: |
+      PJ02-08:s integrerade sekvensering av ankomster och avgångar nådde V3 både för flygplatser med en bana och med flera banor. I LFV-COOPANS realtidssimulering av Stockholm-Arlanda med oberoende parallella banor ökade kapaciteten med 5,1 % till omkring 90 flygningar per timme – över valideringsmålet – med positiv återkoppling från flygledarna. Integrering med en banhanterare (RMAN) visades vara genomförbar med en stabil sekvens, och karakteriseringen av beläggningstid på banan (ROCAT) nådde V3; dynamisk prognos av beläggningstid för medelstora flygplatser gjorde det inte. Arlanda-arbetet fortsatte som en skarp skuggdriftsdemonstration i VLD3-W2 SORT.
+
+      I PJ02-11, där LFV-COOPANS var kontaktpunkt, visade en V1-validering av kurvade GNSS-inflygningar med en mjuk övergång från barometrisk till GNSS-baserad vertikal vägledning lägre arbetsbelastning för piloterna, bättre lägesuppfattning och förbättrad säkerhet.
 lfv_role:
   en: |
     LFV was a partner with one of its largest EU contributions (approx. €1.75 million), as LFV-COOPANS.
@@ -67,50 +83,72 @@ lfv_role:
       punctuality, human performance and safety. LFV-COOPANS also ran Arlanda simulations in the V2 phase.
     - **Point of contact for PJ02-11** (curved GNSS approaches) and co-author of its V1 documents, alongside
       Swedavia and Avinor.
+  sv: |
+    LFV var partner med ett av sina största EU-bidrag (ca 1,75 miljoner €), som LFV-COOPANS.
+
+    - **Lösningsansvarig för PJ02-08** (trafikoptimering på flygplatser med en eller flera banor).
+    - **Realtidssimulering på V3-nivå av Stockholm-Arlanda (EXE.02-08.V3.002)**, samordnad och planerad av LFV-COOPANS med SINTEF (NATMIG) och Thales: en integrerad banssekvenseringsfunktion på två parallella banor i blandad drift för torn och inflygning, med bedömning av kapacitet, miljö, förutsägbarhet och punktlighet, mänsklig prestation och säkerhet. LFV-COOPANS genomförde även simuleringar för Arlanda i V2-fasen.
+    - **Kontaktpunkt för PJ02-11** (kurvade GNSS-inflygningar) och medförfattare till dess V1-dokument, tillsammans med Swedavia och Avinor.
 conclusions:
   overall:
     en: Integrating arrival and departure sequencing is mature and brings real capacity, efficiency and human-performance
       benefits at busy airports such as Arlanda – but benefits for all performance areas cannot be obtained at once,
       and each airport must choose its trade-offs.
+    sv: "Integrerad sekvensering av ankomster och avgångar är mogen och ger verklig nytta för kapacitet, effektivitet och mänsklig prestation på trafikerade flygplatser som Arlanda – men nytta för alla prestandaområden kan inte uppnås samtidigt, och varje flygplats måste välja sina avvägningar."
   worked:
   - point:
       en: The Integrated Runway Sequence Function reached V3 and was judged ready for industrialisation.
+      sv: "Den integrerade banssekvenseringsfunktionen nådde V3 och bedömdes redo för industrialisering."
     why:
       en: Fast- and real-time validations at several airports showed positive results for all performance areas
         and positive controller feedback, in nominal and non-nominal situations including failure modes.
+      sv: "Valideringar snabbare än realtid och i realtid på flera flygplatser visade positiva resultat för alla prestandaområden och positiv återkoppling från flygledarna, i nominella och icke-nominella situationer inklusive fellägen."
   - point:
       en: Arlanda capacity increased by 5.1% to about 90 flights per hour.
+      sv: "Arlandas kapacitet ökade med 5,1 % till omkring 90 flygningar per timme."
     why:
       en: Optimising the combined arrival–departure sequence on independent parallel runways exceeded the validation
         target in LFV-COOPANS's simulation.
+      sv: "Optimeringen av den kombinerade ankomst- och avgångssekvensen på oberoende parallella banor överträffade valideringsmålet i LFV-COOPANS simulering."
   - point:
       en: Controllers' situational awareness improved and workload and stress fell.
+      sv: "Flygledarnas lägesuppfattning förbättrades och arbetsbelastning och stress minskade."
     why:
       en: A shared, accurate integrated sequence gave the team a common plan.
+      sv: "En gemensam, exakt integrerad sekvens gav teamet en gemensam plan."
   did_not_work:
   - point:
       en: Benefits for all performance areas cannot be achieved simultaneously.
+      sv: "Nytta för alla prestandaområden kan inte uppnås samtidigt."
     why:
       en: Building the integrated sequence always involves trade-offs – e.g. capacity versus punctuality or environment
         – so one area must be prioritised.
+      sv: "Att bygga den integrerade sekvensen innebär alltid avvägningar – t.ex. kapacitet mot punktlighet eller miljö – så ett område måste prioriteras."
   - point:
       en: Dynamic runway-occupancy-time prediction for medium airports did not reach V3.
+      sv: "Dynamisk prognos av beläggningstid på banan för medelstora flygplatser nådde inte V3."
     why:
       en: The concept (AO-0338) did not meet the V3 criteria in the validation.
+      sv: "Konceptet (AO-0338) uppfyllde inte kriterierna för V3 i valideringen."
   - point:
       en: One planned real-time simulation (ENAV, Rome) was cancelled.
+      sv: "En planerad realtidssimulering (ENAV, Rom) ställdes in."
     why:
       en: Results for that environment had to rely on fast-time simulation instead.
+      sv: "Resultaten för den miljön fick i stället bygga på snabbare-än-realtidssimulering."
   recommendations:
   - en: Move the Integrated Runway Sequence Function to industrialisation and demonstrate it with live traffic (done
       at Arlanda in VLD3-W2 SORT).
+    sv: "För den integrerade banssekvenseringsfunktionen till industrialisering och demonstrera den med skarp trafik (gjort på Arlanda i VLD3-W2 SORT)."
   - en: For curved GNSS approaches, investigate impact on ATC (separation, mixed fleets), costs/benefits and airspace
       design in V2.
+    sv: "För kurvade GNSS-inflygningar: undersök i V2 påverkan på flygtrafikledningen (separation, blandade flottor), kostnader/nytta och luftrumsutformning."
 trl:
   start: 2
   end: 6
   note:
     en: PJ02-08-01/02 V2 → V3; PJ02-11 to V1.
+    sv: "PJ02-08-01/02 V2 → V3; PJ02-11 till V1."
 flagships:
 - connected-automated-atm
 - green-deal
@@ -134,11 +172,13 @@ sdo_assessed:
     en: SDO 2.6 covers new capabilities to increase runway capacity on arrivals and departures. PJ02-08's integrated
       arrival–departure sequencing increased Arlanda runway capacity by 5.1% in simulation; the related PJ.02-08-03
       (ROT-based throughput) is listed under 2.6.
+    sv: "SDO 2.6 omfattar nya förmågor för att öka banornas kapacitet för ankomster och avgångar. PJ02-08:s integrerade sekvensering av ankomster och avgångar ökade Arlandas bankapacitet med 5,1 % i simulering; den närliggande PJ.02-08-03 (kapacitet baserad på beläggningstid) finns under 2.6."
 - action: '2.5'
   solution: PJ.02-11
   rationale:
     en: SDO 2.5 covers optimised descent and advanced approach procedures to reduce environmental impact; PJ02-11's
       curved GNSS approaches with continuous descent continued as PJ.02-W2-14.x solutions listed under 2.5.
+    sv: "SDO 2.5 omfattar optimerade inflygningar och avancerade inflygningsprocedurer för att minska miljöpåverkan; PJ02-11:s kurvade GNSS-inflygningar med kontinuerlig sjunkning fortsatte som lösningarna PJ.02-W2-14.x under 2.5."
 cp1:
 - AF1
 - AF2

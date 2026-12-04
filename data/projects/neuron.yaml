@@ -5,6 +5,7 @@ id: neuron
 acronym: NEURON
 title:
   en: NEURON – New Airport Operational Service Network
+  sv: "NEURON – nytt nätverk av operativa flygplatstjänster"
 status: ongoing
 theme: airport
 period:
@@ -18,22 +19,27 @@ description:
   short:
     en: 'SESAR 3 industrial research project (2026–2029) on a next-generation airport platform: sustainable taxiing,
       low-cost surface surveillance, AI for digital towers and holistic airport DCB.'
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) om nästa generations flygplatsplattform: hållbar taxning, billig övervakning av markrörelser, AI för digitala torn och samlad DCB för flygplatsen."
   long:
     en: 'NEURON, coordinated by Indra with 29 partners, develops four solutions up to TRL6: sustainable taxiing
       with a tug fleet manager and dynamic taxi tool; a modular, cloud-ready Surface Movement Awareness System for
       small and medium airports; AI-enabled visual intelligence for digital and remote towers (tracking, weather
       detection, aerodrome safety monitoring); and an advanced Airport Operations Plan with landside/airside DCB,
       AOP–NOP integration and AI predictors.'
+    sv: "NEURON, koordinerat av Indra med 29 partner, utvecklar fyra lösningar upp till TRL6: hållbar taxning med flotthantering av bogserfordon och ett dynamiskt taxningsverktyg; ett modulärt, molnklart system för medvetenhet om markrörelser för små och medelstora flygplatser; AI-baserad visuell intelligens för digitala och fjärrstyrda torn (spårning, väderdetektering, övervakning av flygplatssäkerheten); och en avancerad operativ flygplatsplan med DCB för landsida och luftsida, integrering mellan AOP och NOP och AI-baserade prognoser."
 summary:
   short:
     en: Ongoing airport-platform project including AI for remote and digital towers. LFV is a partner; no public
       results yet.
+    sv: "Pågående projekt om flygplatsplattformen, bland annat AI för fjärrstyrda och digitala torn. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-06 and runs until 2029-05. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i juni 2026 och pågår till maj 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €320,599). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 320 599 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -41,6 +47,7 @@ trl:
   end: 6
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - connected-automated-atm
 - ai
@@ -50,6 +57,7 @@ sdo_assessed:
 - action: '2.3'
   rationale:
     en: Sustainable taxiing and environmental airport management are covered by SDO 2.3.
+    sv: "Hållbar taxning och miljöstyrning på flygplatser omfattas av SDO 2.3."
 cp1: []
 development_priorities:
 - IR-4-01
@@ -59,6 +67,7 @@ builds_on:
 - project: pj05-w2-dtt
   how:
     en: AI visual intelligence for digital towers builds on the remote tower line where LFV has been active.
+    sv: "AI-baserad visuell intelligens för digitala torn bygger på den linje av fjärrstyrda torn där LFV har varit aktivt."
 related: []
 documents: []
 sources:

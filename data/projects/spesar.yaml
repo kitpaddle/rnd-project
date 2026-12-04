@@ -5,6 +5,7 @@ id: spesar
 acronym: SPESAR
 title:
   en: SPESAR – Space-based Precision and Exact Surveillance with Multilateration as a Service
+  sv: "SPESAR – rymdbaserad exakt övervakning med multilateration som tjänst"
 status: ongoing
 theme: infrastructure
 period:
@@ -18,22 +19,27 @@ description:
   short:
     en: SESAR 3 industrial research project (2026–2029) developing a space-based multilateration (MLAT) surveillance
       service, resilient to GNSS jamming and spoofing, integrated with ground surveillance.
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) som utvecklar en rymdbaserad övervakningstjänst med multilateration (MLAT), motståndskraftig mot störning och förfalskning av GNSS, integrerad med markbaserad övervakning."
   long:
     en: SPESAR, led by Thales and building on the ESA EURIALO project, aims to deliver by 2030–2040 a global, space-based
       MLAT surveillance service certified for ATC separation and highly resilient to GNSS jamming and spoofing.
       It develops a new SESAR solution, Integrated Space & Ground Surveillance, with a Space-MLAT service and an
       integrated surveillance service, validated end-to-end in multiple environments, with a cost-benefit analysis
       and certification roadmap. A panel of 11 ANSPs from Europe and Asia consolidates operational needs.
+    sv: "SPESAR, lett av Thales och baserat på ESA-projektet EURIALO, ska till 2030–2040 leverera en global, rymdbaserad MLAT-övervakningstjänst som är certifierad för separation inom flygtrafikledningen och mycket motståndskraftig mot störning och förfalskning av GNSS. Projektet utvecklar en ny SESAR-lösning, integrerad övervakning från rymd och mark, med en tjänst för rymdbaserad MLAT och en integrerad övervakningstjänst, validerad hela vägen i flera miljöer, med kostnads–nyttoanalys och färdplan för certifiering. En panel med 11 flygtrafiktjänstleverantörer från Europa och Asien konsoliderar de operativa behoven."
 summary:
   short:
     en: Ongoing research on satellite-based surveillance as a service. LFV is one of the ANSPs involved; no public
       results yet.
+    sv: "Pågående forskning om satellitbaserad övervakning som tjänst. LFV är en av de medverkande flygtrafiktjänstleverantörerna; inga publika resultat än."
   long:
     en: The project started in 2026-06 and runs until 2029-05. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i juni 2026 och pågår till maj 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €413,137). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 413 137 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -41,6 +47,7 @@ trl:
   end: 6
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - connected-automated-atm
 - civil-military
@@ -50,6 +57,7 @@ sdo_assessed:
   rationale:
     en: Space-based multilateration directly targets SDO 9.4 (optimise surveillance leveraging terrestrial and space-based
       information).
+    sv: "Rymdbaserad multilateration riktar sig direkt mot SDO 9.4 (optimera övervakningen genom att utnyttja markbaserad och rymdbaserad information)."
 cp1: []
 development_priorities:
 - IR-3-09
@@ -59,6 +67,7 @@ builds_on:
   how:
     en: SPESAR leverages the outcomes of the ESA space-based surveillance project EURIALO, run by the same core
       partners.
+    sv: "SPESAR utnyttjar resultaten från ESA:s projekt för rymdbaserad övervakning EURIALO, som drevs av samma kärnpartner."
 related: []
 documents: []
 sources:

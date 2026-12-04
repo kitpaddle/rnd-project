@@ -4,6 +4,7 @@ id: deepflow
 acronym: DeepFlow
 title:
   en: DeepFlow – Dynamic Air Traffic Flow Configuration for Flow-Centric Airspace Management
+  sv: "DeepFlow – dynamisk konfiguration av trafikflöden för flödescentrerad luftrumshantering"
 status: ongoing
 theme: network
 period:
@@ -18,50 +19,66 @@ funding:
   fudinfo_id: '5502'
   note:
     en: 'Trafikverket co-funds LFV''s work in the SESAR 3 exploratory research project DEEPFLOW.'
+    sv: "Trafikverket samfinansierar LFV:s arbete i det utforskande SESAR 3-projektet DEEPFLOW."
 description:
   short:
     en: SESAR 3 exploratory research project shifting flow and capacity management from sector hotspots to cross-border
       traffic flows, with flow detection, monitoring, prediction and dynamic reconfiguration.
+    sv: "Utforskande SESAR 3-projekt som flyttar flödes- och kapacitetsplaneringen från överbelastade sektorer till gränsöverskridande trafikflöden, med detektering, övervakning, prognos och dynamisk omkonfigurering av flöden."
   long:
     en: DeepFlow, coordinated by CRIDA, develops modules to extract major traffic flows, monitor and predict their
       evolution, and configure airspace and regulations around flows rather than geographic sectors, giving the
       Network Manager and local traffic managers network-wide "flow objects" and an HMI using ground delay and dynamic
       rerouting.
+    sv: "DeepFlow, koordinerat av CRIDA, utvecklar moduler som identifierar de stora trafikflödena, övervakar och förutser hur de utvecklas och konfigurerar luftrum och regleringar kring flöden i stället för geografiska sektorer, vilket ger nätverksförvaltaren och de lokala flödesplanerarna nätverksövergripande \"flödesobjekt\" och ett gränssnitt med markfördröjning och dynamisk omdirigering."
 summary:
   short:
     en: DeepFlow reached TRL1 for flow-centric flow management in a South-West European validation. LFV is a partner;
       its specific tasks are not described in the public documents.
+    sv: "DeepFlow nådde TRL1 för flödescentrerad flödesplanering i en validering i sydvästra Europa. LFV är partner; dess konkreta uppgifter beskrivs inte i de publika dokumenten."
   long:
     en: A human-in-the-loop laboratory simulation with Network Manager and local traffic manager participants for
       Madrid, Bordeaux and Paris ACCs, combined with fast-time comparison against current hotspot-based practice
       on summer 2023 traffic, confirmed the operational feasibility of the concept at TRL1. The project runs until
       February 2027.
+    sv: "En laboratoriesimulering med människan i loopen, med deltagare från nätverksförvaltaren och lokala flödesplanerare för ACC Madrid, Bordeaux och Paris, kombinerad med snabbare-än-realtidsjämförelse mot dagens praxis med överbelastade sektorer på trafik från sommaren 2023, bekräftade att konceptet är operativt genomförbart på TRL1. Projektet pågår till februari 2027."
 lfv_role:
   en: |
     LFV is a partner (EU contribution approx. €107,000). The public documents do not describe LFV-specific tasks; the validation focused on South-West European airspace.
 
     As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
+  sv: |
+    LFV är partner (EU-bidrag ca 107 000 €). De publika dokumenten beskriver inga uppgifter specifikt för LFV; valideringen gällde luftrum i sydvästra Europa.
+
+    Som i det mesta av LFV:s SESAR-deltagande består LFV:s bidrag främst av operativ expertis – ATM-specialister som stöder konceptutvecklingen – och när valideringar ingår genomförs de oftast på LFV:s forskningscenter i Malmö. (Allmän beskrivning av LFV:s roll; projektspecifika uppgifter beskrivs inte i publika dokument.)
 conclusions:
   overall:
     en: Early evidence suggests flow-centric management is feasible; the project is still running.
+    sv: "Tidiga resultat tyder på att flödescentrerad hantering är genomförbar; projektet pågår fortfarande."
   worked:
   - point:
       en: Flow-centric management was operationally feasible at TRL1.
+      sv: "Flödescentrerad hantering var operativt genomförbar på TRL1."
     why:
       en: Operators could detect, monitor and regulate flows in the prototype, and fast-time results supported network-wide
         effects.
+      sv: "Operatörerna kunde upptäcka, övervaka och reglera flöden i prototypen, och resultaten från snabbare-än-realtidssimuleringen stödde effekter i hela nätverket."
   did_not_work:
   - point:
       en: No documented LFV contribution yet.
+      sv: "Inget dokumenterat bidrag från LFV än."
     why:
       en: The validation scope was South-West Europe.
+      sv: "Valideringen gällde sydvästra Europa."
   recommendations:
   - en: Mature flow detection and dynamic reconfiguration towards higher TRL.
+    sv: "Mogna detekteringen av flöden och den dynamiska omkonfigureringen mot högre TRL."
 trl:
   start: 1
   end: 1
   note:
     en: TRL0 → TRL1.
+    sv: "TRL0 → TRL1."
 flagships:
 - capacity-dynamic-airspace
 - ai
@@ -70,6 +87,7 @@ sdo_assessed:
 - action: '3.1'
   rationale:
     en: Dynamic, flow-centric airspace configuration is a future evolution of SDO 3.1 dynamic airspace configuration.
+    sv: "Dynamisk, flödescentrerad luftrumskonfiguration är en framtida vidareutveckling av den dynamiska luftrumskonfigurationen i SDO 3.1."
 cp1: []
 development_priorities:
 - IR-3-05
@@ -78,10 +96,12 @@ builds_on:
   how:
     en: Uses the actor roles (Local Traffic Manager, Extended ATC Planner) and definitions of the PJ.09-W2-44 OSED
       as the baseline for its flow-centric concept.
+    sv: "Använder aktörsrollerna (lokal flödesplanerare, utökad ATC-planerare) och definitionerna i OSED för PJ.09-W2-44 som grund för sitt flödescentrerade koncept."
 related:
 - project: island
   note:
     en: Named in the DeepFlow plans as a transversal SESAR 3 project of direct relevance (dynamic airspace configuration).
+    sv: "Nämns i DeepFlows planer som ett tvärgående SESAR 3-projekt av direkt relevans (dynamisk luftrumskonfiguration)."
 documents:
 - title: DeepFlow exploratory research report
   type: deliverable
@@ -92,6 +112,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: LFV-specific tasks unknown; general LFV role added (operational ATM expertise).
+    sv: "LFV:s konkreta uppgifter är okända; en allmän beskrivning av LFV:s roll har lagts till (operativ ATM-expertis)."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5502
 - https://cordis.europa.eu/project/id/101166935

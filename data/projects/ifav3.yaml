@@ -4,6 +4,7 @@ id: ifav3
 acronym: IFAV3
 title:
   en: IFAV3 – Increased Flexibility of ATCO Validations (V3)
+  sv: "IFAV3 – ökad flexibilitet i flygledarbehörigheter (V3)"
 status: completed
 theme: remote-virtual
 period:
@@ -18,21 +19,25 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: 'SESAR 3 industrial research project making controller deployment more flexible: tools, smart sector grouping,
       competence estimation and a common competence scheme for en-route, plus flexible endorsements for remote tower
       centres.'
+    sv: "Industriellt SESAR 3-forskningsprojekt som gör det mer flexibelt att placera flygledare: verktyg, smart sektorgruppering, kompetensbedömning och ett gemensamt kompetenssystem för underväg, samt flexibla behörigheter för fjärrtornscentraler."
   long:
     en: Controllers are bound to specific sectors by unit endorsements and local training. IFAV3, led by DLR, continued
       IFAV from PJ10-W2 and PJ33 with solutions to TRL6 – IFAV tool support (0541), smart controller experience
       assessment (0542), smart sector grouping (0543) and a Common Unit Competence Scheme (0544) – and a second
       solution (0378) applying IFAV in remote tower centres, including aerodrome "cluster endorsements".
+    sv: "Flygledare är bundna till specifika sektorer genom enhetsbehörigheter och lokal utbildning. IFAV3, lett av DLR, fortsatte IFAV från PJ10-W2 och PJ33 med lösningar till TRL6 – verktygsstöd för IFAV (0541), smart bedömning av flygledarerfarenhet (0542), smart sektorgruppering (0543) och ett gemensamt kompetenssystem för enheter (0544) – och en andra lösning (0378) som tillämpar IFAV i fjärrtornscentraler, bland annat med \"klusterbehörigheter\" för flygplatser."
 summary:
   short:
     en: IFAV3 brought four flexible-endorsement solutions to TRL6 and took IFAV for remote tower centres to V1.
       LFV led the remote tower solution, with workshops in Malmö-Sturup, and supplied real Stockholm and Malmö ACC
       traffic data for smart sector grouping.
+    sv: "IFAV3 förde fyra lösningar för flexibla behörigheter till TRL6 och tog IFAV för fjärrtornscentraler till V1. LFV ledde lösningen för fjärrstyrda torn, med workshoppar på Malmö-Sturup, och levererade verkliga trafikdata från Stockholm och Malmö ACC för smart sektorgruppering."
   long:
     en: Tool support was feasible in low-complexity/night conditions with safety maintained; competence estimation
       was demonstrated at MUAC; automated sector grouping improved controller productivity and rostering options;
@@ -40,6 +45,7 @@ summary:
       remote tower centres (0378), workshops showed that harmonised technology and methods can shorten on-the-job
       training, and that endorsing controllers for a cluster of aerodromes could cut recurrent training and increase
       job satisfaction.
+    sv: "Verktygsstödet var genomförbart vid låg komplexitet och nattförhållanden med bibehållen säkerhet; kompetensbedömning demonstrerades vid MUAC; automatisk sektorgruppering förbättrade flygledarnas produktivitet och schemaläggningsmöjligheterna; och det gemensamma kompetenssystemet bedömdes vara tillämpbart av flygtrafiktjänstleverantörer, utbildningsorganisationer och tillsynsmyndigheter. För fjärrtornscentraler (0378) visade workshopparna att harmoniserad teknik och metoder kan korta utbildningen på arbetsplatsen, och att behörighet för ett kluster av flygplatser kan minska den återkommande utbildningen och öka arbetsglädjen."
 lfv_role:
   en: |-
     LFV was a partner (EU contribution approx. €294,000) and:
@@ -47,45 +53,65 @@ lfv_role:
     - **Led Solution 2 (0378) – IFAV applied in a Remote Tower Centre**, writing its V1 validation report; the validation (TVAL.06.1) was a series of workshops with controllers held in **Malmö-Sturup** and Braunschweig from April to July 2025 with NLR and DLR, validating eight technical and procedural enablers and the concept of aerodrome cluster endorsements.
     - **Provided real traffic data for ATCC Stockholm and Malmö** (11–12 October 2022) used by Linköping University to demonstrate optimised controller rostering with smart sector grouping (0543), with Stockholm and Malmö sector combinations as a feasible scenario.
     - Co-authored the V3 validation report and other solution documents.
+  sv: |
+    LFV var partner (EU-bidrag ca 294 000 €) och:
+
+    - **Ledde lösning 2 (0378) – IFAV tillämpat i en fjärrtornscentral**, och skrev dess valideringsrapport för V1; valideringen (TVAL.06.1) var en serie workshoppar med flygledare på **Malmö-Sturup** och i Braunschweig från april till juli 2025 tillsammans med NLR och DLR, som validerade åtta tekniska och procedurmässiga möjliggörare och konceptet med klusterbehörigheter för flygplatser.
+    - **Levererade verkliga trafikdata för ATCC Stockholm och Malmö** (11–12 oktober 2022) som Linköpings universitet använde för att demonstrera optimerad schemaläggning av flygledare med smart sektorgruppering (0543), med sektorkombinationer för Stockholm och Malmö som genomförbart scenario.
+    - Var medförfattare till valideringsrapporten för V3 och andra lösningsdokument.
 conclusions:
   overall:
     en: Flexible controller validations are now supported by mature tools and methods at TRL6, and the idea extends
       naturally to remote tower centres through cluster endorsements – but higher-complexity traffic and regulatory
       adoption remain to be addressed.
+    sv: "Flexibla flygledarbehörigheter stöds nu av mogna verktyg och metoder på TRL6, och idén går naturligt att föra över till fjärrtornscentraler genom klusterbehörigheter – men trafik med högre komplexitet och antagande i regelverket återstår."
   worked:
   - point:
       en: Four IFAV solutions reached TRL6.
+      sv: "Fyra IFAV-lösningar nådde TRL6."
     why:
       en: They were validated in representative environments – real-time simulations at ENAIRE and MUAC, optimisation
         trials and expert workshops.
+      sv: "De validerades i representativa miljöer – realtidssimuleringar hos ENAIRE och MUAC, optimeringsförsök och expertworkshoppar."
   - point:
       en: Smart sector grouping improved productivity and rostering.
+      sv: "Smart sektorgruppering förbättrade produktivitet och schemaläggning."
     why:
       en: Automated support complemented today's expert-driven sector grouping, shown with real Stockholm/Malmö
         traffic data.
+      sv: "Automatiskt stöd kompletterade dagens expertdrivna sektorgruppering, visat med verkliga trafikdata från Stockholm/Malmö."
   - point:
       en: Aerodrome cluster endorsements were well received for remote tower centres.
+      sv: "Klusterbehörigheter för flygplatser togs väl emot för fjärrtornscentraler."
     why:
       en: Re-validating controllers on all aerodromes in a cluster at once reduces annual check time and can increase
         job satisfaction.
+      sv: "Att förnya flygledarnas behörighet för alla flygplatser i ett kluster samtidigt minskar tiden för årliga kontroller och kan öka arbetsglädjen."
   did_not_work:
   - point:
       en: Tool support was only validated in low-complexity and night conditions.
+      sv: "Verktygsstödet validerades bara vid låg komplexitet och nattförhållanden."
     why:
       en: Higher-complexity traffic and degraded modes still need procedures and validation.
+      sv: "Trafik med högre komplexitet och degraderade lägen behöver fortfarande procedurer och validering."
   - point:
       en: Competence estimation needs higher prediction accuracy.
+      sv: "Kompetensbedömningen behöver högre träffsäkerhet."
     why:
       en: The method supports targeted deployment but needs better indicators and a clearer acceptance strategy.
+      sv: "Metoden stöder riktad placering men behöver bättre indikatorer och en tydligare strategi för acceptans."
   recommendations:
   - en: Extend IFAV tool validation to higher-complexity traffic and Virtual Centre/DAC contexts.
+    sv: "Utvidga valideringen av IFAV-verktygen till trafik med högre komplexitet och till sammanhang med virtuella centraler och dynamisk luftrumskonfiguration."
   - en: Integrate smart sector grouping into pre-tactical rostering and promote the common competence scheme with
       national authorities.
+    sv: "Integrera smart sektorgruppering i den förtaktiska schemaläggningen och främja det gemensamma kompetenssystemet hos nationella myndigheter."
 trl:
   start: 2
   end: 6
   note:
     en: 0541–0544 → TRL6; 0378 (remote tower centre) → V1.
+    sv: "0541–0544 → TRL6; 0378 (fjärrtornscentral) → V1."
 flagships:
 - capacity-dynamic-airspace
 - virtualisation-cyber
@@ -99,6 +125,7 @@ sdo_assessed:
   rationale:
     en: IFAV3's flexible-endorsement work is listed under SDO 6.1 (IFAV3 0377) as an enabler of virtual centres;
       LFV contributed to the remote tower solution and the sector-grouping data.
+    sv: "IFAV3:s arbete med flexibla behörigheter finns under SDO 6.1 (IFAV3 0377) som möjliggörare för virtuella centraler; LFV bidrog till lösningen för fjärrstyrda torn och till data för sektorgrupperingen."
 cp1: []
 development_priorities:
 - IR-3-06
@@ -106,9 +133,11 @@ builds_on:
 - project: pj33-w3-falco
   how:
     en: Continues the IFAV / generic controller validation work from PJ33 FALCO.
+    sv: "Fortsätter arbetet med IFAV/generiska flygledarbehörigheter från PJ33 FALCO."
 - project: pj05-w2-dtt
   how:
     en: Applies IFAV to remote tower centres, building on the multiple remote tower work.
+    sv: "Tillämpar IFAV på fjärrtornscentraler och bygger på arbetet med multipel fjärrstyrd tornverksamhet."
 related: []
 documents:
 - title: V3 Contextual Note (IFAV solutions 0541–0544)

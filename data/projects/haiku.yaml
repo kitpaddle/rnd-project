@@ -4,6 +4,7 @@ id: haiku
 acronym: HAIKU
 title:
   en: HAIKU – Human AI Teaming Knowledge and Understanding for Aviation Safety
+  sv: "HAIKU – kunskap och förståelse om samarbete mellan människa och AI för flygsäkerhet"
 status: completed
 theme: automation
 period:
@@ -18,22 +19,26 @@ funding:
   fudinfo_id: '5141'
   note:
     en: 'Trafikverket co-funds LFV''s and Linköping University''s work in HAIKU (urban air mobility and safety performance).'
+    sv: "Trafikverket samfinansierar LFV:s och Linköpings universitets arbete i HAIKU (urban luftmobilitet och säkerhetsprestanda)."
 description:
   short:
     en: Horizon Europe project developing prototype AI digital assistants for pilots, urban air mobility, drones,
       remote towers and air traffic controllers, together with guidance on human–AI teaming, explainability and
       safety assurance.
+    sv: "Horizon Europe-projekt som utvecklar prototyper av digitala AI-assistenter för piloter, urban luftmobilitet, drönare, fjärrstyrda torn och flygledare, tillsammans med vägledning om samarbete mellan människa och AI, förklarbarhet och säkerhetsbevisning."
   long:
     en: HAIKU, coordinated by Deep Blue, asked what the right human–AI relationship is for different aviation applications,
       what explainable and trustworthy AI means for each, and how to assure safety. Six use cases built and tested
       interactive prototypes – from cockpit assistants to a Digital Assistant for the UAM Coordinator (DUC) supporting
       urban air mobility traffic management – and produced guidance on socially acceptable AI, explainable AI strategy,
       a human–AI teaming validation framework and "The Human Role in future aviation".
+    sv: "HAIKU, koordinerat av Deep Blue, frågade vilken relation mellan människa och AI som är rätt för olika tillämpningar inom flyget, vad förklarbar och pålitlig AI innebär för var och en, och hur säkerheten kan säkerställas. Sex användningsfall byggde och testade interaktiva prototyper – från assistenter i cockpit till en digital assistent för UAM-koordinatorn (DUC) som stöder trafikledning för urban luftmobilitet – och tog fram vägledning om socialt acceptabel AI, strategi för förklarbar AI, ett valideringsramverk för samarbete mellan människa och AI och \"Människans roll i framtidens luftfart\"."
 summary:
   short:
     en: HAIKU produced prototypes and guidance for human–AI teaming in aviation. In use case 3, Linköping University
       and LFV developed and tested an AI assistant for a future UAM coordinator in Stockholm, with LFV controllers
       from Malmö ATCC as participants.
+    sv: "HAIKU tog fram prototyper och vägledning för samarbete mellan människa och AI inom flyget. I användningsfall 3 utvecklade och testade Linköpings universitet och LFV en AI-assistent för en framtida UAM-koordinator i Stockholm, med LFV-flygledare från ATCC Malmö som deltagare."
   long:
     en: In use case 3, the first validation (VAL1) involved eight air traffic controllers in Stockholm urban air
       mobility scenarios, such as re-routing an air taxi when a passenger has a medical emergency. The second (VAL2)
@@ -41,39 +46,50 @@ summary:
       The assistant supported situation awareness and problem solving and communicated well, but controllers saw
       it as a tool rather than a team member, some found it interruptive, and roles between coordinator and assistant
       were not always clear.
+    sv: "I användningsfall 3 deltog åtta flygledare i den första valideringen (VAL1) i scenarier med urban luftmobilitet i Stockholm, till exempel att dirigera om en lufttaxi när en passagerare får ett medicinskt nödläge. Den andra (VAL2) omfattade nio av LFV:s undervägsflygledare från ATCC Malmö som hanterade nödlägen i U-space tillsammans med DUC. Assistenten stödde lägesuppfattning och problemlösning och kommunicerade bra, men flygledarna såg den som ett verktyg snarare än en teammedlem, en del tyckte att den avbröt för ofta, och rollerna mellan koordinator och assistent var inte alltid tydliga."
 lfv_role:
   en: 'LFV was a partner (EU contribution approx. €253,000) in **use case 3 together with Linköping University (LiU)**:
     a Digital Assistant for the UAM Coordinator (DUC) and the concept of urban air traffic management in **Stockholm**.
     LFV provided operational expertise and controllers – **nine experienced en-route controllers from Malmö ATCC**
     in the second validation – and contributed to the guidance on the human role and socially acceptable AI and
     to dissemination.'
+  sv: "LFV var partner (EU-bidrag ca 253 000 €) i **användningsfall 3 tillsammans med Linköpings universitet (LiU)**: en digital assistent för UAM-koordinatorn (DUC) och konceptet för trafikledning av urban luftmobilitet i **Stockholm**. LFV bidrog med operativ expertis och flygledare – **nio erfarna undervägsflygledare från ATCC Malmö** i den andra valideringen – och bidrog till vägledningen om människans roll och socialt acceptabel AI och till spridningen av resultaten."
 conclusions:
   overall:
     en: AI assistants can support controllers in managing urban air mobility, but controllers treat them as tools,
       not teammates – so interruptions, role clarity and explainability must be designed in from the start.
+    sv: "AI-assistenter kan stödja flygledare i att hantera urban luftmobilitet, men flygledarna behandlar dem som verktyg, inte teammedlemmar – så avbrott, tydliga roller och förklarbarhet måste byggas in från början."
   worked:
   - point:
       en: The AI assistant supported situation awareness and problem solving.
+      sv: "AI-assistenten stödde lägesuppfattning och problemlösning."
     why:
       en: In Stockholm UAM emergency scenarios, the DUC helped detect and resolve situations and communicated well
         with the controller.
+      sv: "I nödscenarier med UAM i Stockholm hjälpte DUC till att upptäcka och lösa situationer och kommunicerade väl med flygledaren."
   did_not_work:
   - point:
       en: Controllers did not see the assistant as a team member.
+      sv: "Flygledarna såg inte assistenten som en teammedlem."
     why:
       en: Questionnaires and debriefings showed it was perceived as a tool; some found it interrupted them too often.
+      sv: "Enkäter och utvärderingssamtal visade att den uppfattades som ett verktyg; en del tyckte att den avbröt dem för ofta."
   - point:
       en: Responsibilities between the UAM coordinator and the AI were unclear to some.
+      sv: "Ansvarsfördelningen mellan UAM-koordinatorn och AI:n var oklar för vissa."
     why:
       en: Participants differed on whether the checklist and role split were helpful.
+      sv: "Deltagarna var oense om huruvida checklistan och rollfördelningen var till hjälp."
   recommendations:
   - en: Design AI assistants to limit interruptions and make roles and responsibilities explicit; continue work
       on explainability.
+    sv: "Utforma AI-assistenter så att de avbryter så lite som möjligt och gör roller och ansvar tydliga; fortsätt arbetet med förklarbarhet."
 trl:
   start: 1
   end: 3
   note:
     en: Exploratory prototypes (low TRL).
+    sv: "Utforskande prototyper (låg TRL)."
 flagships:
 - ai
 - u-space-uam
@@ -87,14 +103,17 @@ builds_on:
 - project: corus-xuam
   how:
     en: The HAIKU urban air mobility use case bases its ConOps on the CORUS-XUAM concept of operations.
+    sv: "HAIKU:s användningsfall för urban luftmobilitet bygger sitt koncept på CORUS-XUAM:s koncept för U-space."
 - external: UTM CITY / SOMA AI (LiU and LFV)
   how:
     en: Earlier UTM research by Linköping University and LFV on the UTM CITY and SOMA AI platforms was the basis
       for the LiU/LFV case study.
+    sv: "Tidigare UTM-forskning av Linköpings universitet och LFV på plattformarna UTM CITY och SOMA AI låg till grund för LiU:s och LFV:s fallstudie."
 related:
 - project: mahalo
   note:
     en: MAHALO is reviewed in HAIKU as related research on human–AI teaming for conflict resolution.
+    sv: "MAHALO granskas i HAIKU som närliggande forskning om samarbete mellan människa och AI för konfliktlösning."
 documents:
 - title: Second validation report (VAL2) and demonstrator (DEM2)
   type: deliverable

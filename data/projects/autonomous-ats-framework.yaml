@@ -4,6 +4,7 @@ id: autonomous-ats-framework
 acronym: Autonomous ATS framework
 title:
   en: Framework for fully autonomous systems in air traffic services
+  sv: "Ramverk för fullt autonoma system inom flygtrafiktjänsten"
 status: completed
 theme: automation
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Research on fully automated control of en-route traffic and what it means for the human's role and for the
       properties of the whole functional system.
+    sv: "Forskning om helt automatiserad ledning av undervägstrafik och vad den innebär för människans roll och för hela det funktionella systemets egenskaper."
   long:
     en: |
       At the top of the automation ladder are fully autonomous systems that gather information, analyse and decide
@@ -26,25 +28,31 @@ description:
       control: what is the human's role when algorithms do many of today's tasks but the human keeps overall
       responsibility; what counts as "normal" in an autonomous system; how dependability, availability and safety affect
       which tasks to automate; and what benefits fully autonomous algorithms could bring.
+    sv: "Högst upp på automationstrappan finns fullt autonoma system som hämtar information, analyserar och beslutar utan mänsklig inblandning – men alltid inom satta gränser. Projektet ställde frågor som ännu inte är besvarade för flygtrafikledning: vilken roll har människan när algoritmer utför många av dagens uppgifter men människan behåller det övergripande ansvaret; vad räknas som \"normalt\" i ett autonomt system; hur påverkar driftsäkerhet, tillgänglighet och säkerhet vilka uppgifter som automatiseras; och vilken nytta kan fullt autonoma algoritmer ge."
 summary:
   short:
     en: The project studied a framework for fully autonomous en-route ATC and the human's role in it. No final report is
       published yet.
+    sv: "Projektet studerade ett ramverk för fullt autonom flygtrafikledning i underväg och människans roll i den. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än."
 lfv_role:
   en: LFV ran the project.
+  sv: "LFV drev projektet."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 2
   note:
     en: Conceptual framework (assessed).
+    sv: "Konceptuellt ramverk (bedömt)."
 flagships:
 - ai
 - connected-automated-atm
@@ -58,13 +66,16 @@ related:
   note:
     en: EHRA (SESAR 3) assesses the human–automation interface in highly automated civil and military ATM – the same
       question of the human's role and limits of autonomy.
+    sv: "EHRA (SESAR 3) bedömer gränssnittet mellan människa och automation i högt automatiserad civil och militär ATM – samma fråga om människans roll och autonomins gränser."
 - project: automation-programme-2
   note:
     en: AP II part II set out to develop a framework for the limits of autonomy (LACC–LOA), close to this project's aim.
+    sv: "AP II del II skulle ta fram ett ramverk för autonomins gränser (LACC–LOA), nära det här projektets mål."
 - project: hypersolver
   note:
     en: HYPERSOLVER tests an AI that handles flow management and control together – an example of the highly autonomous
       functions this framework addresses.
+    sv: "HYPERSOLVER testar en AI som hanterar flödesplanering och flygtrafikledning tillsammans – ett exempel på de högt autonoma funktioner ramverket gäller."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5305

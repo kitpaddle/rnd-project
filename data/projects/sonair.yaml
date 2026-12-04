@@ -4,6 +4,7 @@ id: sonair
 acronym: SonAir
 title:
   en: 3D positioning through synthetic sonification in digital ATS
+  sv: "3D-positionering genom syntetisk sonifiering inom digital ATS (SonAir)"
 status: completed
 theme: remote-virtual
 period:
@@ -21,6 +22,7 @@ description:
   short:
     en: Uses 3D-positioned synthetic sound to tell remote tower controllers where aircraft are – adding hearing as a
       channel without loading the already busy visual one.
+    sv: "Använder 3D-positionerat syntetiskt ljud för att visa flygledare i fjärrstyrda torn var luftfartygen är – hörseln blir en extra kanal utan att belasta den redan hårt belastade synen."
   long:
     en: |
       A controller works with a great deal of visual information and high cognitive load. The project explored
@@ -28,40 +30,52 @@ description:
       sound, not real ambient sound from the airport, representing for example arriving and departing aircraft in height
       and direction. Synthetic sound presents what the controller needs to hear rather than what a microphone happens to
       pick up, and avoids permits for sound recording. The approach was, as far as the team knew, new for the tower.
+    sv: "En flygledare arbetar med mycket visuell information och hög kognitiv belastning. Projektet utforskade sonifiering – att presentera data med ljud – i en digital ATS-miljö: 3D-positionerat (ambisoniskt) syntetiskt ljud, inte verkligt omgivningsljud från flygplatsen, som till exempel representerar ankommande och avgående luftfartyg i höjd och riktning. Syntetiskt ljud presenterar det flygledaren behöver höra snarare än det som en mikrofon råkar fånga upp, och kräver inga tillstånd för ljudupptagning. Angreppssättet var, så vitt teamet visste, nytt för tornmiljön."
 summary:
   short:
     en: Workshops with controllers and researchers led to a sonification design that turns radar data (ASTERIX) into sound
       in real time in a remote tower simulator. Controllers found it interesting and understandable; the work was published
       as "SonAir" in the Journal on Multimodal User Interfaces (2023).
+    sv: "Workshoppar med flygledare och forskare ledde till en sonifieringsdesign som omvandlar radardata (ASTERIX) till ljud i realtid i en simulator för fjärrstyrt torn. Flygledarna tyckte den var intressant och begriplig; arbetet publicerades som \"SonAir\" i Journal on Multimodal User Interfaces (2023)."
   long:
     en: |
       The project produced a new sonification concept for continuous, real-time monitoring of the airspace from a remote
       tower, integrated real-time sonification of radar data with a remote tower simulator, and analysed qualitative
       evaluations by controllers. The mapping between altitude and sound was judged accurate enough, and perceived
       aircraft positions were more precise in poor visibility.
+    sv: "Projektet tog fram ett nytt sonifieringskoncept för kontinuerlig övervakning av luftrummet i realtid från ett fjärrstyrt torn, integrerade sonifiering av radardata i realtid med en simulator för fjärrstyrt torn och analyserade kvalitativa utvärderingar från flygledare. Kopplingen mellan höjd och ljud bedömdes tillräckligt exakt, och luftfartygens upplevda positioner var mer exakta i dålig sikt."
 lfv_role:
   en: LFV led the project, provided the remote tower simulator setting and controllers for workshops and evaluation;
     Linköping University designed the sonification.
+  sv: "LFV ledde projektet och bidrog med miljön i simulatorn för fjärrstyrt torn och flygledare till workshoppar och utvärdering; Linköpings universitet utformade sonifieringen."
 conclusions:
   overall:
     en: Sonification is a promising extra channel for remote tower controllers, especially in poor visibility; it needs
       testing in more realistic conditions.
+    sv: "Sonifiering är en lovande extra kanal för flygledare i fjärrstyrda torn, särskilt i dålig sikt; den behöver testas under mer realistiska förhållanden."
   worked:
   - point:
       en: Controllers understood the sound design and found it useful.
+      sv: "Flygledarna förstod ljuddesignen och tyckte den var användbar."
     why:
       en: It was designed together with controllers in workshops.
+      sv: "Den utformades tillsammans med flygledare i workshoppar."
   - point:
       en: Real-time sonification of live-format radar data in a simulator.
+      sv: "Sonifiering i realtid av radardata i skarpt format i en simulator."
     why:
       en: ASTERIX radar data was integrated directly with the remote tower simulator.
+      sv: "ASTERIX-radardata integrerades direkt med simulatorn för fjärrstyrt torn."
   did_not_work:
   - point:
       en: Evaluation was qualitative and small-scale.
+      sv: "Utvärderingen var kvalitativ och småskalig."
     why:
       en: The project was a first exploration in a simulator.
+      sv: "Projektet var en första utforskning i simulator."
   recommendations:
   - en: Evaluate with more controllers and in combination with other sounds in the operational environment.
+    sv: "Utvärdera med fler flygledare och i kombination med andra ljud i den operativa miljön."
 trl:
   start: 2
   end: 3
@@ -77,10 +91,12 @@ related:
 - project: automation-programme-2
   note:
     en: AP II area A studied musical sonification of traffic data (report A1) in parallel.
+    sv: "AP II område A studerade parallellt musikalisk sonifiering av trafikdata (rapport A1)."
 - project: pj05-w2-dtt
   note:
     en: PJ05-W2 validated new HMI interaction modes for the tower (Solution 97); sonification is another new modality for
       the remote tower.
+    sv: "PJ05-W2 validerade nya interaktionssätt i tornet (lösning 97); sonifiering är ytterligare en ny modalitet för det fjärrstyrda tornet."
 documents:
 - title: 3D-positionering genom syntetisk sonifiering inom digital ATS (final report, Swedish)
   type: final-report

@@ -4,6 +4,7 @@ id: pj15-coser
 acronym: PJ15 COSER
 title:
   en: Common Services
+  sv: "Gemensamma tjänster (PJ15 COSER)"
 status: completed
 theme: remote-virtual
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project that defined and validated six "common services" – ATM functions that several
       air navigation service providers can buy from one supplier instead of each building their own – to cut the
       cost of air navigation services in Europe.
+    sv: "SESAR 2020 Wave 1-projekt som definierade och validerade sex \"gemensamma tjänster\" – ATM-funktioner som flera flygtrafiktjänstleverantörer kan köpa från en leverantör i stället för att var och en bygger sina egna – för att sänka kostnaderna för flygtrafiktjänsten i Europa."
   long:
     en: |
       European ATM has grown country by country, and each provider maintains its own systems for
@@ -40,11 +43,21 @@ description:
         traffic services between centres and for contingency, together with PJ16-03
       - **15-10 Static aeronautical data service**
       - **15-11 Aeronautical digital map service**
+    sv: |
+      Den europeiska flygtrafikledningen har vuxit fram land för land, och varje leverantör underhåller egna system för funktioner som i stort sett är likadana överallt. Ett mål för det gemensamma europeiska luftrummet är att tillhandahålla ATM-tjänster till betydligt lägre kostnad. PJ15 COSER, lett av Indra, tog sex gemensamma tjänster som identifierats i SESAR 1 och utvecklade var och en med SESAR:s "metod för gemensamma tjänster" – affärsmodell, övergripande arkitektur och tjänstedefinition – följt av tekniska valideringar och en kostnads–nyttoanalys:
+
+      - **15-01 Tjänst för subregional balansering av efterfrågan och kapacitet**
+      - **15-02 Tjänst för utökad ankomstplanering (E-AMAN)** för gränsöverskridande ankomstplanering
+      - **15-08 Tjänst för trajektorieprognoser**
+      - **15-09 Datacentertjänst för virtuella centraler** – operativa krav på delegering av flygtrafiktjänst mellan centraler och vid störningar, tillsammans med PJ16-03
+      - **15-10 Tjänst för statiska flygdata**
+      - **15-11 Tjänst för digitala flygkartor**
 summary:
   short:
     en: 'PJ15 showed that common services are technically feasible and cost-effective: four of the six services
       reached TRL6, while the virtual-centre delegation concept (15-09) reached V1 and was taken forward as PJ10-W2-93.
       LFV took part as a COOPANS member.'
+    sv: "PJ15 visade att gemensamma tjänster är tekniskt genomförbara och kostnadseffektiva: fyra av de sex tjänsterna nådde TRL6, medan konceptet för delegering i virtuella centraler (15-09) nådde V1 och fördes vidare som PJ10-W2-93. LFV deltog som medlem i COOPANS."
   long:
     en: |
       The project demonstrated the technical feasibility of externalising ATM functions as common
@@ -57,6 +70,10 @@ summary:
       Trajectory prediction (15-08) remained below TRL2 and continued as PJ18 solution 88. Delegation
       of air traffic services between centres (15-09) reached V1 – it defined the first use cases for
       static, dynamic and contingency delegation – and continued as PJ10-W2-93 in PJ10-W2 PROSA.
+    sv: |
+      Projektet visade att det är tekniskt genomförbart att lägga ut ATM-funktioner som gemensamma tjänster genom tekniska valideringar, och visade kostnadseffektiviteten med kostnads–nyttoanalyser som matades in i SESAR:s prestandaramverk. Tjänsterna integrerades i den europeiska ATM-arkitekturen.
+
+      Tjänsterna för subregional DCB, E-AMAN, statiska flygdata och digitala kartor nådde TRL6 och rekommenderades för integrering i mycket stora demonstrationer i Wave 2 och för standardisering. Trajektorieprognoser (15-08) låg kvar under TRL2 och fortsatte som PJ18-lösning 88. Delegering av flygtrafiktjänst mellan centraler (15-09) nådde V1 – den definierade de första användningsfallen för statisk, dynamisk och störningsrelaterad delegering – och fortsatte som PJ10-W2-93 i PJ10-W2 PROSA.
 lfv_role:
   en: |
     LFV was a partner with a small EU contribution (approx. €34,000) and participated through
@@ -64,36 +81,48 @@ lfv_role:
     COOPANS members (with Austro Control, Croatia Control, IAA and Naviair) that approved the final
     project report, and COOPANS was a contributor to and copyright holder of the 15-09 documents on
     delegation of airspace and contingency for virtual centres.
+  sv: "LFV var partner med ett litet EU-bidrag (ca 34 000 €) och deltog via COOPANS. De publika dokumenten beskriver inga uppgifter specifikt för LFV: LFV nämns bland de COOPANS-medlemmar (med Austro Control, Croatia Control, IAA och Naviair) som godkände projektets slutrapport, och COOPANS bidrog till och innehar upphovsrätten till dokumenten i 15-09 om delegering av luftrum och störningshantering för virtuella centraler."
 conclusions:
   overall:
     en: Common services proved technically feasible and able to reduce costs, and four reached TRL6. The virtual-centre
       and trajectory-prediction services were less mature and needed further work in Wave 2.
+    sv: "Gemensamma tjänster visade sig vara tekniskt genomförbara och kunna sänka kostnaderna, och fyra nådde TRL6. Tjänsterna för virtuella centraler och trajektorieprognoser var mindre mogna och behövde mer arbete i Wave 2."
   worked:
   - point:
       en: Four common services (sub-regional DCB, E-AMAN, static aeronautical data, digital map) reached TRL6.
+      sv: "Fyra gemensamma tjänster (subregional DCB, E-AMAN, statiska flygdata, digitala kartor) nådde TRL6."
     why:
       en: Each followed the SESAR 1 common service method end to end – business model, architecture, service definition
         – and passed technical validations, e.g. 100% message integrity in the sub-regional DCB TRL6 validation.
+      sv: "Var och en följde SESAR 1:s metod för gemensamma tjänster hela vägen – affärsmodell, arkitektur, tjänstedefinition – och klarade tekniska valideringar, t.ex. 100 % meddelandeintegritet i TRL6-valideringen av subregional DCB."
   - point:
       en: Cost-effectiveness was demonstrated with detailed evidence.
+      sv: "Kostnadseffektiviteten visades med detaljerat underlag."
     why:
       en: Cost-benefit analyses were produced for each service and integrated in the SESAR performance framework,
         supporting the Master Plan's cost-efficiency ambition.
+      sv: "Kostnads–nyttoanalyser togs fram för varje tjänst och integrerades i SESAR:s prestandaramverk, till stöd för masterplanens ambition om kostnadseffektivitet."
   did_not_work:
   - point:
       en: Trajectory prediction (15-08) and virtual-centre delegation (15-09) were not validated.
+      sv: "Trajektorieprognoser (15-08) och delegering i virtuella centraler (15-09) validerades inte."
     why:
       en: They only reached TRL2 (not completed) and V1 respectively; the services needed further definition before
         a validation was possible.
+      sv: "De nådde bara TRL2 (ej slutfört) respektive V1; tjänsterna behövde definieras mer innan en validering var möjlig."
   recommendations:
   - en: Set up a central body to harmonise the common service view in a service-based architecture.
+    sv: "Inrätta ett centralt organ som harmoniserar synen på gemensamma tjänster i en tjänstebaserad arkitektur."
   - en: Integrate the TRL6 services in Wave 2 very large demonstrations and pass them to standardisation bodies.
+    sv: "Integrera tjänsterna på TRL6 i mycket stora demonstrationer i Wave 2 och lämna dem till standardiseringsorgan."
   - en: Continue 15-09 towards V3 in Wave 2 (became PJ10-W2-93) and 15-08 towards TRL4 (became PJ18 solution 88).
+    sv: "För 15-09 vidare mot V3 i Wave 2 (blev PJ10-W2-93) och 15-08 mot TRL4 (blev PJ18-lösning 88)."
 trl:
   start: 1
   end: 6
   note:
     en: 15-01, 15-02, 15-10, 15-11 to TRL6; 15-08 to TRL2 (not completed); 15-09 to V1.
+    sv: "15-01, 15-02, 15-10, 15-11 till TRL6; 15-08 till TRL2 (ej slutfört); 15-09 till V1."
 flagships:
 - virtualisation-cyber
 - connected-automated-atm
@@ -108,6 +137,7 @@ sdo_assessed:
   rationale:
     en: 15-09 defined the first operational use cases for delegating air traffic services between centres in a virtual
       centre. It was continued as PJ.10-W2-93, which is listed under SDO 6.1.
+    sv: "15-09 definierade de första operativa användningsfallen för delegering av flygtrafiktjänst mellan centraler i en virtuell central. Den fortsatte som PJ.10-W2-93, som finns under SDO 6.1."
 cp1: []
 development_priorities:
 - IR-3-01
@@ -115,11 +145,13 @@ builds_on:
 - external: SESAR 1 common services
   how:
     en: The six common services and the common service method used to develop them were defined in SESAR 1.
+    sv: "De sex gemensamma tjänsterna och metoden för att utveckla dem definierades i SESAR 1."
 related:
 - project: pj16-cwp-hmi
   note:
     en: 15-09 was developed in close cooperation with PJ16-03, which addressed the technical side of the virtual
       centre.
+    sv: "15-09 utvecklades i nära samarbete med PJ16-03, som behandlade den tekniska sidan av den virtuella centralen."
 documents:
 - title: Final Project Report
   type: final-report
@@ -139,6 +171,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
+    sv: "Ingen ytterligare information tillgänglig; texten behålls som den bygger på publika dokument."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

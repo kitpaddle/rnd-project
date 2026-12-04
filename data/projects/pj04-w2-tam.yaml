@@ -4,6 +4,7 @@ id: pj04-w2-tam
 acronym: PJ04-W2 TAM
 title:
   en: Total Airport Management (Wave 2)
+  sv: "Samlad flygplatsstyrning (Wave 2)"
 status: completed
 theme: airport
 period:
@@ -18,6 +19,7 @@ description:
     en: SESAR 2020 Wave 2 project making airport operations more predictable and resilient – connecting regional
       airports to the Network Manager, collaborative management at regional airports, and better integration of
       airside, landside, weather and environment in airport operations.
+    sv: "SESAR 2020 Wave 2-projekt som gör flygplatsens verksamhet mer förutsägbar och motståndskraftig – uppkoppling av regionala flygplatser till nätverksförvaltaren, samverkande styrning på regionala flygplatser och bättre integrering av luftsida, landsida, väder och miljö i flygplatsens verksamhet."
   long:
     en: |
       PJ04-W2, led by Paris Aéroport (ADP), continued Total Airport Management from Wave 1 in two work packages,
@@ -29,11 +31,18 @@ description:
         and advanced tower airports.
       - **28.2** – a "Lite APOC" for regional airports; **28.3** – airport–network integration at large airports;
       - **29.x** – airside/landside integration, MET impact and environmental management at airports.
+    sv: |
+      PJ04-W2, lett av Paris Aéroport (ADP), fortsatte den samlade flygplatsstyrningen från Wave 1 i två arbetspaket, "Network Connected Airports" och "Digital Smart Airports", och levererade sju lösningar. Bland dem:
+
+      - **PJ.04-W2-28.1 – uppkopplade regionala flygplatser:** regionala flygplatser kopplas till nätverksförvaltaren via meddelanden med avgångsplaneringsinformation (DPI) baserade på måltider och ett begränsat urval av milstolpar i omloppet – en ny flygplatskategori, "Regional Network Integrated" (RNI), mellan full A-CDM och flygplatser med avancerat torn.
+      - **28.2** – en förenklad driftcentral ("Lite APOC") för regionala flygplatser; **28.3** – integrering mellan flygplats och nätverk på stora flygplatser;
+      - **29.x** – integrering av luftsida och landsida, väderpåverkan och miljöstyrning på flygplatser.
 summary:
   short:
     en: PJ04-W2 delivered seven airport solutions; "Connected regional airports" (28.1) reached V3 in a shadow-mode
       trial at Göteborg Landvetter with LFV controllers taking part, and is listed under SDO 2.1 and the CP2 proposal
       (A.1).
+    sv: "PJ04-W2 levererade sju flygplatslösningar; \"Uppkopplade regionala flygplatser\" (28.1) nådde V3 i ett skuggdriftsförsök på Göteborg Landvetter med LFV:s flygledare som deltagare, och finns under SDO 2.1 och i CP2-förslaget (A.1)."
   long:
     en: |
       For Solution 28.1, a shadow-mode trial at Göteborg Landvetter on 23–25 May 2022 compared today's departure
@@ -41,45 +50,58 @@ summary:
       times calculated by an Indra AOP prototype from arrival estimates and known airline behaviour, and shared
       with the Network Manager via DPI messages. The solution reached V3 and is now part of SDO 2.1 and CP2
       sub-functionality A.1 ("Connected regional airports").
+    sv: "För lösning 28.1 jämförde ett skuggdriftsförsök på Göteborg Landvetter den 23–25 maj 2022 dagens avgångsprognoser – baserade på färdplaner med förseningsmeddelanden och ändringsmeddelanden och utan delning av TOBT – med måltider för start som en AOP-prototyp från Indra beräknade utifrån ankomstprognoser och flygbolagens kända beteende, och som delades med nätverksförvaltaren via DPI-meddelanden. Lösningen nådde V3 och ingår nu i SDO 2.1 och CP2:s delfunktion A.1 (\"Uppkopplade regionala flygplatser\")."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €42,000) as LFV/COOPANS and one of the contributing partners to
     **Solution 28.1** (led by EUROCONTROL, with Swedavia and Indra). **LFV air traffic controllers took part in
     the V3 shadow-mode validation at Göteborg Landvetter** (May–June 2022) and were consulted on the ANSP costs in
     the cost-benefit analysis. LFV/COOPANS also reviewed the 28.2 and 28.3 documents.
+  sv: "LFV var partner (EU-bidrag ca 42 000 €) som LFV/COOPANS och en av de bidragande partnerna i **lösning 28.1** (ledd av EUROCONTROL, med Swedavia och Indra). **LFV:s flygledare deltog i skuggdriftsvalideringen på V3-nivå på Göteborg Landvetter** (maj–juni 2022) och tillfrågades om flygtrafiktjänstleverantörens kostnader i kostnads–nyttoanalysen. LFV/COOPANS granskade också dokumenten för 28.2 och 28.3."
 conclusions:
   overall:
     en: Regional airports can be connected to the Network Manager with a light, largely automated subset of A-CDM,
       improving departure predictability without changing local procedures – mature enough (V3) to move towards
       deployment.
+    sv: "Regionala flygplatser kan kopplas till nätverksförvaltaren med en lätt, till stor del automatiserad del av A-CDM, vilket förbättrar avgångsprognoserna utan att ändra de lokala procedurerna – moget nog (V3) för att gå mot införande."
   worked:
   - point:
       en: Connected regional airports (28.1) reached V3.
+      sv: "Uppkopplade regionala flygplatser (28.1) nådde V3."
     why:
       en: The Göteborg Landvetter shadow-mode trial showed that automatically calculated target times, shared with
         NM via B2B DPI messages, can replace manual milestone input at regional airports.
+      sv: "Skuggdriftsförsöket på Göteborg Landvetter visade att automatiskt beräknade måltider, delade med nätverksförvaltaren via B2B-DPI-meddelanden, kan ersätta manuell inmatning av milstolpar på regionala flygplatser."
   - point:
       en: The solution does not change airport procedures.
+      sv: "Lösningen ändrar inte flygplatsens procedurer."
     why:
       en: It mainly increases situational awareness through more accurate indicators (TOBT, TSAT), with most costs
         on the airport side.
+      sv: "Den ökar främst lägesuppfattningen genom mer exakta indikatorer (TOBT, TSAT), med de flesta kostnaderna på flygplatssidan."
   did_not_work:
   - point:
       en: Effects on live operations could not be measured.
+      sv: "Effekterna på skarp drift kunde inte mätas."
     why:
       en: The trial ran in shadow mode with no impact on live operations.
+      sv: "Försöket kördes i skuggdrift utan påverkan på den skarpa verksamheten."
   - point:
       en: Ground handling costs could not be confirmed.
+      sv: "Marktjänstens kostnader kunde inte bekräftas."
     why:
       en: The ground handler in the Gothenburg exercise did not answer the cost questionnaire, so earlier A-CDM
         estimates were used.
+      sv: "Marktjänstbolaget i Göteborgsövningen besvarade inte kostnadsenkäten, så tidigare uppskattningar från A-CDM användes."
   recommendations:
   - en: Proceed towards deployment of the RNI airport concept at medium and small airports without full A-CDM.
+    sv: "Gå vidare mot införande av RNI-konceptet på medelstora och små flygplatser utan full A-CDM."
 trl:
   start: 4
   end: 6
   note:
     en: Solution 28.1 V2 → V3.
+    sv: "Lösning 28.1 V2 → V3."
 flagships:
 - connected-automated-atm
 - multimodality-passenger
@@ -98,9 +120,11 @@ builds_on:
   how:
     en: Continues the Wave 1 Total Airport Management solutions PJ.04-01/02 (AOP, turnaround monitoring, automated
       milestones for regional airports).
+    sv: "Fortsätter lösningarna PJ.04-01/02 för samlad flygplatsstyrning i Wave 1 (AOP, uppföljning av omlopp, automatiska milstolpar för regionala flygplatser)."
 - project: pj24-ncm
   how:
     en: Solution 28.3 (DPI exchange airport–network) builds on the PJ24 very large-scale demonstration (WP6, EXE03a).
+    sv: "Lösning 28.3 (DPI-utbyte mellan flygplats och nätverk) bygger på den mycket stora demonstrationen PJ24 (WP6, EXE03a)."
 related: []
 documents:
 - title: Final Project Report

@@ -4,6 +4,7 @@ id: network-tbo
 acronym: NETWORK TBO
 title:
   en: Network Trajectory Based Operations
+  sv: "Trajektoriebaserad drift på nätverksnivå (NETWORK TBO)"
 status: completed
 theme: network
 period:
@@ -18,11 +19,13 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: SESAR 3 project validating trajectory-based operations at network level – keeping the 4D trajectory synchronised
       between airlines, the Network Manager and air navigation service providers from planning through execution,
       building on FF-ICE.
+    sv: "SESAR 3-projekt som validerar trajektoriebaserad drift på nätverksnivå – att hålla 4D-trajektorien synkroniserad mellan flygbolag, nätverksförvaltaren och flygtrafiktjänstleverantörerna från planering till genomförande, med FF-ICE som grund."
   long:
     en: |
       Trajectory-based operations require that the Network Manager, airspace users and local ATC share and
@@ -37,11 +40,18 @@ description:
         exchange of ACC coordination data between ATSUs and with the Network Manager via SWIM, and provision
         of ADS-C EPP data to the Network Manager for trajectory prediction (split into solutions 0442 and
         0567).
+    sv: |
+      Trajektoriebaserad drift kräver att nätverksförvaltaren, luftrumsanvändarna och den lokala flygtrafikledningen delar och upprätthåller en enda konsekvent trajektorie för varje flygning. NETWORK TBO, lett av EUROCONTROL med nio flygtrafiktjänstleverantörer, två luftrumsanvändare och industri, behandlade trajektoriehantering på nätverksnivå i tre lösningar:
+
+      - **Lösning 1 – TBO-planering och påverkan på genomförandet**, med FF-ICE/1 som grund och förbättrade EPP-data i övergången till genomförande.
+      - **Lösning 2 – strategisk revidering av trajektorien under genomförandet**, som bidrar till ICAO:s TBO-koncept FF-ICE/2.
+      - **Lösning 3 – synkronisering av nätverkets och de lokala trajektorierna** för att förbättra flygtrafikledningens och nätverkets processer: utbyte av samordningsdata mellan ACC och flygtrafikledningsenheter och med nätverksförvaltaren via SWIM, och leverans av ADS-C EPP-data till nätverksförvaltaren för trajektorieprognoser (uppdelad i lösningarna 0442 och 0567).
 summary:
   short:
     en: 'NETWORK TBO brought network–local trajectory synchronisation to TRL6: coordination messages exchanged via
       SWIM (solution 0442, listed under SDO 5.7) and aircraft EPP data used in Network Manager trajectory prediction
       (0567). LFV contributed within COOPANS as co-author of the Solution 3 concept document.'
+    sv: "NETWORK TBO förde synkroniseringen av nätverkets och de lokala trajektorierna till TRL6: samordningsmeddelanden utbytta via SWIM (lösning 0442, listad under SDO 5.7) och luftfartygens EPP-data i nätverksförvaltarens trajektorieprognoser (0567). LFV bidrog inom COOPANS som medförfattare till konceptdokumentet för lösning 3."
   long:
     en: |
       Real-time and shadow-mode simulations with expert assessments showed improved consistency between
@@ -54,6 +64,10 @@ summary:
       sample and limitations of the NM validation platform with some OLDI data. Solution 0567 reached TRL6,
       demonstrating reception, processing and use of ADS-C EPP data in NM trajectory prediction. 0442 is
       listed in the ATM Master Plan 2025 under SDO 5.7 (seamless ATC–ATC coordination shared with NM).
+    sv: |
+      Realtids- och skuggdriftssimuleringar med expertbedömningar visade bättre överensstämmelse mellan planerade och flugna trajektorier, bättre informationsutbyte mellan aktörerna och träffsäkrare trajektorieprognoser – vilket stöder bättre beslut, större förtroende för trafikledningssystemen och effektivare resursanvändning.
+
+      Lösning 0442 nådde TRL6, även om vissa planerade aktiviteter inte kunde slutföras: klareringar i förväg kunde inte helt integreras i nätverksförvaltarens processer på grund av ett föråldrat trafikurval och begränsningar i nätverksförvaltarens valideringsplattform för vissa OLDI-data. Lösning 0567 nådde TRL6 och visade mottagning, bearbetning och användning av ADS-C EPP-data i nätverksförvaltarens trajektorieprognoser. 0442 finns i ATM-masterplanen 2025 under SDO 5.7 (sömlös samordning mellan ATC-enheter som delas med nätverksförvaltaren).
 lfv_role:
   en: |
     LFV had a small EU contribution (approx. €10,000) and took part as LFV-COOPANS. In **Solution 3**
@@ -61,36 +75,46 @@ lfv_role:
     Part I), alongside EUROCONTROL, Airbus, Leonardo and Skyguide, and took part in the safety assessment
     sessions together with Skyguide, Leonardo, Airbus and EUROCONTROL. LFV also reviewed and approved the
     solution's deliverables and the project's communication plan.
+  sv: "LFV hade ett litet EU-bidrag (ca 10 000 €) och deltog som LFV-COOPANS. I **lösning 3** (0442/0567) anges LFV-COOPANS som en av författarna till konceptdokumentet (SPR-INTEROP/OSED del I), tillsammans med EUROCONTROL, Airbus, Leonardo och Skyguide, och deltog i säkerhetsbedömningsmötena tillsammans med Skyguide, Leonardo, Airbus och EUROCONTROL. LFV granskade och godkände också lösningens leveranser och projektets kommunikationsplan."
 conclusions:
   overall:
     en: Synchronising network and local trajectories works and improves predictability and situational awareness;
       both parts of Solution 3 reached TRL6. Full integration into Network Manager processes was held back by validation
       platform and data limitations.
+    sv: "Synkronisering av nätverkets och de lokala trajektorierna fungerar och förbättrar förutsägbarhet och lägesuppfattning; båda delarna av lösning 3 nådde TRL6. Full integrering i nätverksförvaltarens processer hölls tillbaka av begränsningar i valideringsplattformen och data."
   worked:
   - point:
       en: Coordination messages between ATSUs and NM were exchanged, published and processed via SWIM.
+      sv: "Samordningsmeddelanden mellan flygtrafikledningsenheter och nätverksförvaltaren utbyttes, publicerades och behandlades via SWIM."
     why:
       en: The technical enablers operated reliably under realistic conditions in real-time and shadow-mode simulations,
         giving sufficient evidence for TRL6 (0442).
+      sv: "De tekniska möjliggörarna fungerade tillförlitligt under realistiska förhållanden i realtids- och skuggdriftssimuleringar, vilket gav tillräckligt underlag för TRL6 (0442)."
   - point:
       en: ADS-C EPP data improved Network Manager trajectory prediction.
+      sv: "ADS-C EPP-data förbättrade nätverksförvaltarens trajektorieprognoser."
     why:
       en: Reception, processing and use of EPP data in the NM validation platform was demonstrated, with consistent
         prediction improvements across scenarios (0567, TRL6).
+      sv: "Mottagning, bearbetning och användning av EPP-data i nätverksförvaltarens valideringsplattform demonstrerades, med genomgående bättre prognoser i alla scenarier (0567, TRL6)."
   did_not_work:
   - point:
       en: Clearances in advance could not be fully integrated in NM processes.
+      sv: "Klareringar i förväg kunde inte helt integreras i nätverksförvaltarens processer."
     why:
       en: The traffic sample was outdated and the NM validation platform could not process some OLDI data elements
         (e.g. the airspeed field).
+      sv: "Trafikurvalet var föråldrat och nätverksförvaltarens valideringsplattform kunde inte behandla vissa OLDI-dataelement (t.ex. fältet för fart)."
   recommendations:
   - en: Continue refining data exchange mechanisms and coordination protocols for seamless network trajectory synchronisation.
+    sv: "Fortsätt att förfina mekanismerna för datautbyte och samordningsprotokollen för sömlös synkronisering av trajektorier i nätverket."
 trl:
   start: 4
   end: 6
   note:
     en: Solution 3 (0442, 0567) to TRL6; solutions 1 and 2 targeted TRL6 (LFV involvement documented for Solution
       3).
+    sv: "Lösning 3 (0442, 0567) till TRL6; lösning 1 och 2 siktade på TRL6 (LFV:s medverkan är dokumenterad för lösning 3)."
 flagships:
 - connected-automated-atm
 sesar_solutions:
@@ -108,6 +132,7 @@ sdo_assessed:
   rationale:
     en: SDO 5.6 aims to improve traffic load calculation and network performance with richer trajectory services;
       0567 brings aircraft EPP data into Network Manager trajectory prediction.
+    sv: "SDO 5.6 syftar till att förbättra beräkningen av trafiklast och nätverkets prestanda med rikare trajektorietjänster; 0567 för in luftfartygens EPP-data i nätverksförvaltarens trajektorieprognoser."
 cp1:
 - AF5
 - AF6
@@ -118,10 +143,12 @@ builds_on:
 - project: pj18-w2-4d-skyways
   how:
     en: Continues the trajectory management definition and ground–ground/air–ground exchanges from 4D Skyways.
+    sv: "Fortsätter definitionen av trajektoriehantering och utbytena mark–mark och luft–mark från 4D Skyways."
 related:
 - project: atc-tbo
   note:
     en: Sister SESAR 3 project on TBO in tactical ATC; the two share an advisory board.
+    sv: "Systerprojekt i SESAR 3 om TBO i taktisk flygtrafikledning; de två delar rådgivande grupp."
 documents:
 - title: Sol 3 VALR (solutions 0442 and 0567)
   type: deliverable

@@ -4,6 +4,7 @@ id: komplex
 acronym: KOMPLEX
 title:
   en: Measuring and estimating en-route complexity through simulation and real-time measurement
+  sv: "Mätning och uppskattning av komplexitet i underväg genom simulering och realtidsmätning"
 status: completed
 theme: network
 period:
@@ -21,16 +22,19 @@ description:
   short:
     en: Development of a real-time traffic complexity index for Swedish en-route sectors, based on weather, airspace and
       traffic data, as a better capacity measure than traffic counts.
+    sv: "Utveckling av ett komplexitetsindex i realtid för svenska undervägssektorer, baserat på väder-, luftrums- och trafikdata, som ett bättre kapacitetsmått än antal flygningar."
   long:
     en: |
       Controller workload depends not only on the number of aircraft – today's main measure of sector capacity – but on
       how complex the traffic is. KOMPLEX set out to compute a complexity index in real time from weather, airspace and
       traffic data, and to understand how different factors interact. The model was developed with data from LFV's
       NARSIM simulator and computed on Linköping University's SOMA-AI cluster.
+    sv: "Flygledarens arbetsbelastning beror inte bara på antalet luftfartyg – dagens huvudsakliga mått på sektorkapacitet – utan på hur komplex trafiken är. KOMPLEX skulle beräkna ett komplexitetsindex i realtid från väder-, luftrums- och trafikdata och förstå hur olika faktorer samverkar. Modellen utvecklades med data från LFV:s NARSIM-simulator och beräknades på Linköpings universitets beräkningskluster SOMA-AI."
 summary:
   short:
     en: The project built the KOMPLEX tool, which predicts and visualises sector complexity one hour ahead and explains
       which aircraft contribute to it. Controllers and experts who tested it saw operational benefits already today.
+    sv: "Projektet byggde KOMPLEX-verktyget, som förutser och visualiserar sektorernas komplexitet en timme framåt och visar vilka luftfartyg som bidrar till den. Flygledare och experter som testade det såg operativ nytta redan i dag."
   long:
     en: |
       The KOMPLEX tool, developed at Linköping University with NARSIM data, computes complexity for different sector
@@ -38,35 +42,46 @@ summary:
       aircraft's contribution over a one-hour prediction window. Validation through NARSIM showed that it met the
       project specification, and controllers who tested it saw benefits for staffing planning, sector configuration and
       airspace design.
+    sv: "KOMPLEX-verktyget, utvecklat vid Linköpings universitet med NARSIM-data, beräknar komplexiteten för olika sektorkonfigurationer i realtid med matrisbaserade numeriska metoder och beräkningsgeometri, och visar varje luftfartygs bidrag över ett prognosfönster på en timme. Valideringen via NARSIM visade att verktyget uppfyllde projektspecifikationen, och flygledare som testade det såg nytta för bemanningsplanering, sektorkonfiguration och luftrumsutformning."
 lfv_role:
   en: LFV led the project, provided NARSIM simulation data and controllers for validation, and defined the operational
     needs for staffing and sector planning.
+  sv: "LFV ledde projektet, bidrog med simuleringsdata från NARSIM och flygledare till valideringen och definierade de operativa behoven för bemannings- och sektorplanering."
 conclusions:
   overall:
     en: Real-time complexity prediction for Swedish en-route sectors is feasible and useful; the next step is to suggest
       sector splits and merges.
+    sv: "Prognoser av komplexiteten i realtid för svenska undervägssektorer är genomförbara och användbara; nästa steg är att föreslå när sektorer ska delas och slås ihop."
   worked:
   - point:
       en: Complexity computed and visualised in real time, with explanations.
+      sv: "Komplexiteten beräknades och visualiserades i realtid, med förklaringar."
     why:
       en: Efficient numerical methods on a computing cluster and a visual interface showing each aircraft's contribution.
+      sv: "Effektiva numeriska metoder på ett beräkningskluster och ett visuellt gränssnitt som visar varje luftfartygs bidrag."
   - point:
       en: Controllers saw operational value.
+      sv: "Flygledarna såg operativ nytta."
     why:
       en: The tool addressed a known gap – capacity measured by traffic counts only.
+      sv: "Verktyget fyllde en känd lucka – kapacitet som bara mäts i antal flygningar."
   did_not_work:
   - point:
       en: The tool does not yet recommend actions.
+      sv: "Verktyget rekommenderar ännu inga åtgärder."
     why:
       en: Suggesting sector changes and timing, and which flights to delay, was outside the project's scope.
+      sv: "Att föreslå sektorändringar och tidpunkter, och vilka flygningar som ska fördröjas, låg utanför projektets ram."
   recommendations:
   - en: Suggest when to split or merge sectors, add more Swedish sectors, include weather geometry and airspace users'
       cost index.
+    sv: "Föreslå när sektorer ska delas eller slås ihop, lägg till fler svenska sektorer, ta med vädrets geometri och luftrumsanvändarnas kostnadsindex."
 trl:
   start: 2
   end: 4
   note:
     en: Prototype validated with NARSIM data and controllers (assessed).
+    sv: "Prototyp validerad med NARSIM-data och flygledare (bedömt)."
 flagships:
 - capacity-dynamic-airspace
 - ai
@@ -76,6 +91,7 @@ sdo_assessed:
   rationale:
     en: A real-time complexity index supports choosing sector configurations adjusted to demand – the dynamic airspace
       configuration of SDO 3.1.
+    sv: "Ett komplexitetsindex i realtid stöder valet av sektorkonfigurationer anpassade efter efterfrågan – den dynamiska luftrumskonfigurationen i SDO 3.1."
 cp1: []
 development_priorities: []
 builds_on: []
@@ -84,9 +100,11 @@ related:
   note:
     en: PJ09-W2 worked on complexity prediction and dynamic airspace configuration integrated with demand–capacity
       balancing at network level; KOMPLEX does it for Swedish en-route sectors.
+    sv: "PJ09-W2 arbetade med prognoser av komplexitet och dynamisk luftrumskonfiguration integrerad med balansering av efterfrågan och kapacitet på nätverksnivå; KOMPLEX gör det för svenska undervägssektorer."
 - project: island
   note:
     en: ISLAND (SESAR 3) develops dynamic airspace configuration, where a complexity measure decides when to reconfigure.
+    sv: "ISLAND (SESAR 3) utvecklar dynamisk luftrumskonfiguration, där ett komplexitetsmått avgör när luftrummet ska konfigureras om."
 documents:
 - title: KOMPLEX – final report
   type: final-report

@@ -4,6 +4,7 @@ id: pj24-ncm
 acronym: PJ24 NCM
 title:
   en: NCM – Network Collaborative Management VLD
+  sv: "NCM – mycket stor demonstration av samverkande nätverksstyrning (PJ24)"
 status: completed
 theme: network
 period:
@@ -17,40 +18,52 @@ description:
   short:
     en: SESAR very large demonstration of network collaborative management – coordinated, targeted flow measures
       between the Network Manager, ANSPs, airports and airlines.
+    sv: "Mycket stor SESAR-demonstration av samverkande nätverksstyrning – samordnade, riktade flödesåtgärder mellan nätverksförvaltaren, flygtrafiktjänstleverantörer, flygplatser och flygbolag."
   long:
     en: PJ24 demonstrated network collaborative management processes such as sub-regional coordination of targeted
       measures through B2B data exchange, enhanced coordination of short-term ATFCM measures (STAMs) and airspace
       user collaboration, supporting the Pilot Common Project network functionality.
+    sv: "PJ24 demonstrerade processer för samverkande nätverksstyrning, som subregional samordning av riktade åtgärder genom B2B-datautbyte, förbättrad samordning av kortsiktiga ATFCM-åtgärder (STAM) och samarbete med luftrumsanvändarna, till stöd för nätverksfunktionen i Pilot Common Project."
 summary:
   short:
     en: PJ24 demonstrated collaborative network management in live operations. COOPANS took part in a sub-regional
       coordination exercise; LFV participated formally with no EU funding of its own.
+    sv: "PJ24 demonstrerade samverkande nätverksstyrning i skarp drift. COOPANS deltog i en övning om subregional samordning; LFV deltog formellt utan egen EU-finansiering."
   long:
     en: Exercises with NM, ANSPs, airports and airlines demonstrated benefits of coordinated targeted measures,
       including a sub-regional exercise with Austro Control, COOPANS and SMATSA.
+    sv: "Övningar med nätverksförvaltaren, flygtrafiktjänstleverantörer, flygplatser och flygbolag visade nyttan av samordnade riktade åtgärder, bland annat en subregional övning med Austro Control, COOPANS och SMATSA."
 lfv_role:
   en: LFV appears in CORDIS as a participant with no EU contribution of its own (€0). COOPANS took part in the sub-regional
     coordination exercise (EXE-VLD-24-005); LFV-specific tasks are not described.
+  sv: "LFV finns i CORDIS som deltagare utan eget EU-bidrag (0 €). COOPANS deltog i övningen om subregional samordning (EXE-VLD-24-005); uppgifter specifikt för LFV beskrivs inte."
 conclusions:
   overall:
     en: Collaborative network management with targeted measures was demonstrated; LFV's involvement was formal.
+    sv: "Samverkande nätverksstyrning med riktade åtgärder demonstrerades; LFV:s medverkan var formell."
   worked:
   - point:
       en: Sub-regional coordination of targeted measures was demonstrated.
+      sv: "Subregional samordning av riktade åtgärder demonstrerades."
     why:
       en: B2B data exchange supported collaborative workflows between NM and ANSPs.
+      sv: "B2B-datautbyte stödde samverkande arbetsflöden mellan nätverksförvaltaren och flygtrafiktjänstleverantörerna."
   did_not_work:
   - point:
       en: No documented LFV contribution.
+      sv: "Inget dokumenterat bidrag från LFV."
     why:
       en: Formal participation without budget.
+      sv: "Formellt deltagande utan budget."
   recommendations:
   - en: Continue network collaborative management (CP1 AF4).
+    sv: "Fortsätt med samverkande nätverksstyrning (CP1 AF4)."
 trl:
   start: 6
   end: 7
   note:
     en: Very large demonstration.
+    sv: "Mycket stor demonstration."
 flagships:
 - capacity-dynamic-airspace
 sesar_solutions: []
@@ -64,12 +77,14 @@ related:
 - project: pj09-dcb
   note:
     en: The PJ24 demonstration platform was the same as in the PJ09 validation exercise 09.02.03.
+    sv: "PJ24:s demonstrationsplattform var densamma som i PJ09:s valideringsövning 09.02.03."
 documents: []
 review:
   status: reviewed
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - https://cordis.europa.eu/project/id/733021
 - PJ24 Demonstration Report

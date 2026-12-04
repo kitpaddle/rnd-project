@@ -4,6 +4,7 @@ id: atco-automation-views
 acronym: ATCO views on automation
 title:
   en: Air traffic control in Sweden – opportunities and concerns with automation
+  sv: "Flygtrafikledning i Sverige – möjligheter och farhågor med automation"
 status: completed
 theme: automation
 period:
@@ -21,16 +22,19 @@ description:
   short:
     en: Questionnaire and focus-group study of what Swedish air traffic controllers expect and fear from higher levels
       of automation.
+    sv: "Enkät- och fokusgruppsstudie om vad svenska flygledare förväntar sig och oroar sig för när automationsnivån höjs."
   long:
     en: |
       Automation only brings benefits if controllers accept it as a trustworthy team member. A 2019 questionnaire by
       LFV/COOPANS and Linköping University in six countries reached fewer than 10% of Swedish controllers, so this project
       followed up with a new questionnaire and focus groups in Sweden.
+    sv: "Automation ger bara nytta om flygledarna accepterar den som en pålitlig teammedlem. En enkät 2019 från LFV/COOPANS och Linköpings universitet i sex länder nådde färre än 10 % av de svenska flygledarna, så det här projektet följde upp med en ny enkät och fokusgrupper i Sverige."
 summary:
   short:
     en: 113 controllers answered the questionnaire and 35 took part in focus groups. They expect more automation to make
       their future work uncertain, raise workload and lower situational awareness and safety – and fear becoming the
       backup when automation fails.
+    sv: "113 flygledare besvarade enkäten och 35 deltog i fokusgrupper. De tror att mer automation gör deras framtida arbete osäkert, ökar arbetsbelastningen och försämrar lägesuppfattningen och säkerheten – och oroar sig för att bli reserv när automationen fallerar."
   long:
     en: |
       Controllers saw capacity, cost efficiency and safety as the reasons for more automation, but worried that the
@@ -42,33 +46,46 @@ summary:
       The report recommends involving controllers in every early stage of automation development, explaining how and
       why automation behaves as it does and how it fails, extensive automation training, and repeated surveys to follow
       controllers' concerns over time.
+    sv: |
+      Flygledarna såg kapacitet, kostnadseffektivitet och säkerhet som skälen till mer automation, men oroade sig för att flygledaren blir ett reservsystem som måste ta över en mer komplex trafiksituation när automationen fallerar. De förväntade sig att arbetsbelastning och automation ökar medan säkerhet och lägesuppfattning minskar. Dagens verktyg, som konfliktdetektering på medellång sikt med falsklarm som inte enkelt kan justeras, urholkar redan förtroendet.
+
+      Rapporten rekommenderar att flygledare involveras i alla tidiga skeden av automationsutvecklingen, att det förklaras hur och varför automationen beter sig som den gör och hur den fallerar, omfattande utbildning i automation och upprepade enkäter för att följa flygledarnas farhågor över tid.
 lfv_role:
   en: LFV ran the study with Linköping University, recruiting LFV's operational controllers for the questionnaire and
     focus groups.
+  sv: "LFV genomförde studien med Linköpings universitet och rekryterade LFV:s operativa flygledare till enkäten och fokusgrupperna."
 conclusions:
   overall:
     en: Swedish controllers are sceptical of higher automation; acceptance depends on involvement, transparency and
       training.
+    sv: "Svenska flygledare är skeptiska till högre automation; acceptansen beror på delaktighet, transparens och utbildning."
   worked:
   - point:
       en: A much broader Swedish response than in 2019.
+      sv: "Ett mycket bredare svenskt deltagande än 2019."
     why:
       en: Focus groups complemented the questionnaire, and controllers were given time to take part.
+      sv: "Fokusgrupper kompletterade enkäten, och flygledarna fick tid att delta."
   did_not_work:
   - point:
       en: Expectations of lower safety and situational awareness remain.
+      sv: "Förväntningarna på sämre säkerhet och lägesuppfattning kvarstår."
     why:
       en: Controllers' experience of today's tools (e.g. false alerts) and fear of being a backup shape their view of
         future automation.
+      sv: "Flygledarnas erfarenhet av dagens verktyg (t.ex. falsklarm) och oron för att bli reserv präglar synen på framtida automation."
   recommendations:
   - en: Involve controllers from the idea stage, explain automation behaviour and failures, and provide extensive
       training.
+    sv: "Involvera flygledare redan från idéstadiet, förklara automationens beteende och fel, och ge omfattande utbildning."
   - en: Repeat the survey to track concerns over time.
+    sv: "Upprepa enkäten för att följa farhågorna över tid."
 trl:
   start: 1
   end: 1
   note:
     en: User study; no technology developed.
+    sv: "Användarstudie; ingen teknik utvecklades."
 flagships:
 - connected-automated-atm
 - ai
@@ -82,9 +99,11 @@ related:
   note:
     en: MAHALO measured trust and acceptance of AI advice in simulations with LFV controllers; this study asked the
       same controllers' general expectations.
+    sv: "MAHALO mätte förtroende för och acceptans av AI-råd i simuleringar med LFV:s flygledare; den här studien frågade samma flygledare om deras allmänna förväntningar."
 - project: advanced-autoplanner-2
   note:
     en: AAP 2's finding that low trust raised workload matches the concerns controllers expressed here.
+    sv: "AAP 2:s slutsats att lågt förtroende ökade arbetsbelastningen stämmer med de farhågor flygledarna uttryckte här."
 documents:
 - title: Möjligheter och farhågor med automation (report, English)
   type: final-report

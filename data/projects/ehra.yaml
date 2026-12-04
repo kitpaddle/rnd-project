@@ -5,6 +5,7 @@ id: ehra
 acronym: EHRA
 title:
   en: Evolution of the Human Role Supported by Automation
+  sv: "Människans förändrade roll med stöd av automation (EHRA)"
 status: ongoing
 theme: automation
 period:
@@ -18,6 +19,7 @@ description:
   short:
     en: SESAR 3 exploratory research project (2026–2029) developing a regulator-ready method to assess the human–automation
       interface for highly automated civil and military ATM.
+    sv: "Utforskande SESAR 3-projekt (2026–2029) som utvecklar en metod, redo för tillsynsmyndigheter, för att bedöma gränssnittet mellan människa och automation i högt automatiserad civil och militär ATM."
   long:
     en: Moving towards automation levels 3–4 raises open questions about unpredictable automation behaviour, regulation,
       military needs and missing human-performance and safety metrics. EHRA, led by DLR, combines regulatory and
@@ -25,16 +27,20 @@ description:
       certification, insurance), quantify effects on vigilance, fatigue, workload, situational awareness and skills,
       and develop hazard identification and mitigation for supervisory human–machine teaming – for both deterministic
       and AI-based automation.
+    sv: "Steget mot automationsnivå 3–4 väcker öppna frågor om oförutsägbart beteende hos automationen, regelverk, militära behov och saknade mått på mänsklig prestation och säkerhet. EHRA, lett av DLR, kombinerar analys av regelverk och interoperabilitet med användningsfall validerade i simulering för att hitta luckor i regelverket (ansvar, licenser, certifiering, försäkring), kvantifiera effekter på vaksamhet, trötthet, arbetsbelastning, lägesuppfattning och färdigheter, och utveckla riskidentifiering och riskreducering för övervakande samarbete mellan människa och maskin – för både deterministisk och AI-baserad automation."
 summary:
   short:
     en: Ongoing research on how higher ATM automation changes the controller's role and what regulation must account
       for. LFV is a partner; no public results yet.
+    sv: "Pågående forskning om hur högre automation i ATM förändrar flygledarens roll och vad regelverket måste ta hänsyn till. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-09 and runs until 2029-02. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i september 2026 och pågår till februari 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €242,333). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 242 333 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -42,6 +48,7 @@ trl:
   end: 2
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - ai
 - connected-automated-atm
@@ -51,6 +58,7 @@ sdo_assessed:
 - action: '4.2'
   rationale:
     en: Addresses the human role under increasing automation support for controllers, the theme of SDO 4.
+    sv: "Handlar om människans roll när flygledarna får allt mer automationsstöd, temat i SDO 4."
 cp1: []
 development_priorities:
 - AR-1
@@ -61,6 +69,7 @@ related:
   note:
     en: 'Assessed: both address human–AI teaming and liability/regulatory questions for higher automation; no public
       EHRA documents yet.'
+    sv: "Bedömt: båda handlar om samarbete mellan människa och AI och frågor om ansvar och regelverk vid högre automation; inga publika EHRA-dokument än."
 documents: []
 sources:
 - https://cordis.europa.eu/project/id/101289055

@@ -4,6 +4,7 @@ id: pj20-w2-ample
 acronym: PJ20-W2 AMPLE
 title:
   en: AMPLE – Master Planning (Wave 2)
+  sv: "AMPLE – masterplanering (Wave 2)"
 status: completed
 theme: programme-support
 period:
@@ -19,46 +20,62 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR 2020 Wave 2 transversal project maintaining the European ATM Master Plan, including the yearly Level
       3 implementation plans and reports 2020–2023 and the preparation of the Master Plan update.
+    sv: "Tvärgående projekt i SESAR 2020 Wave 2 som förvaltade den europeiska ATM-masterplanen, bland annat de årliga genomförandeplanerna och genomföranderapporterna på nivå 3 för 2020–2023 och förberedelserna av masterplanens uppdatering."
   long:
     en: PJ20-W2, led by EUROCONTROL, produced the Level 3 implementation plans and reports – mapping SESAR solutions
       to implementation objectives, deployment scenarios and progress – and supported the Airspace Architecture
       Study transition plan and the update that led to the ATM Master Plan 2025.
+    sv: "PJ20-W2, lett av EUROCONTROL, tog fram genomförandeplanerna och genomföranderapporterna på nivå 3 – som kopplar SESAR-lösningar till genomförandemål, införandescenarier och framsteg – och stödde övergångsplanen i studien av luftrumsarkitekturen och den uppdatering som ledde till ATM-masterplanen 2025."
 summary:
   short:
     en: PJ20-W2 kept the Master Plan's implementation view up to date during Wave 2. LFV contributed as an ANSP
       reporting Sweden's implementation progress.
+    sv: "PJ20-W2 höll masterplanens genomförandevy aktuell under Wave 2. LFV bidrog som flygtrafiktjänstleverantör med rapportering av Sveriges genomförande."
   long:
     en: Yearly Level 3 plans and reports from 2020 to 2023 tracked deployment of SESAR solutions across Europe,
       including Swedish airports and ACCs, and fed the Master Plan 2025 and its strategic deployment objectives.
+    sv: "Årliga planer och rapporter på nivå 3 från 2020 till 2023 följde införandet av SESAR-lösningar i hela Europa, även på svenska flygplatser och i svenska ACC, och matades in i masterplanen 2025 och dess strategiska införandemål."
 lfv_role:
   en: |
-    LFV was a partner (EU contribution approx. €114,000), contributing Swedish implementation status to the Level 3 plans and reports. The public documents do not describe further LFV-specific tasks.
+    LFV was a partner (EU contribution approx. €114,000), contributing Swedish implementation status to the Level 3 plans and reports. The CORDIS documents do not describe further LFV-specific tasks.
 
     According to LFV's Wave 2 report to Trafikverket, LFV contributed to the proposed update of the ATM Master Plan: reviewing the ATM vision and performance ambition, the SESAR rollout plan, the deployment roadmaps (including the air/ground CNS and infrastructure roadmap) and standardisation and regulatory needs.
+  sv: |
+    LFV var partner (EU-bidrag ca 114 000 €) och bidrog med Sveriges genomförandestatus till planerna och rapporterna på nivå 3. CORDIS-dokumenten beskriver inga ytterligare uppgifter specifikt för LFV.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket bidrog LFV till förslaget till uppdaterad ATM-masterplan: granskning av ATM-visionen och prestandaambitionen, SESAR:s utrullningsplan, införandefärdplanerna (inklusive färdplanen för CNS och infrastruktur för luft–mark) och behoven av standardisering och reglering.
 conclusions:
   overall:
     en: PJ20-W2 provided the implementation monitoring that underpins the Master Plan 2025.
+    sv: "PJ20-W2 stod för den uppföljning av genomförandet som masterplanen 2025 bygger på."
   worked:
   - point:
       en: Continuous implementation monitoring 2020–2023.
+      sv: "Kontinuerlig uppföljning av genomförandet 2020–2023."
     why:
       en: ANSPs, including LFV, reported progress each year.
+      sv: "Flygtrafiktjänstleverantörerna, bland dem LFV, rapporterade framstegen varje år."
   did_not_work:
   - point:
       en: No operational solutions of its own.
+      sv: "Inga egna operativa lösningar."
     why:
       en: Transversal planning project.
+      sv: "Tvärgående planeringsprojekt."
   recommendations:
   - en: Continue strategic deployment planning and monitoring (now APOLLO).
+    sv: "Fortsätt den strategiska planeringen och uppföljningen av införandet (nu APOLLO)."
 trl:
   start: 1
   end: 1
   note:
     en: Transversal project.
+    sv: "Tvärgående projekt."
 flagships:
 - connected-automated-atm
 sesar_solutions: []
@@ -70,6 +87,7 @@ builds_on:
 - project: pj20-ample
   how:
     en: Continues Master Plan maintenance from Wave 1.
+    sv: "Fortsätter förvaltningen av masterplanen från Wave 1."
 related: []
 documents:
 - title: LFV SESAR 2020 Wave 2 – final report to Trafikverket (LFV's work in all its Wave 2 projects)

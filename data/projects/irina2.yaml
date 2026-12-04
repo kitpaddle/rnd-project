@@ -5,6 +5,7 @@ id: irina2
 acronym: IRINA2
 title:
   en: Integration of RPAS In the European Airspace
+  sv: "Integrering av RPAS i europeiskt luftrum (IRINA2)"
 status: ongoing
 theme: new-users
 period:
@@ -19,6 +20,7 @@ description:
     en: SESAR 3 project (2026–2029) on integrating RPAS of all types into ATC-separated and non-ATC-separated airspace
       – mainly classes D, E and G – through coordinated conflict management between onboard detect-and-avoid and
       air traffic control.
+    sv: "SESAR 3-projekt (2026–2029) om att integrera alla typer av RPAS i luftrum med och utan separation från flygtrafikledningen – främst klasserna D, E och G – genom samordnad konflikthantering mellan upptäck och undvik ombord och flygtrafikledningen."
   long:
     en: |
       IRINA2, coordinated by EUROCONTROL, develops ATM solutions for safe and efficient RPAS integration in
@@ -28,16 +30,20 @@ description:
       low-SWaP non-cooperative surveillance sensors (radar, EO/IR) to detect VFR traffic not transmitting
       its position. It also supports airworthiness validation, flight planning, cross-border operations,
       civil–military coordination and regulatory work with EASA, ICAO and EUROCAE.
+    sv: "IRINA2, koordinerat av EUROCONTROL, utvecklar ATM-lösningar för säker och effektiv integrering av RPAS i luftrumsklasserna D, E och G, för högpresterande och lågpresterande RPAS, bland annat flygplan, helikoptrar och VTOL-kapabla luftfartyg. Projektet definierar och validerar procedurer för flygtrafikledning och fjärrpiloter för förmågor för upptäck och undvik (ACAS Xu, ACAS Xr, EUDAAS) i nominella och icke-nominella situationer, och utvecklar icke-samverkande övervakningssensorer med låg vikt, storlek och effekt (radar, EO/IR) för att upptäcka VFR-trafik som inte sänder sin position. Det stöder också luftvärdighetsvalidering, färdplanering, gränsöverskridande operationer, civil–militär samordning och regelarbete med EASA, ICAO och EUROCAE."
 summary:
   short:
     en: Ongoing follow-up of IRINA extending RPAS integration to airspace D–G with DAA–ATC coordination and new
       non-cooperative sensors. LFV is a partner; no public results yet.
+    sv: "Pågående uppföljning av IRINA som utvidgar integreringen av RPAS till luftrum D–G med samordning mellan DAA och flygtrafikledning och nya icke-samverkande sensorer. LFV är partner; inga publika resultat än."
   long:
     en: The project started in September 2026. No deliverables are public yet.
+    sv: "Projektet startade i september 2026. Inga leveranser är publika än."
 lfv_role:
   en: |
     LFV is a partner (EU contribution approx. €213,000). LFV's specific tasks are not yet described in
     public documents.
+  sv: "LFV är partner (EU-bidrag ca 213 000 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -45,6 +51,7 @@ trl:
   end: 6
   note:
     en: Targets to be confirmed when the project's solutions are published.
+    sv: "Målen bekräftas när projektets lösningar publiceras."
 flagships:
 - air-ground-integration
 - u-space-uam
@@ -55,6 +62,7 @@ sdo_assessed:
   rationale:
     en: Extends the IFR RPAS integration and DAA work of IRINA (solution 0379, listed under SDO 10.1) to airspace
       classes D–G.
+    sv: "Utvidgar IRINA:s arbete med integrering av IFR-RPAS och DAA (lösning 0379, listad under SDO 10.1) till luftrumsklasserna D–G."
 cp1: []
 development_priorities:
 - IR-5-03
@@ -64,6 +72,7 @@ builds_on:
 - project: irina
   how:
     en: Continues IRINA's RPAS integration and DAA work, shifting focus to airspace classes D, E and G.
+    sv: "Fortsätter IRINA:s arbete med integrering av RPAS och DAA, med fokus flyttat till luftrumsklasserna D, E och G."
 related: []
 documents: []
 sources:

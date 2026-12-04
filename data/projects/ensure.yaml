@@ -4,6 +4,7 @@ id: ensure
 acronym: ENSURE
 title:
   en: ATM–U-space Interface and Airspace Reconfiguration Service
+  sv: "Gränssnitt mellan ATM och U-space och tjänst för omkonfigurering av luftrummet"
 status: completed
 theme: new-users
 period:
@@ -18,11 +19,13 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: SESAR 3 project completing the common interface between air traffic management and U-space, and the dynamic
       airspace reconfiguration (DAR) service that lets ATC hand airspace volumes to and from drone traffic management
       while keeping manned and unmanned traffic apart.
+    sv: "SESAR 3-projekt som färdigställer det gemensamma gränssnittet mellan flygtrafikledning och U-space och tjänsten för dynamisk omkonfigurering av luftrummet (DAR), som låter flygtrafikledningen lämna över luftrumsvolymer till och från drönartrafikledningen och samtidigt hålla isär bemannad och obemannad trafik."
   long:
     en: |
       As drone traffic grows near airports, ATC and U-space service providers (USSPs) must exchange
@@ -36,11 +39,17 @@ description:
         (EU 2021/664 and 2021/665) that lets ATM temporarily allocate airspace volumes – in CTRs and ATZs up to
         the TMA below transition altitude – to ATC or to USSPs, strategically, tactically or urgently,
         depending on manned and unmanned demand.
+    sv: |
+      När drönartrafiken nära flygplatser ökar måste flygtrafikledningen och leverantörerna av U-space-tjänster (USSP) utbyta information och dela luftrum säkert. ENSURE, lett av Indra och baserat på PJ34 AURA i SESAR 2020 (TRL4), siktade på TRL7 med två beroende lösningar:
+
+      - **Lösning 1 (0394) – gränssnitt mellan ATM och U-space:** en standardiserad datamodell, arkitektur och arbetsmetod för utbyten mellan ATM och U-space – flygtillstånd, aktivering, övervakning, konflikthantering, avvikelser och nödlägen.
+      - **Lösning 2 (0395) – dynamisk omkonfigurering av luftrummet (DAR):** den regleringstjänst i U-space (EU 2021/664 och 2021/665) som låter ATM tillfälligt tilldela luftrumsvolymer – i kontrollzoner och ATZ upp till TMA under övergångshöjden – till flygtrafikledningen eller till USSP, strategiskt, taktiskt eller akut, beroende på efterfrågan från bemannad och obemannad trafik.
 summary:
   short:
     en: ENSURE validated the ATM–U-space interface and dynamic airspace reconfiguration up to TRL7 in live trials
       and simulations in Spain, Ireland, Hungary, Italy and the Netherlands; both solutions are listed under SDO
       10.3. LFV led the concept work for dynamic airspace reconfiguration.
+    sv: "ENSURE validerade gränssnittet mellan ATM och U-space och den dynamiska omkonfigureringen av luftrummet upp till TRL7 i skarpa försök och simuleringar i Spanien, Irland, Ungern, Italien och Nederländerna; båda lösningarna finns under SDO 10.3. LFV ledde konceptarbetet för dynamisk omkonfigurering av luftrummet."
   long:
     en: |
       Solution 1 was validated through real-time simulations, live trials and operational demonstrations at
@@ -51,6 +60,7 @@ summary:
       industrialisation, provided that UAS altitude displays are standardised, alert persistence improved and
       airspace cell naming simplified. Both solutions are listed under SDO 10.3 and therefore in the
       ATM Master Plan's drone integration priorities.
+    sv: "Lösning 1 validerades genom realtidssimuleringar, skarpa försök och operativa demonstrationer på flygplatserna i Málaga, Shannon och Budapest med operativa flygledare och UAS-operatörer, och uppnådde sina mål på lösningsnivå. Lösning 2 validerades i realtidssimuleringar på TRL4 (ENAIRE, NLR) och i TRL7-kluster i Spanien (Indra), Italien (Leonardo) och Nederländerna (NLR, med demonstrationsflygningar i militära övningsområden). Den bedömdes operativt effektiv och redo för industrialisering, förutsatt att visningen av UAS-höjder standardiseras, larmens beständighet förbättras och namngivningen av luftrumsceller förenklas. Båda lösningarna finns under SDO 10.3 och därmed i ATM-masterplanens prioriteringar för integrering av drönare."
 lfv_role:
   en: |
     **LFV led the concept work for Solution 2, Dynamic Airspace Reconfiguration (DAR)** (confirmed by LFV).
@@ -61,40 +71,56 @@ lfv_role:
     presented in the SESAR walking tours at Airspace World 2025 and acted as a communication point of contact.
     The validation exercises themselves took place in Spain, Italy and the Netherlands; the public documents
     do not describe an LFV exercise.
+  sv: |
+    **LFV ledde konceptarbetet för lösning 2, dynamisk omkonfigurering av luftrummet (DAR)** (bekräftat av LFV).
+
+    LFV var partner (EU-bidrag ca 256 000 €). LFV står **först bland författarna och upphovsrättsinnehavarna till konceptdokumentet för lösning 2 (dynamisk omkonfigurering av luftrummet)** (SPR-INTEROP/OSED del I) och godkände det för inlämning, och är medförfattare till andra konceptdokument för lösning 2. LFV presenterade i SESAR:s guidade visningar på Airspace World 2025 och var kontaktpunkt för kommunikation. Själva valideringsövningarna genomfördes i Spanien, Italien och Nederländerna; de publika dokumenten beskriver ingen övning hos LFV.
 conclusions:
   overall:
     en: The ATM–U-space interface and dynamic airspace reconfiguration work and are ready for industrialisation,
       giving ATC a structured way to share low-level airspace with drones. Remaining issues are mostly about presentation
       and harmonisation rather than the concept itself.
+    sv: "Gränssnittet mellan ATM och U-space och den dynamiska omkonfigureringen av luftrummet fungerar och är redo för industrialisering, vilket ger flygtrafikledningen ett strukturerat sätt att dela lågt luftrum med drönare. De frågor som återstår gäller mest presentation och harmonisering snarare än själva konceptet."
   worked:
   - point:
       en: The ATM–U-space interface met its objectives up to TRL7.
+      sv: "Gränssnittet mellan ATM och U-space uppnådde sina mål upp till TRL7."
     why:
       en: It was tested in real-time simulations, live trials and operational demonstrations at three airports,
         in nominal and non-nominal scenarios, with operational controllers and UAS operators.
+      sv: "Det testades i realtidssimuleringar, skarpa försök och operativa demonstrationer på tre flygplatser, i nominella och icke-nominella scenarier, med operativa flygledare och UAS-operatörer."
   - point:
       en: Dynamic airspace reconfiguration was judged operationally effective and ready for industrialisation.
+      sv: "Den dynamiska omkonfigureringen av luftrummet bedömdes operativt effektiv och redo för industrialisering."
     why:
       en: Roles were perceived as clear, the DAR manager role worked well when held by staff with TMA controller
         background, and there was no rejection of the automation.
+      sv: "Rollerna uppfattades som tydliga, rollen som DAR-ansvarig fungerade bra när den innehades av personal med bakgrund som TMA-flygledare, och automationen avvisades inte."
   did_not_work:
   - point:
       en: Presentation details increased workload in DAR.
+      sv: "Detaljer i presentationen ökade arbetsbelastningen i DAR."
     why:
       en: UAS altitudes were not consistently shown in feet AMSL, alerts were not persistent enough, and airspace
         cell names were complex – adding cognitive load.
+      sv: "UAS-höjder visades inte konsekvent i fot över havet, larmen var inte tillräckligt beständiga och luftrumscellernas namn var komplicerade – vilket ökade den kognitiva belastningen."
   - point:
       en: One planned DAR exercise (EXE 2.2) was not executed.
+      sv: "En planerad DAR-övning (EXE 2.2) genomfördes inte."
     why:
       en: A gap analysis showed its objectives were covered by the other exercises instead.
+      sv: "En gapanalys visade att dess mål täcktes av de andra övningarna i stället."
   recommendations:
   - en: Standardise UAS altitude display in feet AMSL, improve alert persistence and simplify airspace cell nomenclature.
+    sv: "Standardisera visningen av UAS-höjd i fot över havet, förbättra larmens beständighet och förenkla namngivningen av luftrumsceller."
   - en: Assign the DAR manager role to a sector planner or supervisor with strong knowledge of TMA traffic patterns.
+    sv: "Låt rollen som DAR-ansvarig innehas av en sektorplanerare eller arbetsledare med god kunskap om trafikmönstren i TMA."
 trl:
   start: 4
   end: 7
   note:
     en: Both solutions TRL4 (from PJ34 AURA) → TRL7.
+    sv: "Båda lösningarna TRL4 (från PJ34 AURA) → TRL7."
 flagships:
 - u-space-uam
 - capacity-dynamic-airspace
@@ -111,10 +137,12 @@ builds_on:
 - project: pj34-w3-aura
   how:
     en: Builds on the ATM–U-space interface concept that PJ34 AURA brought to TRL4.
+    sv: "Bygger på det koncept för gränssnitt mellan ATM och U-space som PJ34 AURA förde till TRL4."
 related:
 - project: corus-xuam
   note:
     en: Both address how ATC and U-space service providers cooperate around controlled airspace.
+    sv: "Båda handlar om hur flygtrafikledning och leverantörer av U-space-tjänster samarbetar kring kontrollerat luftrum."
 documents:
 - title: SPR/INTEROP-OSED Sol2 Final (Dynamic Airspace Reconfiguration)
   type: deliverable
@@ -133,6 +161,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: LFV confirmed that it led the DAR concept work.
+    sv: "LFV har bekräftat att man ledde konceptarbetet för DAR."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114732

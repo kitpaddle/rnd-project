@@ -5,6 +5,7 @@ id: automation-programme-2
 acronym: AP II
 title:
   en: Automation Programme II (Automationsprogrammet II)
+  sv: "Automationsprogrammet II"
 status: completed
 theme: automation
 period:
@@ -19,6 +20,7 @@ funding:
     en: Run as an umbrella (TRV 2019/53560) with four areas registered separately – A human–system interaction
       (TRV 2020/11714), B logistics and optimisation (TRV 2020/12059), C cybersecurity (TRV 2020/12802) and D
       transversal activities (TRV 2020/13208).
+    sv: "Drevs som ett paraplyprojekt (TRV 2019/53560) med fyra separat registrerade områden – A interaktion människa–system (TRV 2020/11714), B logistik och optimering (TRV 2020/12059), C cybersäkerhet (TRV 2020/12802) och D tvärgående aktiviteter (TRV 2020/13208)."
 organisations:
 - { org: lfv, role: coordinator }
 - { org: liu, role: partner }
@@ -26,6 +28,7 @@ description:
   short:
     en: Five-year LFV–Linköping University research programme on automation in air traffic management – human–automation
       interaction and visualisation, logistics and optimisation, cybersecurity, and safety and human performance.
+    sv: "Femårigt forskningsprogram mellan LFV och Linköpings universitet om automation inom flygtrafikledning – interaktion mellan människa och automation och visualisering, logistik och optimering, cybersäkerhet samt säkerhet och mänsklig prestation."
   long:
     en: |
       Automation Programme II (2020–2025) followed LFV's first automation programme with Linköping University
@@ -44,11 +47,21 @@ description:
 
       Human performance, safety and the human's role in the total system were central throughout, with explicit aims
       to share results with other modes of transport.
+    sv: |
+      Automationsprogrammet II (2020–2025) följde på LFV:s första automationsprogram med Linköpings universitet (2015–2019), som gav omkring 50 vetenskapliga artiklar och två doktorer inom automation och AI/maskininlärning. AP II delades in i del I (2020–2022) och del II (2022–2025) och fyra områden:
+
+      - **A – interaktion människa–system, analys och visualisering:** sonifiering av trafikdata, Joint Control Framework för att analysera samspelet mellan människa och automation, och en digital tornassistent (DiTA) för multipel fjärrstyrd tornverksamhet.
+      - **B – logistik och optimering:** ramverk för att utvärdera och optimera verksamheten i TMA och fjärrtornscentraler, och koncept för U-space/UAM och underväg.
+      - **C – cybersäkerhet:** cyberrisker i ATM-kommunikation (CPDLC, ADS-B, LDACS) och simulerade cyberattacker.
+      - **D – tvärgående:** översikter över gränssnitt och mänsklig prestation vid höga automationsnivåer, en modell för automationsnivåer, maskininlärning i ATM, säkerhet och resiliens, fjärrtornscentraler, VR i verksamheten och en stilguide för HMI.
+
+      Mänsklig prestation, säkerhet och människans roll i helheten var centrala genomgående, med uttalade mål att dela resultaten med andra trafikslag.
 summary:
   short:
     en: Part I (2020–2022) produced 21 deliverables in 14 public reports and about 35 papers – including the DiTA digital
       tower assistant, the Joint Control Framework and HAIAT analysis tool, a model for levels of automation and a
       cybersecurity analysis of ATM datalinks. Part II results are not yet published.
+    sv: "Del I (2020–2022) gav 21 leveranser i 14 publika rapporter och omkring 35 artiklar – bland annat den digitala tornassistenten DiTA, Joint Control Framework och analysverktyget HAIAT, en modell för automationsnivåer och en analys av cybersäkerheten i ATM-datalänkar. Resultaten från del II är ännu inte publicerade."
   long:
     en: |
       According to the part I summary report, area A integrated sound into the traffic picture, developed the Joint
@@ -62,34 +75,48 @@ summary:
       Part II was directed towards digital assistants for en-route (with Advanced Autoplanner 2) and UTM (with UTM-CITY),
       a framework for limits of autonomy, TMA performance analysis for Stockholm and Gothenburg, sector capacity
       estimation with weather data, and quantitative risk assessment for drones.
+    sv: |
+      Enligt sammanfattningsrapporten för del I integrerade område A ljud i trafikbilden, utvecklade Joint Control Framework (JCF) och Human–Automation Interaction Analysis Tool (HAIAT) och byggde en första digital tornassistent (DiTA) som testades med fem flygledare i ett scenario med två flygplatser i ett digitalt torn. Område B byggde ramverk för att utvärdera och optimera prestandan i TMA och fjärrtornscentraler samt för U-space/UAM. Område C ökade medvetenheten om cyberrisker i ATM-kommunikation, förbättrade förmågan att formulera krav och utvärdera prototyper och genomförde simulerade cyberattacker med experter. Område D gav översikter över AI/ML, automation, gränssnitt, resiliens och VR för ATM. Ett tiotal examensarbeten och flera doktorandprojekt ingick i arbetet.
+
+      Del II inriktades mot digitala assistenter för underväg (med Advanced Autoplanner 2) och UTM (med UTM-CITY), ett ramverk för autonomins gränser, analys av TMA-prestanda för Stockholm och Göteborg, uppskattning av sektorkapacitet med väderdata och kvantitativ riskbedömning för drönare.
 lfv_role:
   en: LFV coordinated the programme, set its direction with a reference group and published all area reports to
     Trafikverket; Linköping University was the research partner across the areas.
+  sv: "LFV koordinerade programmet, styrde inriktningen med en referensgrupp och publicerade alla områdesrapporter till Trafikverket; Linköpings universitet var forskningspartner i alla områden."
 conclusions:
   overall:
     en: The programme built a broad Swedish knowledge base and research environment for automation in ATM; part I
       delivered methods, concepts and overviews rather than operational tools, and part II results are not yet public.
+    sv: "Programmet byggde en bred svensk kunskapsbas och forskningsmiljö för automation i ATM; del I levererade metoder, koncept och översikter snarare än operativa verktyg, och resultaten från del II är ännu inte publika."
   worked:
   - point:
       en: Methods and concepts that were reused in other projects.
+      sv: "Metoder och koncept som återanvändes i andra projekt."
     why:
       en: JCF/HAIAT was applied in UTM-CITY, F AUTO and DiTA; DiTA led on to the DITA RTS project.
+      sv: "JCF/HAIAT användes i UTM-CITY, F AUTO och DiTA; DiTA ledde vidare till projektet DITA RTS."
   - point:
       en: A high academic output from a stable LFV–LiU collaboration.
+      sv: "En hög vetenskaplig produktion från ett stabilt samarbete mellan LFV och LiU."
     why:
       en: Long-term programme funding allowed PhD and master's work alongside LFV's operational experts.
+      sv: "Långsiktig programfinansiering gav utrymme för doktorand- och examensarbeten tillsammans med LFV:s operativa experter."
   did_not_work:
   - point:
       en: Few results reached operational use.
+      sv: "Få resultat nådde operativ användning."
     why:
       en: Most deliverables were overviews, mock-ups and early prototypes (low TRL) by design.
+      sv: "De flesta leveranser var avsiktligt översikter, skisser och tidiga prototyper (låg TRL)."
   recommendations:
   - en: Develop digital assistants for en-route and UTM, and a framework for the limits of autonomy (part II).
+    sv: "Utveckla digitala assistenter för underväg och UTM och ett ramverk för autonomins gränser (del II)."
 trl:
   start: 1
   end: 3
   note:
     en: Mostly concept studies, mock-ups and early prototypes.
+    sv: "Främst konceptstudier, skisser och tidiga prototyper."
 flagships:
 - connected-automated-atm
 - ai
@@ -100,6 +127,7 @@ sdo_assessed:
   rationale:
     en: The Digital Tower Assistant (DiTA) and the remote tower centre interface report (D6) address one controller
       handling simultaneous movements at several remote aerodromes – the multiple remote tower setting of SDO 6.2.
+    sv: "Den digitala tornassistenten (DiTA) och rapporten om gränssnitt i fjärrtornscentraler (D6) handlar om en flygledare som hanterar samtidiga rörelser på flera fjärrstyrda flygplatser – den multipla fjärrtornsverksamheten i SDO 6.2."
 cp1: []
 development_priorities: []
 builds_on:
@@ -107,17 +135,21 @@ builds_on:
   url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3298
   how:
     en: AP II continued the first programme's areas and team, adding cybersecurity.
+    sv: "AP II fortsatte det första programmets områden och team och lade till cybersäkerhet."
 related:
 - project: pj05-w2-dtt
   note:
     en: AP II report D6 and DiTA study the same multiple remote tower centre setting that PJ05-W2 took to V3.
+    sv: "AP II:s rapport D6 och DiTA studerar samma miljö med multipel fjärrtornscentral som PJ05-W2 förde till V3."
 - project: sec-airspace
   note:
     en: Area C's cyber risk work on ATM communication is the national counterpart to SESAR 3's cybersecurity research.
+    sv: "Område C:s arbete om cyberrisker i ATM-kommunikation är den nationella motsvarigheten till cybersäkerhetsforskningen i SESAR 3."
 - project: haiku
   note:
     en: The same LFV–Linköping University partnership worked on human–AI teaming in HAIKU's urban air mobility use case,
       in parallel with AP II part II.
+    sv: "Samma partnerskap mellan LFV och Linköpings universitet arbetade med samarbete mellan människa och AI i HAIKU:s användningsfall för urban luftmobilitet, parallellt med AP II del II."
 documents:
 - title: Resultat Automationsprogrammet II del I och inriktning del II (summary, Swedish)
   type: final-report
@@ -199,7 +231,9 @@ review:
   questions:
   - en: AP II is registered as five Trafikverket projects (umbrella plus areas A–D). Is one entry on the site right, or
       should the areas be separate?
+    sv: "AP II är registrerat som fem projekt hos Trafikverket (paraply plus område A–D). Är en post på webbplatsen rätt, eller bör områdena vara separata?"
   - en: Are part II results (2022–2025) published anywhere yet?
+    sv: "Är resultaten från del II (2022–2025) publicerade någonstans än?"
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4507
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4527

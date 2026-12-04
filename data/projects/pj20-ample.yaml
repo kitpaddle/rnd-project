@@ -4,6 +4,7 @@ id: pj20-ample
 acronym: PJ20 AMPLE
 title:
   en: AMPLE – Master Plan Maintenance
+  sv: "AMPLE – förvaltning av masterplanen (PJ20)"
 status: completed
 theme: programme-support
 period:
@@ -19,47 +20,60 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 transversal project maintaining the European ATM Master Plan – its R&D view (Level 2)
       and the implementation plan and report (Level 3) – and the regulatory roadmap.
+    sv: "Tvärgående projekt i SESAR 2020 Wave 1 som förvaltade den europeiska ATM-masterplanen – dess FoU-vy (nivå 2) och genomförandeplanen och genomföranderapporten (nivå 3) – och färdplanen för regelverket."
   long:
     en: 'PJ20, led by EUROCONTROL, kept the European ATM Master Plan up to date: the Level 2 planning view reflecting
       SESAR 2020 R&D, the yearly Level 3 implementation plan and report tracking deployment progress per ANSP and
       airport, and updates to the regulatory roadmap.'
+    sv: "PJ20, lett av EUROCONTROL, höll den europeiska ATM-masterplanen aktuell: planeringsvyn på nivå 2 som speglar FoU i SESAR 2020, den årliga genomförandeplanen och genomföranderapporten på nivå 3 som följer införandet per flygtrafiktjänstleverantör och flygplats, och uppdateringar av färdplanen för regelverket."
 summary:
   short:
     en: PJ20 maintained the ATM Master Plan during Wave 1. LFV/COOPANS was a lead contributor to the Level 3 implementation
       reports, and the Master Plan Level 2 highlighted the LFV–Saab remote tower partnership as a deployment example.
+    sv: "PJ20 förvaltade ATM-masterplanen under Wave 1. LFV/COOPANS var en av de huvudsakliga bidragsgivarna till genomföranderapporterna på nivå 3, och masterplanens nivå 2 lyfte fram partnerskapet mellan LFV och Saab om fjärrstyrda torn som exempel på införande."
   long:
     en: Yearly Level 3 plans and reports (2017–2019) documented implementation objectives and progress across Europe,
       including Swedish ANSP and airport progress. The Level 2 2017 edition showcased the LFV–Saab joint venture
       for remote towers as an example of industrialisation and deployment.
+    sv: "Årliga planer och rapporter på nivå 3 (2017–2019) dokumenterade genomförandemål och framsteg i hela Europa, även för svenska flygtrafiktjänstleverantörer och flygplatser. Utgåvan av nivå 2 från 2017 visade det gemensamma bolaget mellan LFV och Saab för fjärrstyrda torn som exempel på industrialisering och införande."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €99,000) as LFV/COOPANS and a **PJ20 lead contributor** to the
     ATM Master Plan Level 3 reports, providing Sweden's implementation reporting. The Master Plan Level 2 (2017)
     described the **LFV–Saab remote tower partnership** as a deployment case.
+  sv: "LFV var partner (EU-bidrag ca 99 000 €) som LFV/COOPANS och **en av de huvudsakliga bidragsgivarna i PJ20** till ATM-masterplanens rapporter på nivå 3, med Sveriges genomföranderapportering. Masterplanens nivå 2 (2017) beskrev **partnerskapet mellan LFV och Saab om fjärrstyrda torn** som ett exempel på införande."
 conclusions:
   overall:
     en: PJ20 kept the Master Plan aligned with research and deployment; LFV contributed Sweden's implementation
       picture and a showcase for remote towers.
+    sv: "PJ20 höll masterplanen i linje med forskning och införande; LFV bidrog med bilden av Sveriges genomförande och ett exempel för fjärrstyrda torn."
   worked:
   - point:
       en: Yearly, consistent Master Plan planning and reporting.
+      sv: "Årlig, konsekvent planering och rapportering för masterplanen."
     why:
       en: Lead contributors from ANSPs and industry, including LFV/COOPANS, fed implementation data each year.
+      sv: "Huvudsakliga bidragsgivare från flygtrafiktjänstleverantörer och industri, bland dem LFV/COOPANS, lämnade genomförandedata varje år."
   did_not_work:
   - point:
       en: No operational solutions of its own.
+      sv: "Inga egna operativa lösningar."
     why:
       en: Its value lies in planning and monitoring.
+      sv: "Värdet ligger i planering och uppföljning."
   recommendations:
   - en: Continue Master Plan maintenance in Wave 2 (PJ20-W2).
+    sv: "Fortsätt förvaltningen av masterplanen i Wave 2 (PJ20-W2)."
 trl:
   start: 1
   end: 1
   note:
     en: Transversal project.
+    sv: "Tvärgående projekt."
 flagships:
 - connected-automated-atm
 sesar_solutions: []

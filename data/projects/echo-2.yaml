@@ -4,6 +4,7 @@ id: echo-2
 acronym: ECHO 2
 title:
   en: ECHO 2 – European Concept for Higher Altitude Operations, Phase 2
+  sv: "ECHO 2 – europeiskt koncept för operationer på högre höjd, fas 2"
 status: ongoing
 theme: new-users
 period:
@@ -18,26 +19,35 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: SESAR 3 exploratory project (2023–2026) integrating higher altitude operations above FL550 – stratospheric
       platforms, supersonic aircraft and space launches – with European ATM.
+    sv: "Utforskande SESAR 3-projekt (2023–2026) som integrerar operationer på högre höjd över FL550 – stratosfäriska plattformar, överljudsflyg och rymduppskjutningar – med europeisk ATM."
   long:
     en: Airspace above FL550 is expected to see significant new activity from aviation and space actors. ECHO 2,
       coordinated by EUROCONTROL, builds on the first ECHO concept of operations for higher airspace, adding real-time
       monitoring of space launches and packages for ground and air–ground operational integration, including CNS
       studies and flight trials, and integration with the Network Manager.
+    sv: "Luftrummet över FL550 väntas få mycket ny aktivitet från flyg- och rymdaktörer. ECHO 2, koordinerat av EUROCONTROL, bygger på det första ECHO-konceptet för högre luftrum och lägger till övervakning i realtid av rymduppskjutningar och paket för operativ integrering på marken och mellan luft och mark, bland annat CNS-studier och flygförsök, och integrering med nätverksförvaltaren."
 summary:
   short:
     en: Ongoing follow-up of ECHO on integrating higher-airspace operations with ATM. LFV is a partner; public results
       are not yet available.
+    sv: "Pågående uppföljning av ECHO om att integrera operationer i högre luftrum med ATM. LFV är partner; publika resultat finns ännu inte."
   long:
     en: The project runs until December 2026; its CNS studies and flight trials are the basis for SCAN.
+    sv: "Projektet pågår till december 2026; dess CNS-studier och flygförsök är grunden för SCAN."
 lfv_role:
   en: |
     LFV is a partner (EU contribution approx. €328,000). The public material (project website) lists LFV among the partners but does not yet describe LFV-specific tasks.
 
     As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
+  sv: |
+    LFV är partner (EU-bidrag ca 328 000 €). Det publika materialet (projektets webbplats) listar LFV bland partnerna men beskriver ännu inte LFV:s konkreta uppgifter.
+
+    Som i det mesta av LFV:s SESAR-deltagande består LFV:s bidrag främst av operativ expertis – ATM-specialister som stöder konceptutvecklingen – och när valideringar ingår genomförs de oftast på LFV:s forskningscenter i Malmö. (Allmän beskrivning av LFV:s roll; projektspecifika uppgifter beskrivs inte i publika dokument.)
 conclusions:
   pending: true
 trl:
@@ -45,6 +55,7 @@ trl:
   end: 3
   note:
     en: Exploratory research; targets to be confirmed.
+    sv: "Utforskande forskning; målen ska bekräftas."
 flagships:
 - air-ground-integration
 - connected-automated-atm
@@ -66,6 +77,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: LFV-specific tasks unknown; general LFV role added (operational ATM expertise).
+    sv: "LFV:s konkreta uppgifter är okända; en allmän beskrivning av LFV:s roll har lagts till (operativ ATM-expertis)."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114697

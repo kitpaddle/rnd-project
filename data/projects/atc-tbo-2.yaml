@@ -5,6 +5,7 @@ id: atc-tbo-2
 acronym: ATC-TBO 2
 title:
   en: Air Traffic Control – Trajectory Based Operations 2
+  sv: "Air Traffic Control – Trajectory Based Operations 2"
 status: ongoing
 theme: trajectories
 period:
@@ -19,6 +20,7 @@ description:
     en: SESAR 3 project (2026–2029) continuing ATC-TBO, validating four trajectory-based operations solutions for
       the tactical phase of en-route and TMA control towards SESAR Phase D – from EFB/FMS interaction with ATC to
       highly automated ATC.
+    sv: "SESAR 3-projekt (2026–2029) som fortsätter ATC-TBO och validerar fyra lösningar för trajektoriebaserad drift i den taktiska fasen av undervägs- och TMA-kontroll mot SESAR fas D – från samspel mellan EFB/FMS och flygtrafikledning till högt automatiserad flygtrafikledning."
   long:
     en: |
       ATC-TBO 2, coordinated by EUROCONTROL with 14 ANSPs, 4 airspace users, 15 industry partners and
@@ -31,18 +33,30 @@ description:
       - **HAA – highly automated ATC** (TRL2 → TRL4)
 
       The project also contributes to the SESAR Global TBO document led by NETWORK-TBO 2.
+    sv: |
+      ATC-TBO 2, koordinerat av EUROCONTROL med 14 flygtrafiktjänstleverantörer, 4 luftrumsanvändare, 15 industripartner och forskningsinstitut, ska bidra till visionen om en digital europeisk himmel (SESAR fas D) med fyra lösningar:
+
+      - **EFA – samspel mellan EFB/FMS och flygtrafikledning** (TRL1/2 → TRL4)
+      - **DLE – synkronisering av trajektorier mellan luftrumsanvändare och flygtrafikledning via CPDLC, underväg** (TRL4 → TRL6)
+      - **DLT – synkronisering av trajektorier mellan luftrumsanvändare och flygtrafikledning via CPDLC, TMA och utökad TMA** (TRL1/2 → TRL4)
+      - **HAA – högt automatiserad flygtrafikledning** (TRL2 → TRL4)
+
+      Projektet bidrar också till SESAR:s globala TBO-dokument som leds av NETWORK-TBO 2.
 summary:
   short:
     en: Ongoing follow-up of ATC-TBO, extending CPDLC trajectory synchronisation to TRL6 in en-route and into the
       TMA, and exploring EFB/FMS–ATC interaction and highly automated ATC. LFV is a partner; no public results yet.
+    sv: "Pågående uppföljning av ATC-TBO som för synkronisering av trajektorier via CPDLC till TRL6 i underväg och in i TMA, och utforskar samspel mellan EFB/FMS och flygtrafikledning samt högt automatiserad flygtrafikledning. LFV är partner; inga publika resultat än."
   long:
     en: |
       The project started in September 2026. Its results are expected to contribute to capacity,
       operational efficiency, safety, environment and cost efficiency. No deliverables are public yet.
+    sv: "Projektet startade i september 2026. Resultaten väntas bidra till kapacitet, operativ effektivitet, säkerhet, miljö och kostnadseffektivitet. Inga leveranser är publika än."
 lfv_role:
   en: |
     LFV is a partner (EU contribution approx. €29,000). LFV's specific tasks are not yet described in
     public documents.
+  sv: "LFV är partner (EU-bidrag ca 29 000 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -50,6 +64,7 @@ trl:
   end: 6
   note:
     en: EFA, DLT and HAA to TRL4; DLE TRL4 → TRL6 (targets).
+    sv: "EFA, DLT och HAA till TRL4; DLE TRL4 → TRL6 (mål)."
 flagships:
 - connected-automated-atm
 - air-ground-integration
@@ -60,6 +75,7 @@ sdo_assessed:
   rationale:
     en: The DLE and DLT solutions extend CPDLC-based air/ground trajectory synchronisation (ATC-TBO solution 0469,
       listed under SDO 5.2) to TRL6 en-route and into the TMA.
+    sv: "Lösningarna DLE och DLT för synkroniseringen av trajektorier mellan luft och mark via CPDLC (ATC-TBO-lösning 0469, listad under SDO 5.2) till TRL6 i underväg och in i TMA."
 cp1:
 - AF6
 development_priorities:
@@ -71,6 +87,7 @@ builds_on:
   how:
     en: Continues ATC-TBO's tactical TBO solutions, in particular CPDLC trajectory synchronisation (0469) and high
       automation (0470).
+    sv: "Fortsätter ATC-TBO:s taktiska TBO-lösningar, särskilt synkronisering av trajektorier via CPDLC (0469) och hög automation (0470)."
 related: []
 documents: []
 sources:

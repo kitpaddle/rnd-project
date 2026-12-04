@@ -4,6 +4,7 @@ id: advanced-autoplanner-2
 acronym: AAP 2
 title:
   en: Advanced Autoplanner 2 – an AI assistant to en-route air traffic controllers
+  sv: "Advanced Autoplanner 2 – en AI-assistent för flygledare i underväg"
 status: completed
 theme: automation
 period:
@@ -22,6 +23,7 @@ description:
   short:
     en: Follow-on to Advanced Auto Planner that turned the AI model into an advisory tool – it looks ahead for
       future conflicts and proposes resolutions to the en-route controller through its own interface.
+    sv: "Fortsättning på Advanced Auto Planner som gjorde AI-modellen till ett rådgivande verktyg – det letar efter framtida konflikter och föreslår lösningar för flygledaren i underväg via ett eget gränssnitt."
   long:
     en: |
       AAP 2 built on the first Advanced Auto Planner. Where AAP solved conflicts autonomously and immediately, AAP 2
@@ -34,11 +36,16 @@ description:
       controllers. Malmö sector W was used for development and validation. Principles for human–automation teaming
       from the cross-domain project F AUTO were to be taken into account, to avoid automation surprises and keep
       workload even.
+    sv: |
+      AAP 2 byggde vidare på den första Advanced Auto Planner. Där AAP löste konflikter självständigt och direkt lade AAP 2 till framförhållning – algoritmer som söker efter framtida konflikter och föreslår en plan som flygledaren kan godta – och studerade hur sådana råd påverkar flygledarens arbetsprocesser och prestation.
+
+      Demonstratorn kombinerade den regelbaserade lösaren från AAP med maskininlärning (en hybrid som skulle förbli säker och förklarbar). De proprietära modulerna från AAP ersattes med öppen källkod, och AI:n integrerades tätt med LFV:s NARSIM-simulator på Malmö-Sturup så att den kunde tränas och valideras med flygledare. Malmö sektor W användes för utveckling och validering. Principer för samarbete mellan människa och automation från det trafikslagsövergripande projektet F AUTO skulle beaktas, för att undvika automationsöverraskningar och hålla arbetsbelastningen jämn.
 summary:
   short:
     en: AAP 2 produced an AI that proposed conflict resolutions to controllers in a NARSIM simulation of Malmö sector W.
       Controllers found the advice easy to understand, but workload rose because they did not trust it enough. The
       algorithm still caused many separation losses and preferred unnecessarily large altitude changes.
+    sv: "AAP 2 tog fram en AI som föreslog konfliktlösningar för flygledare i en NARSIM-simulering av Malmö sektor W. Flygledarna tyckte att råden var lätta att förstå, men arbetsbelastningen ökade eftersom de inte litade tillräckligt på dem. Algoritmen gav fortfarande många separationsunderskridanden och valde onödigt stora höjdändringar."
   long:
     en: |
       The project delivered an AI that suggested conflict resolutions in an en-route sector, a simple interface for
@@ -55,43 +62,63 @@ summary:
       almost always solved conflicts by changing the altitude of one or both aircraft, often by more than needed.
       Relying on the simulator's own trajectory prediction proved a limitation, because the AI needs "virtual"
       predictions to reason about hypothetical actions.
+    sv: |
+      Projektet levererade en AI som föreslog konfliktlösningar i en undervägssektor, ett enkelt gränssnitt för flygledarna ("Advisory mode" och "Control mode") och en teknisk arkitektur som gav en stabil plattform för validering med NARSIM.
+
+      I utvärderingen tyckte flygledarna att informationen var lätt att förstå, och den hjälpte dem delvis att upptäcka möjliga konflikter och förutse trafiken. Men arbetsbelastningen ökade: flygledarna fick bedöma om varje förslag var lämpligt och säkert eftersom de inte litade tillräckligt på verktyget. Gränssnittet låg på en separat skärm med egen mus och var inte synkroniserat med det flygledarna gjorde på radarskärmen, vilket försämrade lägesuppfattningen. Flygledarna ville ha råden integrerade i radarskärmen.
+
+      Tekniskt hade algoritmen svårt att hitta optimala lösningar. Det blev många separationsunderskridanden, och modellen löste nästan alltid konflikter genom att ändra höjden på det ena eller båda luftfartygen, ofta mer än nödvändigt. Att förlita sig på simulatorns egen trajektorieprognos visade sig vara en begränsning, eftersom AI:n behöver "virtuella" prognoser för att resonera om hypotetiska åtgärder.
 lfv_role:
   en: LFV led the project, provided operational controllers, the Malmö sector W scenario and the NARSIM simulator at
     Sturup, and worked on the human–machine interaction together with Linköping University and RISE.
+  sv: "LFV ledde projektet, bidrog med operativa flygledare, scenariot för Malmö sektor W och NARSIM-simulatorn på Sturup, och arbetade med samspelet mellan människa och maskin tillsammans med Linköpings universitet och RISE."
 conclusions:
   overall:
     en: Advisory AI for en-route conflict resolution is understandable to controllers, but it needs far better precision,
       its own trajectory prediction and an interface integrated in the radar display before it reduces workload.
+    sv: "Rådgivande AI för konfliktlösning i underväg är begriplig för flygledare, men behöver betydligt bättre precision, en egen trajektorieprognos och ett gränssnitt integrerat i radarskärmen innan den minskar arbetsbelastningen."
   worked:
   - point:
       en: Controllers found the advice easy to understand and partly helpful for anticipating traffic.
+      sv: "Flygledarna tyckte att råden var lätta att förstå och delvis hjälpte dem att förutse trafiken."
     why:
       en: The interface showed proposed resolutions and their timing simply, and controllers took part in designing it.
+      sv: "Gränssnittet visade föreslagna lösningar och deras tidpunkt på ett enkelt sätt, och flygledarna var med och utformade det."
   - point:
       en: A stable AI-assisted simulator platform for validation and AI training was created.
+      sv: "En stabil AI-stödd simulatorplattform för validering och träning av AI skapades."
     why:
       en: The AI was integrated with NARSIM through a dedicated architecture, with open-source modules replacing
         proprietary ones.
+      sv: "AI:n integrerades med NARSIM genom en särskild arkitektur, med moduler i öppen källkod i stället för proprietära."
   did_not_work:
   - point:
       en: Workload went up instead of down.
+      sv: "Arbetsbelastningen ökade i stället för att minska."
     why:
       en: Controllers did not trust the suggestions enough and had to check each one; the separate screen and mouse
         were not synchronised with the radar display.
+      sv: "Flygledarna litade inte tillräckligt på förslagen och fick kontrollera varje förslag; den separata skärmen och musen var inte synkroniserade med radarskärmen."
   - point:
       en: Many separation losses and unnecessarily large altitude changes.
+      sv: "Många separationsunderskridanden och onödigt stora höjdändringar."
     why:
       en: The cost model only weighed the size of an action, trajectory prediction relied on the simulator and linear
         interpolation, and actions planned further ahead produced larger changes.
+      sv: "Kostnadsmodellen vägde bara in hur stor en åtgärd var, trajektorieprognosen byggde på simulatorn och linjär interpolering, och åtgärder planerade längre fram gav större ändringar."
   recommendations:
   - en: Integrate the advice in the controller's radar display.
+    sv: "Integrera råden i flygledarens radarskärm."
   - en: Develop the AI's own trajectory prediction, including realistic climb and descent behaviour.
+    sv: "Utveckla AI:ns egen trajektorieprognos, inklusive realistiska stignings- och sjunkprofiler."
   - en: Model more closely how controllers actually resolve conflicts and feed that into the algorithm.
+    sv: "Modellera närmare hur flygledare faktiskt löser konflikter och för in det i algoritmen."
 trl:
   start: 3
   end: 4
   note:
     en: The project description puts the starting point at TRL 3 and aims to reach TRL 4 at least partly.
+    sv: "Projektbeskrivningen anger TRL 3 som utgångsläge och målet att åtminstone delvis nå TRL 4."
 flagships:
 - ai
 - connected-automated-atm
@@ -103,20 +130,24 @@ builds_on:
 - project: advanced-autoplanner
   how:
     en: Continues the AAP model, adding look-ahead planning, an advisory interface and evaluation with controllers.
+    sv: "Fortsätter AAP-modellen med planering framåt i tiden, ett rådgivande gränssnitt och utvärdering med flygledare."
 related:
 - project: mahalo
   note:
     en: Same question in SESAR exploratory research – how controllers trust and accept machine-learning conflict
       resolution advice. AAP 2's finding that low trust raised workload echoes MAHALO's results on conformance and
       transparency.
+    sv: "Samma fråga inom SESAR:s utforskande forskning – hur flygledare litar på och accepterar råd om konfliktlösning från maskininlärning. AAP 2:s slutsats att lågt förtroende ökade arbetsbelastningen ligger i linje med MAHALO:s resultat om överensstämmelse och transparens."
 - project: aware
   note:
     en: AWARE continues the theme in SESAR 3 – an AI assistant that adapts to the controller's intent, addressing the
       trust and synchronisation problems AAP 2 ran into.
+    sv: "AWARE för temat vidare i SESAR 3 – en AI-assistent som anpassar sig efter flygledarens avsikter, vilket angriper de problem med förtroende och synkronisering som AAP 2 stötte på."
 - project: hypersolver
   note:
     en: SESAR 3 exploratory research on AI (reinforcement learning) for conflict resolution, the algorithmic side of
       the same problem.
+    sv: "Utforskande SESAR 3-forskning om AI (förstärkningsinlärning) för konfliktlösning – den algoritmiska sidan av samma problem."
 documents:
 - title: Slutrapport, Advanced Autoplanner II (final report, Swedish)
   type: final-report
@@ -128,6 +159,7 @@ review:
   questions:
   - en: Did the AAP 2 team feed results into MAHALO, AWARE or HYPERSOLVER directly? If so, the links could be
       "builds on" rather than "related".
+    sv: "Förde AAP 2-teamet resultat direkt vidare till MAHALO, AWARE eller HYPERSOLVER? I så fall kan kopplingarna vara \"bygger på\" i stället för \"närliggande\"."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4970
 - Slutrapport, Advanced Autoplanner II (LFV, 2023)

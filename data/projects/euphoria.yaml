@@ -5,6 +5,7 @@ id: euphoria
 acronym: EUPHORIA
 title:
   en: EUPHORIA – user-driven prioritisation and a lite operations centre for regional airports, supported by AI
+  sv: "EUPHORIA – användarstyrd prioritering och en förenklad driftcentral för regionala flygplatser, med stöd av AI"
 status: ongoing
 theme: airport
 period:
@@ -18,6 +19,7 @@ description:
   short:
     en: 'SESAR 3 industrial research project (2026–2029) on smart regional airports: a centralised lite airport
       operations centre, passenger-aware prioritisation, noise management and AI-based air-quality prediction.'
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) om smarta regionala flygplatser: en centraliserad förenklad driftcentral för flygplatser, prioritering med hänsyn till passagerare, bullerhantering och AI-baserad prognos av luftkvalitet."
   long:
     en: 'EUPHORIA, coordinated by Airport Gurus, develops four airport solutions targeting TRL6: a Centralised Lite
       Airport Operations Centre (APOC) for one or several regional airports connected to the Network Manager, with
@@ -25,15 +27,19 @@ description:
       DCB with a multi-criteria engine considering passenger connectivity and special needs; environmental noise
       performance management with dynamic noise contours; and an air-quality dispersion tool combining modelling,
       measurements and machine learning.'
+    sv: "EUPHORIA, koordinerat av Airport Gurus, utvecklar fyra flygplatslösningar med TRL6 som mål: en centraliserad förenklad driftcentral för flygplatser (APOC) för en eller flera regionala flygplatser, kopplad till nätverksförvaltaren, med automation upp till nivå 4; integrering av den användarstyrda prioriteringsprocessen (UDPP) i flygplatsens lokala DCB med en flerkriteriemotor som tar hänsyn till passagerarnas anslutningar och särskilda behov; hantering av bullerprestanda med dynamiska bullerkurvor; och ett verktyg för spridning av luftföroreningar som kombinerar modellering, mätningar och maskininlärning."
 summary:
   short:
     en: Ongoing follow-up of the regional-airport work in PJ04-W2, adding AI, passenger-aware prioritisation and
       environmental monitoring. LFV is a partner; no public results yet.
+    sv: "Pågående uppföljning av arbetet med regionala flygplatser i PJ04-W2, med AI, prioritering med hänsyn till passagerare och miljöövervakning. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-09 and runs until 2029-08. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i september 2026 och pågår till augusti 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €43,304). LFV's specific tasks are not yet described in public documents.
+  sv: "LFV är partner (EU-bidrag ca 43 304 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -41,6 +47,7 @@ trl:
   end: 6
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - multimodality-passenger
 - green-deal
@@ -51,6 +58,7 @@ sdo_assessed:
   rationale:
     en: Extends connected regional airports and the lite APOC (PJ.04-W2-28.x, SDO 2.1) to centralised operations
       for several regional airports.
+    sv: "Utvidgar uppkopplade regionala flygplatser och den förenklade APOC (PJ.04-W2-28.x, SDO 2.1) till centraliserad drift för flera regionala flygplatser."
 cp1: []
 development_priorities:
 - IR-4-07
@@ -59,6 +67,7 @@ builds_on:
 - project: pj04-w2-tam
   how:
     en: Builds on the Connected regional airports (28.1) and Lite APOC (28.2) solutions.
+    sv: "Bygger på lösningarna för uppkopplade regionala flygplatser (28.1) och förenklad APOC (28.2)."
 related: []
 documents: []
 sources:

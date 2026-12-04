@@ -4,6 +4,7 @@ id: pj18-w2-4d-skyways
 acronym: PJ18-W2 4D Skyways
 title:
   en: 4D Skyways
+  sv: "4D Skyways (PJ18-W2)"
 status: completed
 theme: trajectories
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: 'SESAR 2020 Wave 2 project continuing trajectory management research towards deployment of trajectory-based
       operations: better ground trajectory prediction and conflict tools using aircraft data, and air–ground trajectory
       synchronisation through complex CPDLC clearances.'
+    sv: "SESAR 2020 Wave 2-projekt som fortsatte forskningen om trajektoriehantering mot införande av trajektoriebaserad drift: bättre trajektorieprognoser och konfliktverktyg på marken med data från luftfartygen, och synkronisering av trajektorier mellan luft och mark genom komplexa CPDLC-klareringar."
   long:
     en: |
       Building on PJ18 4DTM and other Wave 1 work, 4D Skyways, led by EUROCONTROL, aimed to reduce
@@ -40,12 +43,19 @@ description:
       - **PJ18-W2-57 and the trajectory management document** – consolidating the European definition of
         ground–ground and air–ground trajectory exchanges, feeding ICAO FF-ICE – and **Solution 88**, a
         trajectory prediction common service.
+    sv: |
+      Med PJ18 4DTM och annat arbete i Wave 1 som grund skulle 4D Skyways, lett av EUROCONTROL, minska osäkerheten i trajektorierna – och därmed flygledarnas arbetsbelastning och separationsmarginalerna – för att öka kapaciteten och flygeffektiviteten. Huvudlösningarna var:
+
+      - **PJ18-W2-53A/53B – förbättrade verktyg för separationshantering:** bättre trajektorieprognoser och konfliktdetektering och konfliktlösning (CD&R), maskingenererade lösningsförslag, maskininlärning för att härleda flygningens avsikt, integrering av dynamiska områden med svårt väder och användning av trajektoriedata från luftfartygen (ADS-C EPP).
+      - **PJ18-W2-56 – synkronisering av trajektorier mellan luft och mark via laterala och vertikala komplexa CPDLC-klareringar**, som skickas i förväg före ändringar av trajektorien, med övervakning av avvikelser mellan trajektorierna i luften och på marken.
+      - **PJ18-W2-57 och dokumentet om trajektoriehantering** – som konsoliderar den europeiska definitionen av utbyten av trajektorier mark–mark och luft–mark, med underlag till ICAO FF-ICE – och **lösning 88**, en gemensam tjänst för trajektorieprognoser.
 summary:
   short:
     en: 4D Skyways took most of its separation management improvements to V2, the use of aircraft EPP data in conflict
       tools to V3, and air–ground trajectory synchronisation via complex CPDLC clearances to V2. LFV contributed
       within COOPANS, which ran validation exercises on enhanced conflict resolution and EPP-based CPDLC clearances
       with Thales.
+    sv: "4D Skyways förde de flesta förbättringarna av separationshanteringen till V2, användningen av luftfartygens EPP-data i konfliktverktyg till V3 och synkroniseringen av trajektorier mellan luft och mark via komplexa CPDLC-klareringar till V2. LFV bidrog inom COOPANS, som genomförde valideringsövningar om förbättrad konfliktlösning och EPP-baserade CPDLC-klareringar med Thales."
   long:
     en: |
       Eight exercises for Solution 53A, run by ANSPs and industry across Europe, demonstrated the
@@ -59,6 +69,10 @@ summary:
       clearances with constraints, and discrepancy monitoring between air and ground trajectories. Both
       lines of work continued in SESAR 3 as ATC-TBO solutions 0468 and 0469 (SDO 5.2), and the trajectory
       management work in NETWORK TBO.
+    sv: |
+      Åtta övningar för lösning 53A, genomförda av flygtrafiktjänstleverantörer och industri i hela Europa, visade att förbättrade verktyg för planerad och taktisk separation är genomförbara i undervägs- och TMA-luftrum; de flesta av dess operativa förbättringar slutförde V2. ADS-C-data förbättrade trajektorieprognosernas noggrannhet med omkring 6 % i genomsnitt och gjorde att MTCD upptäckte konflikter i genomsnitt 57 % tidigare. Lösning 53B – CD&R med data från luftfartygen – nådde V3 och finns under SDO 5.1 i ATM-masterplanen 2025.
+
+      Lösning 56 validerade i sex övningar komplexa CPDLC-klareringar, "descend when ready" och vertikala klareringar med restriktioner, och övervakning av avvikelser mellan trajektorierna i luften och på marken. Båda arbetslinjerna fortsatte i SESAR 3 som ATC-TBO-lösningarna 0468 och 0469 (SDO 5.2), och arbetet med trajektoriehantering i NETWORK TBO.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €294,000) participating within COOPANS. According to the
@@ -73,54 +87,81 @@ lfv_role:
 
     COOPANS also contributed to EXE-18-W2-56-V2-VALP-001 with EUROCONTROL, Airbus, Thales AVS and PANSA
     (CPDLC complex clearances in free route airspace). The documents do not describe LFV-specific tasks.
+
+    According to LFV's Wave 2 report to Trafikverket, the 53 and 56 exercises were led by COOPANS and Thales, and LFV took part in the documentation, workshops and exercises with one senior controller in each.
+  sv: |
+    LFV var partner (EU-bidrag ca 294 000 €) och deltog inom COOPANS. Enligt de publika valideringsrapporterna genomförde COOPANS-partnerna (Austro Control, Croatia Control, IAA, LFV och Naviair) två övningar med Thales på dess plattform SkyLab i Rungis:
+
+    - **EXE-18-W2-53A-V2-VALP-002 (april 2022)** – förbättrad CD&R med maskingenererade laterala och vertikala förslag på konfliktlösningar och överensstämmelseövervakning, samordnad av Naviair, i österrikiskt undervägsluftrum med flygledare från Austro Control.
+    - **EXE-18-W2-56-V2-VALP-004** – hur data om utökad prognostiserad profil (EPP) påverkar CPDLC-klareringar och överensstämmelseövervakning.
+
+    COOPANS bidrog också till EXE-18-W2-56-V2-VALP-001 med EUROCONTROL, Airbus, Thales AVS och PANSA (komplexa CPDLC-klareringar i luftrum med fri ruttplanering). Dokumenten beskriver inga uppgifter specifikt för LFV.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket leddes övningarna för 53 och 56 av COOPANS och Thales, och LFV deltog i dokumentation, workshoppar och övningar med en senior flygledare i varje.
 conclusions:
   overall:
     en: Better trajectory prediction using aircraft data, and synchronising air and ground trajectories via richer
       CPDLC clearances, were shown to work and to bring measurable gains in prediction accuracy and earlier conflict
       detection. The benefits differed between tools and environments, and controller trust in automated proposals
       remained an issue – both carried over into SESAR 3.
+    sv: "Bättre trajektorieprognoser med data från luftfartygen, och synkronisering av trajektorierna i luften och på marken via rikare CPDLC-klareringar, visades fungera och ge mätbara vinster i prognosernas noggrannhet och tidigare konfliktdetektering. Nyttan skilde sig mellan verktyg och miljöer, och flygledarnas förtroende för automatiska förslag var fortfarande en fråga – båda fördes vidare till SESAR 3."
   worked:
   - point:
       en: Aircraft-derived data clearly improved trajectory prediction and conflict detection.
+      sv: "Data från luftfartygen förbättrade tydligt trajektorieprognoserna och konfliktdetekteringen."
     why:
       en: With ADS-C data, trajectory prediction accuracy improved by about 6% on average, uncertainty containment
         by 11%, and MTCD detected interactions on average 57% earlier – feeding directly into Solution 53B reaching
         V3.
+      sv: "Med ADS-C-data förbättrades trajektorieprognosernas noggrannhet med omkring 6 % i genomsnitt, osäkerheten minskade med 11 %, och MTCD upptäckte konflikter i genomsnitt 57 % tidigare – vilket direkt bidrog till att lösning 53B nådde V3."
   - point:
       en: Most separation management improvements (53A) completed V2.
+      sv: "De flesta förbättringarna av separationshanteringen (53A) slutförde V2."
     why:
       en: Eight exercises across different platforms and airspaces showed the planned and tactical layers of the
         tools could support TBO in en-route and TMA.
+      sv: "Åtta övningar på olika plattformar och i olika luftrum visade att verktygens planerade och taktiska skikt kan stödja TBO i underväg och TMA."
   - point:
       en: Enhanced conflict detection did not demand significant new controller skills.
+      sv: "Förbättrad konfliktdetektering krävde inga betydande nya färdigheter av flygledarna."
     why:
       en: Controllers' feedback indicated no major change in required skills, although initial theoretical training
         is needed.
+      sv: "Flygledarnas återkoppling tydde inte på någon större förändring av de färdigheter som krävs, även om inledande teoretisk utbildning behövs."
   did_not_work:
   - point:
       en: Benefits varied between tools and functions.
+      sv: "Nyttan varierade mellan verktyg och funktioner."
     why:
       en: The report notes a disparity in the ATM benefits shown by the different assessed tools; some (e.g. intent
         inference with machine learning) remained at V2 ongoing.
+      sv: "Rapporten noterar skillnader i ATM-nytta mellan de bedömda verktygen; vissa (t.ex. härledning av avsikt med maskininlärning) låg kvar på V2 pågående."
   - point:
       en: Risk of over-reliance on automated conflict resolution proposals.
+      sv: "Risk för överdrivet förtroende för automatiska förslag på konfliktlösningar."
     why:
       en: In solution runs controllers 'jumped' to analysing the proposed resolution; under heavy workload there
         may be a temptation to implement it without full situational awareness.
+      sv: "I lösningskörningarna \"hoppade\" flygledarna till att analysera den föreslagna lösningen; vid hög arbetsbelastning kan det finnas en frestelse att genomföra den utan full lägesuppfattning."
   - point:
       en: Display of air–ground discrepancies needed refinement.
+      sv: "Visningen av avvikelser mellan luft och mark behövde förfinas."
     why:
       en: Controllers questioned the amount of information on the working position, and suggested integrating discrepancy
         display into the ground planned trajectory.
+      sv: "Flygledarna ifrågasatte mängden information på arbetsplatsen och föreslog att avvikelserna visas integrerat i den planerade trajektorien på marken."
   recommendations:
   - en: Continue separation management and CPDLC trajectory synchronisation to V3/TRL6 in SESAR 3 (became ATC-TBO
       solutions 0468 and 0469).
+    sv: "För separationshanteringen och synkroniseringen av trajektorier via CPDLC vidare till V3/TRL6 i SESAR 3 (blev ATC-TBO-lösningarna 0468 och 0469)."
   - en: Further develop the trajectory management definition and FF-ICE input (continued in NETWORK TBO).
+    sv: "Utveckla definitionen av trajektoriehantering och underlaget till FF-ICE vidare (fortsatte i NETWORK TBO)."
 trl:
   start: 4
   end: 6
   note:
     en: 53A V2 ongoing → V2 complete; 53B V3; 56 V1 → V2.
+    sv: "53A V2 pågående → V2 slutfört; 53B V3; 56 V1 → V2."
 flagships:
 - connected-automated-atm
 - air-ground-integration
@@ -139,11 +180,13 @@ sdo_assessed:
   rationale:
     en: SDO 5.2 covers multi-element CPDLC clearances with ground automation and trajectory prediction. Solution
       56 is the direct predecessor of ATC-TBO solution 0469, which is listed under 5.2.
+    sv: "SDO 5.2 omfattar CPDLC-klareringar med flera element med automation och trajektorieprognoser på marken. Lösning 56 är direkt föregångare till ATC-TBO-lösning 0469, som finns under 5.2."
 - action: '5.2'
   solution: PJ.18-W2-53A
   rationale:
     en: 53A's enhanced CD&R and trajectory prediction tools are the "increased ground automation tools" referred
       to in SDO 5.2 and continue as ATC-TBO solution 0468, listed under 5.2.
+    sv: "53A:s förbättrade verktyg för CD&R och trajektorieprognoser är de \"utökade automationsverktyg på marken\" som SDO 5.2 avser, och fortsätter som ATC-TBO-lösning 0468, listad under 5.2."
 cp1:
 - AF6
 development_priorities:
@@ -154,12 +197,15 @@ builds_on:
   how:
     en: Solution 56 continues the air–ground trajectory synchronisation started in PJ18-02a, and the trajectory
       management definition continues the Wave 1 TBO work.
+    sv: "Lösning 56 fortsätter den synkronisering av trajektorier mellan luft och mark som påbörjades i PJ18-02a, och definitionen av trajektoriehantering fortsätter TBO-arbetet i Wave 1."
 - project: pj10-prosa
   how:
     en: 53A extends the PJ10-02a CD&R tools (TCT, MTCD) validated to V3 in Wave 1; Solution 56 also builds on PJ10-02a1/a2.
+    sv: "53A utvidgar CD&R-verktygen i PJ10-02a (TCT, MTCD) som validerades till V3 i Wave 1; lösning 56 bygger också på PJ10-02a1/a2."
 - project: pj31-digits
   how:
     en: Solution 56 builds on the initial trajectory information sharing demonstrated in DIGITS.
+    sv: "Lösning 56 bygger på den inledande delningen av trajektorieinformation som demonstrerades i DIGITS."
 related: []
 documents:
 - title: Data Pack PJ18-W2-53A-V2 (separation management tools, incl. COOPANS exercise)
@@ -188,6 +234,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
+    sv: "Ingen ytterligare information tillgänglig; texten behålls som den bygger på publika dokument."
 sources:
 - LFV SESAR 2020 Wave 2 final report to Trafikverket (LFV, 2024)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4809

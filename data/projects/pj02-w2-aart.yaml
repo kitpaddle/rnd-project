@@ -4,6 +4,7 @@ id: pj02-w2-aart
 acronym: PJ02-W2 AART
 title:
   en: Airport Airside and Runway Throughput
+  sv: "Kapacitet på flygplatsens luftsida och banor (PJ02-W2 AART)"
 status: completed
 theme: airport
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR 2020 Wave 2 project improving the efficiency and resilience of arrivals and departures at busy airports
       and access to secondary airports – advanced curved GNSS procedures, refined separation minima, low-visibility
       access and digital surface management.
+    sv: "SESAR 2020 Wave 2-projekt som förbättrar effektiviteten och motståndskraften för ankomster och avgångar på trafikerade flygplatser och tillgången till sekundära flygplatser – avancerade kurvade GNSS-procedurer, förfinade separationsminima, tillgång i dålig sikt och digital styrning av markrörelser."
   long:
     en: |
       AART, led by EUROCONTROL with some fifty-five partners, continued PJ02 EARTH across many solutions in
@@ -39,11 +42,19 @@ description:
       - **Improved access to secondary airports** in low visibility (alternative ground surveillance, enhanced
         and synthetic vision, LPV-200).
       - **Digital evolution of integrated surface management** (A-SMGCS routing and guidance, runway safety nets).
+    sv: |
+      AART, lett av EUROCONTROL med ett femtiotal partner, fortsatte PJ02 EARTH med många lösningar inom fyra områden:
+
+      - **Avancerade geometriska GNSS-baserade procedurer i TMA** – bland annat **lösningarna PJ.02-W2-04.1/2/3**: avancerade kurvade inflygningar med barometrisk höjd och ett verktyg för avståndsstöd för flygledare (04.1), avancerade kurvade avgångar med svängar med fast radie direkt efter start (04.2) och kurvade inflygningar med geometrisk (GNSS-baserad) höjd (04.3) – med målet kontinuerlig sjunkning, mindre bränsle, utsläpp och buller med bibehållen bankapacitet.
+      - **Utveckling av separationsminima** för ökad bankapacitet (virvelturbulens, beläggningstid på banan), med stödverktyg för flygledare.
+      - **Bättre tillgång till sekundära flygplatser** i dålig sikt (alternativ markövervakning, förbättrade och syntetiska visionssystem, LPV-200).
+      - **Digital utveckling av integrerad styrning av markrörelser** (A-SMGCS för vägval och vägledning, säkerhetsnät för banan).
 summary:
   short:
     en: AART matured a broad set of airport and TMA solutions, several of which are now in the ATM Master Plan's
       SDO 1 and 2. LFV/COOPANS led the controller real-time simulation in Malmö for advanced curved approaches and
       departures (Solutions 04.1–04.3), which reached V2 maturity.
+    sv: "AART mognade en bred uppsättning lösningar för flygplatser och TMA, av vilka flera nu finns i ATM-masterplanens SDO 1 och 2. LFV/COOPANS ledde realtidssimuleringen med flygledare i Malmö för avancerade kurvade inflygningar och avgångar (lösningarna 04.1–04.3), som nådde V2."
   long:
     en: |
       Solutions 04.1, 04.2 and 04.3 moved from V1 to full V2 through four exercises: an ATC real-time
@@ -55,6 +66,10 @@ summary:
 
       Across the project, other solutions such as runway safety nets for controllers (21.1) and advanced RNP
       approaches (14.2, 14.3, 14.5) reached V3 and are listed under SDO 1.1 and 2.5 respectively.
+    sv: |
+      Lösningarna 04.1, 04.2 och 04.3 gick från V1 till full V2 genom fyra övningar: en realtidssimulering med flygledare ledd av LFV/COOPANS, cockpitsimuleringar av EUROCONTROL (Lufthansas träningscenter) och Thales Avionics (ATR-72 med verklig avionik) och en snabbare-än-realtidssimulering av kurvade avgångar av Swedavia. Inflygningar med geometrisk (GNSS-baserad) höjd bedömdes användbara – oberoende av temperatur, entydiga vid samordning, förutsägbara och stödjande för kontinuerlig sjunkning – och tekniskt genomförbara, även om visningen av geometrisk kontra barometrisk höjd i cockpit återstod att lösa.
+
+      I projektet som helhet nådde andra lösningar som säkerhetsnät för banan för flygledare (21.1) och avancerade RNP-inflygningar (14.2, 14.3, 14.5) V3 och finns under SDO 1.1 respektive 2.5.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €590,000) as LFV/COOPANS.
@@ -68,48 +83,70 @@ lfv_role:
       curved departures (FTS3); co-author of the solutions' concept, safety and human performance documents.
 
     According to LFV's Wave 2 report to Trafikverket, the spacing support prototype used in LFV's simulation was Thales's FAST (Final Approach Spacing Tool).
+  sv: |
+    LFV var partner (EU-bidrag ca 590 000 €) som LFV/COOPANS.
+
+    - **Ledde EXE-02.04-V2-VALP-RTS1** (maj 2022, **Malmö**, COOPANS/LFV:s och Thales industriella plattform), med Thales och Swedavia: en realtidssimulering med flygledare av blandade kurvade och raka inflygningar med ett verktyg för avståndsstöd (04.1), nya kurvade SID-utformningar (04.2) och inflygningar med geometrisk vertikal vägledning ur flygtrafikledningens perspektiv (04.3), med bedömning av operativ genomförbarhet, säkerhet och mänsklig prestation, och tillhörande workshoppar.
+    - Bidragande partner i EUROCONTROL:s cockpitsimulering (RTS2) och Swedavias snabbare-än-realtidssimulering av kurvade avgångar (FTS3); medförfattare till lösningarnas dokument om koncept, säkerhet och mänsklig prestation.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket var prototypen för avståndsstöd i LFV:s simulering Thales FAST (Final Approach Spacing Tool).
 conclusions:
   overall:
     en: Advanced curved and geometric-altitude procedures in the TMA are useful and feasible and reached V2, with
       benefits for continuous descent, fuel and noise. Before V3, the cockpit presentation and controller interaction
       with geometric altitude need to be settled, and regulatory acceptance obtained.
+    sv: "Avancerade kurvade procedurer och procedurer med geometrisk höjd i TMA är användbara och genomförbara och nådde V2, med nytta för kontinuerlig sjunkning, bränsle och buller. Före V3 måste presentationen i cockpit och flygledarnas hantering av geometrisk höjd lösas, och acceptans i regelverket uppnås."
   worked:
   - point:
       en: Geometric (GNSS) altitude approaches were judged useful by pilots and controllers.
+      sv: "Inflygningar med geometrisk (GNSS-baserad) höjd bedömdes användbara av piloter och flygledare."
     why:
       en: They do not depend on temperature, remove ambiguity in coordination, give a repeatable and predictable
         profile, reduce workload and support continuous descent and greener operations.
+      sv: "De beror inte på temperatur, tar bort tvetydighet vid samordning, ger en upprepbar och förutsägbar profil, minskar arbetsbelastningen och stöder kontinuerlig sjunkning och grönare drift."
   - point:
       en: The baro-to-geometric transition worked smoothly and was technically feasible.
+      sv: "Övergången från barometrisk till geometrisk höjd fungerade smidigt och var tekniskt genomförbar."
     why:
       en: Guidance, sensors and transition functioned as planned, and abnormal situations and failures were handled
         without extra workload.
+      sv: "Vägledning, sensorer och övergång fungerade som planerat, och onormala situationer och fel hanterades utan extra arbetsbelastning."
   - point:
       en: All three curved-procedure solutions reached full V2.
+      sv: "Alla tre lösningarna för kurvade procedurer nådde full V2."
     why:
       en: Ground (LFV/COOPANS), cockpit (EUROCONTROL, Thales) and airport (Swedavia) aspects were validated in complementary
         exercises.
+      sv: "Aspekterna på marken (LFV/COOPANS), i cockpit (EUROCONTROL, Thales) och på flygplatsen (Swedavia) validerades i kompletterande övningar."
   did_not_work:
   - point:
       en: The proposed new cockpit concept found no consensus.
+      sv: "Det föreslagna nya cockpitkonceptet fick inget samförstånd."
     why:
       en: The Thales cockpit display was judged too disruptive; pilots preferred to keep barometric altitude on
         the main altimeter with geometric vertical guidance.
+      sv: "Thales cockpitvisning bedömdes som för omvälvande; piloterna föredrog att behålla barometrisk höjd på huvudhöjdmätaren med geometrisk vertikal vägledning."
   - point:
       en: Controller interaction must still use barometric altitude.
+      sv: "Flygledarnas hantering måste fortfarande bygga på barometrisk höjd."
     why:
       en: For safe situational awareness in congestion or abnormal situations, clearances (e.g. level-offs, go-arounds)
         remain barometric, which limits how far the geometric concept can go today.
+      sv: "För säker lägesuppfattning vid trängsel eller onormala situationer förblir klareringar (t.ex. planflygning, pådrag) barometriska, vilket begränsar hur långt det geometriska konceptet kan gå i dag."
   recommendations:
   - en: Explore HMI options for indicating geometric vertical guidance to controllers, and re-evaluate airspace
       and procedure design with the Wave 2 learnings.
+    sv: "Undersök gränssnittsalternativ för att visa geometrisk vertikal vägledning för flygledare, och utvärdera luftrums- och procedurutformningen på nytt med lärdomarna från Wave 2."
   - en: Simulate abnormal and faulted conditions and a higher share of geometric approaches; seek regulatory acceptance.
+    sv: "Simulera onormala och felbehäftade förhållanden och en större andel geometriska inflygningar; sök acceptans i regelverket."
   - en: Design a new cockpit prototype showing barometric altitude with geometric vertical guidance for V3.
+    sv: "Utforma en ny cockpitprototyp som visar barometrisk höjd med geometrisk vertikal vägledning för V3."
 trl:
   start: 2
   end: 4
   note:
     en: 'Solutions 04.1, 04.2, 04.3: V1 → V2.'
+    sv: "Lösningarna 04.1, 04.2, 04.3: V1 → V2."
 flagships:
 - connected-automated-atm
 - green-deal
@@ -134,6 +171,7 @@ sdo_assessed:
     en: SDO 2.5 covers optimised descent and advanced approach procedures to reduce environmental impact around
       airports. Curved GNSS approaches with continuous descent and a controller spacing tool are part of this family
       of procedures (cf. PJ.02-W2-14.2/14.3/14.5 listed under 2.5).
+    sv: "SDO 2.5 omfattar optimerade inflygningar och avancerade inflygningsprocedurer för att minska miljöpåverkan runt flygplatser. Kurvade GNSS-inflygningar med kontinuerlig sjunkning och ett verktyg för avståndsstöd ingår i denna familj av procedurer (jfr PJ.02-W2-14.2/14.3/14.5 under 2.5)."
 cp1:
 - AF1
 development_priorities:
@@ -144,14 +182,17 @@ builds_on:
   how:
     en: Solutions 04.1–04.3 split and mature the curved-approach concept (OI AOM-0607) brought to V1 by PJ02-11
       in Wave 1.
+    sv: "Lösningarna 04.1–04.3 delar upp och mognar konceptet för kurvade inflygningar (OI AOM-0607) som PJ02-11 förde till V1 i Wave 1."
 - project: safeclouds-eu
   how:
     en: Uses the SafeClouds machine-learning results on runway occupancy time and exit prediction as background
       for the ROT work.
+    sv: "Använder SafeClouds resultat från maskininlärning om beläggningstid på banan och prognos av avfarter som bakgrund till arbetet med beläggningstid."
 - project: pj03a-sumo
   how:
     en: Solutions 17.4a–c build on and progress the Wave 1 PJ03a-04 work on vision-based (EFVS) operations in low
       visibility.
+    sv: "Lösningarna 17.4a–c bygger vidare på arbetet i Wave 1 inom PJ03a-04 om visionsbaserad drift (EFVS) i dålig sikt."
 related: []
 documents:
 - title: Final Project Report

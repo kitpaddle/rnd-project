@@ -4,6 +4,7 @@ id: bki
 acronym: BKI
 title:
   en: Decision support for curved approaches (BKI), within the IRIS programme
+  sv: "Beslutsstöd kurvade inflygningar (BKI), inom IRIS-programmet"
 status: completed
 theme: trajectories
 period:
@@ -21,17 +22,20 @@ description:
   short:
     en: Decision-support concepts that help Stockholm-Arlanda approach controllers assign curved RNP AR approaches more
       often – also in high traffic – for environmental and efficiency gains, without losing landing rate or safety.
+    sv: "Koncept för beslutsstöd som hjälper inflygningsledare på Stockholm-Arlanda att oftare tilldela kurvade RNP AR-inflygningar – även vid hög trafik – för miljö- och effektivitetsvinster, utan att landningstakt eller säkerhet försämras."
   long:
     en: |
       Curved RNP AR approaches to Arlanda shorten flight tracks and save fuel and emissions, but controllers find them hard
       to fit into the arrival flow, especially under high load. BKI, part of the IRIS programme, developed and tested
       decision-support concepts so that controllers can significantly increase the share of curved approaches while
       keeping safety and landing rate. The concepts were implemented in GEISTT's SkyLARC simulator environment.
+    sv: "Kurvade RNP AR-inflygningar till Arlanda förkortar flygvägen och sparar bränsle och utsläpp, men flygledarna tycker att de är svåra att passa in i ankomstflödet, särskilt vid hög belastning. BKI, en del av IRIS-programmet, utvecklade och testade koncept för beslutsstöd så att flygledarna kan öka andelen kurvade inflygningar betydligt med bibehållen säkerhet och landningstakt. Koncepten implementerades i GEISTT:s simulatormiljö SkyLARC."
 summary:
   short:
     en: BKI developed a decision-support concept with several sub-concepts – including what-if analysis, a timeline
       presentation and collaboration tools – evaluated with operational controllers in simulation. Controllers were
       generally very positive.
+    sv: "BKI utvecklade ett beslutsstödskoncept med flera delkoncept – bland annat what-if-analys, en tidslinjepresentation och samarbetsverktyg – som utvärderades med operativa flygledare i simulering. Flygledarna var överlag mycket positiva."
   long:
     en: |
       The report recommends taking the functions to the next stage of system development, with more validating user
@@ -39,31 +43,41 @@ summary:
       developing several new approach types and the need for this kind of decision support is expected to grow – and
       should be considered in the requirements for the system that will replace TopSky. Results should be presented to
       COOPANS, and the algorithms from Advanced Autoplanner might serve as a basis for machine-generated proposals.
+    sv: "Rapporten rekommenderar att funktionerna förs till nästa steg i systemutvecklingen, med fler validerande användartester, särskilt av samarbetsaspekterna. Flera delkoncept är användbara oavsett RNP AR – SESAR utvecklar flera nya typer av inflygningar och behovet av den här typen av beslutsstöd väntas öka – och bör beaktas i kraven på det system som ska ersätta TopSky. Resultaten bör presenteras för COOPANS, och algoritmerna från Advanced Autoplanner skulle kunna ligga till grund för maskingenererade förslag."
 lfv_role:
   en: LFV led the project with GEISTT, provided Arlanda approach controllers for the user tests and set the operational
     requirements.
+  sv: "LFV ledde projektet tillsammans med GEISTT, bidrog med inflygningsledare från Arlanda till användartesterna och ställde de operativa kraven."
 conclusions:
   overall:
     en: Decision support can help controllers use curved approaches more often; the concepts are promising and partly
       relevant beyond RNP AR.
+    sv: "Beslutsstöd kan hjälpa flygledare att oftare använda kurvade inflygningar; koncepten är lovande och delvis relevanta även utöver RNP AR."
   worked:
   - point:
       en: Controllers were very positive to the concept.
+      sv: "Flygledarna var mycket positiva till konceptet."
     why:
       en: The sub-concepts addressed concrete difficulties in fitting curved approaches into the arrival flow.
+      sv: "Delkoncepten angrep konkreta svårigheter med att passa in kurvade inflygningar i ankomstflödet."
   did_not_work:
   - point:
       en: Not yet operational.
+      sv: "Ännu inte i drift."
     why:
       en: Further validation, especially of collaboration aspects, and integration in a future ATM system are needed.
+      sv: "Mer validering, särskilt av samarbetsaspekterna, och integrering i ett framtida ATM-system behövs."
   recommendations:
   - en: Bring the concepts into the requirements for the next ATM system (replacing TopSky) and present them to COOPANS.
+    sv: "För in koncepten i kraven på nästa ATM-system (som ersätter TopSky) och presentera dem för COOPANS."
   - en: Continue other IRIS measures – procedures, airspace, training and working methods.
+    sv: "Fortsätt med IRIS-programmets andra åtgärder – procedurer, luftrum, utbildning och arbetssätt."
 trl:
   start: 2
   end: 4
   note:
     en: Concepts evaluated with operational controllers in simulation (assessed).
+    sv: "Koncept utvärderade med operativa flygledare i simulering (bedömt)."
 flagships:
 - green-deal
 - connected-automated-atm
@@ -73,6 +87,7 @@ sdo_assessed:
   rationale:
     en: Decision support for assigning curved RNP AR approaches in the Arlanda TMA serves the optimised descent and
       advanced approach procedures of SDO 2.5.
+    sv: "Beslutsstöd för att tilldela kurvade RNP AR-inflygningar i Arlanda TMA tjänar de optimerade inflygningarna och avancerade inflygningsprocedurerna i SDO 2.5."
 cp1: []
 development_priorities: []
 builds_on: []
@@ -82,9 +97,11 @@ related:
     en: In the same years LFV validated advanced curved approaches at Arlanda in PJ02-W2-04 (real-time simulation, with
       spacing support tools for mixing curved and straight-in approaches). BKI is the national counterpart, focused on
       the controller's decision to assign a curved approach.
+    sv: "Under samma år validerade LFV avancerade kurvade inflygningar till Arlanda i PJ02-W2-04 (realtidssimulering med verktyg för avståndsstöd när kurvade och raka inflygningar blandas). BKI är den nationella motsvarigheten, med fokus på flygledarens beslut att tilldela en kurvad inflygning."
 - project: advanced-autoplanner
   note:
     en: The BKI report suggests AAP's algorithms could generate the machine proposals in its concept.
+    sv: "BKI-rapporten föreslår att AAP:s algoritmer skulle kunna ta fram de maskingenererade förslagen i konceptet."
 documents:
 - title: Beslutsstöd Kurvad Inflygning – slutrapport BKI-projektet inom IRIS-programmet (final report, Swedish)
   type: final-report
@@ -95,6 +112,7 @@ review:
   status: needs-review
   questions:
   - en: Did BKI and PJ02-W2-04 share people or results? If so, one could be listed as building on the other.
+    sv: "Delade BKI och PJ02-W2-04 personer eller resultat? I så fall kan det ena anges som att det bygger på det andra."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4367
 - Beslutsstöd Kurvad Inflygning – slutrapport (LFV, 2021)

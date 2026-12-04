@@ -4,6 +4,7 @@ id: atc-tbo
 acronym: ATC-TBO
 title:
   en: Air Traffic Control Trajectory Based Operations
+  sv: "Air Traffic Control Trajectory Based Operations"
 status: completed
 theme: trajectories
 period:
@@ -18,6 +19,7 @@ description:
     en: 'SESAR 3 project validating trajectory-based operations in the tactical phase of en-route and TMA control:
       better conflict tools using downlinked aircraft trajectories, CPDLC clearances that keep air and ground trajectories
       aligned, and higher automation for separation management.'
+    sv: "SESAR 3-projekt som validerar trajektoriebaserad drift i den taktiska fasen av undervägs- och TMA-kontroll: bättre konfliktverktyg med trajektorier som skickas ned från luftfartygen, CPDLC-klareringar som håller trajektorierna i luften och på marken i samklang, och mer automation i separationshanteringen."
   long:
     en: |
       Downlinked aircraft trajectories, combined with enhanced conflict detection and resolution tools
@@ -32,11 +34,18 @@ description:
         CPDLC clearances with automation support (from PJ18-W2-56; target TRL6/V3).
       - **Solution 0470 (#6)** – advanced separation management and air/ground synchronisation with
         conditional and high automation (target TRL4/V2).
+    sv: |
+      Trajektorier som skickas ned från luftfartygen, kombinerade med förbättrade verktyg för konfliktdetektering och konfliktlösning och laterala och vertikala CPDLC-klareringar, ska låta flygledare förutse varje luftfartygs plan, stödja kontinuerlig stigning och sjunkning med färre plana avsnitt och taktiska ingrepp, och minska arbetsbelastningen. ATC-TBO, lett av EUROCONTROL med 14 flygtrafiktjänstleverantörer, ett flygbolag, industri- och forskningspartner, fortsatte 4D Skyways med tre lösningar:
+
+      - **Lösning 0468 (#4)** – förbättrad separationshantering genom bättre trajektorieprognoser, automationsstöd och integrerade områden med svårt väder (från PJ18-W2-53A; mål TRL6/V3).
+      - **Lösning 0469 (#5)** – förbättrad synkronisering av trajektorier mellan luft och mark via laterala och vertikala CPDLC-klareringar med automationsstöd (från PJ18-W2-56; mål TRL6/V3).
+      - **Lösning 0470 (#6)** – avancerad separationshantering och synkronisering mellan luft och mark med villkorad och hög automation (mål TRL4/V2).
 summary:
   short:
     en: 'ATC-TBO took the 4D Skyways tools towards industrialisation: solutions 0468 and 0469 are now part of SDO
       5.2 in the ATM Master Plan and of the CP2 proposal. LFV co-coordinated, within COOPANS, the validation of
       enhanced conflict resolution with adverse weather areas, with Swedish controllers among the participants.'
+    sv: "ATC-TBO förde verktygen från 4D Skyways mot industrialisering: lösningarna 0468 och 0469 ingår nu i SDO 5.2 i ATM-masterplanen och i CP2-förslaget. LFV var inom COOPANS medkoordinator för valideringen av förbättrad konfliktlösning med områden med svårt väder, där svenska flygledare deltog."
   long:
     en: |
       Twenty-one validation exercises were planned, including several real-time simulations. Solutions
@@ -49,6 +58,10 @@ summary:
       complexity airspace) and cost-efficiency (+2.36% in low/medium complexity airspace) gains and 19–24%
       fewer tactical actions per conflict, but showed that the benefits depend heavily on controllers'
       trust in automation.
+    sv: |
+      Tjugoen valideringsövningar planerades, bland dem flera realtidssimuleringar. Lösningarna 0468 och 0469 – förbättrad CD&R och synkronisering av trajektorier via CPDLC – finns i ATM-masterplanen 2025 under SDO 5.2 (CPDLC-klareringar med flera element och automation på marken) och därmed i CP2-förslagets TBO-funktion. Deras slutliga valideringsrapporter var ännu inte publicerade på CORDIS när detta skrevs.
+
+      För lösning 0470 med hög automation visade en snabbare-än-realtidssimulering små vinster i kapacitet (+0,81 % i luftrum med hög komplexitet) och kostnadseffektivitet (+2,36 % i luftrum med låg/medelhög komplexitet) och 19–24 % färre taktiska åtgärder per konflikt, men också att nyttan i hög grad beror på flygledarnas förtroende för automationen.
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €236,000) and a member point of contact in the project. In
@@ -61,43 +74,60 @@ lfv_role:
     validation plans and other deliverables of all three solutions.
 
     As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
+  sv: |
+    LFV var partner (EU-bidrag ca 236 000 €) och kontaktpunkt för medlemmen i projektet. I **lösning 0468** anges COOPANS-partnerna – Austro Control, AirNav Ireland, Croatia Control, **LFV**, Naviair och NAV Portugal – som valideringskoordinatorer för övningen **TVAL.05.0-ATC-TBO-0468-TRL6**: en realtidssimulering hos Thales i Rungis av ett förbättrat CD&R-verktyg med automatiska förslag på konfliktlösningar och integrerade 3D-områden med svårt väder, där flygledare från Danmark, Österrike, Irland, Portugal, Kroatien och **Sverige** deltog. Valideringsplanen anger också LFV som källa till experter på mänsklig prestation och säkerhet i övningen. LFV godkände valideringsplanerna och andra leveranser för alla tre lösningarna.
+
+    Som i det mesta av LFV:s SESAR-deltagande består LFV:s bidrag främst av operativ expertis – ATM-specialister som stöder konceptutvecklingen – och när valideringar ingår genomförs de oftast på LFV:s forskningscenter i Malmö. (Allmän beskrivning av LFV:s roll; projektspecifika uppgifter beskrivs inte i publika dokument.)
 conclusions:
   overall:
     en: 'ATC-TBO''s main solutions are on the path to deployment through SDO 5.2 and CP2. The public results for
       the high-automation solution show that technical capability is not enough: the benefits of automation depend
       on controllers trusting and using the tools.'
+    sv: "ATC-TBO:s huvudlösningar är på väg mot införande via SDO 5.2 och CP2. De publika resultaten för lösningen med hög automation visar att teknisk förmåga inte räcker: automationens nytta beror på att flygledarna litar på och använder verktygen."
   worked:
   - point:
       en: Solutions 0468 and 0469 are recognised for deployment in the ATM Master Plan 2025 (SDO 5.2) and the CP2
         proposal.
+      sv: "Lösningarna 0468 och 0469 är erkända för införande i ATM-masterplanen 2025 (SDO 5.2) och CP2-förslaget."
     why:
       en: They build on tools and procedures already matured to V2 in 4D Skyways and target TRL6, closing the gap
         to industrialisation.
+      sv: "De bygger på verktyg och procedurer som redan mognat till V2 i 4D Skyways och siktar på TRL6, vilket sluter gapet till industrialisering."
   - point:
       en: High automation (0470) reduced tactical actions by 19–24% per conflict in fast-time simulation.
+      sv: "Hög automation (0470) minskade de taktiska åtgärderna med 19–24 % per konflikt i snabbare-än-realtidssimulering."
     why:
       en: Closed-loop clearances from conflict resolution tools, uplinked via ATS-B2 to aircraft with FMS autoload,
         replaced manual interventions.
+      sv: "Klareringar i sluten slinga från konfliktlösningsverktyg, skickade via ATS-B2 till luftfartyg med automatisk inläsning i FMS, ersatte manuella ingrepp."
   did_not_work:
   - point:
       en: Fuel, environmental and time-efficiency benefits of high automation were effectively zero.
+      sv: "Nyttan för bränsle, miljö och tidseffektivitet av hög automation var i praktiken noll."
     why:
       en: Differences between reference and solution scenarios were within the uncertainty of the models used.
+      sv: "Skillnaderna mellan referens- och lösningsscenarier låg inom osäkerheten i de modeller som användes."
   - point:
       en: Controllers' mistrust in automation limited the benefits.
+      sv: "Flygledarnas bristande förtroende för automationen begränsade nyttan."
     why:
       en: Across exercises, many conflicts were still solved manually rather than with tool support – and the benefits
         scale directly with how often the tools are used.
+      sv: "I alla övningar löstes många konflikter fortfarande manuellt i stället för med verktygsstöd – och nyttan växer i direkt proportion till hur ofta verktygen används."
   recommendations:
   - en: Use human-in-the-loop simulations to find ways – e.g. more exposure to the tools – to build controllers'
       trust in automation.
+    sv: "Använd simuleringar med människan i loopen för att hitta sätt – t.ex. mer exponering för verktygen – att bygga flygledarnas förtroende för automation."
   - en: Simulate abnormal and emergency situations over large, multi-ACC airspaces to demonstrate automation performance.
+    sv: "Simulera onormala situationer och nödsituationer i stora luftrum med flera ACC för att visa automationens prestanda."
   - en: Continue the TBO solutions in ATC-TBO 2.
+    sv: "För TBO-lösningarna vidare i ATC-TBO 2."
 trl:
   start: 2
   end: 6
   note:
     en: 0468 and 0469 TRL4/V2 → target TRL6/V3; 0470 TRL2/V1 → target TRL4/V2. Final 0468/0469 results not yet public.
+    sv: "0468 och 0469 TRL4/V2 → mål TRL6/V3; 0470 TRL2/V1 → mål TRL4/V2. Slutliga resultat för 0468/0469 är ännu inte publika."
 flagships:
 - connected-automated-atm
 - air-ground-integration
@@ -117,10 +147,12 @@ builds_on:
 - project: pj18-w2-4d-skyways
   how:
     en: Solution 0468 completes PJ18-W2-53A and Solution 0469 completes PJ18-W2-56, both to V3/TRL6.
+    sv: "Lösning 0468 slutför PJ18-W2-53A och lösning 0469 slutför PJ18-W2-56, båda till V3/TRL6."
 related:
 - project: network-tbo
   note:
     en: Sister SESAR 3 project covering trajectory management at network level; the two share an advisory board.
+    sv: "Systerprojekt i SESAR 3 för trajektoriehantering på nätverksnivå; de två delar rådgivande grupp."
 documents:
 - title: Sol 4 (0468) VALP – incl. the COOPANS exercise
   type: deliverable
@@ -138,6 +170,7 @@ review:
   status: needs-review
   questions:
   - en: Re-check CORDIS for the final deliverables and update results and LFV role when published.
+    sv: "Kontrollera CORDIS igen för de slutliga leveranserna och uppdatera resultat och LFV:s roll när de publiceras."
 sources:
 - https://cordis.europa.eu/project/id/101114808
 - ATC-TBO Solution 0468 Final VALP for TRL6 – Part I (ed. 02.00)

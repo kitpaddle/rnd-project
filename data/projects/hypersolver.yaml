@@ -4,6 +4,7 @@ id: hypersolver
 acronym: HYPERSOLVER
 title:
   en: HYPERSOLVER – an AI controller for ATC and ATFM in one framework
+  sv: "HYPERSOLVER – en AI-flygledare för ATC och ATFM i samma ramverk"
 status: completed
 theme: automation
 period:
@@ -18,56 +19,71 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: SESAR 3 exploratory research project testing an AI (deep reinforcement learning) "HyperSolver" that handles
       air traffic flow management and air traffic control together, from density management to conflict resolution.
+    sv: "Utforskande SESAR 3-projekt som testar en AI (djup förstärkningsinlärning), \"HyperSolver\", som hanterar flödesplanering och flygtrafikledning tillsammans, från täthetshantering till konfliktlösning."
   long:
     en: ATFM and ATC have traditionally been treated separately. HYPERSOLVER, coordinated by NeoMetSys, developed
       an end-to-end AI solver based on deep reinforcement learning that continuously reassesses traffic – managing
       density and complexity, potential conflicts in the DCB timeframe, and tactical separation – together with
       a human–AI teaming model and a "Hypersolver Playbook" for controllers and supervisors.
+    sv: "ATFM och ATC har traditionellt hanterats var för sig. HYPERSOLVER, koordinerat av NeoMetSys, utvecklade en heltäckande AI-lösare baserad på djup förstärkningsinlärning som kontinuerligt omvärderar trafiken – hanterar täthet och komplexitet, potentiella konflikter i DCB-tidsramen och taktisk separation – tillsammans med en modell för samarbete mellan människa och AI och en \"Hypersolver Playbook\" för flygledare och arbetsledare."
 summary:
   short:
     en: HYPERSOLVER showed that a combined AI for flow management and control is viable in low to medium complexity,
       but not yet in dense traffic. LFV led the exploratory research report and provided controllers for the real-time
       simulation.
+    sv: "HYPERSOLVER visade att en kombinerad AI för flödesplanering och flygtrafikledning är genomförbar vid låg till medelhög komplexitet, men ännu inte i tät trafik. LFV ledde rapporten om den utforskande forskningen och bidrog med flygledare till realtidssimuleringen."
   long:
     en: A real-time simulation of en-route airspace over Germany, Benelux, Denmark, part of Sweden and France, with
       LFV and EUROCONTROL controllers and supervisors, found the concept well structured and operationally viable
       in low to medium complexity, with clear roles between humans and AI. Performance, robustness and scalability
       degraded markedly in high traffic, the AI's action space was limited and transparency insufficient, and controllers
       rated acceptability as moderate.
+    sv: "En realtidssimulering av undervägsluftrum över Tyskland, Benelux, Danmark, en del av Sverige och Frankrike, med flygledare och arbetsledare från LFV och EUROCONTROL, fann att konceptet var välstrukturerat och operativt genomförbart vid låg till medelhög komplexitet, med tydliga roller mellan människor och AI. Prestanda, robusthet och skalbarhet försämrades tydligt i tät trafik, AI:ns handlingsutrymme var begränsat och transparensen otillräcklig, och flygledarna bedömde acceptansen som måttlig."
 lfv_role:
   en: LFV was a partner (EU contribution approx. €275,000), **lead author of the Exploratory Research Report**,
     and provided **air traffic controllers for the real-time simulation**, together with EUROCONTROL.
+  sv: "LFV var partner (EU-bidrag ca 275 000 €), **huvudförfattare till rapporten om den utforskande forskningen** och bidrog med **flygledare till realtidssimuleringen**, tillsammans med EUROCONTROL."
 conclusions:
   overall:
     en: 'An integrated AI for flow management and control is a promising concept but far from operational: it needs
       better scalability, robustness and transparency before controllers can trust it.'
+    sv: "En integrerad AI för flödesplanering och flygtrafikledning är ett lovande koncept men långt ifrån driftklart: den behöver bättre skalbarhet, robusthet och transparens innan flygledare kan lita på den."
   worked:
   - point:
       en: The concept was viable in low to medium complexity.
+      sv: "Konceptet var genomförbart vid låg till medelhög komplexitet."
     why:
       en: Roles, responsibilities and interfaces between controllers and AI were clearly documented and operational
         acceptability was demonstrated in less complex scenarios.
+      sv: "Roller, ansvar och gränssnitt mellan flygledare och AI dokumenterades tydligt och operativ acceptans visades i mindre komplexa scenarier."
   did_not_work:
   - point:
       en: Performance degraded significantly in dense, complex traffic.
+      sv: "Prestandan försämrades betydligt i tät, komplex trafik."
     why:
       en: The deep reinforcement learning modules had a restricted action space and limited robustness at scale.
+      sv: "Modulerna för djup förstärkningsinlärning hade begränsat handlingsutrymme och begränsad robusthet i stor skala."
   - point:
       en: Controllers' acceptance was moderate.
+      sv: "Flygledarnas acceptans var måttlig."
     why:
       en: They asked for more transparency, workload balancing and ergonomic improvements; the Playbook and teaming
         model were not mature enough to recommend.
+      sv: "De efterfrågade mer transparens, jämnare arbetsbelastning och ergonomiska förbättringar; playbooken och samarbetsmodellen var inte mogna nog att rekommendera."
   recommendations:
   - en: Improve AI transparency, scalability and robustness before higher-density testing.
+    sv: "Förbättra AI:ns transparens, skalbarhet och robusthet innan tester med tätare trafik."
 trl:
   start: 1
   end: 2
   note:
     en: TRL2 ongoing (exploratory research).
+    sv: "TRL2 pågår (utforskande forskning)."
 flagships:
 - ai
 - connected-automated-atm
@@ -81,6 +97,7 @@ builds_on:
 - project: pj10-prosa
   how:
     en: Built its operational concept on the Flight-Centric ATC solution PJ.10-01b validated in PROSA.
+    sv: "Byggde sitt operativa koncept på lösningen för flygningscentrerad flygtrafikledning PJ.10-01b, som validerades i PROSA."
 related: []
 documents:
 - title: HYPERSOLVER Exploratory Research Report (ERR)

@@ -111,8 +111,17 @@ A new project needs `theme`, `flagships`, texts, TRL etc. before `draft` can be 
 
 ### Language
 
-English is the primary language (all SESAR/CORDIS sources are in English). Every text field is `{ en, sv }`; Swedish will be
-added in a later dedicated translation pass (with a language toggle).
+English is the default and source language; Swedish is a full translation, switched with the EN/SV toggle in the header
+(remembered in `localStorage`).
+
+- **Data:** every text field is `{ en, sv }`. `t()` in `src/lib/i18n.js` picks the current language and falls back to
+  English. When you add or change an English text, add the Swedish too. `python scripts/i18n-tool.py export <files>`
+  lists texts without `sv`; `python scripts/i18n-tool.py apply <translations.json>` inserts them next to `en` without
+  reformatting the file (JSON shape: `{ "data/projects/x.yaml": { "summary.short": "...", ... } }`).
+- **UI strings:** wrapped in `L('English text')` in the components; the Swedish is in `src/lib/sv.js`, keyed by the
+  English text (`{name}` placeholders allowed). A missing key shows the English. Longer intros are constants
+  (`INTRO`, `LEGEND`, …) passed to `L()`. The Guide page has a Swedish copy of its prose in the template.
+- Changing language re-renders the current page (`<RouterView :key="locale">`).
 
 ## Open items
 
@@ -124,7 +133,6 @@ added in a later dedicated translation pass (with a language toggle).
 - PJ05-W2 DTT: our conclusions (from the VALR) say abnormal situations were not part of the COOPANS exercise, but LFV's
   Wave 2 report to Trafikverket says nominal and non-nominal scenarios were tested – recheck the VALR.
 - Trafikverket projects before 2019 (about 45 in FUD-info, many pre-studies) are not included.
-- Swedish translation and a language toggle.
 - Re-check IRINA and ATC-TBO when CORDIS publishes their deliverables; the same goes for the 2026 SESAR 3 projects
   (no public results yet).
 - Fill in LFV funding for the seven Wave 1 projects above if LFV confirms the figures. LFV's Wave 1 report to Trafikverket

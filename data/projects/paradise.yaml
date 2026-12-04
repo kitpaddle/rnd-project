@@ -5,6 +5,7 @@ id: paradise
 acronym: PARADISE
 title:
   en: PARADISE – the Airport Platform of the Future
+  sv: "PARADISE – framtidens flygplatsplattform"
 status: ongoing
 theme: airport
 period:
@@ -18,22 +19,27 @@ description:
   short:
     en: 'SESAR 3 industrial research project (2026–2029) on a next-generation airport ATS platform: AI-calibrated
       capacity, runway throughput optimisation, intelligent surface management and adverse-weather operations.'
+    sv: "Industriellt SESAR 3-forskningsprojekt (2026–2029) om nästa generations ATS-plattform för flygplatser: AI-kalibrerad kapacitet, optimering av bankapaciteten, intelligent styrning av markrörelser och drift i svårt väder."
   long:
     en: 'PARADISE, coordinated by SINTEF with 37 partners, develops four solutions with cross-cutting cybersecurity
       and new service delivery threads: dynamic AI-based calibration of airport capacity; optimisation of runway
       throughput with machine learning and aircraft-derived data; intelligent surface management with digital controller
       assistants towards automation level 4; and prediction and optimisation in adverse weather, including de-icing
       coordination.'
+    sv: "PARADISE, koordinerat av SINTEF med 37 partner, utvecklar fyra lösningar med tvärgående spår för cybersäkerhet och den nya leveransmodellen: dynamisk AI-baserad kalibrering av flygplatsens kapacitet; optimering av bankapaciteten med maskininlärning och data från luftfartygen; intelligent styrning av markrörelser med digitala flygledarassistenter mot automationsnivå 4; och prognoser och optimering i svårt väder, bland annat samordning av avisning."
 summary:
   short:
     en: Ongoing airport-platform project continuing runway-throughput and surface work. LFV is a partner; no public
       results yet.
+    sv: "Pågående projekt om flygplatsplattformen som fortsätter arbetet med bankapacitet och markrörelser. LFV är partner; inga publika resultat än."
   long:
     en: The project started in 2026-09 and runs until 2029-08. No deliverables are public yet; this description
       is based on the CORDIS project summary.
+    sv: "Projektet startade i september 2026 och pågår till augusti 2029. Inga leveranser är publika än; beskrivningen bygger på projektsammanfattningen i CORDIS."
 lfv_role:
   en: LFV is a partner (EU contribution approx. €508,234). LFV's specific tasks are not yet described in public
     documents.
+  sv: "LFV är partner (EU-bidrag ca 508 234 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument."
 conclusions:
   pending: true
 trl:
@@ -41,6 +47,7 @@ trl:
   end: 6
   note:
     en: Target maturity per CORDIS; to be confirmed when results are published.
+    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
 flagships:
 - connected-automated-atm
 - ai
@@ -51,6 +58,7 @@ sdo_assessed:
   rationale:
     en: Runway throughput optimisation continues the SDO 2.6 line, building on the integrated runway sequencing
       LFV validated at Arlanda.
+    sv: "Optimering av bankapaciteten fortsätter linjen i SDO 2.6 och bygger på den integrerade bansekvensering som LFV validerade på Arlanda."
 cp1: []
 development_priorities:
 - IR-4-01
@@ -60,6 +68,7 @@ builds_on:
 - project: vld3-w2-sort
   how:
     en: Runway-throughput optimisation continues the integrated runway sequencing that LFV demonstrated at Arlanda.
+    sv: "Optimeringen av bankapaciteten fortsätter den integrerade bansekvensering som LFV demonstrerade på Arlanda."
 related: []
 documents: []
 sources:

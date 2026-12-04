@@ -4,6 +4,7 @@ id: hcl-baseline
 acronym: HCL Baseline
 title:
   en: Lighting in digital ATS – Human Centric Lighting baseline study
+  sv: "Belysning i digital ATS – referensstudie om människocentrerad belysning (HCL)"
 status: completed
 theme: remote-virtual
 period:
@@ -20,39 +21,50 @@ description:
   short:
     en: Study of whether remote tower centres – rooms with little daylight, serving airports from north to south Sweden –
       affect controllers' alertness and fatigue, and whether human centric lighting could counteract it.
+    sv: "Studie av om fjärrtornscentraler – rum med lite dagsljus som betjänar flygplatser från norra till södra Sverige – påverkar flygledarnas vakenhet och trötthet, och om människocentrerad belysning kan motverka det."
   long:
     en: |
       Remote tower centres put operators for airports with very different daylight conditions in the same room. HCL
       Baseline asked how lighting there affects fatigue and alertness compared with conventional towers, and whether human
       centric lighting (HCL) can counter the lack of daylight, support human and safety performance and well-being.
+    sv: "I fjärrtornscentraler sitter operatörer för flygplatser med mycket olika dagsljusförhållanden i samma rum. HCL Baseline undersökte hur belysningen där påverkar trötthet och vakenhet jämfört med traditionella torn, och om människocentrerad belysning (HCL) kan motverka bristen på dagsljus och stödja mänsklig prestation, säkerhetsprestanda och välbefinnande."
 summary:
   short:
     en: Lighting at the remote tower workplace was found to be fairly dark and unfavourable, with screens emitting much blue
       light – a setting where fatigue can develop. An HCL concept was developed, and field measurements support that it
       would improve the work environment.
+    sv: "Belysningen på fjärrtornsarbetsplatsen visade sig vara ganska mörk och ogynnsam, med skärmar som avger mycket blått ljus – en miljö där trötthet kan utvecklas. Ett HCL-koncept togs fram, och fältmätningar stöder att det skulle förbättra arbetsmiljön."
   long:
     en: |
       Three studies were run, adjusted for the pandemic: a theoretical HCL concept for remote towers, measurements of actual
       lighting at remote and conventional tower workplaces, and field measurements of operational controllers' fatigue on
       different shifts. The results suggest implementing HCL in remote tower workplaces and considering it in new
       installations – also for other control rooms in transport.
+    sv: "Tre studier genomfördes, anpassade efter pandemin: ett teoretiskt HCL-koncept för fjärrstyrda torn, mätningar av den faktiska belysningen på fjärrtorns- och traditionella tornarbetsplatser, och fältmätningar av operativa flygledares trötthet under olika pass. Resultaten talar för att HCL bör införas på fjärrtornsarbetsplatser och beaktas vid nya installationer – även i andra kontrollrum inom transportsektorn."
 lfv_role:
   en: LFV ran the study at its remote tower centre and conventional towers with operational controllers.
+  sv: "LFV genomförde studien i sin fjärrtornscentral och i traditionella torn med operativa flygledare."
 conclusions:
   overall:
     en: Remote tower workplaces need better, human-centred lighting; HCL is a promising remedy.
+    sv: "Fjärrtornsarbetsplatser behöver bättre, människocentrerad belysning; HCL är en lovande lösning."
   worked:
   - point:
       en: Clear findings on lighting conditions and their risks.
+      sv: "Tydliga resultat om belysningsförhållandena och deras risker."
     why:
       en: Lighting was measured directly at operational workplaces and combined with fatigue data.
+      sv: "Belysningen mättes direkt på operativa arbetsplatser och kombinerades med trötthetsdata."
   did_not_work:
   - point:
       en: Schedule and scope had to be cut.
+      sv: "Tidsplan och omfattning fick skäras ned."
     why:
       en: The pandemic changed operations during the study.
+      sv: "Pandemin förändrade verksamheten under studien."
   recommendations:
   - en: Implement the HCL concept in remote tower centres and consider it for new installations.
+    sv: "Inför HCL-konceptet i fjärrtornscentraler och beakta det vid nya installationer."
 trl:
   start: 1
   end: 3
@@ -67,6 +79,7 @@ related:
 - project: pj05-w2-dtt
   note:
     en: Human factors of the remote tower centre environment that PJ05-W2 took to V3.
+    sv: "Human factors i den fjärrtornscentralsmiljö som PJ05-W2 förde till V3."
 documents:
 - title: HCL Baseline – research report
   type: final-report

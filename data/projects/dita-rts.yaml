@@ -4,6 +4,7 @@ id: dita-rts
 acronym: DITA RTS
 title:
   en: Digital assistant for multiple remote tower – proof of concept (DITA RTS)
+  sv: "Digital assistent för multipelt fjärrstyrt torn – konceptbevis (DITA RTS)"
 status: ongoing
 theme: remote-virtual
 period:
@@ -19,6 +20,7 @@ description:
   short:
     en: Proof of concept of a digital assistant (DITA) that helps a remote tower controller handle simultaneous movements
       at several airports – attention and instructions to aircraft and vehicles.
+    sv: "Konceptbevis för en digital assistent (DITA) som hjälper en flygledare i ett fjärrstyrt torn att hantera samtidiga rörelser på flera flygplatser – uppmärksamhet och instruktioner till luftfartyg och fordon."
   long:
     en: |
       Remote tower services allow one person to handle more than one airport at a time. Simultaneous movements at several
@@ -26,15 +28,19 @@ description:
       ground vehicles – challenges also found in other traffic management domains. The RESKILL project produced a first
       concept for smart automation, a digital assistant later called DITA; Automation Programme II developed and tested a
       Digital Tower Assistant with controllers. DITA RTS takes it to a proof of concept.
+    sv: "Fjärrstyrda tornet gör det möjligt för en person att hantera mer än en flygplats samtidigt. Samtidiga rörelser på flera flygplatser utmanar flygledarens uppmärksamhet (säkerhet) och förmåga att ge instruktioner (effektivitet) till luftfartyg och markfordon – utmaningar som också finns inom andra trafikledningsområden. Projektet RESKILL tog fram ett första koncept för smart automation, en digital assistent som senare kallades DITA; Automationsprogrammet II utvecklade och testade en digital tornassistent med flygledare. DITA RTS tar den till ett konceptbevis."
 summary:
   short:
     en: Ongoing. DITA RTS is developing a proof-of-concept digital assistant for multiple remote tower operation.
+    sv: "Pågår. DITA RTS utvecklar ett konceptbevis för en digital assistent för multipel fjärrstyrd tornverksamhet."
   long:
     en: |
       No public results yet. In AP II, a first DiTA handled single arriving aircraft in a two-airport digital tower
       scenario, including a standard delay such as snow clearance, and was tested with five controllers.
+    sv: "Inga publika resultat än. I AP II hanterade en första DiTA enskilda ankommande luftfartyg i ett scenario med två flygplatser i ett digitalt torn, inklusive en vanlig fördröjning som snöröjning, och testades med fem flygledare."
 lfv_role:
   en: LFV leads the project and provides its remote tower services and controllers.
+  sv: "LFV leder projektet och bidrar med sin fjärrtornsverksamhet och sina flygledare."
 conclusions:
   pending: true
 trl:
@@ -42,6 +48,7 @@ trl:
   end: 4
   note:
     en: From first concept tests towards a proof of concept (assessed).
+    sv: "Från första koncepttester mot ett konceptbevis (bedömt)."
 flagships:
 - virtualisation-cyber
 - ai
@@ -52,24 +59,29 @@ sdo_assessed:
   rationale:
     en: A digital assistant for one controller serving several airports supports multiple remote tower operation – the
       deployment objective of SDO 6.2.
+    sv: "En digital assistent för en flygledare som betjänar flera flygplatser stöder multipel fjärrstyrd tornverksamhet – införandemålet i SDO 6.2."
 cp1: []
 development_priorities: []
 builds_on:
 - project: automation-programme-2
   how:
     en: Develops the Digital Tower Assistant (DiTA) concept and first controller test from AP II report A4.
+    sv: "Utvecklar konceptet för den digitala tornassistenten (DiTA) och det första testet med flygledare från AP II:s rapport A4."
 - external: RESKILL – pre-study (LFV, 2016)
   url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3833
   how:
     en: RESKILL produced the first concept for the digital assistant.
+    sv: "RESKILL tog fram det första konceptet för den digitala assistenten."
 related:
 - project: pj05-w2-dtt
   note:
     en: PJ05-W2 took flexible allocation of aerodromes in remote tower centres to V3; DITA adds automation support for the
       controller handling several aerodromes.
+    sv: "PJ05-W2 förde flexibel fördelning av flygplatser i fjärrtornscentraler till V3; DITA lägger till automationsstöd för flygledaren som hanterar flera flygplatser."
 - project: haiku
   note:
     en: HAIKU's use cases included AI assistants for remote towers.
+    sv: "HAIKU:s användningsfall omfattade AI-assistenter för fjärrstyrda torn."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5278

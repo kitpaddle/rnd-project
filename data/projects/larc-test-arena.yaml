@@ -4,6 +4,7 @@ id: larc-test-arena
 acronym: LARC
 title:
   en: Establishing a test arena at Örnsköldsvik (LFV Aviation Research Center, LARC)
+  sv: "Etablering av en testarena i Örnsköldsvik (LFV Aviation Research Center, LARC)"
 status: completed
 theme: airport
 period:
@@ -16,6 +17,7 @@ funding:
   fudinfo_id: '4417'
   note:
     en: Funded 50% by Trafikverket's aviation portfolio and 50% by Vinnova (call for test beds for societal challenges).
+    sv: "Finansierat till 50 % av Trafikverkets FoI-portfölj för luftfart och till 50 % av Vinnova (utlysningen om testbäddar för samhällsutmaningar)."
 - funder: vinnova
   programme: Vinnova – test beds for societal challenges
 organisations:
@@ -24,45 +26,57 @@ description:
   short:
     en: Set up LARC, a test and research arena at Örnsköldsvik Airport – the world's first airport run by remote tower –
       so that airport and drone research can be validated in a real operating environment.
+    sv: "Etablerade LARC, en test- och forskningsarena på Örnsköldsviks flygplats – världens första flygplats som drivs med fjärrstyrt torn – så att forskning om flygplatser och drönare kan valideras i en verklig driftmiljö."
   long:
     en: |
       There was no test bed for airport research in Sweden. Örnsköldsvik Airport, run with Remote Tower Service since 2015,
       had a modern but unused tower and daily traffic, making it a strong candidate. The application focused on automation
       and digitalisation for airport operations, and over time came to include drones for public services, as LFV needs to
       open airspace to these new users.
+    sv: "Det fanns ingen testbädd för flygplatsforskning i Sverige. Örnsköldsviks flygplats, som drivits med fjärrstyrd flygtrafiktjänst sedan 2015, hade ett modernt men oanvänt torn och daglig trafik, vilket gjorde den till en stark kandidat. Ansökan fokuserade på automation och digitalisering för flygplatsdrift och kom med tiden att omfatta drönare för samhällstjänster, eftersom LFV behöver öppna luftrummet för dessa nya användare."
 summary:
   short:
     en: Premises were adapted, research infrastructure installed and routines set up for external testers; LARC hosted the
       Automated Vehicles for Airports (AVAP) demonstration in 2019 with autonomous ground vehicles and drone perimeter
       surveillance, and about 100 visitors.
+    sv: "Lokaler anpassades, forskningsinfrastruktur installerades och rutiner togs fram för externa testare; LARC var värd för demonstrationen Automated Vehicles for Airports (AVAP) 2019 med autonoma markfordon och drönarbevakning av flygplatsens skalskydd, och omkring 100 besökare."
   long:
     en: |
       The establishment included adapting premises, dismantling and adapting operational environments for research,
       acquiring technical and physical infrastructure, and processes for giving testers access to premises and zones and
       for planning larger demonstrations. Much effort went into informing others about the test bed. The AVAP
       demonstration was used, as planned, as a catalyst for safety and visitor routines.
+    sv: "Etableringen omfattade att anpassa lokaler, demontera och anpassa operativa miljöer för forskning, anskaffa teknisk och fysisk infrastruktur och ta fram processer för att ge testare tillträde till lokaler och zoner och för att planera större demonstrationer. Mycket arbete lades på att informera omvärlden om testbädden. AVAP-demonstrationen användes, som planerat, som katalysator för rutiner för säkerhet och besök."
 lfv_role:
   en: LFV established and runs the test arena.
+  sv: "LFV etablerade och driver testarenan."
 conclusions:
   overall:
     en: LARC was established as a test bed at a live, remotely controlled airport and used for its first demonstrations.
+    sv: "LARC etablerades som testbädd på en flygplats i drift med fjärrstyrt torn och användes för sina första demonstrationer."
   worked:
   - point:
       en: A test bed in a real airport environment.
+      sv: "En testbädd i en verklig flygplatsmiljö."
     why:
       en: Örnsköldsvik's remote tower operation and unused tower building offered both realism and space.
+      sv: "Örnsköldsviks fjärrtornsdrift och den oanvända tornbyggnaden gav både realism och utrymme."
   did_not_work:
   - point:
       en: Use by external actors still had to be built up.
+      sv: "Användningen av externa aktörer behövde fortfarande byggas upp."
     why:
       en: A new test bed needs time and outreach before regular use.
+      sv: "En ny testbädd behöver tid och utåtriktat arbete innan den används regelbundet."
   recommendations:
   - en: Develop airspace and procedures for drone testing (taken up in ELV).
+    sv: "Utveckla luftrum och procedurer för drönartester (togs upp i ELV)."
 trl:
   start: 5
   end: 6
   note:
     en: Infrastructure for demonstrations in a real environment (assessed).
+    sv: "Infrastruktur för demonstrationer i verklig miljö (bedömt)."
 flagships:
 - u-space-uam
 - virtualisation-cyber

@@ -4,6 +4,7 @@ id: owl
 acronym: OWL
 title:
   en: On WorkLoad Measures (OWL)
+  sv: "On WorkLoad Measures (OWL)"
 status: completed
 theme: automation
 period:
@@ -19,26 +20,32 @@ description:
   short:
     en: Research towards objective, non-intrusive measures of controller workload – such as eye-movement indicators – to
       replace subjective self-rating scales.
+    sv: "Forskning mot objektiva, icke-störande mått på flygledares arbetsbelastning – som indikatorer från ögonrörelser – i stället för subjektiva självskattningsskalor."
   long:
     en: |
       Spotting safety-relevant overload or underload requires measuring workload, especially when controllers' tasks
       change with new concepts. Workload is usually rated by controllers themselves on numeric scales, which is
       intrusive, subject to social bias and misses small variations. OWL designed a study that reduces reliance on such
       scales, recorded promising objective indicators (for example eye movements) and analysed how valid they are.
+    sv: "För att upptäcka säkerhetsrelevant över- eller underbelastning måste arbetsbelastningen mätas, särskilt när flygledarnas uppgifter förändras med nya koncept. Arbetsbelastning skattas oftast av flygledarna själva på numeriska skalor, vilket stör arbetet, påverkas av social önskvärdhet och missar små variationer. OWL utformade en studie som minskar beroendet av sådana skalor, spelade in lovande objektiva indikatorer (till exempel ögonrörelser) och analyserade hur giltiga de är."
 summary:
   short:
     en: OWL studied objective workload indicators for controllers. No final report is published yet.
+    sv: "OWL studerade objektiva indikatorer på flygledares arbetsbelastning. Ingen slutrapport är publicerad än."
   long:
     en: |
       Trafikverket's register lists the project as ongoing and has no published results yet. COLA's field method for
       repeated measurements was reused in OWL.
+    sv: "Trafikverkets register anger projektet som pågående och har inga publicerade resultat än. COLA:s fältmetod för upprepade mätningar återanvändes i OWL."
 lfv_role:
   en: LFV runs the study with its own controllers.
+  sv: "LFV genomför studien med sina egna flygledare."
 conclusions:
   pending: true
   pending_reason:
     en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
       report has been published (checked December 2026).
+    sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
   start: 1
   end: 2
@@ -53,10 +60,12 @@ related:
 - project: cola
   note:
     en: OWL reused COLA's software method for repeated field measurements.
+    sv: "OWL återanvände COLA:s mjukvarubaserade metod för upprepade fältmätningar."
 - project: aware
   note:
     en: AWARE's adaptive AI assistant needs to know the controller's state; objective workload measures are one input
       such a system could use.
+    sv: "AWARE:s adaptiva AI-assistent behöver känna till flygledarens tillstånd; objektiva mått på arbetsbelastning är ett underlag som ett sådant system skulle kunna använda."
 documents: []
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5130

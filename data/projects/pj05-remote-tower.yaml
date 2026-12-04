@@ -4,6 +4,7 @@ id: pj05-remote-tower
 acronym: PJ05 Remote Tower
 title:
   en: Remote Tower for Multiple Airports
+  sv: "Fjärrstyrt torn för flera flygplatser (PJ05)"
 status: completed
 theme: remote-virtual
 period:
@@ -19,10 +20,12 @@ funding:
   fudinfo_id: '3778'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 1 samfinansierades nationellt av Trafikverket genom programmet \"SESAR 2020\" (2016–2020); beskrivet i LFV:s slutrapport för Wave 1 till Trafikverket (2021)."
 description:
   short:
     en: SESAR 2020 Wave 1 project taking remote tower from single airports to "multiple" and "centre" settings,
       where one controller serves several small airports at once from a remote tower centre.
+    sv: "SESAR 2020 Wave 1-projekt som tog fjärrstyrt torn från enstaka flygplatser till \"multipel\" drift och centraldrift, där en flygledare betjänar flera små flygplatser samtidigt från en fjärrtornscentral."
   long:
     en: |
       Single remote towers – one airport controlled from a distant room – had already been deployed, with
@@ -39,12 +42,21 @@ description:
 
       Cost-effective aerodrome services can keep small and rural airports open, extend opening hours or
       upgrade uncontrolled airports to controlled ones.
+    sv: |
+      Fjärrstyrda torn för en flygplats – en flygplats som leds från ett rum på avstånd – var redan i drift, med LFV:s fjärrtornscentral i Sundsvall bland de första i världen. De största vinsterna i kostnadseffektivitet väntas dock när flera flygplatser samlas i ett centralt kontrollrum. PJ05, lett av DLR, mognade detta koncept:
+
+      - **PJ.05-02 – modul för multipelt fjärrstyrt torn (MRTM):** en flygledare ger flygtrafiktjänst åt två eller tre flygplatser samtidigt från en arbetsposition.
+      - **PJ.05-03 – fjärrtornscentral:** flera MRTM i en central, med en arbetsledare som fördelar flygplatser mellan modulerna med stöd av ett planeringsverktyg, och harmoniserade system och procedurer så att flygledarna kan ha behörighet för fler flygplatser.
+      - **PJ.05-05 – avancerat automatiserat vädersystem** för fjärrstyrda torn.
+
+      Kostnadseffektiv flygplatstjänst kan hålla små flygplatser och flygplatser på landsbygden öppna, förlänga öppettiderna eller göra okontrollerade flygplatser kontrollerade.
 summary:
   short:
     en: PJ05 showed that one controller can safely serve two or three small airports simultaneously (multiple remote
       tower, V3) and took the remote tower centre concept to V2. LFV/COOPANS validated multiple remote tower with
       Swedish airports – Kiruna, Visby and Linköping – and LFV contributed traffic scenarios, supervisor validation
       and Sundsvall remote tower video to the centre concept.
+    sv: "PJ05 visade att en flygledare säkert kan betjäna två eller tre små flygplatser samtidigt (multipelt fjärrstyrt torn, V3) och förde konceptet med fjärrtornscentral till V2. LFV/COOPANS validerade multipelt fjärrstyrt torn med svenska flygplatser – Kiruna, Visby och Linköping – och LFV bidrog med trafikscenarier, validering med arbetsledare och video från fjärrtornet i Sundsvall till centralkonceptet."
   long:
     en: |
       Real-time simulations by COOPANS, DFS and Austro Control (ON/B4) showed that controllers can provide
@@ -55,6 +67,7 @@ summary:
       about two days. Multiple remote tower (PJ.05-02) reached V3; the remote tower centre (PJ.05-03) reached
       V2, and continued in Wave 2 as PJ05-W2 Solution 35. Both lines are listed under SDO 6.2 in the ATM
       Master Plan 2025.
+    sv: "Realtidssimuleringar av COOPANS, DFS och Austro Control (ON/B4) visade att flygledare kan betjäna tre små flygplatser samtidigt med upp till 25 rörelser per timme och upp till sex samtidiga rörelser, med säkerhet och mänsklig prestation på en acceptabel nivå – jämfört med omkring sex rörelser per timme som validerades i SESAR 1. Arbetsbelastning och lägesuppfattning beror på komplexiteten (trafikmängd, blandning av VFR/IFR, flygplatsens utformning), och flygledarna rapporterade en stark träningseffekt efter ungefär två dagar. Multipelt fjärrstyrt torn (PJ.05-02) nådde V3; fjärrtornscentralen (PJ.05-03) nådde V2 och fortsatte i Wave 2 som PJ05-W2 lösning 35. Båda linjerna finns under SDO 6.2 i ATM-masterplanen 2025."
 lfv_role:
   en: |
     LFV was a partner with one of its largest EU contributions (approx. €1.99 million), participating as
@@ -72,52 +85,74 @@ lfv_role:
       up by experienced LFV controllers and supervisor feedback from LFV. SINTEF demonstrated computer-vision
       technologies for remote towers using camera video from **Sundsvall-Timrå (ESNN)** provided by Saab,
       courtesy of LFV.
+  sv: |
+    LFV var partner med ett av sina största EU-bidrag (ca 1,99 miljoner €), som LFV/COOPANS:
+
+    - **Multipelt fjärrstyrt torn (PJ.05-02).** LFV genomförde valideringar av multipelt fjärrstyrt torn vid **LFV:s forskningscenter i Malmö** (bekräftat av LFV), bland annat V2-valideringen på COOPANS FoU-plattform NARSIM. COOPANS realtidssimulering på V3-nivå (EXE-05.02-V3-002) kombinerade **Kiruna (ESNQ), Visby (ESSV) och Linköping/Saab (ESSL)** – flygplatser av liknande storlek men med olika utformning – på Saabs industriella plattform i Växjö. Flygledare från Sverige, Österrike och Kroatien deltog. Erfarenheter från LFV:s fjärrtornscentral i Sundsvall – tre uppkopplade flygplatser i drift – låg till grund för antagandena om hur många behörigheter en flygledare kan ha.
+    - **Fjärrtornscentral (PJ.05-03).** Ett planeringsverktyg för arbetsledare som fördelar flygplatser mellan moduler testades med ett kluster av Kiruna, Linköping, Visby och Malmö-Sturup, med trafikscenarier för hela dagar som erfarna LFV-flygledare satte upp och återkoppling från LFV:s arbetsledare. SINTEF demonstrerade datorseendeteknik för fjärrstyrda torn med kameravideo från **Sundsvall-Timrå (ESNN)** som Saab tillhandahöll med LFV:s tillstånd.
 conclusions:
   overall:
     en: 'Multiple remote tower works: one controller can safely handle two or three small airports at realistic
       traffic levels, provided workload is managed through planning and system design. The remote tower centre concept
       is promising but needed further maturing of tools, system design and endorsement rules.'
+    sv: "Multipelt fjärrstyrt torn fungerar: en flygledare kan säkert hantera två eller tre små flygplatser vid realistiska trafiknivåer, förutsatt att arbetsbelastningen hanteras genom planering och systemutformning. Konceptet med fjärrtornscentral är lovande men behövde mer mognad i verktyg, systemutformning och regler för behörigheter."
   worked:
   - point:
       en: One controller safely served three small aerodromes simultaneously.
+      sv: "En flygledare betjänade säkert tre små flygplatser samtidigt."
     why:
       en: Three real-time validations (COOPANS, DFS, Austro Control) showed acceptable safety and human performance
         with up to 25 movements per hour and six simultaneous movements.
+      sv: "Tre realtidsvalideringar (COOPANS, DFS, Austro Control) visade acceptabel säkerhet och mänsklig prestation med upp till 25 rörelser per timme och sex samtidiga rörelser."
   - point:
       en: Controllers quickly adapted to multiple remote tower.
+      sv: "Flygledarna vande sig snabbt vid multipelt fjärrstyrt torn."
     why:
       en: All controllers reported a large training effect after about two days of simulation and felt much more
         confident by the end.
+      sv: "Alla flygledare rapporterade en stor träningseffekt efter ungefär två dagars simulering och kände sig mycket säkrare mot slutet."
   - point:
       en: LFV supervisors found the planning tool clear and easy to use.
+      sv: "LFV:s arbetsledare tyckte att planeringsverktyget var tydligt och lätt att använda."
     why:
       en: It gave a good overview of expected demand, aerodrome information and weather for allocating aerodromes
         to modules.
+      sv: "Det gav en bra överblick över förväntad efterfrågan, flygplatsinformation och väder för att fördela flygplatser mellan moduler."
   did_not_work:
   - point:
       en: Workload could reach its limit in specific situations.
+      sv: "Arbetsbelastningen kunde nå gränsen i vissa situationer."
     why:
       en: Complexity factors – traffic peaks, VFR/IFR mix, aerodrome layout – drive workload; when it is too high,
         aerodromes cannot be split quickly enough, so traffic levels may need to be reduced.
+      sv: "Komplexitetsfaktorer – trafiktoppar, blandning av VFR/IFR, flygplatsens utformning – styr arbetsbelastningen; när den blir för hög kan flygplatserna inte delas upp tillräckligt snabbt, så trafiknivåerna kan behöva begränsas."
   - point:
       en: The visual presentation in the LFV setup was only partly satisfactory.
+      sv: "Den visuella presentationen i LFV:s uppställning var bara delvis tillfredsställande."
     why:
       en: Controllers appreciated the integrated presentation but criticised the placement of aerodrome views and
         air situation displays.
+      sv: "Flygledarna uppskattade den integrerade presentationen men kritiserade placeringen av flygplatsvyerna och luftlägesbilderna."
   - point:
       en: The supervisor planning study was not representative.
+      sv: "Studien av arbetsledarnas planering var inte representativ."
     why:
       en: It eventually relied on the replies of only two specialists and should be seen as exploratory.
+      sv: "Den byggde till slut på svaren från bara två specialister och bör ses som utforskande."
   recommendations:
   - en: At V3, investigate situations where workload rises quickly and ensure controllers have mitigation means.
+    sv: "Undersök på V3-nivå situationer där arbetsbelastningen stiger snabbt och se till att flygledarna har medel att hantera dem."
   - en: Improve system design to support situational awareness across aerodromes, e.g. aerodrome-specific call signs
       for ground vehicles.
+    sv: "Förbättra systemutformningen så att den stöder lägesuppfattningen över flygplatserna, t.ex. flygplatsspecifika anropssignaler för markfordon."
   - en: Continue the remote tower centre with flexible allocation of aerodromes in Wave 2 (PJ05-W2 Solution 35).
+    sv: "Fortsätt med fjärrtornscentralen med flexibel fördelning av flygplatser i Wave 2 (PJ05-W2 lösning 35)."
 trl:
   start: 3
   end: 6
   note:
     en: PJ.05-02 V2 → V3; PJ.05-03 V1 → V2.
+    sv: "PJ.05-02 V2 → V3; PJ.05-03 V1 → V2."
 flagships:
 - virtualisation-cyber
 - capacity-dynamic-airspace
@@ -136,6 +171,7 @@ sdo_assessed:
   rationale:
     en: SDO 6.2 covers flexible allocation of multiple remote tower modules within a remote tower centre. PJ.05-03
       is the Wave 1 origin of this concept, continued as PJ.05-W2-35 which is listed under 6.2.
+    sv: "SDO 6.2 omfattar flexibel fördelning av moduler för multipelt fjärrstyrt torn i en fjärrtornscentral. PJ.05-03 är konceptets ursprung i Wave 1 och fortsattes som PJ.05-W2-35, som finns under 6.2."
 cp1: []
 development_priorities:
 - IR-4-01
@@ -144,6 +180,7 @@ builds_on:
   how:
     en: Builds on SESAR 1 single remote tower solutions and the multiple remote tower validated at about six movements
       per hour (SDM-0205), and on operational experience from Sundsvall RTC.
+    sv: "Bygger på SESAR 1:s lösningar för fjärrstyrt torn för en flygplats och det multipla fjärrstyrda torn som validerades vid omkring sex rörelser per timme (SDM-0205), och på driftserfarenheter från fjärrtornscentralen i Sundsvall."
 related: []
 documents:
 - title: Solution PJ.05-02 V3 Data Pack (multiple remote tower, incl. the COOPANS Kiruna/Visby/Linköping simulation)
@@ -164,6 +201,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: LFV confirmed that it ran multiple remote tower validations at the LFV Research Centre in Malmö.
+    sv: "LFV har bekräftat att man genomförde valideringar av multipelt fjärrstyrt torn vid LFV:s forskningscenter i Malmö."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778

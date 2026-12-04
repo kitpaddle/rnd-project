@@ -4,6 +4,7 @@ id: modelflyg
 acronym: MODELflyg
 title:
   en: MODELflyg – infrastructure modelling for large-scale introduction of electric aviation and air traffic management
+  sv: "MODELflyg – infrastrukturmodellering för storskalig introduktion av elflyg och flygtrafikledning"
 status: completed
 theme: airport
 period:
@@ -21,17 +22,20 @@ description:
   short:
     en: Simulation model that estimates how many chargers and how much electrical power airports need if today's traffic
       flows – or new schedules – are flown with battery-electric aircraft.
+    sv: "Simuleringsmodell som uppskattar hur många laddare och hur mycket elektrisk effekt flygplatserna behöver om dagens trafikflöden – eller nya tidtabeller – flygs med batterielektriska flygplan."
   long:
     en: |
       Battery-electric aircraft could mean zero operational greenhouse gas emissions, high energy efficiency, lower fuel
       and maintenance costs, less noise and shorter runways – but only if airports have the infrastructure to charge them.
       MODELflyg developed an analysis tool, using real flight data, for electrifying different air transport flows, and
       discussed what electric aviation implies for air traffic management.
+    sv: "Batterielektriska flygplan kan innebära noll operativa växthusgasutsläpp, hög energieffektivitet, lägre bränsle- och underhållskostnader, mindre buller och kortare banor – men bara om flygplatserna har infrastruktur för att ladda dem. MODELflyg tog fram ett analysverktyg, med verkliga flygdata, för att elektrifiera olika flygtransportflöden och diskuterade vad elflyg innebär för flygtrafikledningen."
 summary:
   short:
     en: A flexible Python model simulates a 19-seat electric aircraft (CS/FAR-23) on real or new routes and computes the
       chargers and power each airport needs – with a smart-charging algorithm that cuts power peaks when several aircraft
       charge at once.
+    sv: "En flexibel Python-modell simulerar ett elflygplan med 19 säten (CS/FAR-23) på verkliga eller nya rutter och beräknar laddare och effekt som varje flygplats behöver – med en algoritm för smart laddning som sänker effekttopparna när flera flygplan laddar samtidigt."
   long:
     en: |
       The model follows each aircraft's full chain of movements during a day. Charging needs at each airport depend on
@@ -40,29 +44,39 @@ summary:
       aircraft. Besides uncontrolled fast charging, an algorithm limits chargers' power over time to avoid unnecessary
       total power peaks. Flight distances, flight and turnaround times and passenger numbers decide how electrifiable a
       traffic flow is, and the number of aircraft charging at the same time drives infrastructure needs.
+    sv: "Modellen följer varje flygplans hela kedja av rörelser under ett dygn. Laddbehovet på varje flygplats beror på batterinivån, använd energi, ankomsttid och nästa avgång, taxningstider och en laddkurva (C-rate mot laddningsnivå). Flygningarna kan hämtas från historiska data, egendefinierade rutter eller historiska rutter anpassade till elflygplan. Utöver okontrollerad snabbladdning begränsar en algoritm laddarnas effekt över tid för att undvika onödiga effekttoppar totalt. Flygavstånd, flyg- och omloppstider och antal passagerare avgör hur elektrifierbart ett trafikflöde är, och antalet flygplan som laddar samtidigt styr behovet av infrastruktur."
 lfv_role:
   en: LFV led the project and contributed the flight data and the air traffic management perspective; RISE developed the
     simulation model.
+  sv: "LFV ledde projektet och bidrog med flygdata och flygtrafikledningsperspektivet; RISE utvecklade simuleringsmodellen."
 conclusions:
   overall:
     en: Charging infrastructure needs can be estimated per airport from traffic data; smart charging can lower the
       required power substantially.
+    sv: "Behovet av laddinfrastruktur kan uppskattas per flygplats utifrån trafikdata; smart laddning kan sänka den effekt som krävs betydligt."
   worked:
   - point:
       en: A reusable, generic model for charger and power needs.
+      sv: "En återanvändbar, generisk modell för behovet av laddare och effekt."
     why:
       en: It combines an electric aircraft model, flexible traffic input and a charging model.
+      sv: "Den kombinerar en modell av elflygplanet, flexibel trafikindata och en laddmodell."
   - point:
       en: Smart charging reduced power peaks.
+      sv: "Smart laddning sänkte effekttopparna."
     why:
       en: Limiting chargers' power over time spreads simultaneous charging.
+      sv: "Att begränsa laddarnas effekt över tid sprider ut samtidig laddning."
   did_not_work:
   - point:
       en: Results depend on assumed aircraft performance.
+      sv: "Resultaten beror på antagen flygplansprestanda."
     why:
       en: No electric aircraft were in commercial service, so performance had to be modelled.
+      sv: "Inga elflygplan fanns i kommersiell trafik, så prestandan fick modelleras."
   recommendations:
   - en: Use the model to plan airport power capacity as electric aircraft types mature.
+    sv: "Använd modellen för att planera flygplatsernas effektkapacitet i takt med att elflygplanstyperna mognar."
 trl:
   start: 2
   end: 3

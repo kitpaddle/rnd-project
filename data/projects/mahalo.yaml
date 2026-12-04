@@ -4,6 +4,7 @@ id: mahalo
 acronym: MAHALO
 title:
   en: MAHALO – Modern ATM via Human/Automation Learning Optimisation
+  sv: "MAHALO – modern ATM genom optimering av inlärning mellan människa och automation"
 status: completed
 theme: automation
 period:
@@ -19,51 +20,67 @@ funding:
   fudinfo_id: '4809'
   note:
     en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
+    sv: "LFV:s arbete i SESAR 2020 Wave 2 samfinansierades nationellt av Trafikverket genom programmet \"LFV SESAR 2020\" (2020–2024); beskrivet i LFV:s slutrapport för Wave 2 till Trafikverket (2024)."
 description:
   short:
     en: SESAR exploratory research project on machine-learning conflict resolution advisories for controllers –
       how conformance with the controller's own style, transparency and complexity affect trust, acceptance and
       performance.
+    sv: "Utforskande SESAR-forskningsprojekt om råd för konfliktlösning från maskininlärning till flygledare – hur överensstämmelse med flygledarens egen stil, transparens och komplexitet påverkar förtroende, acceptans och prestation."
   long:
     en: MAHALO, coordinated by Deep Blue with TU Delft, LiU, LFV and others, built a personalised ML system (supervised
       and reinforcement learning) coupled to an ecological user interface showing the machine's rationale for en-route
       conflict resolution. Real-time simulations with Italian and Swedish controllers evaluated the effects of conformance,
       transparency and traffic complexity, and the project produced a framework to guide future AI design.
+    sv: "MAHALO, koordinerat av Deep Blue med TU Delft, LiU, LFV med flera, byggde ett personanpassat ML-system (övervakad inlärning och förstärkningsinlärning) kopplat till ett ekologiskt användargränssnitt som visade maskinens resonemang för konfliktlösning i underväg. Realtidssimuleringar med italienska och svenska flygledare utvärderade effekterna av överensstämmelse, transparens och trafikkomplexitet, och projektet tog fram ett ramverk som vägledning för framtida AI-utformning."
 summary:
   short:
     en: MAHALO showed how personalised and transparent AI advisories affect controller trust. LFV hosted the Swedish
       simulations with LFV controllers in spring 2022, including eye-tracking with LiU.
+    sv: "MAHALO visade hur personanpassade och transparenta AI-råd påverkar flygledarnas förtroende. LFV var värd för de svenska simuleringarna med LFV-flygledare våren 2022, med ögonrörelsemätning tillsammans med LiU."
   long:
     en: 'The project achieved all four objectives: a personalised ML resolution advisory system, an enhanced CD&R
       display explaining the machine rationale, real-time simulations measuring understanding, trust, acceptance,
       workload and performance (36 participants in Italy and Sweden, December 2021–April 2022), and design guidance
       on conformance, transparency, complexity and non-nominal conditions.'
+    sv: "Projektet uppnådde alla fyra mål: ett personanpassat ML-system för konfliktlösningsråd, en förbättrad CD&R-skärm som förklarar maskinens resonemang, realtidssimuleringar som mätte förståelse, förtroende, acceptans, arbetsbelastning och prestation (36 deltagare i Italien och Sverige, december 2021–april 2022), och vägledning för utformning kring överensstämmelse, transparens, komplexitet och icke-nominella förhållanden."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €151,000). **LFV hosted the Swedish simulation campaign** (pre-test in March 2022, main experiment in April 2022) with **active LFV air traffic controllers**, with eye-tracking by Linköping University, authored the 2nd workshop report and took part in the project team.
 
     According to LFV's Wave 2 report to Trafikverket, LFV also designed the air traffic scenarios with other task members on the SectorX research simulator (about three months' work) and, as leader of task T6.3 (Sim 2B), ran the two field simulations at ATCC Malmö.
+  sv: |
+    LFV var partner (EU-bidrag ca 151 000 €). **LFV var värd för den svenska simuleringskampanjen** (förtest i mars 2022, huvudexperiment i april 2022) med **aktiva LFV-flygledare**, med ögonrörelsemätning av Linköpings universitet, skrev rapporten från den andra workshoppen och ingick i projektgruppen.
+
+    Enligt LFV:s rapport om Wave 2 till Trafikverket utformade LFV även trafikscenarierna tillsammans med andra i arbetspaketet på forskningssimulatorn SectorX (omkring tre månaders arbete) och genomförde, som ledare för uppgift T6.3 (Sim 2B), de två fältsimuleringarna vid ATCC Malmö.
 conclusions:
   overall:
     en: AI advisories are better accepted when they resemble the controller's own way of solving conflicts and when
       their reasoning is visible – insights now feeding later AI projects.
+    sv: "AI-råd accepteras bättre när de liknar flygledarens eget sätt att lösa konflikter och när resonemanget syns – insikter som nu förs vidare till senare AI-projekt."
   worked:
   - point:
       en: All objectives were met, including Swedish and Italian simulations.
+      sv: "Alla mål uppnåddes, inklusive svenska och italienska simuleringar."
     why:
       en: The ML system, transparent display and experiment design were delivered and tested with 36 controllers.
+      sv: "ML-systemet, den transparenta skärmen och experimentupplägget levererades och testades med 36 flygledare."
   did_not_work:
   - point:
       en: Results are limited to simulated en-route conflict resolution.
+      sv: "Resultaten är begränsade till simulerad konfliktlösning i underväg."
     why:
       en: Exploratory research at low TRL; operational use needs further work.
+      sv: "Utforskande forskning på låg TRL; operativ användning kräver mer arbete."
   recommendations:
   - en: Apply the framework on conformance and transparency when designing future AI assistants for controllers.
+    sv: "Använd ramverket för överensstämmelse och transparens när framtida AI-assistenter för flygledare utformas."
 trl:
   start: 1
   end: 2
   note:
     en: Exploratory research.
+    sv: "Utforskande forskning."
 flagships:
 - ai
 - connected-automated-atm
@@ -77,6 +94,7 @@ builds_on:
 - external: MUFASA
   how:
     en: Uses the conflict-resolution decoding structure from MUFASA (SESAR WP-E) on strategy conformance.
+    sv: "Använder MUFASA:s (SESAR WP-E) struktur för att avkoda konfliktlösningar med avseende på strategiöverensstämmelse."
 related: []
 documents:
 - title: Final Project Results Report

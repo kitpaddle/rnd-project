@@ -5,6 +5,7 @@ id: irina
 acronym: IRINA
 title:
   en: IFR RPAS Integration into European Airspace
+  sv: "Integrering av IFR-RPAS i europeiskt luftrum"
 status: completed
 theme: new-users
 period:
@@ -19,11 +20,13 @@ funding:
   fudinfo_id: '5272'
   note:
     en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
+    sv: "LFV:s arbete i nio SESAR 3-projekt samfinansieras nationellt av Trafikverket genom programmet \"LFV SESAR3\" (2023–2026)."
 description:
   short:
     en: 'SESAR 3 project continuing ERICA: completing ATM infrastructure, services and detect-and-avoid for integrating
       IFR RPAS in airspace classes A–C, and starting work on RPAS accommodation in classes D–G and the transition
       between ATM and U-space.'
+    sv: "SESAR 3-projekt som fortsätter ERICA: färdigställer ATM-infrastruktur, tjänster och upptäck och undvik för att integrera RPAS som flyger IFR i luftrumsklasserna A–C, och påbörjar arbetet med RPAS i klasserna D–G och övergången mellan ATM och U-space."
   long:
     en: |
       IRINA, coordinated by EUROCONTROL, aimed to finalise the work of SESAR 2020 PJ13 ERICA on ATM
@@ -31,32 +34,41 @@ description:
       to C. A new work package addressed the ATM infrastructure, services and DAA needed to accommodate IFR
       RPAS in airspace classes D to G. Together, the two work packages support full integration of RPAS into
       European airspace and address the transition between ATM and U-space (UTM) airspace.
+    sv: "IRINA, koordinerat av EUROCONTROL, skulle slutföra arbetet i PJ13 ERICA i SESAR 2020 med ATM-infrastruktur och tjänster samt upptäck och undvik (DAA) för att integrera RPAS som flyger IFR i luftrumsklasserna A–C. Ett nytt arbetspaket behandlade den ATM-infrastruktur, de tjänster och den DAA som behövs för att ta emot IFR-RPAS i luftrumsklasserna D–G. Tillsammans stöder de två arbetspaketen full integrering av RPAS i europeiskt luftrum och behandlar övergången mellan ATM- och U-space-luftrum (UTM)."
 summary:
   short:
     en: Follow-up of ERICA towards full IFR RPAS integration in airspace A–C and first steps in classes D–G. Its
       solution (IRINA 0379) is listed under SDO 10.1 and the CP2 proposal (E.1/E.2). LFV was a partner; no public
       results yet.
+    sv: "Uppföljning av ERICA mot full integrering av IFR-RPAS i luftrum A–C och första steg i klasserna D–G. Dess lösning (IRINA 0379) finns under SDO 10.1 och i CP2-förslaget (E.1/E.2). LFV var partner; inga publika resultat än."
   long:
     en: |
       IRINA's solution for IFR RPAS integration with DAA in airspace A–C (solution 0379) is listed in the ATM
       Master Plan 2025 under SDO 10.1 and is the basis for the CP2 proposal's IFR RPAS integration
       sub-functionalities (E.1 ground, E.2 airborne). The project ended in May 2026; its deliverables were not
       yet published on CORDIS at the time of writing. The work continues in IRINA2.
+    sv: "IRINA:s lösning för integrering av IFR-RPAS med DAA i luftrum A–C (lösning 0379) finns i ATM-masterplanen 2025 under SDO 10.1 och är grunden för CP2-förslagets delfunktioner för integrering av IFR-RPAS (E.1 mark, E.2 luftburen). Projektet avslutades i maj 2026; leveranserna var ännu inte publicerade på CORDIS när detta skrevs. Arbetet fortsätter i IRINA2."
 lfv_role:
   en: |
     LFV was a partner (EU contribution approx. €123,000). LFV's specific tasks are not yet described in
     public documents.
 
     As in most of its SESAR participation, LFV's contribution consists mainly of operational expertise – ATM specialists supporting concept development – and, where validations are involved, these are typically carried out at the LFV Research Centre in Malmö. (General description of LFV's role; project-specific tasks are not described in public documents.)
+  sv: |
+    LFV var partner (EU-bidrag ca 123 000 €). LFV:s konkreta uppgifter beskrivs ännu inte i publika dokument.
+
+    Som i det mesta av LFV:s SESAR-deltagande består LFV:s bidrag främst av operativ expertis – ATM-specialister som stöder konceptutvecklingen – och när valideringar ingår genomförs de oftast på LFV:s forskningscenter i Malmö. (Allmän beskrivning av LFV:s roll; projektspecifika uppgifter beskrivs inte i publika dokument.)
 conclusions:
   pending: true
   pending_reason:
     en: The project ended in May 2026 but no deliverables or final report are public on CORDIS yet.
+    sv: "Projektet avslutades i maj 2026 men inga leveranser eller någon slutrapport är publika på CORDIS än."
 trl:
   start: 4
   end: 6
   note:
     en: Continues ERICA Solution 117 (V2) towards V3/TRL6 (target; not yet confirmed publicly).
+    sv: "Fortsätter ERICA:s lösning 117 (V2) mot V3/TRL6 (mål; ännu inte publikt bekräftat)."
 flagships:
 - air-ground-integration
 - u-space-uam
@@ -66,6 +78,7 @@ sdo_assessed:
   rationale:
     en: IRINA's own solution (IRINA 0379) is listed under SDO 10.1; LFV's specific contribution to it is not yet
       documented publicly, so the link is recorded at project level.
+    sv: "IRINA:s egen lösning (IRINA 0379) finns under SDO 10.1; LFV:s konkreta bidrag till den är ännu inte publikt dokumenterat, så kopplingen anges på projektnivå."
 cp1: []
 development_priorities:
 - IR-5-03
@@ -74,12 +87,14 @@ builds_on:
 - project: pj13-w2-erica
   how:
     en: Continues the ERICA work on IFR RPAS integration and detect-and-avoid in airspace A–C.
+    sv: "Fortsätter ERICA:s arbete med integrering av IFR-RPAS och upptäck och undvik i luftrum A–C."
 related: []
 documents: []
 review:
   status: needs-review
   questions:
   - en: Re-check CORDIS for the final deliverables and update results and LFV role when published.
+    sv: "Kontrollera CORDIS igen för de slutliga leveranserna och uppdatera resultat och LFV:s roll när de publiceras."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114735

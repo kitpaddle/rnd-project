@@ -5,6 +5,7 @@ id: pj04-tam
 acronym: PJ04 TAM
 title:
   en: Total Airport Management
+  sv: "Samlad flygplatsstyrning (PJ04 TAM)"
 status: completed
 theme: airport
 period:
@@ -19,6 +20,7 @@ description:
     en: SESAR 2020 Wave 1 project on holistic airport operations management – an Airport Operations Plan covering
       aircraft, passenger and baggage processes, and collaborative performance management in an Airport Operations
       Centre.
+    sv: "SESAR 2020 Wave 1-projekt om helhetsstyrning av flygplatsens verksamhet – en operativ flygplatsplan som omfattar luftfartygs-, passagerar- och bagageprocesser, och samverkande prestandastyrning i en driftcentral för flygplatsen."
   long:
     en: |
       Building on SESAR 1's Airport Operations Plan (AOP) and its integration with the Network Operations Plan, PJ04,
@@ -29,11 +31,17 @@ description:
         landside processes such as passengers, passengers with reduced mobility and baggage, and automated turnaround
         milestones – also as a motivation for regional airports to deploy A-CDM.
       - **PJ.04-02 – Enhanced collaborative airport performance management** in the Airport Operations Centre (APOC).
+    sv: |
+      PJ04, lett av Paris Aéroport (ADP), byggde på SESAR 1:s operativa flygplatsplan (AOP) och dess integrering med nätverkets operativa plan, och siktade på "prestandadrivna" flygplatser: från reaktiv brandkårsutryckning till proaktiva samverkansbeslut. Projektet hade två lösningar:
+
+      - **PJ.04-01 – förbättrad samverkande planering och uppföljning av flygplatsens prestanda:** AOP utvidgas med landsideprocesser som passagerare, passagerare med nedsatt rörlighet och bagage, och automatiska milstolpar i flygplansomloppet – också som en motivation för regionala flygplatser att införa A-CDM.
+      - **PJ.04-02 – förbättrad samverkande prestandastyrning för flygplatsen** i flygplatsens driftcentral (APOC).
 summary:
   short:
     en: PJ04 extended the Airport Operations Plan to landside processes and automated turnaround monitoring, paving
       the way for the regional-airport solutions of Wave 2. LFV participated formally within COOPANS, with no EU
       funding of its own.
+    sv: "PJ04 utvidgade den operativa flygplatsplanen till landsideprocesser och automatisk uppföljning av omloppen, och banade väg för lösningarna för regionala flygplatser i Wave 2. LFV deltog formellt inom COOPANS, utan egen EU-finansiering."
   long:
     en: |
       Including passenger, PRM and baggage processes in the AOP improved monitoring of airport operations and the
@@ -41,34 +49,43 @@ summary:
       enabler for regional airports. Platform testing for one PJ.04-02 exercise involved operational experts from
       Oslo and Stockholm airports. The work continued in PJ04-W2, including "Connected regional airports", validated
       at Göteborg Landvetter.
+    sv: "Att ta med passagerar-, PRM- och bagageprocesser i AOP förbättrade uppföljningen av flygplatsens verksamhet och träffsäkerheten i avgångsprognoserna; automatisk generering av milstolpar i en A-CDM-miljö undersöktes som möjliggörare för regionala flygplatser. Plattformstester för en av övningarna i PJ.04-02 involverade operativa experter från flygplatserna i Oslo och Stockholm. Arbetet fortsatte i PJ04-W2, bland annat med \"uppkopplade regionala flygplatser\", validerat på Göteborg Landvetter."
 lfv_role:
   en: |
     LFV appears in CORDIS as a participant with no EU contribution of its own (€0). In the public documents LFV is
     only listed among the COOPANS members (with Croatia Control, IAA and Naviair) represented by the COOPANS SESAR
     programme manager in reviewing and approving the final project report. No LFV-specific tasks are described.
+  sv: "LFV finns i CORDIS som deltagare utan eget EU-bidrag (0 €). I de publika dokumenten nämns LFV bara bland COOPANS-medlemmarna (med Croatia Control, IAA och Naviair) som företräddes av COOPANS programledare för SESAR vid granskning och godkännande av slutrapporten. Inga uppgifter specifikt för LFV beskrivs."
 conclusions:
   overall:
     en: PJ04 broadened airport operations planning beyond the aircraft process and set the stage for connecting
       regional airports to the network in Wave 2. LFV's involvement was formal, through COOPANS.
+    sv: "PJ04 breddade planeringen av flygplatsens verksamhet bortom luftfartygsprocessen och förberedde uppkopplingen av regionala flygplatser till nätverket i Wave 2. LFV:s medverkan var formell, via COOPANS."
   worked:
   - point:
       en: Landside processes were successfully included in the Airport Operations Plan.
+      sv: "Landsideprocesser togs framgångsrikt med i den operativa flygplatsplanen."
     why:
       en: Adding passengers, PRM and baggage allowed their impact on airside operations to be detected and improved
         departure predictability.
+      sv: "Genom att lägga till passagerare, PRM och bagage kunde deras påverkan på luftsidan upptäckas och avgångsprognoserna bli mer träffsäkra."
   did_not_work:
   - point:
       en: No documented LFV contribution.
+      sv: "Inget dokumenterat bidrag från LFV."
     why:
       en: LFV participated formally within COOPANS without its own budget; the public reports do not describe LFV
         tasks.
+      sv: "LFV deltog formellt inom COOPANS utan egen budget; de publika rapporterna beskriver inga uppgifter för LFV."
   recommendations:
   - en: Continue with regional airport integration and automated milestones (done in PJ04-W2).
+    sv: "Fortsätt med integreringen av regionala flygplatser och automatiska milstolpar (gjort i PJ04-W2)."
 trl:
   start: 2
   end: 4
   note:
     en: Solutions PJ.04-01 and PJ.04-02 to V2.
+    sv: "Lösningarna PJ.04-01 och PJ.04-02 till V2."
 flagships:
 - connected-automated-atm
 - multimodality-passenger
@@ -78,6 +95,7 @@ sdo_assessed:
   rationale:
     en: PJ04's AOP extension and automated milestones are the precursor of PJ.04-W2-28.1 "Connected regional airports",
       which is listed under SDO 2.1.
+    sv: "PJ04:s utvidgning av AOP och automatiska milstolpar är föregångare till PJ.04-W2-28.1 \"Uppkopplade regionala flygplatser\", som finns under SDO 2.1."
 cp1:
 - AF2
 - AF4
@@ -95,6 +113,7 @@ review:
   reviewed: '2026-12-01'
   note:
     en: Shown as a regular project (decision 2026-12-01).
+    sv: "Visas som ett vanligt projekt (beslut 2026-12-01)."
 sources:
 - https://cordis.europa.eu/project/id/733121
 - PJ04 Final Project Report (Edition 01.00.00)
