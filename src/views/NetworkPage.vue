@@ -1,23 +1,22 @@
 <template>
   <div class="page">
-    <PageHead title="Project network" :stats="headStats">Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another;
-        dashed lines show thematically related projects. Arrange them by start year, by year and theme, by theme, around the Master Plan SDOs, or by the organisation that coordinated them. Drag to rearrange, scroll to zoom, click to open a project.</PageHead>
+    <PageHead :title="L('Project network')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
 
     <div class="toolbar">
-      <label class="arrange small"><span class="muted">Arrange</span>
-        <select v-model="layoutMode" class="input" aria-label="Arrange projects">
-          <option v-for="m in modes" :key="m.id" :value="m.id" :title="m.title">{{ m.label }}</option>
+      <label class="arrange small"><span class="muted">{{ L('Arrange') }}</span>
+        <select v-model="layoutMode" class="input" :aria-label="L('Arrange projects')">
+          <option v-for="m in modes" :key="m.id" :value="m.id" :title="L(m.title)">{{ L(m.label) }}</option>
         </select>
       </label>
-      <label class="check small"><input v-model="showStandalone" type="checkbox" /> Unlinked projects ({{ standaloneCount }})</label>
+      <label class="check small"><input v-model="showStandalone" type="checkbox" /> {{ L('Unlinked projects') }} ({{ standaloneCount }})</label>
       <ColorLens class="inline">
-          <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" /></svg>builds on</span>
-          <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" stroke-dasharray="4 3" /></svg>related</span>
+          <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" /></svg>{{ L('builds on') }}</span>
+          <span><svg width="26" height="10"><path d="M1 5 H24" stroke="var(--text-3)" stroke-width="1.5" stroke-dasharray="4 3" /></svg>{{ L('related') }}</span>
       </ColorLens>
     </div>
 
     <div ref="wrap" class="net card">
-      <svg ref="svgEl" :width="W" :height="H" role="img" aria-label="Network of LFV research projects">
+      <svg ref="svgEl" :width="W" :height="H" role="img" :aria-label="L('Network of LFV research projects')">
         <defs>
           <marker id="net-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
             <path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" />
@@ -61,6 +60,8 @@
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
+const INTRO = `Each circle is a project, sized by EU funding to LFV and coloured by theme (click a theme to highlight it). Arrows show that one project built on another; dashed lines show thematically related projects. Arrange them by start year, by year and theme, by theme, around the Master Plan SDOs, or by the organisation that coordinated them. Drag to rearrange, scroll to zoom, click to open a project.`
 import PageHead from '../components/PageHead.vue'
 import { ref, shallowRef, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
@@ -112,11 +113,11 @@ const topCoord = Object.entries(coordCounts).sort((a, b) => b[1] - a[1]).slice(0
 const anchorDefs = {
   sdo: [
     ...sdos.map((s) => ({ id: s.id, label: `SDO ${s.number}`, full: `SDO ${s.number} – ${t(s.name)}`, has: (p) => p.derived.sdos.includes(s.id) })),
-    { id: 'none', label: 'No SDO link', full: 'Projects not linked to any SDO', has: (p) => !p.derived.sdos.length },
+    { id: 'none', label: L('No SDO link'), full: L('Projects not linked to any SDO'), has: (p) => !p.derived.sdos.length },
   ],
   coord: [
-    ...topCoord.map((name) => ({ id: name, label: name, full: `Coordinated by ${name}`, has: (p) => p.coordinator === name })),
-    { id: 'other', label: 'Other coordinators', full: `Coordinated by organisations leading fewer LFV projects`, has: (p) => !topCoord.includes(p.coordinator) },
+    ...topCoord.map((name) => ({ id: name, label: name, full: L('Coordinated by {name}', { name }), has: (p) => p.coordinator === name })),
+    { id: 'other', label: L('Other coordinators'), full: L('Coordinated by organisations leading fewer LFV projects'), has: (p) => !topCoord.includes(p.coordinator) },
   ],
 }
 const anchors = computed(() => {
@@ -126,7 +127,7 @@ const anchors = computed(() => {
   return defs.map((a, i) => {
     const ang = -Math.PI / 2 + (i / defs.length) * 2 * Math.PI
     const n = projects.filter(a.has).length
-    return { ...a, note: `${n} project${n === 1 ? '' : 's'}`, x: cx + rx * Math.cos(ang), y: cy + ry * Math.sin(ang), w: Math.max(52, a.label.length * 7 + 18) }
+    return { ...a, note: n === 1 ? L('1 project') : L('{n} projects', { n }), x: cx + rx * Math.cos(ang), y: cy + ry * Math.sin(ang), w: Math.max(52, a.label.length * 7 + 18) }
   })
 })
 // mean of the project's anchors, pulled towards the centre so the anchor labels sit outside their cluster
@@ -236,7 +237,7 @@ function enter(ev, n) {
   if (dragging) return
   hover.value = n.id
   const p = n.p
-  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), markColor(p))
+  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `${L('EU funding to LFV')} ${money(p.lfvEc)}` : ''].filter(Boolean), markColor(p))
 }
 function leave() { hover.value = null; hideTooltip() }
 function open(n) { if (dragging) return; hideTooltip(); router.push(`/project/${n.id}`) }
@@ -265,10 +266,10 @@ onBeforeUnmount(() => { sim?.stop(); ro?.disconnect(); hideTooltip() })
 
 // key figures shown top right
 const headStats = [
-  { num: projects.length, label: 'projects' },
-  { num: lineageEdges.length, label: '"builds on" links' },
-  { num: relatedEdges.length, label: 'related links' },
-  { num: standaloneCount, label: 'projects without links' },
+  { num: projects.length, label: L('projects') },
+  { num: lineageEdges.length, label: L('"builds on" links') },
+  { num: relatedEdges.length, label: L('related links') },
+  { num: standaloneCount, label: L('projects without links') },
 ]
 </script>
 

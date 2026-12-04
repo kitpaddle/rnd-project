@@ -7,7 +7,8 @@ export const LFV_CORDIS_ID = '942346077'
 export const TODAY = new Date('2026-12-01')
 
 /** Pick display text from a { en, sv } object (English is primary for now). */
-export const t = (x) => (x ? x.en || x.sv || '' : '')
+import { t, L } from './i18n.js'
+export { t }
 
 const indexBy = (arr, key = 'id') => Object.fromEntries(arr.map((x) => [x[key], x]))
 
@@ -37,14 +38,14 @@ for (const g of reference.developmentPriorities) {
 
 // ---------- Programme groups (used for filters, bands and the TRL view) ----------
 export const programmeGroups = [
-  { id: 'w1', label: 'SESAR 2020 Wave 1', short: 'Wave 1' },
-  { id: 'w2', label: 'SESAR 2020 Wave 2', short: 'Wave 2' },
-  { id: 'w3', label: 'SESAR 2020 Wave 3 & VLD', short: 'Wave 3 / VLD' },
-  { id: 'er', label: 'SESAR 2020 Exploratory Research', short: 'SESAR 2020 ER' },
-  { id: 's3', label: 'SESAR 3', short: 'SESAR 3' },
-  { id: 'h', label: 'Horizon 2020 / Horizon Europe', short: 'Horizon' },
-  { id: 'trv', label: 'Trafikverket (national research)', short: 'Trafikverket' },
-]
+  { id: 'w1', en: 'SESAR 2020 Wave 1', shortEn: 'Wave 1' },
+  { id: 'w2', en: 'SESAR 2020 Wave 2', shortEn: 'Wave 2' },
+  { id: 'w3', en: 'SESAR 2020 Wave 3 & VLD', shortEn: 'Wave 3 / VLD' },
+  { id: 'er', en: 'SESAR 2020 Exploratory Research', shortEn: 'SESAR 2020 ER' },
+  { id: 's3', en: 'SESAR 3', shortEn: 'SESAR 3' },
+  { id: 'h', en: 'Horizon 2020 / Horizon Europe', shortEn: 'Horizon' },
+  { id: 'trv', en: 'Trafikverket (national research)', shortEn: 'Trafikverket' },
+].map((g) => ({ ...g, get label() { return L(g.en) }, get short() { return L(g.shortEn) } }))
 export const programmeGroupById = indexBy(programmeGroups)
 export const themeColor = (id) => `var(--th-${id})`
 /** Flagships actually used by at least one project, in reference order. */
@@ -145,8 +146,9 @@ export const projects = data.projects
       partners,
       cordisUrl: c?.url ?? null,
       deliverables: c?.deliverables ?? [],
-      titleText: t(p.title),
-      summaryShort: t(p.summary?.short) || t(p.description?.short),
+      // language-dependent: read at render time
+      get titleText() { return t(p.title) },
+      get summaryShort() { return t(p.summary?.short) || t(p.description?.short) },
     }
   })
   .sort((a, b) => (b.start ?? 0) - (a.start ?? 0))
@@ -158,10 +160,10 @@ export const lineageEdges = []
 export const relatedEdges = []
 for (const p of projects) {
   for (const b of p.builds_on ?? []) {
-    if (b.project && projectById[b.project]) lineageEdges.push({ source: b.project, target: p.id, how: t(b.how) })
+    if (b.project && projectById[b.project]) lineageEdges.push({ source: b.project, target: p.id, get how() { return t(b.how) } })
   }
   for (const r of p.related ?? []) {
-    if (r.project && projectById[r.project]) relatedEdges.push({ source: p.id, target: r.project, note: t(r.note) })
+    if (r.project && projectById[r.project]) relatedEdges.push({ source: p.id, target: r.project, get note() { return t(r.note) } })
   }
 }
 

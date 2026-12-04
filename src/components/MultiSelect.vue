@@ -10,12 +10,13 @@
         <span v-if="o.color" class="dot" :style="{ background: o.color }" />
         {{ o.label }}
       </label>
-      <button v-if="modelValue.length" type="button" class="ms-clear tiny" @click="$emit('update:modelValue', [])">Clear</button>
+      <button v-if="modelValue.length" type="button" class="ms-clear tiny" @click="$emit('update:modelValue', [])">{{ L('Clear') }}</button>
     </div>
   </div>
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 
 const props = defineProps({

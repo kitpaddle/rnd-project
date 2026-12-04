@@ -11,44 +11,44 @@ functionalities:
     sdo: SDO2
     name: { sv: Flygplatsdatatjänster och integration med nätverket, en: Airport data services and integration with the network }
     sub:
-      - { id: A.1, sdo_actions: ["2.1"], name: { en: Connected regional airports } }
-      - { id: A.2, sdo_actions: ["2.2"], name: { en: Enhanced airport-NOP tactical planning } }
-      - { id: A.3, sdo_actions: ["2.2"], name: { en: AOP-NOP data enhancement to the strategic and pre-tactical planning phases } }
+      - { id: A.1, sdo_actions: ["2.1"], name: { en: Connected regional airports, sv: "Uppkopplade regionala flygplatser" } }
+      - { id: A.2, sdo_actions: ["2.2"], name: { en: Enhanced airport-NOP tactical planning, sv: "Förbättrad taktisk planering mellan flygplats och NOP" } }
+      - { id: A.3, sdo_actions: ["2.2"], name: { en: AOP-NOP data enhancement to the strategic and pre-tactical planning phases, sv: "Förbättrade AOP–NOP-data i den strategiska och förtaktiska planeringen" } }
   - id: B
     sdo: SDO3
     name: { sv: Dynamisk luftrumskonfiguration, en: Dynamic airspace configuration }
     sub:
-      - { id: B.1, sdo_actions: ["3.1"], name: { en: Dynamic airspace configuration } }
+      - { id: B.1, sdo_actions: ["3.1"], name: { en: Dynamic airspace configuration, sv: "Dynamisk luftrumskonfiguration" } }
   - id: C
     sdo: SDO5
     name: { sv: Övergång till trajectory-based operations (TBO), en: Transformation to trajectory-based operations (TBO) }
     sub:
-      - { id: C.1, sdo_actions: ["5.1", "5.2"], name: { en: European ATS B2 Performance-Based Communications and Surveillance area – baseline capability } }
-      - { id: C.2, sdo_actions: ["5.1", "5.2"], name: { en: European ATS B2 Performance-Based Communications and Surveillance area – enhanced capability } }
-      - { id: C.3, sdo_actions: ["5.3"], name: { en: Dynamic RAD } }
+      - { id: C.1, sdo_actions: ["5.1", "5.2"], name: { en: European ATS B2 Performance-Based Communications and Surveillance area – baseline capability, sv: "Europeiskt ATS B2-område för prestandabaserad kommunikation och övervakning – grundförmåga" } }
+      - { id: C.2, sdo_actions: ["5.1", "5.2"], name: { en: European ATS B2 Performance-Based Communications and Surveillance area – enhanced capability, sv: "Europeiskt ATS B2-område för prestandabaserad kommunikation och övervakning – utökad förmåga" } }
+      - { id: C.3, sdo_actions: ["5.3"], name: { en: Dynamic RAD, sv: "Dynamiskt RAD" } }
   - id: D
     sdo: SDO6
     name: { sv: Virtualisering av verksamheten, en: Virtualisation of operations }
     sub:
-      - { id: D.1, sdo_actions: ["6.1"], name: { en: Virtualisation of operations } }
+      - { id: D.1, sdo_actions: ["6.1"], name: { en: Virtualisation of operations, sv: "Virtualisering av verksamheten" } }
   - id: E
     sdo: SDO10
     name: { sv: Innovative air mobility (IAM) och drönare, en: Enable innovative air mobility (IAM) and drone operations }
     sub:
-      - { id: E.1, sdo_actions: ["10.1"], name: { en: IFR RPAS integration – ground component } }
-      - { id: E.2, sdo_actions: ["10.1"], name: { en: IFR RPAS integration – airborne component } }
+      - { id: E.1, sdo_actions: ["10.1"], name: { en: IFR RPAS integration – ground component, sv: "Integrering av IFR-RPAS – markkomponent" } }
+      - { id: E.2, sdo_actions: ["10.1"], name: { en: IFR RPAS integration – airborne component, sv: "Integrering av IFR-RPAS – luftburen komponent" } }
   - id: F
     sdo: SDO7
     name: { sv: Högpresterande luft–mark-kommunikation (multilink), en: Transition towards high performance of air-ground connectivity (multilink) }
     sub:
-      - { id: F.1, sdo_actions: ["7.2"], name: { en: A/G SATCOM over the L-band subnetwork component } }
-      - { id: F.2, sdo_actions: ["7.1"], name: { en: Common European backbone } }
-      - { id: F.3, sdo_actions: ["7.3"], name: { en: A/G subnetwork component LDACS } }
-      - { id: F.4, sdo_actions: ["7.3"], name: { en: A/G subnetwork component HYCON } }
-      - { id: F.5, sdo_actions: ["7.1", "7.2", "7.3"], name: { en: Aircraft multilink connectivity } }
-      - { id: F.6, sdo_actions: [], name: { en: Transition to IPS } }
+      - { id: F.1, sdo_actions: ["7.2"], name: { en: A/G SATCOM over the L-band subnetwork component, sv: "Luft–mark-SATCOM i L-bandet (delnätskomponent)" } }
+      - { id: F.2, sdo_actions: ["7.1"], name: { en: Common European backbone, sv: "Gemensamt europeiskt stamnät" } }
+      - { id: F.3, sdo_actions: ["7.3"], name: { en: A/G subnetwork component LDACS, sv: "Luft–mark-delnätskomponent LDACS" } }
+      - { id: F.4, sdo_actions: ["7.3"], name: { en: A/G subnetwork component HYCON, sv: "Luft–mark-delnätskomponent HYCON" } }
+      - { id: F.5, sdo_actions: ["7.1", "7.2", "7.3"], name: { en: Aircraft multilink connectivity, sv: "Multilänkuppkoppling för luftfartyg" } }
+      - { id: F.6, sdo_actions: [], name: { en: Transition to IPS, sv: "Övergång till IPS" } }
   - id: G
     sdo: SDO8
     name: { sv: Tjänsteorienterad leveransmodell (datadriven och molnbaserad), en: Service-oriented delivery model (data-driven and cloud-based) }
     sub:
-      - { id: G.1, sdo_actions: ["8.1"], name: { en: Service-oriented delivery model (data-driven and cloud-based) } }
+      - { id: G.1, sdo_actions: ["8.1"], name: { en: Service-oriented delivery model (data-driven and cloud-based), sv: "Tjänsteorienterad leveransmodell (datadriven och molnbaserad)" } }

@@ -1,5 +1,94 @@
 <template>
   <div class="page guide">
+    <template v-if="locale === 'sv'">
+    <header class="page-head">
+      <h1>SESAR och ATM-masterplanen i korthet</h1>
+      <p>Vad begreppen på den här webbplatsen betyder, och hur europeisk ATM-forskning blir till krav på flygtrafiktjänstleverantörer som LFV.</p>
+    </header>
+
+    <section class="card pad flow" aria-label="Från forskning till reglering">
+      <div class="step"><div class="step-k">Forskning</div><strong>SESAR-projekt</strong><span class="small muted">utvecklar och validerar nya koncept och ny teknik</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="step"><div class="step-k">Resultat</div><strong>SESAR-lösningar</strong><span class="small muted">validerade förändringar, redo (eller nästan redo) att införas</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="step"><div class="step-k">Plan</div><strong>ATM-masterplanen</strong><span class="small muted">vad Europa ska införa och när – grupperat i SDO:er</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="step"><div class="step-k">Lag</div><strong>Common Projects</strong><span class="small muted">EU-förordningar som gör utvalda delar obligatoriska: CP1 nu, CP2 härnäst</span></div>
+    </section>
+
+    <section class="cards">
+      <article class="card pad">
+        <h2>SESAR</h2>
+        <p>Single European Sky ATM Research: EU:s gemensamma forskningssatsning för att modernisera flygtrafikledningen.
+          Den drivs av <strong>SESAR Joint Undertaking</strong>, ett partnerskap mellan EU, Eurocontrol och industrin, där även
+          flygtrafiktjänstleverantörer som LFV ingår. Forskningen har bedrivits i tre program: SESAR 1 (2008–2016), <strong>SESAR 2020</strong>
+          (2016–2023, i Wave 1, Wave 2, Wave 3, mycket stora demonstrationer och utforskande forskning) och <strong>SESAR 3</strong> (från 2022).</p>
+        <p>Projekten mognar idéer steg för steg, från utforskande forskning till storskaliga demonstrationer. Mognaden mäts på
+          TRL-skalan (1–9) eller med SESAR:s V-faser (V1 koncept, V2 genomförbarhet, V3 förindustriell). Ett koncept som klarar V3 blir en
+          <strong>SESAR-lösning</strong> med en beteckning som PJ.02-W2-21.1.</p>
+        <p class="links"><a href="https://www.sesarju.eu" target="_blank" rel="noopener">SESAR Joint Undertaking ↗</a></p>
+      </article>
+
+      <article class="card pad">
+        <h2>Den europeiska ATM-masterplanen</h2>
+        <p>Den färdplan för att modernisera flygtrafikledningen som EU, medlemsstaterna och flygbranschen kommer överens om. Den uppdateras
+          med några års mellanrum; webbplatsen utgår från <strong>2025 års utgåva</strong>. Den anger vilka SESAR-lösningar som ska införas, av vem och när,
+          och vilken forskning som fortfarande behövs.</p>
+        <p>Masterplanen är inte lag i sig. Den är den gemensamma plan som regleringen (Common Projects) och finansieringen bygger på.</p>
+        <p class="links">
+          <a href="https://www.sesarju.eu/sites/default/files/documents/reports/European%20ATM%20Master%20Plan%202025.pdf" target="_blank" rel="noopener">ATM-masterplanen 2025 (PDF) ↗</a>
+          <a href="https://www.sesarju.eu/masterplan" target="_blank" rel="noopener">Masterplanens portal ↗</a>
+        </p>
+      </article>
+
+      <article class="card pad">
+        <h2>Strategic Deployment Objectives (SDO:er)</h2>
+        <p>Masterplanen 2025 delar in det som ska vara infört till 2035 i <strong>tio SDO:er</strong> (strategiska införandemål). Varje SDO bryts ner i
+          <strong>införandeåtgärder</strong> (numrerade 1.1, 2.1 osv.), och varje åtgärd listar de SESAR-lösningar som gör den möjlig.
+          Så kopplas ett forskningsprojekt till planen: har projektet bidragit till en listad lösning, bidrar det till den åtgärden.</p>
+        <p class="links">
+          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">Underlag om SDO:erna (PDF) ↗</a>
+          <a href="#sdos">Alla SDO:er och åtgärder ↓</a>
+        </p>
+      </article>
+
+      <article class="card pad">
+        <h2>Common Project 1 (CP1)</h2>
+        <p>En EU-förordning, <strong>genomförandeförordning (EU) 2021/116</strong>, som gör sex ATM-funktioner obligatoriska för
+          angivna flygplatser, flygtrafiktjänstleverantörer, nätverksförvaltaren och luftrumsanvändare, med tidsfrister. Den ersatte
+          det tidigare Pilot Common Project från 2014. SESAR Deployment Manager samordnar införandet.</p>
+        <p class="links">
+          <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Förordning (EU) 2021/116 på EUR-Lex ↗</a>
+          <a href="#cp1">De sex funktionerna ↓</a>
+        </p>
+      </article>
+
+      <article class="card pad">
+        <h2>Common Project 2 (CP2)</h2>
+        <p>Nästa Common Project. SESAR 3 Joint Undertaking lämnade sitt <strong>förslag</strong> till Europeiska kommissionen i
+          oktober 2026; det blir bindande först när kommissionen antar det som förordning. Införandet planeras till
+          <strong>2028–2040</strong>. Var och en av de sju funktionerna (A–G) genomför en SDO, så CP2 är i praktiken den obligatoriska delen av masterplanens SDO:er.</p>
+        <p class="links">
+          <a href="https://www.sesarju.eu/sites/default/files/documents/CP2%20final%20proposal.pdf" target="_blank" rel="noopener">CP2-förslaget (PDF) ↗</a>
+          <a href="#cp2">De sju funktionerna ↓</a>
+        </p>
+      </article>
+
+      <article class="card pad">
+        <h2>Hur webbplatsen kopplar projekten till planen</h2>
+        <ul>
+          <li><span class="badge official">Officiell</span> koppling: LFV:s projekt bidrog till en SESAR-lösning som masterplanen listar under en införandeåtgärd.</li>
+          <li><span class="badge assessed">Bedömd</span> koppling: vår egen bedömning där det inte finns någon listad lösning, med motiveringen på projektsidan.</li>
+          <li>CP2-kopplingarna följer av SDO-kopplingarna: ett projekt som är kopplat till en SDO-åtgärd kopplas till den CP2-funktion som genomför den.</li>
+          <li><strong>Teman</strong> (färgerna) är webbplatsens egen indelning efter verksamhetsområde. <strong>Ämnen</strong> är SESAR:s forskningsflaggskepp ur den strategiska forsknings- och innovationsagendan (SRIA).</li>
+          <li><strong>Trafikverket</strong> finansierar LFV:s nationella flygforskning och samfinansierar LFV:s arbete i många SESAR-projekt. Projekt som bara finansieras av Trafikverket har oftast inga SESAR-lösningar, så deras kopplingar till planen är bedömda.</li>
+        </ul>
+        <p class="links"><RouterLink to="/atm-plan">Se LFV:s projekt mot planen →</RouterLink></p>
+      </article>
+    </section>
+
+    </template>
+    <template v-else>
     <header class="page-head">
       <h1>SESAR and the ATM Master Plan in brief</h1>
       <p>What the terms on this site mean, and how European ATM research turns into requirements for air navigation service providers like LFV.</p>
@@ -80,13 +169,16 @@
           <li><span class="badge assessed">Assessed</span> link: our own judgement where no listed solution exists, with the reasoning on the project page.</li>
           <li>CP2 links follow from the SDO links: a project linked to an SDO action is linked to the CP2 functionality that implements it.</li>
           <li><strong>Themes</strong> (the colours) are this site's own grouping by operational area. <strong>Topics</strong> are the SESAR research flagships from the Strategic Research and Innovation Agenda.</li>
+          <li><strong>Trafikverket</strong> funds LFV's national aviation research and co-funds LFV's work in many SESAR projects. Projects funded only by Trafikverket usually have no SESAR solutions, so their links to the plan are assessed.</li>
         </ul>
         <p class="links"><RouterLink to="/atm-plan">See LFV's projects against the plan →</RouterLink></p>
       </article>
     </section>
 
-    <h2 id="sdos" class="section-title anchor">The ten SDOs and their deployment actions</h2>
-    <p class="small muted">From the ATM Master Plan 2025. The number after each action is how many LFV projects contribute to it.</p>
+    </template>
+
+    <h2 id="sdos" class="section-title anchor">{{ L('The ten SDOs and their deployment actions') }}</h2>
+    <p class="small muted">{{ L('From the ATM Master Plan 2025. The number after each action is how many LFV projects contribute to it.') }}</p>
     <section class="card ref">
       <div v-for="s in sdos" :key="s.id" :id="`sdo-${s.number}`" class="ref-block anchor">
         <div class="ref-head">
@@ -97,22 +189,22 @@
         <div v-for="a in s.actions" :key="a.id" :id="`da-${a.id.replace('.', '-')}`" class="ref-row anchor">
           <strong class="rid">{{ a.id }}</strong>
           <span class="small">{{ t(a.text) }}</span>
-          <RouterLink v-if="count[a.id]" to="/atm-plan" class="rcount tiny" :title="`${count[a.id]} LFV project(s)`">{{ count[a.id] }} LFV</RouterLink>
+          <RouterLink v-if="count[a.id]" to="/atm-plan" class="rcount tiny" :title="L('{n} LFV project(s)', { n: count[a.id] })">{{ count[a.id] }} LFV</RouterLink>
           <span v-else class="rcount tiny muted">–</span>
         </div>
       </div>
     </section>
 
-    <h2 id="cp1" class="section-title anchor">CP1: the six ATM functionalities</h2>
-    <p class="small muted">Mandatory today under Regulation (EU) 2021/116.</p>
+    <h2 id="cp1" class="section-title anchor">{{ L('CP1: the six ATM functionalities') }}</h2>
+    <p class="small muted">{{ L('Mandatory today under Regulation (EU) 2021/116.') }}</p>
     <section class="card ref">
       <div v-for="f in cp1" :key="f.id" :id="`cp1-${f.id}`" class="ref-row two anchor">
         <strong class="rid">{{ f.id }}</strong><span class="small">{{ t(f.name) }}</span>
       </div>
     </section>
 
-    <h2 id="cp2" class="section-title anchor">CP2 (proposal): the seven functionalities</h2>
-    <p class="small muted">Not yet adopted. Each functionality implements the deployment actions shown.</p>
+    <h2 id="cp2" class="section-title anchor">{{ L('CP2 (proposal): the seven functionalities') }}</h2>
+    <p class="small muted">{{ L('Not yet adopted. Each functionality implements the deployment actions shown.') }}</p>
     <section class="card ref">
       <div v-for="f in cp2Functionalities" :key="f.id" :id="`cp2-${f.id}`" class="ref-block anchor">
         <div class="ref-head">
@@ -133,6 +225,7 @@
 </template>
 
 <script setup>
+import { locale, L } from '../lib/i18n.js'
 import { projects, sdos, sdoById, cp2Functionalities, reference, t } from '../lib/data.js'
 
 const cp1 = reference.cp1

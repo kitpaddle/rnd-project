@@ -1,21 +1,19 @@
 <template>
   <div class="page">
-    <PageHead title="Timeline" :stats="headStats">Every project as a bar over time. Arrows show how projects built on each other – from SESAR 2020 Wave 1 through
-        to SESAR 3. Hover a project to highlight its predecessors and successors; click to open it.
-        Links come from the projects' own documents (OSEDs, plans, reports); predecessors outside LFV's portfolio are named in grey.</PageHead>
+    <PageHead :title="L('Timeline')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
 
     <div class="toolbar">
-      <div class="seg" role="group" aria-label="Group by">
-        <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">Group by programme</button>
-        <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">Group by theme</button>
+      <div class="seg" role="group" :aria-label="L('Group by')">
+        <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">{{ L('Group by programme') }}</button>
+        <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">{{ L('Group by theme') }}</button>
       </div>
       <ColorLens class="inline">
-          <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>builds on</span>
+          <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>{{ L('builds on') }}</span>
       </ColorLens>
     </div>
 
     <div ref="wrap" class="chart card">
-      <svg :width="W" :height="H" class="tl" role="img" aria-label="Timeline of LFV research projects">
+      <svg :width="W" :height="H" class="tl" role="img" :aria-label="L('Timeline of LFV research projects')">
         <defs>
           <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
             <path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" />
@@ -40,7 +38,7 @@
             <text :x="x(yr) + 4" :y="AXIS_Y + 8" class="year">{{ yr.getFullYear() }}</text>
           </g>
           <line :x1="x(TODAY)" :x2="x(TODAY)" :y1="AXIS_Y - 4" :y2="H - 4" class="today" />
-          <text :x="x(TODAY) + 4" :y="H - 8" class="today-label">today</text>
+          <text :x="x(TODAY) + 4" :y="H - 8" class="today-label">{{ L('today') }}</text>
         </g>
 
         <!-- group headers -->
@@ -70,6 +68,8 @@
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
+const INTRO = `Every project as a bar over time. Arrows show how projects built on each other – from SESAR 2020 Wave 1 through to SESAR 3. Hover a project to highlight its predecessors and successors; click to open it. Links come from the projects' own documents (OSEDs, plans, reports); predecessors outside LFV's portfolio are named in grey.`
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
@@ -156,7 +156,7 @@ function extPos(p) {
 }
 function enter(ev, p) {
   hover.value = p.id
-  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `EU funding to LFV ${money(p.lfvEc)}` : ''].filter(Boolean), markColor(p))
+  showTooltip(ev, p.acronym, [p.titleText, period(p), p.lfvEc ? `${L('EU funding to LFV')} ${money(p.lfvEc)}` : ''].filter(Boolean), markColor(p))
 }
 function leave() { hover.value = null; hideTooltip() }
 function open(p) { hideTooltip(); router.push(`/project/${p.id}`) }
@@ -173,10 +173,10 @@ const headStats = (() => {
   const ys = projects.flatMap((p) => [p.start, p.end]).filter(Boolean).map((d) => d.getFullYear())
   const ext = new Set(projects.flatMap((p) => p.externalPredecessors))
   return [
-    { num: projects.length, label: 'projects' },
-    { num: `${Math.min(...ys)}–${Math.max(...ys)}`, label: 'period covered' },
-    { num: lineageEdges.length, label: '"builds on" links' },
-    { num: ext.size, label: 'predecessors outside LFV' },
+    { num: projects.length, label: L('projects') },
+    { num: `${Math.min(...ys)}–${Math.max(...ys)}`, label: L('period covered') },
+    { num: lineageEdges.length, label: L('"builds on" links') },
+    { num: ext.size, label: L('predecessors outside LFV') },
   ]
 })()
 </script>

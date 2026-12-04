@@ -1,19 +1,17 @@
 <template>
   <div class="page">
-    <PageHead title="Funding" :stats="headStats">How big each project was, and how big LFV's part of it was. Project size is the EU funding for the whole project
-        (comparable across all programmes); LFV's share is the EU funding to LFV divided by that. Large projects are to the right;
-        projects where LFV had a large role are high up.</PageHead>
+    <PageHead :title="L('Funding')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
 
 
     <section class="card pad">
       <div class="head-row">
-        <h2>Project size vs. LFV's share</h2>
+        <h2>{{ L("Project size vs. LFV's share") }}</h2>
 
       </div>
       <ColorLens />
-      <p class="small muted">Circle area = EU funding for the whole project. {{ missing.length }} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({{ missing.map((p) => p.acronym).join(', ') }}).</p>
+      <p class="small muted">{{ L('Circle area = EU funding for the whole project. {n} Wave 1 projects are not shown because CORDIS reports no EU contribution to LFV for them ({list}).', { n: missing.length, list: missing.map((p) => p.acronym).join(', ') }) }}</p>
       <div ref="wrap" class="sc-wrap">
-        <svg :width="W" :height="H" role="img" aria-label="Scatter plot of project EU funding against LFV share">
+        <svg :width="W" :height="H" role="img" :aria-label="L('Scatter plot of project EU funding against LFV share')">
           <g class="axis">
             <g v-for="v in xTicks" :key="'x' + v">
               <line :x1="x(v)" :x2="x(v)" :y1="M.t" :y2="H - M.b" />
@@ -23,8 +21,8 @@
               <line :x1="M.l" :x2="W - M.r" :y1="y(v)" :y2="y(v)" />
               <text :x="M.l - 8" :y="y(v) + 4" text-anchor="end">{{ Math.round(v * 100) }}%</text>
             </g>
-            <text :x="(M.l + W - M.r) / 2" :y="H - 4" text-anchor="middle" class="atitle">EU funding for the whole project (log scale)</text>
-            <text :x="14" :y="(M.t + H - M.b) / 2" text-anchor="middle" class="atitle" :transform="`rotate(-90 14 ${(M.t + H - M.b) / 2})`">LFV share</text>
+            <text :x="(M.l + W - M.r) / 2" :y="H - 4" text-anchor="middle" class="atitle">{{ L('EU funding for the whole project (log scale)') }}</text>
+            <text :x="14" :y="(M.t + H - M.b) / 2" text-anchor="middle" class="atitle" :transform="`rotate(-90 14 ${(M.t + H - M.b) / 2})`">{{ L('LFV share') }}</text>
           </g>
           <g v-for="p in plotted" :key="p.id" class="pt" :class="{ dim: hover && hover !== p.id }"
             @mouseenter="(e) => enter(e, p)" @mousemove="moveTooltip" @mouseleave="leave" @click="$router.push(`/project/${p.id}`)">
@@ -36,14 +34,14 @@
     </section>
 
     <section class="card pad">
-      <h2>All projects</h2>
-      <p class="small muted">Click a column header to sort.</p>
+      <h2>{{ L('All projects') }}</h2>
+      <p class="small muted">{{ L('Click a column header to sort.') }}</p>
       <div class="tbl-wrap">
         <table class="tbl small">
           <thead>
             <tr>
               <th v-for="c in cols" :key="c.key" :class="{ num: c.num, sorted: sortKey === c.key }" @click="setSort(c.key)">
-                {{ c.label }}<span v-if="sortKey === c.key">{{ sortDir > 0 ? ' ▲' : ' ▼' }}</span>
+                {{ L(c.label) }}<span v-if="sortKey === c.key">{{ sortDir > 0 ? ' ▲' : ' ▼' }}</span>
               </th>
             </tr>
           </thead>
@@ -51,7 +49,7 @@
             <tr v-for="p in rows" :key="p.id" @click="$router.push(`/project/${p.id}`)">
               <td><span class="dot" :style="{ background: markColor(p) }" /> <strong>{{ p.acronym }}</strong></td>
               <td>{{ years(p) }}</td>
-              <td>{{ programmeGroupById[p.group].short }}<span v-if="p.trv" class="tiny muted" title="Also co-funded by Trafikverket"> + TRV</span></td>
+              <td>{{ programmeGroupById[p.group].short }}<span v-if="p.trv" class="tiny muted" :title="L('Also co-funded by Trafikverket')"> + TRV</span></td>
               <td class="num">{{ money(p.totalCost) }}</td>
               <td class="num">{{ money(p.ecMax) }}</td>
               <td class="num">{{ p.lfvEc ? money(p.lfvEc) : '–' }}</td>
@@ -63,15 +61,15 @@
           </tbody>
         </table>
       </div>
-      <p class="tiny muted">Total cost includes the partners' own co-funding and is not yet published for the newest SESAR 3 projects.
-        "–" for LFV means CORDIS reports no EU contribution to LFV (seven Wave 1 projects).
-        {{ cofunded.length }} of the EU projects were also co-funded nationally by Trafikverket (marked TRV).
-        The {{ trvOnly.length }} projects funded only by Trafikverket are not listed here – see their project pages.</p>
+      <p class="tiny muted">{{ L(TABLE_NOTE, { c: cofunded.length, t: trvOnly.length }) }}</p>
     </section>
   </div>
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
+const TABLE_NOTE = `Total cost includes the partners' own co-funding and is not yet published for the newest SESAR 3 projects. "–" for LFV means CORDIS reports no EU contribution to LFV (seven Wave 1 projects). {c} of the EU projects were also co-funded nationally by Trafikverket (marked TRV). The {t} projects funded only by Trafikverket are not listed here – see their project pages.`
+const INTRO = `How big each project was, and how big LFV's part of it was. Project size is the EU funding for the whole project (comparable across all programmes); LFV's share is the EU funding to LFV divided by that. Large projects are to the right; projects where LFV had a large role are high up.`
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { scaleLog, scaleLinear, scaleSqrt } from 'd3'
@@ -135,7 +133,7 @@ const labelPos = computed(() => {
 const hover = ref(null)
 function enter(e, p) {
   hover.value = p.id
-  showTooltip(e, p.acronym, [p.titleText, period(p), `Project EU funding ${money(p.ecMax)}`, `To LFV ${money(p.lfvEc)} (${pct(p.lfvShare)})`], markColor(p))
+  showTooltip(e, p.acronym, [p.titleText, period(p), `${L('Project EU funding')} ${money(p.ecMax)}`, `${L('To LFV')} ${money(p.lfvEc)} (${pct(p.lfvShare)})`], markColor(p))
 }
 function leave() { hover.value = null; hideTooltip() }
 
@@ -165,10 +163,10 @@ onBeforeUnmount(() => { ro?.disconnect(); hideTooltip() })
 
 // key figures shown top right
 const headStats = [
-  { num: money(totalProject), label: `EU funding, ${euProjects.length} EU projects` },
-  { num: money(stats.lfvEc), label: `to LFV (${pct(stats.lfvEc / totalProject)})` },
-  { num: money(stats.lfvEc / euProjects.filter((p) => p.lfvEc).length), label: 'average to LFV per project', title: 'EU funding to LFV divided by the EU projects where CORDIS reports an LFV contribution' },
-  { num: cofunded.length, label: 'also co-funded by Trafikverket' },
+  { num: money(totalProject), label: L('EU funding, {n} EU projects', { n: euProjects.length }) },
+  { num: money(stats.lfvEc), label: L('to LFV ({p})', { p: pct(stats.lfvEc / totalProject) }) },
+  { num: money(stats.lfvEc / euProjects.filter((p) => p.lfvEc).length), label: L('average to LFV per project'), title: L('EU funding to LFV divided by the EU projects where CORDIS reports an LFV contribution') },
+  { num: cofunded.length, label: L('also co-funded by Trafikverket') },
 ]
 </script>
 

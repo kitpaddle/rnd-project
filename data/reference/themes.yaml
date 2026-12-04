@@ -3,33 +3,33 @@
 
 - id: airport
   name: { sv: Flygplatsverksamhet, en: Airport operations }
-  short: { en: 'Airport operations' }
-  description: { en: 'Runway throughput, surface management and total airport management.' }
+  short: { en: 'Airport operations', sv: "Flygplatsverksamhet" }
+  description: { en: 'Runway throughput, surface management and total airport management.', sv: "Bankapacitet, styrning av markrörelser och samlad flygplatsstyrning." }
 - id: remote-virtual
   name: { sv: Fjärr- och virtuell flygtrafiktjänst, en: Remote and virtual ATS }
-  short: { en: 'Remote & virtual ATS' }
-  description: { en: 'Remote and digital towers, virtual centres and flexible controller endorsements.' }
+  short: { en: 'Remote & virtual ATS', sv: "Fjärr- och virtuell ATS" }
+  description: { en: 'Remote and digital towers, virtual centres and flexible controller endorsements.', sv: "Fjärrstyrda och digitala torn, virtuella centraler och flexibla behörigheter för flygledare." }
 - id: trajectories
   name: { sv: Ankomster och trajektoriebaserad drift, en: Arrivals and trajectory-based operations }
-  short: { en: 'Arrivals & TBO' }
-  description: { en: 'Arrival and departure management, 4D trajectories and trajectory information sharing.' }
+  short: { en: 'Arrivals & TBO', sv: "Ankomster och TBO" }
+  description: { en: 'Arrival and departure management, 4D trajectories and trajectory information sharing.', sv: "Ankomst- och avgångsplanering, 4D-trajektorier och delning av trajektorieinformation." }
 - id: network
   name: { sv: Nätverks- och luftrumshantering, en: Network and airspace management }
-  short: { en: 'Network & airspace' }
-  description: { en: 'Demand–capacity balancing, traffic flows, free route and dynamic airspace.' }
+  short: { en: 'Network & airspace', sv: "Nätverk och luftrum" }
+  description: { en: 'Demand–capacity balancing, traffic flows, free route and dynamic airspace.', sv: "Balansering av efterfrågan och kapacitet, trafikflöden, fri ruttplanering och dynamiskt luftrum." }
 - id: automation
   name: { sv: Flygledarverktyg, automation och människa–AI, en: 'Controller tools, automation and human–AI teaming' }
-  short: { en: 'Controller tools & AI' }
-  description: { en: 'Separation tools, controller working positions, AI support and the changing human role.' }
+  short: { en: 'Controller tools & AI', sv: "Flygledarverktyg och AI" }
+  description: { en: 'Separation tools, controller working positions, AI support and the changing human role.', sv: "Separationsverktyg, flygledarens arbetsplats, AI-stöd och människans förändrade roll." }
 - id: new-users
   name: { sv: Drönare, RPAS och nya luftrumsanvändare, en: 'Drones, RPAS and new airspace users' }
-  short: { en: 'Drones & new users' }
-  description: { en: 'RPAS integration, U-space, urban air mobility and higher-airspace operations.' }
+  short: { en: 'Drones & new users', sv: "Drönare och nya användare" }
+  description: { en: 'RPAS integration, U-space, urban air mobility and higher-airspace operations.', sv: "Integrering av RPAS, U-space, urban luftmobilitet och operationer i högre luftrum." }
 - id: infrastructure
   name: { sv: CNS, data och cybersäkerhet, en: 'CNS, data and cybersecurity infrastructure' }
-  short: { en: 'CNS, data & cyber' }
-  description: { en: 'Communication, navigation and surveillance, SWIM, interoperability and cybersecurity.' }
+  short: { en: 'CNS, data & cyber', sv: "CNS, data och cyber" }
+  description: { en: 'Communication, navigation and surveillance, SWIM, interoperability and cybersecurity.', sv: "Kommunikation, navigering och övervakning, SWIM, interoperabilitet och cybersäkerhet." }
 - id: programme-support
   name: { sv: Programstöd och masterplanering, en: Programme support and master planning }
-  short: { en: 'Programme support' }
-  description: { en: 'Content integration, performance management and ATM Master Plan maintenance.' }
+  short: { en: 'Programme support', sv: "Programstöd" }
+  description: { en: 'Content integration, performance management and ATM Master Plan maintenance.', sv: "Innehållsintegrering, prestandastyrning och förvaltning av ATM-masterplanen." }

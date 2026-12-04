@@ -1,6 +1,6 @@
 <template>
   <div v-if="p" class="page">
-    <nav class="crumbs small"><RouterLink to="/">Projects</RouterLink> <span class="muted">/</span> <span class="muted">{{ p.acronym }}</span></nav>
+    <nav class="crumbs small"><RouterLink to="/">{{ L('Projects') }}</RouterLink> <span class="muted">/</span> <span class="muted">{{ p.acronym }}</span></nav>
 
     <header class="phead">
       <div class="phead-tags">
@@ -22,105 +22,105 @@
         </section>
 
         <section class="block card pad">
-          <h2>About the project</h2>
+          <h2>{{ L('About the project') }}</h2>
           <div class="prose" v-html="md(t(p.description?.long) || t(p.description?.short))" />
         </section>
 
         <section class="block card pad lfv">
-          <h2>LFV's role</h2>
+          <h2>{{ L("LFV's role") }}</h2>
           <div class="prose" v-html="md(t(p.lfv_role))" />
         </section>
 
         <section v-if="t(p.summary?.long)" class="block card pad">
-          <h2>Results</h2>
+          <h2>{{ L('Results') }}</h2>
           <div class="prose" v-html="md(t(p.summary.long))" />
         </section>
 
         <section class="block card pad">
-          <h2>Conclusions</h2>
+          <h2>{{ L('Conclusions') }}</h2>
           <p v-if="p.conclusions?.pending" class="muted">
-            {{ t(p.conclusions.pending_reason) || 'The project is ongoing – conclusions will be added when results are published.' }}
+            {{ t(p.conclusions.pending_reason) || L('The project is ongoing – conclusions will be added when results are published.') }}
           </p>
           <template v-else-if="p.conclusions">
             <p class="overall">{{ t(p.conclusions.overall) }}</p>
             <div class="concl-grid">
               <div>
-                <h3 class="ok"><span class="ico">✓</span> What worked</h3>
+                <h3 class="ok"><span class="ico">✓</span> {{ L('What worked') }}</h3>
                 <ul class="concl">
                   <li v-for="(w, i) in p.conclusions.worked" :key="i"><strong>{{ t(w.point) }}</strong><span class="why">{{ t(w.why) }}</span></li>
                 </ul>
               </div>
               <div>
-                <h3 class="nok"><span class="ico">!</span> What did not work</h3>
+                <h3 class="nok"><span class="ico">!</span> {{ L('What did not work') }}</h3>
                 <ul class="concl">
                   <li v-for="(w, i) in p.conclusions.did_not_work" :key="i"><strong>{{ t(w.point) }}</strong><span class="why">{{ t(w.why) }}</span></li>
                 </ul>
               </div>
             </div>
             <div v-if="p.conclusions.recommendations?.length" class="recs">
-              <h3>Recommendations</h3>
+              <h3>{{ L('Recommendations') }}</h3>
               <ul><li v-for="(r, i) in p.conclusions.recommendations" :key="i">{{ t(r) }}</li></ul>
             </div>
           </template>
         </section>
 
         <section class="block card pad">
-          <h2>Links to the European ATM Master Plan</h2>
-          <div v-if="!p.derived.sdo_links.length" class="muted small">No direct link to a Strategic Deployment Objective.</div>
+          <h2>{{ L('Links to the European ATM Master Plan') }}</h2>
+          <div v-if="!p.derived.sdo_links.length" class="muted small">{{ L('No direct link to a Strategic Deployment Objective.') }}</div>
           <div v-for="l in p.derived.sdo_links" :key="l.action" class="sdo-link" :class="l.basis">
             <div class="sdo-head">
-              <span class="badge" :class="l.basis">{{ l.basis === 'official' ? 'Official' : 'Assessed' }}</span>
+              <span class="badge" :class="l.basis">{{ l.basis === 'official' ? L('Official') : L('Assessed') }}</span>
               <strong>SDO {{ l.action }}</strong>
               <span class="muted small">{{ t(sdoActionById[l.action].sdo.name) }}</span>
             </div>
             <div class="small">{{ t(sdoActionById[l.action].text) }}</div>
-            <div v-if="l.via?.length" class="tiny muted">Via SESAR solution {{ l.via.join(', ') }}</div>
+            <div v-if="l.via?.length" class="tiny muted">{{ L('Via SESAR solution') }} {{ l.via.join(', ') }}</div>
             <div v-for="(a, i) in l.assessed ?? []" :key="i" class="tiny rationale">
               <span v-if="a.solution">{{ a.solution }}: </span>{{ t(a.rationale) }}
             </div>
           </div>
           <div class="kv-grid">
             <div v-if="p.derived.cp2.length">
-              <div class="kv-label tiny muted">Common Project 2 (proposal)</div>
+              <div class="kv-label tiny muted">{{ L('Common Project 2 (proposal)') }}</div>
               <div v-for="c in p.derived.cp2" :key="c.id" class="small">
-                <strong>{{ c.id }}</strong> {{ t(cp2SubById[c.id].name) }} <span class="tiny muted">({{ c.basis }})</span>
+                <strong>{{ c.id }}</strong> {{ t(cp2SubById[c.id].name) }} <span class="tiny muted">({{ c.basis === 'official' ? L('official') : L('assessed') }})</span>
               </div>
             </div>
             <div v-if="p.cp1?.length">
-              <div class="kv-label tiny muted">Common Project 1 (in force)</div>
+              <div class="kv-label tiny muted">{{ L('Common Project 1 (in force)') }}</div>
               <div v-for="c in p.cp1" :key="c" class="small"><strong>{{ c }}</strong> {{ t(cp1ById[c].name) }}</div>
             </div>
             <div v-if="p.development_priorities?.length">
-              <div class="kv-label tiny muted">Phase D development priorities</div>
+              <div class="kv-label tiny muted">{{ L('Phase D development priorities') }}</div>
               <div v-for="d in p.development_priorities" :key="d" class="small"><strong>{{ d }}</strong> {{ t(devPriorityById[d]?.text) }}</div>
             </div>
             <div v-if="p.sesar_solutions?.length">
-              <div class="kv-label tiny muted">SESAR solutions LFV contributed to</div>
+              <div class="kv-label tiny muted">{{ L('SESAR solutions LFV contributed to') }}</div>
               <div v-for="s in p.sesar_solutions" :key="s.id" class="small"><strong>{{ s.id }}</strong>&nbsp;<span v-if="s.maturity" class="muted">{{ s.maturity.start }} → {{ s.maturity.end }}</span></div>
             </div>
           </div>
         </section>
 
         <section v-if="lineageIn.length || lineageOut.length || related.length" class="block card pad">
-          <h2>How it connects to other projects</h2>
+          <h2>{{ L('How it connects to other projects') }}</h2>
           <div class="lineage">
             <div v-if="lineageIn.length">
-              <div class="kv-label tiny muted">Builds on</div>
+              <div class="kv-label tiny muted">{{ L('Builds on') }}</div>
               <div v-for="b in lineageIn" :key="b.key" class="lin-item">
                 <RouterLink v-if="b.project" :to="`/project/${b.project}`" class="lin-name">{{ projectById[b.project].acronym }}</RouterLink>
-                <span v-else class="lin-name ext">{{ b.external }} <span class="tiny muted">(external – LFV not a partner)</span></span>
+                <span v-else class="lin-name ext">{{ b.external }} <span class="tiny muted">({{ L('external – LFV not a partner') }})</span></span>
                 <span class="small muted">{{ b.how }}</span>
               </div>
             </div>
             <div v-if="lineageOut.length">
-              <div class="kv-label tiny muted">Led to</div>
+              <div class="kv-label tiny muted">{{ L('Led to') }}</div>
               <div v-for="b in lineageOut" :key="b.project" class="lin-item">
                 <RouterLink :to="`/project/${b.project}`" class="lin-name">{{ projectById[b.project].acronym }}</RouterLink>
                 <span class="small muted">{{ t(b.how) }}</span>
               </div>
             </div>
             <div v-if="related.length">
-              <div class="kv-label tiny muted">Related</div>
+              <div class="kv-label tiny muted">{{ L('Related') }}</div>
               <div v-for="r in related" :key="r.project" class="lin-item">
                 <RouterLink :to="`/project/${r.project}`" class="lin-name">{{ projectById[r.project].acronym }}</RouterLink>
                 <span class="small muted">{{ t(r.note) }}</span>
@@ -130,73 +130,74 @@
         </section>
 
         <section v-if="p.partners.length" class="block card pad">
-          <h2>Partners <span class="muted small">({{ p.partners.length }})</span></h2>
+          <h2>{{ L('Partners') }} <span class="muted small">({{ p.partners.length }})</span></h2>
           <div class="partners">
             <span v-for="o in partnersSorted" :key="o.cordis_id || o.name" class="partner small" :title="o.name">
               {{ orgName(o) }} <span class="tiny muted">{{ o.country }}</span>
-              <span v-if="o.role === 'coordinator'" class="badge">Coordinator</span>
+              <span v-if="o.role === 'coordinator'" class="badge">{{ L('Coordinator') }}</span>
             </span>
           </div>
         </section>
 
         <section class="block card pad">
-          <h2>Documents</h2>
+          <h2>{{ L('Documents') }}</h2>
           <div v-if="p.documents?.length" class="docs">
             <a v-for="d in p.documents" :key="d.url" :href="d.url" target="_blank" rel="noopener" class="doc">
               <span class="doc-ico">↗</span><span>{{ d.title }}</span>
             </a>
           </div>
           <details v-if="p.deliverables.length" class="all-docs">
-            <summary class="small">All {{ p.deliverables.length }} public deliverables on CORDIS</summary>
+            <summary class="small">{{ L('All {n} public deliverables on CORDIS', { n: p.deliverables.length }) }}</summary>
             <a v-for="d in p.deliverables" :key="d.url" :href="d.url" target="_blank" rel="noopener" class="doc small">
               <span class="doc-ico">↗</span><span>{{ d.title }}</span>
             </a>
           </details>
-          <p v-if="!p.documents?.length && !p.deliverables.length" class="muted small">No public documents yet.</p>
+          <p v-if="!p.documents?.length && !p.deliverables.length" class="muted small">{{ L('No public documents yet.') }}</p>
         </section>
       </div>
 
       <aside class="side">
         <div class="card pad facts">
-          <div class="fact"><div class="fact-label">Period</div><div>{{ period(p) }}</div></div>
-          <div class="fact"><div class="fact-label">Programme</div><div>{{ p.programme }}</div></div>
-          <div v-if="p.trv" class="fact"><div class="fact-label">{{ p.group === 'trv' ? 'Trafikverket funding' : 'National co-funding' }}</div>
-            <div>Trafikverket, aviation research portfolio<template v-if="p.trv.grant_id"> ({{ p.trv.grant_id }})</template></div>
-            <div v-if="p.trv.total_budget" class="small">Budget {{ p.trv.total_budget.amount.toLocaleString('en-GB') }} {{ p.trv.total_budget.currency }}</div>
+          <div class="fact"><div class="fact-label">{{ L('Period') }}</div><div>{{ period(p) }}</div></div>
+          <div class="fact"><div class="fact-label">{{ L('Programme') }}</div><div>{{ L(p.programme) }}</div></div>
+          <div v-if="p.trv" class="fact"><div class="fact-label">{{ p.group === 'trv' ? L('Trafikverket funding') : L('National co-funding') }}</div>
+            <div>{{ L('Trafikverket, aviation research portfolio') }}<template v-if="p.trv.grant_id"> ({{ p.trv.grant_id }})</template></div>
+            <div v-if="p.trv.total_budget" class="small">{{ L('Budget') }} {{ p.trv.total_budget.amount.toLocaleString('en-GB') }} {{ p.trv.total_budget.currency }}</div>
             <div v-if="t(p.trv.note)" class="tiny muted">{{ t(p.trv.note) }}</div></div>
-          <div v-if="themeById[p.theme]" class="fact"><div class="fact-label">Theme</div><div><span class="dot" :style="{ background: themeColor(p.theme) }" /> {{ t(themeById[p.theme].name) }}</div></div>
-          <div v-if="p.coordinator" class="fact"><div class="fact-label">Coordinator</div><div>{{ p.coordinator }}</div></div>
-          <div v-if="p.lfvEc" class="fact"><div class="fact-label">EU funding to LFV</div><div class="big">{{ money(p.lfvEc, { compact: false }) }}</div></div>
-          <div v-if="p.ecMax" class="fact"><div class="fact-label">EU funding, whole project</div><div>{{ money(p.ecMax, { compact: false }) }}</div></div>
-          <div v-if="p.lfvShare" class="fact"><div class="fact-label">LFV share of EU funding</div><div class="big">{{ pct(p.lfvShare) }}</div>
+          <div v-if="themeById[p.theme]" class="fact"><div class="fact-label">{{ L('Theme') }}</div><div><span class="dot" :style="{ background: themeColor(p.theme) }" /> {{ t(themeById[p.theme].name) }}</div></div>
+          <div v-if="p.coordinator" class="fact"><div class="fact-label">{{ L('Coordinator') }}</div><div>{{ p.coordinator }}</div></div>
+          <div v-if="p.lfvEc" class="fact"><div class="fact-label">{{ L('EU funding to LFV') }}</div><div class="big">{{ money(p.lfvEc, { compact: false }) }}</div></div>
+          <div v-if="p.ecMax" class="fact"><div class="fact-label">{{ L('EU funding, whole project') }}</div><div>{{ money(p.ecMax, { compact: false }) }}</div></div>
+          <div v-if="p.lfvShare" class="fact"><div class="fact-label">{{ L('LFV share of EU funding') }}</div><div class="big">{{ pct(p.lfvShare) }}</div>
             <div class="sbar"><span :style="{ width: p.lfvShare * 100 + '%' }" /></div>
-            <div class="tiny muted">Rank {{ shareRank }} of {{ withShare }} projects by LFV share</div></div>
-          <div v-else-if="!p.lfvEc && p.group !== 'trv'" class="fact"><div class="fact-label">EU funding to LFV</div><div class="small muted">Not reported in CORDIS for this project.</div></div>
-          <div v-if="p.totalCost" class="fact"><div class="fact-label">Total cost</div><div>{{ money(p.totalCost, { compact: false }) }}</div></div>
+            <div class="tiny muted">{{ L('Rank {r} of {n} projects by LFV share', { r: shareRank, n: withShare }) }}</div></div>
+          <div v-else-if="!p.lfvEc && p.group !== 'trv'" class="fact"><div class="fact-label">{{ L('EU funding to LFV') }}</div><div class="small muted">{{ L('Not reported in CORDIS for this project.') }}</div></div>
+          <div v-if="p.totalCost" class="fact"><div class="fact-label">{{ L('Total cost') }}</div><div>{{ money(p.totalCost, { compact: false }) }}</div></div>
           <div class="fact">
-            <div class="fact-label">Technology readiness</div>
+            <div class="fact-label">{{ L('Technology readiness') }}</div>
             <div class="trl">
               <span v-for="n in 9" :key="n" class="trl-cell" :class="{ on: n >= p.trl.start && n <= p.trl.end }">{{ n }}</span>
             </div>
             <div v-if="t(p.trl.note)" class="tiny muted">{{ t(p.trl.note) }}</div>
           </div>
           <div class="fact links">
-            <a v-if="p.cordisUrl" :href="p.cordisUrl" target="_blank" rel="noopener">Project on CORDIS ↗</a>
-            <a v-if="p.trvUrl" :href="p.trvUrl" target="_blank" rel="noopener">Project at Trafikverket ↗</a>
+            <a v-if="p.cordisUrl" :href="p.cordisUrl" target="_blank" rel="noopener">{{ L('Project on CORDIS ↗') }}</a>
+            <a v-if="p.trvUrl" :href="p.trvUrl" target="_blank" rel="noopener">{{ L('Project at Trafikverket ↗') }}</a>
           </div>
         </div>
         <div class="card pad sources tiny muted">
-          <div class="fact-label">Sources</div>
+          <div class="fact-label">{{ L('Sources') }}</div>
           <div v-for="s in p.sources" :key="s">{{ s }}</div>
-          <div class="checked">Last checked {{ p.last_verified }}</div>
+          <div class="checked">{{ L('Last checked') }} {{ p.last_verified }}</div>
         </div>
       </aside>
     </div>
   </div>
-  <div v-else class="page"><p>Project not found. <RouterLink to="/">Back to all projects</RouterLink></p></div>
+  <div v-else class="page"><p>{{ L('Project not found.') }} <RouterLink to="/">{{ L('Back to all projects') }}</RouterLink></p></div>
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import {

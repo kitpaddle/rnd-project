@@ -1,46 +1,43 @@
 <template>
   <div class="page">
-    <PageHead title="LFV in European ATM research" :stats="headStats">
-      What LFV has researched in SESAR, Horizon and Trafikverket-funded projects since 2016, how the projects have built on each other,
-      and how they connect to the European ATM Master Plan and the coming Common Project 2.
-    </PageHead>
+    <PageHead :title="L('LFV in European ATM research')" :stats="headStats">{{ L(INTRO) }}</PageHead>
 
     <section class="filters card">
       <div class="filter-row">
-        <input v-model="q" class="input search" type="search" placeholder="Search projects, topics, places…" aria-label="Search projects" />
-        <MultiSelect v-model="th_" label="Theme" :options="themeOptions" />
-        <MultiSelect v-model="grp" label="Programme" :options="groupOptions" />
-        <div class="seg" role="group" aria-label="Status">
+        <input v-model="q" class="input search" type="search" :placeholder="L('Search projects, topics, places…')" :aria-label="L('Search projects')" />
+        <MultiSelect v-model="th_" :label="L('Theme')" :options="themeOptions" />
+        <MultiSelect v-model="grp" :label="L('Programme')" :options="groupOptions" />
+        <div class="seg" role="group" :aria-label="L('Status')">
           <button v-for="s in statusOptions" :key="s.id" :class="{ active: st === s.id }" @click="st = s.id">{{ s.label }}</button>
         </div>
-        <select v-model="sdo" class="input sdo-sel" aria-label="Filter by SDO">
-          <option value="">All SDOs</option>
+        <select v-model="sdo" class="input sdo-sel" :aria-label="L('Filter by SDO')">
+          <option value="">{{ L('All SDOs') }}</option>
           <option v-for="s in sdos" :key="s.id" :value="s.id">SDO {{ s.number }} – {{ t(s.name) }}</option>
         </select>
-        <select v-model="sort" class="input" aria-label="Sort">
-          <option value="new">Newest first</option>
-          <option value="old">Oldest first</option>
-          <option value="size">Project size (EU funding)</option>
-          <option value="lfv">EU funding to LFV</option>
-          <option value="share">LFV share of project</option>
+        <select v-model="sort" class="input" :aria-label="L('Sort')">
+          <option value="new">{{ L('Newest first') }}</option>
+          <option value="old">{{ L('Oldest first') }}</option>
+          <option value="size">{{ L('Project size (EU funding)') }}</option>
+          <option value="lfv">{{ L('EU funding to LFV') }}</option>
+          <option value="share">{{ L('LFV share of project') }}</option>
           <option value="az">A–Z</option>
         </select>
       </div>
       <div v-if="anyFilter" class="filter-row active-row">
-        <button v-for="id in th_" :key="id" class="chip active" title="Remove" @click="th_ = th_.filter((x) => x !== id)">
+        <button v-for="id in th_" :key="id" class="chip active" :title="L('Remove')" @click="th_ = th_.filter((x) => x !== id)">
           <span class="dot" :style="{ background: themeColor(id) }" />{{ t(themeById[id].short || themeById[id].name) }} ×
         </button>
-        <button v-for="id in grp" :key="id" class="chip active" title="Remove" @click="grp = grp.filter((x) => x !== id)">{{ programmeGroupById[id].short }} ×</button>
-        <button class="clear tiny" @click="clear">Clear all</button>
+        <button v-for="id in grp" :key="id" class="chip active" :title="L('Remove')" @click="grp = grp.filter((x) => x !== id)">{{ programmeGroupById[id].short }} ×</button>
+        <button class="clear tiny" @click="clear">{{ L('Clear all') }}</button>
       </div>
     </section>
 
-    <div class="result-line small muted">{{ list.length }} of {{ projects.length }} projects</div>
+    <div class="result-line small muted">{{ L('{n} of {total} projects', { n: list.length, total: projects.length }) }}</div>
 
     <section class="grid">
       <ProjectCard v-for="p in list" :key="p.id" :p="p" />
     </section>
-    <p v-if="!list.length" class="muted">No projects match the filters.</p>
+    <p v-if="!list.length" class="muted">{{ L('No projects match the filters.') }}</p>
   </div>
 </template>
 
@@ -49,6 +46,7 @@ import { ref, computed } from 'vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import MultiSelect from '../components/MultiSelect.vue'
 import PageHead from '../components/PageHead.vue'
+import { L } from '../lib/i18n.js'
 import { projects, sdos, themes, themeById, themeColor, programmeGroups, programmeGroupById, stats, t } from '../lib/data.js'
 import { money, statusLabel } from '../lib/format.js'
 
@@ -59,16 +57,18 @@ const sort = ref('new')
 const grp = ref([])
 const st = ref('')
 
+const INTRO = `What LFV has researched in SESAR, Horizon and Trafikverket-funded projects since 2016, how the projects have built on each other,
+and how they connect to the European ATM Master Plan and the coming Common Project 2.`
 const headStats = [
-  { num: stats.count, label: 'research projects' },
-  { num: money(stats.lfvEc), label: 'EU funding to LFV' },
-  { num: `${stats.firstYear}–${stats.lastYear}`, label: `${stats.completed} completed, ${stats.ongoing} ongoing` },
-  { num: `${stats.sdosCovered}/10`, label: 'Master Plan objectives addressed' },
-  { num: stats.partners, label: 'partner organisations' },
+  { num: stats.count, label: L('research projects') },
+  { num: money(stats.lfvEc), label: L('EU funding to LFV') },
+  { num: `${stats.firstYear}–${stats.lastYear}`, label: L('{c} completed, {o} ongoing', { c: stats.completed, o: stats.ongoing }) },
+  { num: `${stats.sdosCovered}/10`, label: L('Master Plan objectives addressed') },
+  { num: stats.partners, label: L('partner organisations') },
 ]
 const themeOptions = themes.map((th) => ({ id: th.id, label: t(th.name), color: themeColor(th.id) }))
 const groupOptions = programmeGroups.map((g) => ({ id: g.id, label: g.label }))
-const statusOptions = [{ id: '', label: 'All' }, { id: 'completed', label: statusLabel('completed') }, { id: 'ongoing', label: statusLabel('ongoing') }]
+const statusOptions = [{ id: '', label: L('All') }, { id: 'completed', label: statusLabel('completed') }, { id: 'ongoing', label: statusLabel('ongoing') }]
 const anyFilter = computed(() => q.value || th_.value.length || sdo.value || grp.value.length || st.value)
 const clear = () => { q.value = ''; th_.value = []; sdo.value = ''; grp.value = []; st.value = '' }
 

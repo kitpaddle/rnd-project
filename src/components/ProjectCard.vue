@@ -4,7 +4,7 @@
     <div class="pcard-body">
       <div class="pcard-top">
         <span class="badge">{{ group.short }}</span>
-        <span v-if="p.trv && p.group !== 'trv'" class="badge" title="Also co-funded nationally by Trafikverket">+ Trafikverket</span>
+        <span v-if="p.trv && p.group !== 'trv'" class="badge" :title="L('Also co-funded nationally by Trafikverket')">+ Trafikverket</span>
         <span class="badge" :class="p.status">{{ statusLabel(p.status) }}</span>
         <span class="pcard-years tiny muted">{{ years(p) }}</span>
       </div>
@@ -18,18 +18,19 @@
         <span class="muted trl">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
       </div>
       <div v-if="p.group === 'trv'" class="pcard-money tiny">
-        <span class="muted">Funded by Trafikverket (aviation research portfolio)</span>
+        <span class="muted">{{ L('Funded by Trafikverket (aviation research portfolio)') }}</span>
       </div>
       <div v-else class="pcard-money tiny">
-        <span title="EU funding for the whole project"><span class="muted">Project</span> {{ money(p.ecMax) }}</span>
-        <span v-if="p.lfvEc" title="EU funding to LFV"><span class="muted">LFV</span> {{ money(p.lfvEc) }}</span>
-        <span v-else class="muted" title="CORDIS reports no EU contribution to LFV for this project">LFV funding not reported</span>
+        <span :title="L('EU funding for the whole project')"><span class="muted">{{ L('Project') }}</span> {{ money(p.ecMax) }}</span>
+        <span v-if="p.lfvEc" :title="L('EU funding to LFV')"><span class="muted">LFV</span> {{ money(p.lfvEc) }}</span>
+        <span v-else class="muted" :title="L('CORDIS reports no EU contribution to LFV for this project')">{{ L('LFV funding not reported') }}</span>
       </div>
     </div>
   </RouterLink>
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
 import { computed } from 'vue'
 import { t, sdoById, programmeGroupById, themeById, themeColor } from '../lib/data.js'
 import { money, years, statusLabel } from '../lib/format.js'

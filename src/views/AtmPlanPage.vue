@@ -1,21 +1,19 @@
 <template>
   <div class="page">
-    <PageHead title="From research to the ATM Master Plan" :stats="headStats">How LFV's research themes flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be
-        deployed by 2035) and on into the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040). Flow width = number of
-        projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.</PageHead>
+    <PageHead :title="L('From research to the ATM Master Plan')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
 
     <section class="card sankey-card">
-      <div class="cols tiny muted"><span>Theme</span><span>Strategic Deployment Objective</span><span>Common Project 2 (proposal)</span></div>
+      <div class="cols tiny muted"><span>{{ L('Theme') }}</span><span>{{ L('Strategic Deployment Objective') }}</span><span>{{ L('Common Project 2 (proposal)') }}</span></div>
       <div ref="wrap" class="sankey-wrap">
-        <svg :width="W" :height="H" role="img" aria-label="Flow from research themes to SDOs to CP2">
+        <svg :width="W" :height="H" role="img" :aria-label="L('Flow from research themes to SDOs to CP2')">
           <g class="links">
             <path v-for="(l, i) in graph.links" :key="i" :d="linkPath(l)" :stroke="linkColor(l)" :stroke-width="Math.max(1.5, l.width)"
               class="link" :class="{ dim: selected && !linkSelected(l) }"
-              @mouseenter="(e) => showTooltip(e, `${l.source.label} → ${l.target.label}`, [`${l.projects.size} project${l.projects.size > 1 ? 's' : ''}`])"
+              @mouseenter="(e) => showTooltip(e, `${l.source.label} → ${l.target.label}`, [nProj(l.projects.size)])"
               @mousemove="moveTooltip" @mouseleave="hideTooltip" />
           </g>
           <g v-for="n in graph.nodes" :key="n.id" class="node" :class="{ active: selected === n.id }" @click="select(n.id)"
-            @mouseenter="(e) => showTooltip(e, n.full || n.label, [`${n.projects.size} project${n.projects.size > 1 ? 's' : ''}`], n.color)"
+            @mouseenter="(e) => showTooltip(e, n.full || n.label, [nProj(n.projects.size)], n.color)"
             @mousemove="moveTooltip" @mouseleave="hideTooltip">
             <rect :x="n.x0" :y="n.y0" :width="n.x1 - n.x0" :height="Math.max(2, n.y1 - n.y0)" rx="2" :fill="n.color" />
             <text :x="n.x0 < W / 2 ? n.x1 + 8 : n.x0 - 8" :y="(n.y0 + n.y1) / 2 + 4" :text-anchor="n.x0 < W / 2 ? 'start' : 'end'" class="nlabel">
@@ -26,8 +24,8 @@
       </div>
       <div v-if="selected" class="selected-list">
         <div class="sel-head"><strong>{{ nodeById[selected].full || nodeById[selected].label }}</strong>
-          <span class="muted small">{{ selectedProjects.length }} projects</span>
-          <button class="clear tiny" @click="selected = null">Clear</button></div>
+          <span class="muted small">{{ nProj(selectedProjects.length) }}</span>
+          <button class="clear tiny" @click="selected = null">{{ L('Clear') }}</button></div>
         <div class="chips-wrap">
           <RouterLink v-for="p in selectedProjects" :key="p.id" :to="`/project/${p.id}`" class="chip">
             <span class="dot" :style="{ background: themeColor(p.theme) }" />{{ p.acronym }}
@@ -36,29 +34,28 @@
       </div>
     </section>
 
-    <h2 class="section-title">The ten Strategic Deployment Objectives</h2>
-    <p class="muted small">Solid border = official link (LFV contributed to a SESAR solution listed for the deployment action).
-      Dashed = assessed link (our judgement, reasoning on the project page). New to SDOs and Common Projects? See the <RouterLink to="/guide">guide</RouterLink>.</p>
+    <h2 class="section-title">{{ L('The ten Strategic Deployment Objectives') }}</h2>
+    <p class="muted small"><span v-html="L(LEGEND)" /> <RouterLink to="/guide">{{ L('See the guide') }}</RouterLink>.</p>
     <section class="card sdo-list">
       <div v-for="s in sdos" :key="s.id" class="sdo">
         <div class="sdo-head">
           <span class="sdo-num">SDO {{ s.number }}</span>
           <h3>{{ t(s.name) }}</h3>
           <span v-for="f in cp2For(s.id)" :key="f.id" class="badge" :title="t(f.name)">CP2 {{ f.id }}</span>
-          <span class="sdo-count tiny muted">{{ sdoProjectCount(s) }} project{{ sdoProjectCount(s) === 1 ? '' : 's' }}</span>
+          <span class="sdo-count tiny muted">{{ nProj(sdoProjectCount(s)) }}</span>
         </div>
         <div v-for="a in s.actions.filter((a) => contributors[a.id])" :key="a.id" class="arow">
           <div class="atext small"><strong>{{ a.id }}</strong> {{ shorten(t(a.text)) }}</div>
           <div class="chips-wrap">
             <RouterLink v-for="c in contributors[a.id]" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="c.basis"
-              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? 'Official link' : 'Assessed link', c.p.titleText], themeColor(c.p.theme))"
+              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? L('Official link') : L('Assessed link'), c.p.titleText], themeColor(c.p.theme))"
               @mousemove="moveTooltip" @mouseleave="hideTooltip">
               <span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
             </RouterLink>
           </div>
         </div>
         <div v-if="s.actions.some((a) => !contributors[a.id])" class="anone tiny muted">
-          No LFV project yet:
+          {{ L('No LFV project yet:') }}
           <RouterLink v-for="a in s.actions.filter((a) => !contributors[a.id])" :key="a.id" :to="`/guide#da-${a.id.replace('.', '-')}`" class="aid" :title="t(a.text)">{{ a.id }}</RouterLink>
         </div>
       </div>
@@ -67,6 +64,10 @@
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
+const nProj = (n) => (n === 1 ? L('1 project') : L('{n} projects', { n }))
+const LEGEND = `Solid border = official link (LFV contributed to a SESAR solution listed for the deployment action). Dashed = assessed link (our judgement, reasoning on the project page). New to SDOs and Common Projects?`
+const INTRO = `How LFV's research themes flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be deployed by 2035) and on into the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040). Flow width = number of projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.`
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
@@ -118,7 +119,7 @@ const graph = computed(() => {
           link('s:' + s, 'c:' + fid, p.id, 1 / (nS * funcs.size))
         }
       } else {
-        add('c:none', 'Not (yet) in CP2', 'var(--border-strong)').projects.add(p.id)
+        add('c:none', L('Not (yet) in CP2'), 'var(--border-strong)').projects.add(p.id)
         link('s:' + s, 'c:none', p.id, 1 / nS)
       }
     }
@@ -161,10 +162,10 @@ const headStats = (() => {
   const cp2Subs = cp2Functionalities.flatMap((f) => f.sub)
   const cp2Hit = new Set(projects.flatMap((p) => p.derived.cp2.map((c) => c.id)))
   return [
-    { num: `${sdoSet.size}/${sdos.length}`, label: 'SDOs addressed' },
-    { num: projects.filter((p) => p.derived.sdos.length).length, label: 'projects linked to an SDO' },
-    { num: `${new Set(links.map((l) => l.action)).size}/${sdos.flatMap((s) => s.actions).length}`, label: 'SDO actions addressed' },
-    { num: `${cp2Hit.size}/${cp2Subs.length}`, label: 'CP2 sub-functionalities reached' },
+    { num: `${sdoSet.size}/${sdos.length}`, label: L('SDOs addressed') },
+    { num: projects.filter((p) => p.derived.sdos.length).length, label: L('projects linked to an SDO') },
+    { num: `${new Set(links.map((l) => l.action)).size}/${sdos.flatMap((s) => s.actions).length}`, label: L('SDO actions addressed') },
+    { num: `${cp2Hit.size}/${cp2Subs.length}`, label: L('CP2 sub-functionalities reached') },
   ]
 })()
 </script>

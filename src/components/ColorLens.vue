@@ -1,18 +1,19 @@
 <template>
   <div class="lens">
     <div class="lens-row">
-      <MultiSelect :model-value="lens.themes" label="Highlight theme" :options="themeOptions" @update:model-value="set" />
-      <button v-for="id in lens.themes" :key="id" class="chip active" title="Remove" @click="toggleLens(id)">
+      <MultiSelect :model-value="lens.themes" :label="L('Highlight theme')" :options="themeOptions" @update:model-value="set" />
+      <button v-for="id in lens.themes" :key="id" class="chip active" :title="L('Remove')" @click="toggleLens(id)">
         <span class="dot" :style="{ background: themeColor(id) }" />{{ shortName(id) }} ×
       </button>
-      <button v-if="lens.themes.length" class="clear tiny" @click="clearLens">Clear</button>
-      <span class="lbl tiny muted">Colour = theme</span>
+      <button v-if="lens.themes.length" class="clear tiny" @click="clearLens">{{ L('Clear') }}</button>
+      <span class="lbl tiny muted">{{ L('Colour = theme') }}</span>
       <div v-if="$slots.default" class="legend"><slot /></div>
     </div>
   </div>
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
 import MultiSelect from './MultiSelect.vue'
 import { lens, toggleLens, clearLens } from '../lib/lens.js'
 import { themes, themeById, themeColor, t } from '../lib/data.js'

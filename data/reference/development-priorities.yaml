@@ -6,57 +6,67 @@
   type: industrial-research
   name:
     en: Transformation to trajectory-based operations
+    sv: "Övergång till trajektoriebaserad drift"
   items:
   - id: IR-1-01
     text:
       en: Integrated air–ground trajectory management based on ATS-B2, including the extension for lower
         airspace and airport surface.
+      sv: "Integrerad luft–mark-trajektoriehantering baserad på ATS-B2, inklusive utvidgning till lägre luftrum och flygplatsens markområde."
     flagships:
     - connected-automated-atm
     - air-ground-integration
   - id: IR-1-02
     text:
       en: Development of FF-ICE, including FF-ICE pre-departure enhancement and FF-ICE/R2.
+      sv: "Utveckling av FF-ICE, inklusive förbättringar före avgång och FF-ICE/R2."
     flagships:
     - connected-automated-atm
   - id: IR-1-03
     text:
       en: Advanced network trajectory synchronisation in the execution phase.
+      sv: "Avancerad synkronisering av trajektorier i nätverket under genomförandefasen."
     flagships:
     - connected-automated-atm
   - id: IR-1-04
     text:
       en: Connected and integrated flight management system (FMS), electronic flight bag (EFB) and flight
         operations centre (FOC) functionalities for trajectory optimisation.
+      sv: "Uppkopplade och integrerade funktioner i färdledningssystem (FMS), elektronisk färdväska (EFB) och flygoperativ central (FOC) för optimering av trajektorier."
     flagships:
     - air-ground-integration
   - id: IR-1-05
     text:
       en: Dynamic route availability document (RAD) towards a RAD by exception environment.
+      sv: "Dynamiskt RAD (route availability document) mot en miljö där RAD bara används som undantag."
     flagships:
     - connected-automated-atm
 - id: IR-2
   type: industrial-research
   name:
     en: Transition towards high performance of air–ground connectivity (multilink)
+    sv: "Övergång till högpresterande luft–mark-uppkoppling (multilänk)"
   items:
   - id: IR-2-01
     text:
       en: Complete development of successor of VHF data link mode 2 (VDL-M2) (L-band digital aeronautical
         communications system (LDACS), hyper-connected ATM, satellite communications (SatCom) class A),
         covering civil–military dual utilisation.
+      sv: "Färdigutveckla efterföljaren till VHF-datalänk mode 2 (VDL-M2) (LDACS, hyperuppkopplad ATM, satellitkommunikation klass A), inklusive civil–militär dubbelanvändning."
     flagships:
     - connected-automated-atm
     - civil-military
   - id: IR-2-02
     text:
       en: Aircraft as a sensor, including transmission of humidity information to ground.
+      sv: "Luftfartyget som sensor, inklusive överföring av luftfuktighetsdata till marken."
     flagships:
     - air-ground-integration
 - id: IR-3
   type: industrial-research
   name:
     en: Future en-route and TMA ground platforms
+    sv: "Framtida markplattformar för underväg och TMA"
   items:
   - id: IR-3-01
     text:
@@ -65,6 +75,7 @@
         and surveillance (CNS)/Meteo (MET) as a service and traffic synchronisation, accommodating the
         specific needs of the military, innovative air mobility (IAM), higher airspace operations (HAO)
         and U-space, etc.
+      sv: "Nästa generations ATC-plattform som fullt ut drar nytta av luftfartygens förmågor. Det omfattar stöd för en leveransmodell med datadelning, resilient integrerad kommunikation, navigering och övervakning (CNS)/meteorologi (MET) som tjänst och trafiksynkronisering, med hänsyn till militärens särskilda behov, innovativ luftmobilitet (IAM), operationer i högre luftrum (HAO), U-space m.m."
     flagships:
     - connected-automated-atm
     - virtualisation-cyber
@@ -72,28 +83,33 @@
   - id: IR-3-02
     text:
       en: Artificial intelligence (AI) capabilities enabling the next generation platforms.
+      sv: "AI-förmågor som möjliggör nästa generations plattformar."
     flagships:
     - ai
   - id: IR-3-03
     text:
       en: Cyber-resilience and cyber-security capabilities enabling the next generation platforms.
+      sv: "Cyberresiliens och cybersäkerhet som möjliggör nästa generations plattformar."
     flagships:
     - virtualisation-cyber
     - civil-military
   - id: IR-3-04
     text:
       en: Separation management for high levels of automation.
+      sv: "Separationshantering vid höga automationsnivåer."
     flagships:
     - connected-automated-atm
   - id: IR-3-05
     text:
       en: Demand–capacity balancing (DCB) and airspace configuration concepts for high levels of automation.
+      sv: "Koncept för balansering av efterfrågan och kapacitet (DCB) och luftrumskonfiguration vid höga automationsnivåer."
     flagships:
     - capacity-dynamic-airspace
     - civil-military
   - id: IR-3-06
     text:
       en: Future human–machine teaming.
+      sv: "Framtidens samarbete mellan människa och maskin."
     flagships:
     - connected-automated-atm
     - capacity-dynamic-airspace
@@ -106,23 +122,27 @@
         and departure routes considering noise and local air quality, green ATC capacity concept, flexible
         eco-friendly clearances, wake energy retrieval (WER), integration of sustainable aviation fuel
         (SAF) and zero-emissions aircraft and environmental performance dashboards.
+      sv: "Markbaserade förmågor för att minska ATM:s miljöpåverkan. Det omfattar klimatoptimerade trajektorier som tar hänsyn till effekter utöver CO2 (t.ex. kondensationsstrimmor), miljöoptimerade stignings- och sjunkprofiler, avancerade gröna RNP-inflygningar, dynamisk tilldelning av ankomst- och avgångsvägar med hänsyn till buller och lokal luftkvalitet, koncept för grön ATC-kapacitet, flexibla miljövänliga klareringar, återvinning av vakenergi (WER), integrering av hållbart flygbränsle (SAF) och nollutsläppsluftfartyg samt översikter över miljöprestanda."
     flagships:
     - connected-automated-atm
     - green-deal
   - id: IR-3-08
     text:
       en: Geometric altimetry.
+      sv: "Geometrisk höjdmätning."
     flagships:
     - connected-automated-atm
   - id: IR-3-09
     text:
       en: CNS capabilities to increase ATM system robustness (e.g. satellite-based multilateration (MLAT)).
+      sv: "CNS-förmågor som gör ATM-systemet robustare (t.ex. satellitbaserad multilateration, MLAT)."
     flagships:
     - connected-automated-atm
 - id: IR-4
   type: industrial-research
   name:
     en: Future airport platform
+    sv: "Framtidens flygplatsplattform"
   items:
   - id: IR-4-01
     text:
@@ -130,17 +150,20 @@
         includes supporting the data-sharing service delivery model, interconnected with other airports
         and their third parties (e.g. ground handlers), ANSPs, NM and CNS/MET as a service. facilitating
         the accommodation of IAM, the interface with U-space, as well as specific needs from the military.
+      sv: "Nästa generations flygplatsplattform som fullt ut drar nytta av luftfartygens förmågor. Det omfattar stöd för leveransmodellen med datadelning, sammankopplad med andra flygplatser och deras tredje parter (t.ex. marktjänstbolag), flygtrafiktjänstleverantörer, nätverksförvaltaren och CNS/MET som tjänst, så att IAM, gränssnittet mot U-space och militärens särskilda behov kan hanteras."
     flagships:
     - connected-automated-atm
     - virtualisation-cyber
   - id: IR-4-02
     text:
       en: AI capabilities enabling the next generation of airport platforms.
+      sv: "AI-förmågor som möjliggör nästa generations flygplatsplattformar."
     flagships:
     - ai
   - id: IR-4-03
     text:
       en: Cyber-resilience and cybersecurity capabilities enabling the next generation of airport platforms.
+      sv: "Cyberresiliens och cybersäkerhet som möjliggör nästa generations flygplatsplattformar."
     flagships:
     - virtualisation-cyber
     - civil-military
@@ -148,12 +171,14 @@
     text:
       en: Airport solutions for reducing environmental impact of operations. This includes green-taxiing
         related concepts and environmental performance dashboards.
+      sv: "Flygplatslösningar som minskar verksamhetens miljöpåverkan, bland annat koncept för grön taxning och översikter över miljöprestanda."
     flagships:
     - connected-automated-atm
     - green-deal
   - id: IR-4-05
     text:
       en: Future human–machine teaming.
+      sv: "Framtidens samarbete mellan människa och maskin."
     flagships:
     - connected-automated-atm
     - capacity-dynamic-airspace
@@ -161,28 +186,33 @@
   - id: IR-4-06
     text:
       en: Optimisation of runway throughput.
+      sv: "Optimering av banans kapacitet."
     flagships:
     - connected-automated-atm
   - id: IR-4-07
     text:
       en: Smart airports, airports as multimodal nodes and the passenger experience.
+      sv: "Smarta flygplatser, flygplatser som multimodala noder och passagerarupplevelsen."
     flagships:
     - multimodality-passenger
 - id: IR-5
   type: industrial-research
   name:
     en: Autonomy and digital assistants for the flight deck
+    sv: "Autonomi och digitala assistenter för cockpit"
   items:
   - id: IR-5-01
     text:
       en: Single-pilot operations (SiPO). This includes new sensors and aircraft architectures for the
         evolution towards SiPO/highly automated operations.
+      sv: "Enpilotsoperationer (SiPO), inklusive nya sensorer och luftfartygsarkitekturer för utvecklingen mot SiPO/högt automatiserad drift."
     flagships:
     - air-ground-integration
   - id: IR-5-02
     text:
       en: Increased automation assistance for the pilot for ATM tasks. This includes improved flight-deck
         human–machine interface (HMI) and procedures for CPDLC and voice less technology.
+      sv: "Mer automationsstöd för piloten i ATM-uppgifter, bland annat förbättrade gränssnitt (HMI) och procedurer i cockpit för CPDLC och röstlös teknik."
     flagships:
     - air-ground-integration
     - ai
@@ -193,12 +223,14 @@
         and timing (A-PNT), electronic conspicuity, sense and avoid, etc.), to facilitate the integration
         of advanced airborne automation and future ATC platforms, as well as accommodating IAM and interfacing
         with U-space.
+      sv: "Högt automatiserad ATM för alla luftrumsanvändare. Det omfattar prestandabaserade CNS-möjliggörare (säker navigering i en robust ATM/CNS-miljö under alla flygfaser, alternativ positionering, navigering och tid (A-PNT), elektronisk synlighet, upptäck och undvik m.m.) som underlättar integreringen av avancerad luftburen automation och framtida ATC-plattformar, samt hantering av IAM och gränssnittet mot U-space."
     flagships:
     - air-ground-integration
   - id: IR-5-04
     text:
       en: Airborne capabilities for reducing ATM’s environmental footprint. This includes wake energy
         retrieval (WER), energy-based operations andenvironment-driven trajectory optimisation.
+      sv: "Luftburna förmågor för att minska ATM:s miljöpåverkan, bland annat återvinning av vakenergi (WER), energibaserade operationer och miljödriven optimering av trajektorier."
     flagships:
     - air-ground-integration
     - green-deal
@@ -206,11 +238,13 @@
   type: industrial-research
   name:
     en: U3 U-space advanced services, IAM and vertiports
+    sv: "Avancerade U-space-tjänster (U3), IAM och vertiportar"
   items:
   - id: IR-6-01
     text:
       en: U3 U-space advanced services addressing aspects such as common altitude reference, collaborative
         interface with ATC, tactical conflict detection and resolution and fairness in strategic deconfliction.
+      sv: "Avancerade U3-tjänster i U-space, bland annat gemensam höjdreferens, samverkansgränssnitt mot ATC, taktisk konfliktdetektering och konfliktlösning samt rättvisa i strategisk konfliktlösning."
     flagships:
     - u-space-uam
   - id: IR-6-02
@@ -218,12 +252,14 @@
       en: CNS capabilities for U-space, which includes detect and avoid, collision avoidance for UAS,
         and the use of mobile networks by U-space (including performance-based communication and surveillance
         services using mobile network infrastructure).
+      sv: "CNS-förmågor för U-space, bland annat upptäck och undvik, kollisionsundvikande för UAS och U-spaces användning av mobilnät (inklusive prestandabaserade kommunikations- och övervakningstjänster i mobilnätens infrastruktur)."
     flagships:
     - u-space-uam
   - id: IR-6-03
     text:
       en: Extending the U-space ecosystem. This includes the use of U-space services by commercial aircraft,
         general aviation, crewed VCA and the use of U-space services outside U-space airspace.
+      sv: "Utvidgning av U-space-ekosystemet, bland annat kommersiella luftfartygs, allmänflygets och bemannade VCA:s användning av U-space-tjänster samt användning av U-space-tjänster utanför U-space-luftrum."
     flagships:
     - u-space-uam
   - id: IR-6-04
@@ -232,12 +268,14 @@
         areas and vertiports. This includes IAM operational procedures enabling access to all types of
         airspace and vertiports (both VMC and IMC) and IAM automation, including simplified vehicle operations,
         automatic take-off and landing (TOL), resilient navigation and energy management.
+      sv: "Möjliggöra IAM/VCA-operationer (bemannade och obemannade), även i komplexa miljöer, tätbefolkade områden och vid vertiportar. Det omfattar operativa procedurer för IAM som ger tillträde till alla typer av luftrum och vertiportar (både VMC och IMC) och automation för IAM, bland annat förenklad manövrering, automatisk start och landning (TOL), resilient navigering och energihantering."
     flagships:
     - u-space-uam
 - id: AR-1
   type: applied-research
   name:
     en: Research to help shape the future regulatory framework for a Digital European Sky
+    sv: "Forskning som formar det framtida regelverket för en digital europeisk himmel"
   flagships:
   - connected-automated-atm
   - ai
@@ -245,12 +283,14 @@
   type: applied-research
   name:
     en: Definition of advanced U4 U-space services
+    sv: "Definition av avancerade U-space-tjänster (U4)"
   flagships:
   - u-space-uam
 - id: AR-3
   type: applied-research
   name:
     en: Integration of the next generation aircraft for zero-/low-emission aviation
+    sv: "Integrering av nästa generations luftfartyg för noll- och lågutsläppsflyg"
   flagships:
   - air-ground-integration
   - green-deal
@@ -258,17 +298,20 @@
   type: fundamental-research
   name:
     en: ATM impact on climate change
+    sv: "ATM:s påverkan på klimatförändringarna"
   flagships:
   - green-deal
 - id: FR-2
   type: fundamental-research
   name:
     en: Digital flight rules
+    sv: "Digitala flygregler"
   flagships:
   - connected-automated-atm
 - id: FR-3
   type: fundamental-research
   name:
     en: Investigate quantum sensing and computing applied to ATM
+    sv: "Undersöka kvantsensorer och kvantdatorer tillämpade på ATM"
   flagships:
   - connected-automated-atm

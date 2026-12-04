@@ -1,47 +1,46 @@
 <template>
   <div class="page">
-    <PageHead title="Partners" :stats="headStats">The organisations LFV has worked with most often across its {{ projects.length }} projects (from the CORDIS participant lists,
-        plus the partners named for Trafikverket-funded projects). Click a partner to see the shared projects.</PageHead>
+    <PageHead :title="L('Partners')" :stats="headStats"><span v-html="L(INTRO, { v0: projects.length })" /></PageHead>
 
     <div class="toolbar">
-      <input v-model="q" class="input search" type="search" placeholder="Find a partner…" aria-label="Find a partner" />
-      <select v-model="country" class="input" aria-label="Filter by country">
-        <option value="">All countries</option>
+      <input v-model="q" class="input search" type="search" :placeholder="L('Find a partner…')" :aria-label="L('Find a partner')" />
+      <select v-model="country" class="input" :aria-label="L('Filter by country')">
+        <option value="">{{ L('All countries') }}</option>
         <option v-for="c in countries" :key="c.code" :value="c.code">{{ c.code }} ({{ c.count }})</option>
       </select>
-      <div class="seg" role="group" aria-label="View">
-        <button :class="{ active: view === 'chart' }" @click="view = 'chart'">Chart</button>
-        <button :class="{ active: view === 'table' }" @click="view = 'table'">Table</button>
+      <div class="seg" role="group" :aria-label="L('View')">
+        <button :class="{ active: view === 'chart' }" @click="view = 'chart'">{{ L('Chart') }}</button>
+        <button :class="{ active: view === 'table' }" @click="view = 'table'">{{ L('Table') }}</button>
       </div>
     </div>
 
     <div class="layout">
       <section class="card pad">
-        <div class="small muted head-line">Shared projects with LFV · {{ shown.length }} of {{ filtered.length }} partners</div>
+        <div class="small muted head-line">{{ L('Shared projects with LFV · {n} of {total} partners', { n: shown.length, total: filtered.length }) }}</div>
         <div v-if="view === 'chart'" class="bars">
           <button v-for="o in shown" :key="o.key" class="bar-row" :class="{ active: sel === o.key }" @click="sel = sel === o.key ? null : o.key"
-            @mouseenter="(e) => showTooltip(e, o.fullName, [`${o.projects.length} shared projects`, o.country])" @mousemove="moveTooltip" @mouseleave="hideTooltip">
+            @mouseenter="(e) => showTooltip(e, o.fullName, [L('{n} shared projects', { n: o.projects.length }), o.country])" @mousemove="moveTooltip" @mouseleave="hideTooltip">
             <span class="bname">{{ o.name }} <span class="tiny muted">{{ o.country }}</span></span>
             <span class="btrack"><span class="bfill" :style="{ width: (o.projects.length / max) * 100 + '%' }" /></span>
             <span class="bval">{{ o.projects.length }}</span>
           </button>
         </div>
         <table v-else class="tbl small">
-          <thead><tr><th>Organisation</th><th>Country</th><th class="num">Shared projects</th></tr></thead>
+          <thead><tr><th>{{ L('Organisation') }}</th><th>{{ L('Country') }}</th><th class="num">{{ L('Shared projects') }}</th></tr></thead>
           <tbody>
             <tr v-for="o in shown" :key="o.key" :class="{ active: sel === o.key }" @click="sel = o.key">
               <td>{{ o.fullName }}</td><td>{{ o.country }}</td><td class="num">{{ o.projects.length }}</td>
             </tr>
           </tbody>
         </table>
-        <button v-if="filtered.length > limit" class="more small" @click="limit += 40">Show more</button>
+        <button v-if="filtered.length > limit" class="more small" @click="limit += 40">{{ L('Show more') }}</button>
       </section>
 
       <aside class="card pad side">
         <template v-if="selOrg">
           <h2>{{ selOrg.name }}</h2>
           <div class="small muted">{{ selOrg.fullName }} · {{ selOrg.country }}</div>
-          <div class="small stat">{{ selOrg.projects.length }} projects together with LFV</div>
+          <div class="small stat">{{ L('{n} projects together with LFV', { n: selOrg.projects.length }) }}</div>
           <div class="plist">
             <RouterLink v-for="p in selProjects" :key="p.id" :to="`/project/${p.id}`" class="pitem">
               <span class="dot" :style="{ background: themeColor(p.theme) }" />
@@ -51,8 +50,8 @@
           </div>
         </template>
         <template v-else>
-          <h2>Countries</h2>
-          <div class="small muted">Partner organisations per country</div>
+          <h2>{{ L('Countries') }}</h2>
+          <div class="small muted">{{ L('Partner organisations per country') }}</div>
           <div class="ctry">
             <div v-for="c in countries.slice(0, 16)" :key="c.code" class="crow">
               <span class="ccode">{{ c.code }}</span>
@@ -67,6 +66,8 @@
 </template>
 
 <script setup>
+import { L } from '../lib/i18n.js'
+const INTRO = `The organisations LFV has worked with most often across its {v0} projects (from the CORDIS participant lists, plus the partners named for Trafikverket-funded projects). Click a partner to see the shared projects.`
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onBeforeUnmount } from 'vue'
 import { projects, projectById, partnerIndex, themeColor } from '../lib/data.js'
@@ -100,10 +101,10 @@ onBeforeUnmount(hideTooltip)
 const headStats = (() => {
   const top = partnerIndex[0]
   return [
-    { num: partnerIndex.length, label: 'partner organisations' },
-    { num: countries.length, label: 'countries' },
-    { num: partnerIndex.filter((o) => o.projects.length >= 5).length, label: 'partners in 5+ projects' },
-    { num: top.projects.length, label: `projects with ${top.name}`, title: 'Most frequent partner' },
+    { num: partnerIndex.length, label: L('partner organisations') },
+    { num: countries.length, label: L('countries') },
+    { num: partnerIndex.filter((o) => o.projects.length >= 5).length, label: L('partners in 5+ projects') },
+    { num: top.projects.length, label: L('projects with {name}', { name: top.name }), title: L('Most frequent partner') },
   ]
 })()
 </script>
