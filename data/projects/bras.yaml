@@ -1,0 +1,112 @@
+# Trafikverket-funded (FUD-info project 4328). Facts from the project page and the final report (2022, Swedish).
+
+id: bras
+acronym: BRAS
+title:
+  en: BRAS – Basic Remote AFIS
+status: completed
+theme: remote-virtual
+period:
+  start: '2019-01-15'
+  end: '2022-09-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/35205
+  fudinfo_id: '4328'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: saab, role: partner }
+- { org: hemavan-airport, role: partner }
+description:
+  short:
+    en: New, cost-effective concept for remote aerodrome flight information service (AFIS) at small regional airports –
+      cheaper camera solution, data transfer and a standard installation – validated with Hemavan Tärnaby as test site.
+  long:
+    en: |
+      Small regional airports matter for regional infrastructure and preparedness but are very expensive to run for a few
+      movements a day, and municipalities and the state have to subsidise them. BRAS aimed to develop technical systems and
+      operating methods for more flexible and cost-effective air traffic services there, with the camera tower, data
+      transfer between airport and centre, and a standard installation for several airports as the main areas.
+
+      The project took off from LFV's and Saab's earlier SESAR work on remote AFIS (project LSD.02.05), whose results could
+      be implemented at lower cost than remote ATC but where installation, operation and maintenance were still too
+      expensive. Hemavan Tärnaby airport, in a mountain area with challenging weather and terrain, was the test site, with
+      Storuman Municipality as airport owner.
+summary:
+  short:
+    en: BRAS developed and operationally validated a camera solution for remote AFIS that would mean significant savings
+      over today's remote tower technology, and validated concepts for centralising AFIS for several airports – which
+      needs at least three connected airports to be economically competitive.
+  long:
+    en: |
+      Activities, analyses, simulations and validations covered single (one operator, one airport) and multiple (one
+      operator, several airports, up to six sequentially) operation. The project found no regulatory obstacles to the
+      concept and showed that operational needs can be met. Initial cost–benefit calculations indicate that centralised
+      AFIS needs at least three connected airports to compete with airports running AFIS themselves, so an initiative from
+      public or industrial actors is probably needed. The concept could also be used locally, for example when a tower
+      building reaches the end of its life.
+lfv_role:
+  en: LFV led the project, developed and validated the operational concepts with AFIS operators, and made the cost–benefit
+    calculations; Saab/SDATS contributed the remote tower technology.
+conclusions:
+  overall:
+    en: Remote AFIS can be made much cheaper with a basic camera solution; centralising it pays off only with several
+      airports connected.
+  worked:
+  - point:
+      en: A cheaper camera solution was operationally validated.
+    why:
+      en: The concept was designed for the minimum AFIS needs rather than full remote ATC.
+  - point:
+      en: No regulatory obstacles were found.
+    why:
+      en: The concept was analysed against current AFIS requirements from the start.
+  did_not_work:
+  - point:
+      en: Centralisation is not yet ready for implementation.
+    why:
+      en: Multiple sequential operation needs more validation on an implementation-near system, including non-nominal
+        events, and at least three airports to be economic.
+  recommendations:
+  - en: Test real hardware and run shadow operations in a real environment.
+  - en: Study centralised and multiple sequential AFIS further before implementation.
+trl:
+  start: 4
+  end: 5
+  note:
+    en: Concept validated in simulator environment; next step real hardware and shadow mode (assessed).
+flagships:
+- virtualisation-cyber
+- capacity-dynamic-airspace
+sesar_solutions: []
+sdo_assessed:
+- action: '6.2'
+  rationale:
+    en: BRAS studied one operator serving several small aerodromes from a centre, sequentially or simultaneously – the
+      multiple remote tower operation of SDO 6.2, applied to AFIS.
+cp1: []
+development_priorities: []
+builds_on:
+- external: SESAR 1 LSD.02.05 – remote AFIS (LFV and Saab)
+  how:
+    en: Continued the remote AFIS solution validated in SESAR 1, aiming to cut installation, operation and maintenance
+      costs.
+related:
+- project: pj05-remote-tower
+  note:
+    en: PJ05 took remote tower to multiple-airport and centre settings in SESAR 2020; BRAS applies the same idea to AFIS
+      at Swedish regional airports.
+- project: remote-baggage-screening
+  note:
+    en: Another remote airport function tested at Hemavan Tärnaby; the report sees synergies between them.
+documents:
+- title: Slutrapport BRAS (Basic Remote AFIS) (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_006301_006400/Publikation_006331/Slutrapport%20BRAS%20(Basic%20Remote%20AFIS).pdf
+  date: 2022-06-05
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4328
+- Slutrapport BRAS (LFV, 2022)
+last_verified: '2026-12-04'

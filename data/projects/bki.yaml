@@ -1,0 +1,102 @@
+# Trafikverket-funded (FUD-info project 4367). Facts from the project page and the final report (2021, Swedish).
+
+id: bki
+acronym: BKI
+title:
+  en: Decision support for curved approaches (BKI), within the IRIS programme
+status: completed
+theme: trajectories
+period:
+  start: '2019-05-27'
+  end: '2022-01-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/63611
+  fudinfo_id: '4367'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: geistt, role: partner }
+description:
+  short:
+    en: Decision-support concepts that help Stockholm-Arlanda approach controllers assign curved RNP AR approaches more
+      often – also in high traffic – for environmental and efficiency gains, without losing landing rate or safety.
+  long:
+    en: |
+      Curved RNP AR approaches to Arlanda shorten flight tracks and save fuel and emissions, but controllers find them hard
+      to fit into the arrival flow, especially under high load. BKI, part of the IRIS programme, developed and tested
+      decision-support concepts so that controllers can significantly increase the share of curved approaches while
+      keeping safety and landing rate. The concepts were implemented in GEISTT's SkyLARC simulator environment.
+summary:
+  short:
+    en: BKI developed a decision-support concept with several sub-concepts – including what-if analysis, a timeline
+      presentation and collaboration tools – evaluated with operational controllers in simulation. Controllers were
+      generally very positive.
+  long:
+    en: |
+      The report recommends taking the functions to the next stage of system development, with more validating user
+      tests, especially of the collaboration aspects. Several sub-concepts are useful regardless of RNP AR – SESAR is
+      developing several new approach types and the need for this kind of decision support is expected to grow – and
+      should be considered in the requirements for the system that will replace TopSky. Results should be presented to
+      COOPANS, and the algorithms from Advanced Autoplanner might serve as a basis for machine-generated proposals.
+lfv_role:
+  en: LFV led the project with GEISTT, provided Arlanda approach controllers for the user tests and set the operational
+    requirements.
+conclusions:
+  overall:
+    en: Decision support can help controllers use curved approaches more often; the concepts are promising and partly
+      relevant beyond RNP AR.
+  worked:
+  - point:
+      en: Controllers were very positive to the concept.
+    why:
+      en: The sub-concepts addressed concrete difficulties in fitting curved approaches into the arrival flow.
+  did_not_work:
+  - point:
+      en: Not yet operational.
+    why:
+      en: Further validation, especially of collaboration aspects, and integration in a future ATM system are needed.
+  recommendations:
+  - en: Bring the concepts into the requirements for the next ATM system (replacing TopSky) and present them to COOPANS.
+  - en: Continue other IRIS measures – procedures, airspace, training and working methods.
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Concepts evaluated with operational controllers in simulation (assessed).
+flagships:
+- green-deal
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '2.5'
+  rationale:
+    en: Decision support for assigning curved RNP AR approaches in the Arlanda TMA serves the optimised descent and
+      advanced approach procedures of SDO 2.5.
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: pj02-w2-aart
+  note:
+    en: In the same years LFV validated advanced curved approaches at Arlanda in PJ02-W2-04 (real-time simulation, with
+      spacing support tools for mixing curved and straight-in approaches). BKI is the national counterpart, focused on
+      the controller's decision to assign a curved approach.
+- project: advanced-autoplanner
+  note:
+    en: The BKI report suggests AAP's algorithms could generate the machine proposals in its concept.
+documents:
+- title: Beslutsstöd Kurvad Inflygning – slutrapport BKI-projektet inom IRIS-programmet (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_006101_006200/Publikation_006108/Beslutsst%c3%b6d%20Kurvad%20Inflygning-%20slutrapport.pdf
+  date: 2021-11-30
+  language: sv
+review:
+  status: needs-review
+  questions:
+  - en: Did BKI and PJ02-W2-04 share people or results? If so, one could be listed as building on the other.
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4367
+- Beslutsstöd Kurvad Inflygning – slutrapport (LFV, 2021)
+- LFV SESAR2020 – Wave 2 final report (LFV, 2024), section 2.2
+last_verified: '2026-12-04'

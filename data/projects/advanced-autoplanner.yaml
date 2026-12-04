@@ -1,0 +1,111 @@
+# Trafikverket-funded (FUD-info project 4560). Facts from the project page and the final report (2021).
+
+id: advanced-autoplanner
+acronym: AAP
+title:
+  en: Advanced Auto Planner – an AI assistant to air traffic controllers
+status: completed
+theme: automation
+period:
+  start: '2020-04-01'
+  end: '2021-01-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/120148
+  fudinfo_id: '4560'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: ibm, role: partner }
+description:
+  short:
+    en: Proof of concept of an AI model that autonomously handles one en-route sector in Swedish airspace – detecting
+      conflicts and issuing heading, altitude and speed clearances in a simulator.
+  long:
+    en: |
+      Advanced Auto Planner (AAP) asked whether artificial intelligence can help provide air traffic control. LFV and
+      IBM built a minimum viable product that, in 4D (3D plus time), identifies each aircraft when it enters a Swedish
+      en-route sector and guides it safely to its exit point according to its flight plan – resolving conflicts
+      without creating new ones, without overloading the radio frequency and with as few track miles as possible.
+
+      The work followed a design-thinking method. The model ran against LFV's NARSIM air traffic control simulator.
+summary:
+  short:
+    en: The AI model resolved most conflicts safely and gave explainable clearances without overloading the frequency,
+      but some separation losses occurred. The project recommended a time dimension, machine learning for ranking
+      clearances, and a controller interface – which became Advanced Autoplanner 2.
+  long:
+    en: |
+      The model predicts future conflicts and searches a lattice of possible actions (altitude, heading, speed) under
+      early constraints, so that it can explain both why it gives an instruction and why it does not give another
+      (counterfactual explanation). It first finds safe actions and then ranks them; in AAP the ranking was a simple
+      expert-defined weighting.
+
+      In simulation the model handled the sector autonomously, without overloading the frequency or adding many track
+      miles. The majority of conflicts were solved safely, but some separation losses were seen. The analysis traced them
+      to a fixed climb rate in the trajectory prediction and to congestion and delay when the model searched for
+      instructions or sent them to the simulator.
+lfv_role:
+  en: LFV ran the project and provided the en-route sector, operational expertise and the NARSIM simulator; IBM
+    supplied the AI model and the data-streaming platform.
+conclusions:
+  overall:
+    en: AI can, in principle, plan clearances for an en-route sector and explain them, but trajectory prediction and
+      real-time performance had to improve before controllers could use it.
+  worked:
+  - point:
+      en: The model controlled a sector autonomously, without overloading the radio frequency or adding a large number
+        of track miles.
+    why:
+      en: Actions were limited to configurable steps of heading, altitude and speed and ranked by a cost of change.
+  - point:
+      en: Clearances could be explained, including why an alternative was not chosen.
+    why:
+      en: The solver explored an explicit lattice of actions instead of a black-box model.
+  did_not_work:
+  - point:
+      en: Some losses of separation occurred in the simulation runs.
+    why:
+      en: A fixed rate of climb was used in trajectory prediction, and congestion delayed the search for and sending
+        of instructions.
+  - point:
+      en: The model only proposed clearances to execute immediately.
+    why:
+      en: It had no time dimension, so it could not plan actions ahead.
+  recommendations:
+  - en: Add a time dimension so the model can plan clearances for later execution.
+  - en: Use machine learning to rank safe actions, and add wind and restricted areas.
+  - en: Develop a controller interface and run human-in-the-loop simulations.
+trl:
+  start: 2
+  end: 3
+  note:
+    en: Proof of concept in a simulator (the follow-on project describes its starting point as TRL 3).
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: mahalo
+  note:
+    en: Both studied AI conflict resolution for en-route controllers with LFV's simulator at Malmö – AAP as a national
+      proof of concept (2020), MAHALO as SESAR exploratory research on trust and acceptance (Swedish simulations 2022).
+documents:
+- title: Advanced Autoplanner – final report
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_004501_004600/Publikation_004600/Advanced_Autoplanner_Slutrapport.pdf
+  date: 2021-03-24
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: Is the related link to MAHALO right, or did the two projects share more (people, code, scenarios)?
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4560
+- Advanced Autoplanner – final report (LFV, 2021)
+- https://www.lfv.se/en/about-us/innovation/ai-enhanced-air-traffic-control
+last_verified: '2026-12-04'

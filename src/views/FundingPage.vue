@@ -8,7 +8,7 @@
     </header>
 
     <section class="tiles">
-      <div class="tile card"><div class="tile-num">{{ money(totalProject) }}</div><div class="tile-lbl">EU funding for all {{ projects.length }} projects</div></div>
+      <div class="tile card"><div class="tile-num">{{ money(totalProject) }}</div><div class="tile-lbl">EU funding for all {{ euProjects.length }} EU projects</div></div>
       <div class="tile card"><div class="tile-num">{{ money(stats.lfvEc) }}</div><div class="tile-lbl">of which to LFV ({{ pct(stats.lfvEc / totalProject) }})</div></div>
       <div class="tile card"><div class="tile-num">{{ pct(median) }}</div><div class="tile-lbl">median LFV share per project</div></div>
       <div class="tile card"><div class="tile-num">{{ top.acronym }}</div><div class="tile-lbl">largest LFV share ({{ pct(top.lfvShare) }})</div></div>
@@ -60,7 +60,7 @@
             <tr v-for="p in rows" :key="p.id" @click="$router.push(`/project/${p.id}`)">
               <td><span class="dot" :style="{ background: markColor(p) }" /> <strong>{{ p.acronym }}</strong></td>
               <td>{{ years(p) }}</td>
-              <td>{{ programmeGroupById[p.group].short }}</td>
+              <td>{{ programmeGroupById[p.group].short }}<span v-if="p.trv" class="tiny muted" title="Also co-funded by Trafikverket"> + TRV</span></td>
               <td class="num">{{ money(p.totalCost) }}</td>
               <td class="num">{{ money(p.ecMax) }}</td>
               <td class="num">{{ p.lfvEc ? money(p.lfvEc) : '–' }}</td>
@@ -73,7 +73,9 @@
         </table>
       </div>
       <p class="tiny muted">Total cost includes the partners' own co-funding and is not yet published for the newest SESAR 3 projects.
-        "–" for LFV means CORDIS reports no EU contribution to LFV (seven Wave 1 projects).</p>
+        "–" for LFV means CORDIS reports no EU contribution to LFV (seven Wave 1 projects).
+        {{ cofunded.length }} of the EU projects were also co-funded nationally by Trafikverket (marked TRV).
+        The {{ trvOnly.length }} projects funded only by Trafikverket are not listed here – see their project pages.</p>
     </section>
   </div>
 </template>
@@ -88,9 +90,13 @@ import { money, pct, years, period } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 // biggest circles first so smaller ones are drawn on top
-const plotted = projects.filter((p) => p.lfvShare).sort((a, b) => b.ecMax - a.ecMax)
-const missing = projects.filter((p) => !p.lfvEc)
-const totalProject = projects.reduce((s, p) => s + (p.ecMax || 0), 0)
+// EU-funded projects only: Trafikverket-funded projects have national funding in SEK and no EU figures
+const euProjects = projects.filter((p) => p.group !== 'trv')
+const trvOnly = projects.filter((p) => p.group === 'trv')
+const cofunded = euProjects.filter((p) => p.trv)
+const plotted = euProjects.filter((p) => p.lfvShare).sort((a, b) => b.ecMax - a.ecMax)
+const missing = euProjects.filter((p) => !p.lfvEc)
+const totalProject = euProjects.reduce((s, p) => s + (p.ecMax || 0), 0)
 const shares = plotted.map((p) => p.lfvShare).sort((a, b) => a - b)
 const median = shares[Math.floor(shares.length / 2)]
 const top = plotted.reduce((a, b) => (b.lfvShare > a.lfvShare ? b : a))
@@ -153,7 +159,7 @@ const cols = [
 const sortKey = ref('lfvShare')
 const sortDir = ref(-1)
 const setSort = (k) => { if (sortKey.value === k) sortDir.value *= -1; else { sortKey.value = k; sortDir.value = k === 'acronym' ? 1 : -1 } }
-const rows = computed(() => [...projects].sort((a, b) => {
+const rows = computed(() => [...euProjects].sort((a, b) => {
   const va = a[sortKey.value] ?? -1, vb = b[sortKey.value] ?? -1
   return (typeof va === 'string' ? va.localeCompare(vb) : va - vb) * sortDir.value
 }))

@@ -13,6 +13,11 @@ funding:
 - funder: sesar-ju
   programme: Horizon Europe
   grant_id: '101075332'
+- funder: trafikverket
+  programme: HAIKU (national co-funding)
+  fudinfo_id: '5141'
+  note:
+    en: 'Trafikverket co-funds LFV''s and Linköping University''s work in HAIKU (urban air mobility and safety performance).'
 description:
   short:
     en: Horizon Europe project developing prototype AI digital assistants for pilots, urban air mobility, drones,
@@ -100,6 +105,7 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e51a3109d1&appId=PPGMS
   language: en
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5141
 - https://cordis.europa.eu/project/id/101075332
 - HAIKU D6.2 First validation report (VAL1)
 - HAIKU D6.4 Second validation report (VAL2)

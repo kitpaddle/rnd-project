@@ -1,0 +1,64 @@
+# Trafikverket-funded (FUD-info project 5130). Facts from the project page; no public results yet.
+
+id: owl
+acronym: OWL
+title:
+  en: On WorkLoad Measures (OWL)
+status: completed
+theme: automation
+period:
+  start: '2023-01-01'
+  end: '2025-05-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5130'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Research towards objective, non-intrusive measures of controller workload – such as eye-movement indicators – to
+      replace subjective self-rating scales.
+  long:
+    en: |
+      Spotting safety-relevant overload or underload requires measuring workload, especially when controllers' tasks
+      change with new concepts. Workload is usually rated by controllers themselves on numeric scales, which is
+      intrusive, subject to social bias and misses small variations. OWL designed a study that reduces reliance on such
+      scales, recorded promising objective indicators (for example eye movements) and analysed how valid they are.
+summary:
+  short:
+    en: OWL studied objective workload indicators for controllers. No final report is published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet. COLA's field method for
+      repeated measurements was reused in OWL.
+lfv_role:
+  en: LFV runs the study with its own controllers.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 2
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: cola
+  note:
+    en: OWL reused COLA's software method for repeated field measurements.
+- project: aware
+  note:
+    en: AWARE's adaptive AI assistant needs to know the controller's state; objective workload measures are one input
+      such a system could use.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5130
+- COLA I – final research report (LFV, 2023), section on reuse of the method
+last_verified: '2026-12-04'

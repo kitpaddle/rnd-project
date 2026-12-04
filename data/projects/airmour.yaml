@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: Horizon 2020
   grant_id: '101006601'
+- funder: trafikverket
+  programme: AiRMOUR (national co-funding)
+  grant_id: TRV 2020/46564
+  fudinfo_id: '4790'
+  note:
+    en: 'Trafikverket co-funded LFV''s work in AiRMOUR; LFV reported the results to Trafikverket in a Swedish summary report (2025).'
 description:
   short:
     en: Horizon 2020 project preparing cities, regions and emergency services for drone and eVTOL-based emergency
@@ -92,6 +98,7 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5049118c9&appId=PPGMS
   language: en
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4790
 - https://cordis.europa.eu/project/id/101006601
 - AiRMOUR D1.3 Public Final Report
 - AiRMOUR D4.2 (LFV)

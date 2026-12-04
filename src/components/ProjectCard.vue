@@ -4,6 +4,7 @@
     <div class="pcard-body">
       <div class="pcard-top">
         <span class="badge">{{ group.short }}</span>
+        <span v-if="p.trv && p.group !== 'trv'" class="badge" title="Also co-funded nationally by Trafikverket">+ Trafikverket</span>
         <span class="badge" :class="p.status">{{ statusLabel(p.status) }}</span>
         <span class="pcard-years tiny muted">{{ years(p) }}</span>
       </div>
@@ -21,7 +22,10 @@
         </span>
         <span class="muted trl">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
       </div>
-      <div class="pcard-money tiny">
+      <div v-if="p.group === 'trv'" class="pcard-money tiny">
+        <span class="muted">Funded by Trafikverket (aviation research portfolio)</span>
+      </div>
+      <div v-else class="pcard-money tiny">
         <span title="EU funding for the whole project"><span class="muted">Project</span> {{ money(p.ecMax) }}</span>
         <span v-if="p.lfvEc" title="EU funding to LFV and LFV's share of the project's EU funding"><span class="muted">LFV</span> {{ money(p.lfvEc) }} <span class="share">{{ pct(p.lfvShare) }}</span></span>
         <span v-else class="muted" title="CORDIS reports no EU contribution to LFV for this project">LFV share not reported</span>

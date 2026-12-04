@@ -25,3 +25,72 @@
   country: EU
   type: authority
   url: https://commission.europa.eu
+# Partners in Trafikverket-funded projects (cordis_id links them to the same organisation in CORDIS data)
+- id: liu
+  name: Linköping University
+  short: LiU
+  country: SE
+  type: university
+  url: https://liu.se
+  cordis_id: '999852236'
+- id: rise
+  name: RISE Research Institutes of Sweden
+  short: RISE
+  country: SE
+  type: research
+  url: https://www.ri.se
+- id: ibm
+  name: IBM
+  short: IBM
+  country: SE
+  type: industry
+  url: https://www.ibm.com
+- id: saab
+  name: Saab
+  short: Saab
+  country: SE
+  type: industry
+  url: https://www.saab.com
+  cordis_id: '999959615'
+- id: smhi
+  name: SMHI (Swedish Meteorological and Hydrological Institute)
+  short: SMHI
+  country: SE
+  type: authority
+  url: https://www.smhi.se
+- id: lund-university
+  name: Lund University
+  short: Lund University
+  country: SE
+  type: university
+  url: https://www.lu.se
+  cordis_id: '999901318'
+- id: vinnova
+  name: Vinnova (Sweden's innovation agency)
+  short: Vinnova
+  country: SE
+  type: authority
+  url: https://www.vinnova.se
+- id: guideline-geo
+  name: Guideline Geo
+  short: Guideline Geo
+  country: SE
+  type: industry
+  url: https://www.guidelinegeo.com
+- id: hemavan-airport
+  name: Hemavan Tärnaby Airport (Storuman Municipality)
+  short: Hemavan Tärnaby Airport
+  country: SE
+  type: airport
+- id: eans
+  name: Estonian Air Navigation Services
+  short: EANS
+  country: EE
+  type: ansp
+  url: https://www.eans.ee
+- id: geistt
+  name: GEISTT
+  short: GEISTT
+  country: SE
+  type: industry
+  url: https://geistt.com

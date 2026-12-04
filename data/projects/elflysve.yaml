@@ -1,0 +1,61 @@
+# Trafikverket-funded (FUD-info project 5306). Facts from the project page; no public results in the register.
+
+id: elflysve
+acronym: ELFLYSVE
+title:
+  en: ELFLYSVE – electric aviation in Sweden
+status: completed
+theme: airport
+period:
+  start: '2023-09-20'
+  end: '2025-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5306'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Multidisciplinary study of where and how electric aviation can be used in Sweden up to 2030 – future electric
+      aircraft technologies, impact on airspace, and energy supply and infrastructure at airports.
+  long:
+    en: |
+      ELFLYSVE brings together airports and air traffic management, electrification and mobility experts, electric
+      aircraft developers and academic researchers to understand the applications and feasibility of electric aviation in
+      Sweden until 2030. It models alternative electric aircraft technologies, assesses impacts on airspace, and studies
+      energy supply and infrastructure at airports, aiming for more realistic future scenarios than earlier studies.
+summary:
+  short:
+    en: ELFLYSVE studied realistic scenarios for electric aviation in Sweden up to 2030. No final report is published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet.
+lfv_role:
+  en: LFV leads the project and contributes the airspace and air traffic management perspective.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Scenario and feasibility study (assessed).
+flagships:
+- green-deal
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: modelflyg
+  how:
+    en: Widens MODELflyg's charging-infrastructure model to aircraft technology and airspace impacts (assessed from
+      content).
+related: []
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5306
+last_verified: '2026-12-04'

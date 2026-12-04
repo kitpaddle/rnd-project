@@ -13,6 +13,11 @@ funding:
 - funder: sesar-ju
   programme: SESAR 3 – Exploratory Research (2022)
   grant_id: '101114820'
+- funder: trafikverket
+  programme: LFV SESAR3
+  fudinfo_id: '5272'
+  note:
+    en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
 description:
   short:
     en: SESAR 3 exploratory research project testing an AI (deep reinforcement learning) "HyperSolver" that handles
@@ -83,6 +88,7 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52e667f8c&appId=PPGMS
   language: en
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114820
 - HYPERSOLVER Exploratory Research Report (ed. 01.00)
 - HYPERSOLVER Concept Outline (ed. 01.03)

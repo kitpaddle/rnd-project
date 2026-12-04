@@ -1,0 +1,95 @@
+# Trafikverket-funded (FUD-info project 4705). Facts from the project page and the final report (2024).
+
+id: ovak
+acronym: OVaK
+title:
+  en: Objective verification of competence using advanced automation
+status: completed
+theme: automation
+period:
+  start: '2020-08-01'
+  end: '2022-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2020/51335
+  fudinfo_id: '4705'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Proof of concept for recording and analysing controllers' eye movements and system interactions, so that
+      competence checks in area control can become more objective and need fewer instructors and pseudo-pilots.
+  long:
+    en: |
+      Training and competence checks for controllers are costly: the controller is taken out of service and assessed in
+      simulations by instructors with pseudo-pilots. Eye tracking, attention guidance and speech recognition could make
+      checks more objective and individual. A controller's gaze sequences show how they gather information for
+      decisions – and can also feed machine learning. OVaK built a concept to record and analyse gaze patterns for
+      training and competence verification in area control.
+summary:
+  short:
+    en: OVaK built a pipeline that collects, pre-processes and analyses eye-tracking and HMI interaction data from
+      simulations, and recorded 15 controllers solving conflicts in NARSIM. Retrospective think-aloud interviews turned
+      gaze data into explicit work patterns; full analysis of the data was left to a follow-up.
+  long:
+    en: |
+      The project established a technical pipeline for interaction and eye-tracking data from human-in-the-loop
+      simulations and collected data from 15 controllers (14 usable logs) doing conflict detection and resolution in
+      NARSIM. Visual analytics combining interactive visualisation and data mining were explored. Workshops and
+      interviews in which controllers watched and commented on their own work showed that retrospective think-aloud can
+      turn observed behaviour into explicit work-pattern sequences of scanning, decisions and actions, and make
+      differences between controllers visible.
+lfv_role:
+  en: LFV led the project and provided controllers, scenarios and the NARSIM simulator; Linköping University developed
+    the visual analytics.
+conclusions:
+  overall:
+    en: The data pipeline for objective competence assessment works; whether it can replace parts of instructor-led
+      checks has not yet been shown.
+  worked:
+  - point:
+      en: A working pipeline and a sizeable dataset from 15 controllers.
+    why:
+      en: The project concentrated on building collection, pre-processing and analysis tools first.
+  - point:
+      en: Differences between controllers' work patterns became explainable.
+    why:
+      en: Controllers annotated their own gaze recordings in retrospective think-aloud interviews.
+  did_not_work:
+  - point:
+      en: The collected data was not analysed in full.
+    why:
+      en: The analysis was out of scope and left for a follow-up project.
+  recommendations:
+  - en: Analyse the full dataset in a follow-up and test the approach in real competence checks.
+trl:
+  start: 1
+  end: 3
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: ifav3
+  note:
+    en: IFAV3 (SESAR 3) develops competence estimation and a common competence scheme for more flexible controller
+      deployment – OVaK explores objective data for assessing that competence.
+- project: pj33-w3-falco
+  note:
+    en: FALCO worked on flexible controller endorsements; objective competence verification would support them.
+documents:
+- title: Objektiv verifiering av kompetens (OVaK) – final report
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007701_007800/Publikation_007722/OVaK_final_report.pdf
+  date: 2024-01-31
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4705
+- Objective verification of competence (OVaK), final report (LFV, 2024)
+last_verified: '2026-12-04'

@@ -1,0 +1,68 @@
+# Trafikverket-funded (FUD-info project 4616). Facts from the project page; no public results in the register.
+
+id: hcl-aurora
+acronym: HCL Aurora
+title:
+  en: Lighting in digital ATS – HCL Aurora study
+status: completed
+theme: remote-virtual
+period:
+  start: '2020-09-01'
+  end: '2025-09-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '4616'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Follow-on to HCL Baseline that collects data in remote tower services to deliver a concept and guidelines for how
+      lighting in safety-critical control rooms should be regulated to maximise alertness, well-being and performance.
+  long:
+    en: |
+      LFV decided in the 1990s that en-route and approach control rooms should be daylight environments – a choice that
+      became best practice. Conventional towers, paradoxically, got the short straw: controllers compensate for sunrise,
+      sunset, weather and reflections. Remote tower centres run in a controlled environment where displays and lighting
+      can be optimised. EU rules require service providers to manage stress and fatigue, which depend strongly on
+      lighting. HCL Aurora collects data from operational units, testing the hypothesis that the right lighting improves
+      alertness, attention, efficiency and endurance, and aims at guidelines that also apply to control rooms in shipping,
+      rail and road.
+summary:
+  short:
+    en: HCL Aurora studied human centric lighting in remote tower services. No final report is published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet. COLA's fatigue measurement
+      method was reused in HCL Aurora.
+lfv_role:
+  en: LFV runs the study in its remote tower services.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 3
+  end: 5
+  note:
+    en: Lighting concept tested in operational units (assessed).
+flagships:
+- virtualisation-cyber
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: hcl-baseline
+  how:
+    en: Tests the human centric lighting concept developed in HCL Baseline in operational remote tower services.
+related:
+- project: cola
+  note:
+    en: Reuses COLA's method for measuring fatigue.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4616
+- COLA I – final research report (LFV, 2023), section on reuse of the method
+last_verified: '2026-12-04'

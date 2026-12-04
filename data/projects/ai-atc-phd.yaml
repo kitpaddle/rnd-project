@@ -1,0 +1,73 @@
+# Trafikverket-funded (FUD-info project 4330). Facts from the project page; no public results in the register.
+
+id: ai-atc-phd
+acronym: AI-assisted ATC (PhD)
+title:
+  en: AI-assisted air traffic control – industrial PhD project
+status: completed
+theme: automation
+period:
+  start: '2019-08-01'
+  end: '2025-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '4330'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Industrial PhD project exploring how artificial intelligence can automate en-route air traffic control, to reduce
+      controller workload and make air traffic services more efficient.
+  long:
+    en: |
+      The project focused on en-route control because it is well suited for higher automation: en-route control and the
+      information it uses are already digital, and the service is rule-based and centrally controlled. The aim was to
+      create AI tools that reduce controller workload.
+summary:
+  short:
+    en: An industrial doctoral project at LFV on AI for en-route control. Trafikverket's register has no published
+      results.
+  long:
+    en: |
+      Results from industrial PhD projects are normally published as academic papers and a thesis rather than as a report
+      to Trafikverket; none is linked in the register.
+lfv_role:
+  en: LFV employed the industrial PhD student and provided operational en-route expertise.
+conclusions:
+  pending: true
+  pending_reason:
+    en: No results are linked in Trafikverket's register (checked December 2026); the thesis and papers have not been
+      identified yet.
+trl:
+  start: 1
+  end: 3
+  note:
+    en: Research level (assessed).
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: advanced-autoplanner
+  note:
+    en: Same aim – AI support for en-route control – in a parallel LFV project.
+- project: advanced-autoplanner-2
+  note:
+    en: Same aim – AI support for en-route control – in a parallel LFV project.
+- project: mahalo
+  note:
+    en: SESAR exploratory research on machine-learning conflict resolution for controllers, run with LFV in the same
+      period.
+documents: []
+review:
+  status: needs-review
+  questions:
+  - en: Which university hosted the PhD, and is the thesis published? It could replace the pending conclusions.
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4330
+last_verified: '2026-12-04'

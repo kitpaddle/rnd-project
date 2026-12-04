@@ -13,6 +13,11 @@ funding:
 - funder: sesar-ju
   programme: SESAR 3 – Industrial Research (2022)
   grant_id: '101114748'
+- funder: trafikverket
+  programme: LFV SESAR3
+  fudinfo_id: '5272'
+  note:
+    en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
 description:
   short:
     en: SESAR 3 project validating trajectory-based operations at network level – keeping the 4D trajectory synchronised
@@ -131,6 +136,7 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e53688e3fb&appId=PPGMS
   language: en
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114748
 - NETWORK TBO Solution 3 (442) VALR, OSED Part I and Part II (SSAR)
 - CORDIS periodic report (period 1)

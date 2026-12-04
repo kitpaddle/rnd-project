@@ -1,0 +1,93 @@
+# Trafikverket-funded (FUD-info project 4615). Facts from the project page and the final report (2023, Swedish).
+
+id: sonair
+acronym: SonAir
+title:
+  en: 3D positioning through synthetic sonification in digital ATS
+status: completed
+theme: remote-virtual
+period:
+  start: '2020-04-01'
+  end: '2022-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/53555
+  fudinfo_id: '4615'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Uses 3D-positioned synthetic sound to tell remote tower controllers where aircraft are – adding hearing as a
+      channel without loading the already busy visual one.
+  long:
+    en: |
+      A controller works with a great deal of visual information and high cognitive load. The project explored
+      sonification – using sound to present data – in a digital ATS environment: 3D-positioned (ambisonic) synthetic
+      sound, not real ambient sound from the airport, representing for example arriving and departing aircraft in height
+      and direction. Synthetic sound presents what the controller needs to hear rather than what a microphone happens to
+      pick up, and avoids permits for sound recording. The approach was, as far as the team knew, new for the tower.
+summary:
+  short:
+    en: Workshops with controllers and researchers led to a sonification design that turns radar data (ASTERIX) into sound
+      in real time in a remote tower simulator. Controllers found it interesting and understandable; the work was published
+      as "SonAir" in the Journal on Multimodal User Interfaces (2023).
+  long:
+    en: |
+      The project produced a new sonification concept for continuous, real-time monitoring of the airspace from a remote
+      tower, integrated real-time sonification of radar data with a remote tower simulator, and analysed qualitative
+      evaluations by controllers. The mapping between altitude and sound was judged accurate enough, and perceived
+      aircraft positions were more precise in poor visibility.
+lfv_role:
+  en: LFV led the project, provided the remote tower simulator setting and controllers for workshops and evaluation;
+    Linköping University designed the sonification.
+conclusions:
+  overall:
+    en: Sonification is a promising extra channel for remote tower controllers, especially in poor visibility; it needs
+      testing in more realistic conditions.
+  worked:
+  - point:
+      en: Controllers understood the sound design and found it useful.
+    why:
+      en: It was designed together with controllers in workshops.
+  - point:
+      en: Real-time sonification of live-format radar data in a simulator.
+    why:
+      en: ASTERIX radar data was integrated directly with the remote tower simulator.
+  did_not_work:
+  - point:
+      en: Evaluation was qualitative and small-scale.
+    why:
+      en: The project was a first exploration in a simulator.
+  recommendations:
+  - en: Evaluate with more controllers and in combination with other sounds in the operational environment.
+trl:
+  start: 2
+  end: 3
+flagships:
+- virtualisation-cyber
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: automation-programme-2
+  note:
+    en: AP II area A studied musical sonification of traffic data (report A1) in parallel.
+- project: pj05-w2-dtt
+  note:
+    en: PJ05-W2 validated new HMI interaction modes for the tower (Solution 97); sonification is another new modality for
+      the remote tower.
+documents:
+- title: 3D-positionering genom syntetisk sonifiering inom digital ATS (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007501_007600/Publikation_007545/3D-positionering%20genom%20syntetisk%20sonifiering%20inom%20digital%20ATS.pdf
+  date: 2023-05-20
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4615
+- 3D-positionering genom syntetisk sonifiering inom digital ATS (LFV, 2023)
+last_verified: '2026-12-04'

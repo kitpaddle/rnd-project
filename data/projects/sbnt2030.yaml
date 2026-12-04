@@ -1,0 +1,107 @@
+# Trafikverket-funded (FUD-info project 4876). Facts from the project page and the final report (2024).
+
+id: sbnt2030
+acronym: SBNT2030
+title:
+  en: Safety Assessment of New Technology 2030 (SäkerhetsBedömning Ny Teknik 2030)
+status: completed
+theme: automation
+period:
+  start: '2021-05-01'
+  end: '2023-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2020/119027
+  fudinfo_id: '4876'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Study laying the groundwork for safety assessment of highly automated and AI-based ATM, focusing on "automation
+      surprise" – when automation does something the controller does not expect.
+  long:
+    en: |
+      Higher automation, digital assistants and non-deterministic, AI-based decision support will change en-route and
+      tower operations – delegated airspace, dynamic sectorisation, generic endorsements, adaptive automation. Each step
+      needs a safety assessment, and existing methods are weak at handling risks that arise in the interaction between
+      the controller and the automation.
+
+      SBNT2030 aimed to identify what LFV's safety assessment process needs in order to keep up, focusing on automation
+      surprise and related errors in human–system interaction.
+summary:
+  short:
+    en: Literature review, interviews, a survey of Malmö controllers and an analysis of LFV's incident database showed
+      that surprises occur even with today's low-level automation but are well contained. The project reframed automation
+      surprise as a "discrepancy of expectation" and set requirements for a method to assess it.
+  long:
+    en: |
+      The literature review found that established Safety-I methods (event trees, the "Swiss cheese" model) have no way
+      to model events arising from human–automation interaction; only newer methods such as STPA include the
+      interaction loop. Experts described automation surprise as "a conflict of strategies between the operator and
+      automation".
+
+      A survey of controllers at ATCC Malmö working with the TopSky system (level 0 automation – information acquisition
+      and analysis) showed that surprises do occur, but they were small and not safety-relevant. LFV's incident database
+      pointed to surprises from poor or confusing interface design, which had been reported and fixed. A key barrier today
+      is that the automation supports rather than acts on its own.
+
+      The project proposed the term "discrepancy of expectation" – a latent condition that may go unnoticed – and from it
+      derived requirements for a method that can identify automation-surprise risks prospectively.
+lfv_role:
+  en: LFV ran the study within its research and safety functions, using LFV's own incident database and controllers at
+    ATCC Malmö.
+conclusions:
+  overall:
+    en: Today's ATM automation produces surprises that controllers contain well, but safety assessment needs a new,
+      expectation-centred method before higher automation and AI are introduced.
+  worked:
+  - point:
+      en: Evidence of automation surprise was gathered from several independent sources.
+    why:
+      en: Interviews, a survey and the incident database each covered a different place where surprises appear.
+  - point:
+      en: A clearer definition that safety assessors can work with.
+    why:
+      en: Treating automation surprise as a discrepancy of expectation explains why many surprises go unnoticed.
+  did_not_work:
+  - point:
+      en: No ready-to-use assessment method came out of the project.
+    why:
+      en: Existing Safety-I models could not represent human–automation interaction, so the project stopped at
+        requirements for a new method.
+  recommendations:
+  - en: Develop and test an expectation-centred safety assessment method for highly automated ATM.
+trl:
+  start: 1
+  end: 2
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: ehra
+  note:
+    en: EHRA (SESAR 3, from 2026) develops a regulator-ready method to assess the human–automation interface in highly
+      automated ATM – the method SBNT2030 called for.
+- project: haiku
+  note:
+    en: HAIKU produced guidance on safety assurance for human–AI teaming, the same problem from the AI side.
+documents:
+- title: Final report Säkerhetsbedömning Ny Teknik 2030
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007701_007800/Publikation_007789/D-2024-367959%20Final%20Report%20S%c3%a4kerhetsbed%c3%b6mning%20Ny%20Teknik%202030.pdf
+  date: 2024-03-07
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: Did SBNT2030 feed into LFV's part in EHRA? If so the link is "builds on".
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4876
+- Final report Säkerhetsbedömning Ny Teknik 2030 (LFV, 2024)
+last_verified: '2026-12-04'

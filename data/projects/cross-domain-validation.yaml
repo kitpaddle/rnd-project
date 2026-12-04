@@ -1,0 +1,63 @@
+# Trafikverket-funded (FUD-info project 5521). Facts from the project page; no public results yet.
+
+id: cross-domain-validation
+acronym: Cross-domain validation
+title:
+  en: Cross Domain Validation Capabilities
+status: completed
+theme: programme-support
+period:
+  start: '2024-09-15'
+  end: '2026-09-01'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5521'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Builds a federation of simulators so that air and ground traffic of different kinds – and scenarios across
+      transport modes – can be simulated together for validation.
+  long:
+    en: |
+      Simulation is central to validating operational work with new technology and human–machine collaboration, but ATM
+      simulators are limited in quality and in the traffic situations they can handle. The project develops simulation
+      tools so that more traffic areas can be simulated, by building a federation in which several simulators are
+      integrated – enabling scenarios with different kinds of traffic in the air and on the ground, and across transport
+      modes.
+summary:
+  short:
+    en: The project worked on a simulator federation for cross-domain validation. No final report is published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet.
+lfv_role:
+  en: LFV leads the project and its simulation environments.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 3
+  end: 5
+  note:
+    en: Validation infrastructure (assessed).
+flagships:
+- connected-automated-atm
+- u-space-uam
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related: []
+documents: []
+review:
+  status: needs-review
+  questions:
+  - en: Is "Programme support" the right theme for validation infrastructure?
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5521
+last_verified: '2026-12-04'

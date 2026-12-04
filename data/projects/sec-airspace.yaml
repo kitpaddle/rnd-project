@@ -13,6 +13,11 @@ funding:
 - funder: sesar-ju
   programme: SESAR 3 – Exploratory Research (2022)
   grant_id: '101114635'
+- funder: trafikverket
+  programme: LFV SESAR3
+  fudinfo_id: '5272'
+  note:
+    en: 'LFV''s work in nine SESAR 3 projects is co-funded nationally by Trafikverket through the programme "LFV SESAR3" (2023–2026).'
 description:
   short:
     en: 'SESAR 3 exploratory research project on cybersecurity for future, virtualised ATM: updated risk assessment
@@ -100,6 +105,7 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e525018a06&appId=PPGMS
   language: en
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114635
 - SEC-AIRSPACE Exploratory Research Report (ed. 02.00)
 - SEC-AIRSPACE Exploratory Research Plan, section 2.3 Background

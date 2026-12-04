@@ -1,0 +1,65 @@
+# Trafikverket-funded (FUD-info project 4385). Facts from the project page; no public results in the register.
+
+id: tma-kpis
+acronym: TMA KPIs
+title:
+  en: Situation-adapted KPIs for the TMA
+status: completed
+theme: programme-support
+period:
+  start: '2019-09-15'
+  end: '2025-05-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '4385'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Key performance indicators for terminal airspace that compare actual operations with the best possible performance
+      in the given situation – traffic, fleet, weather, environment, airspace and staffing constraints.
+  long:
+    en: |
+      Conventional KPIs compare performance with fixed targets. This project developed situation-adapted KPIs that give a
+      benchmark of the best achievable performance in a given scenario (traffic demand, fleet mix, weather, environmental
+      conditions, airspace restrictions, staffing limits, new technology), capturing the "moving target" to describe,
+      measure and analyse real ATM performance realistically.
+summary:
+  short:
+    en: The project worked on situation-adapted performance indicators for TMAs. No final report is published in the
+      register.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results. TMA performance analysis for
+      Stockholm and Gothenburg was also part of Automation Programme II area B.
+lfv_role:
+  en: LFV leads the project.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 3
+flagships:
+- green-deal
+- capacity-dynamic-airspace
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: pj19-w2-ci
+  note:
+    en: PJ19-W2 managed performance and business cases across SESAR solutions; situation-adapted KPIs address how to
+      measure such performance realistically.
+- project: automation-programme-2
+  note:
+    en: AP II area B evaluated and optimised TMA performance for Stockholm and Gothenburg.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4385
+last_verified: '2026-12-04'

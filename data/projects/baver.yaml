@@ -1,0 +1,86 @@
+# Trafikverket-funded (TRV 2024/98997). Not in Trafikverket's FUD-info register; facts from SMHI's news items and an
+# SMHI presentation at ECMWF.
+
+id: baver
+acronym: BÄVER
+title:
+  en: BÄVER – better weather services for unmanned aviation
+status: ongoing
+theme: new-users
+period:
+  start: '2024-12-01'
+  end: '2027-01-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2024/98997
+organisations:
+- { org: lfv, role: coordinator }
+- { org: smhi, role: partner }
+- { org: lund-university, role: partner }
+description:
+  short:
+    en: Two-year project by LFV, SMHI and Lund University on what weather services drones need to fly safely, robustly
+      and cost-effectively in the lower airspace – and how weather services can be developed to meet those needs.
+  long:
+    en: |
+      More and more drone services need weather information for the lower airspace that today's aviation weather services
+      do not provide. Through workshops, analyses and conceptual solutions, BÄVER maps users' needs, the gaps and the
+      current supply, and proposes solutions – first for drones, but also for manned aviation in the lower airspace.
+      Lund University has flown drones with temperature and humidity sensors to test whether such observations can feed
+      SMHI's data assimilation for higher-resolution forecasts.
+summary:
+  short:
+    en: Ongoing. Workshops show that icing risk is operators' biggest concern, followed by low-level winds and convective
+      weather; users want material that supports quick decisions and an understanding of the overall weather situation.
+  long:
+    en: |
+      At the project's second workshop (June 2026) the results of its studies were shared. Icing was the biggest concern
+      for drone operators, followed by low-level winds and convective weather. The project ends after the turn of the year
+      2026/27; a research application for a continuation has been submitted.
+lfv_role:
+  en: LFV leads the project and represents the airspace and air navigation perspective.
+conclusions:
+  pending: true
+trl:
+  start: 1
+  end: 3
+  note:
+    en: Needs analysis, gap analysis and conceptual solutions, with test flights of sensor drones (assessed).
+flagships:
+- u-space-uam
+sesar_solutions: []
+sdo_assessed:
+- action: '10.2'
+  rationale:
+    en: Weather information is one of the U-space services (alongside network identification, geo-awareness and flight
+      authorisation) deployed under SDO 10.2; BÄVER works on what that service must contain for drone operators.
+cp1: []
+development_priorities: []
+builds_on: []
+related: []
+documents:
+- title: Nytt forskningsprojekt ska utveckla bättre vädertjänster för obemannat flyg (SMHI news, Swedish)
+  type: other
+  url: https://www.smhi.se/nyheter/nyheter/2025-02-03-nytt-forskningsprojekt-ska-utveckla-battre-vadertjanster-for-obemannat-flyg
+  date: 2025-02-03
+  language: sv
+- title: Erfarenhetsutbyte visar väg för vädertjänster anpassade för drönare (SMHI news, Swedish)
+  type: other
+  url: https://www.smhi.se/nyheter/nyheter/2026-06-10-erfarenhetsutbyte-visar-vag-for-vadertjanster-anpassade-for-dronare
+  date: 2026-06-10
+  language: sv
+- title: Drone measurement campaigns (SMHI presentation at ECMWF)
+  type: presentation
+  url: https://events.ecmwf.int/event/519/contributions/6144/attachments/3814/6514/Campaigns_Faundez.pdf
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: BÄVER is not in Trafikverket's FUD-info register yet. Is the case number TRV 2024/98997 (from SMHI's
+      presentation) correct?
+sources:
+- https://www.smhi.se/nyheter/nyheter/2025-02-03-nytt-forskningsprojekt-ska-utveckla-battre-vadertjanster-for-obemannat-flyg
+- https://www.smhi.se/nyheter/nyheter/2026-06-10-erfarenhetsutbyte-visar-vag-for-vadertjanster-anpassade-for-dronare
+- https://events.ecmwf.int/event/519/contributions/6144/attachments/3814/6514/Campaigns_Faundez.pdf
+last_verified: '2026-12-04'

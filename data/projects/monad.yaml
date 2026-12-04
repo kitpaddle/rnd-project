@@ -1,0 +1,67 @@
+# Trafikverket-funded (FUD-info project 5415). Facts from the project page and LFV's innovation pages; no public results yet.
+
+id: monad
+acronym: MONAD
+title:
+  en: MONAD – monitoring and anomaly detection of data streams and decision processes in advanced digital ATS
+status: ongoing
+theme: infrastructure
+period:
+  start: '2024-04-01'
+  end: '2027-06-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5415'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Uses AI and real-world data to detect and classify anomalies in air–ground surveillance data (ADS-B and ADS-C),
+      to strengthen the cybersecurity of air traffic service systems.
+  long:
+    en: |
+      ADS-B and ADS-C are critical but vulnerable surveillance links. MONAD applies advanced AI techniques to real-world
+      datasets to detect and classify anomalies in air–ground communication, so that potential security threats can be
+      identified and handled pre-emptively, strengthening the integrity and security of ATS systems.
+summary:
+  short:
+    en: Ongoing. MONAD is developing AI-based anomaly detection for ADS-B and ADS-C data.
+  long:
+    en: |
+      No public results yet. Cybersecurity of ATM datalinks (CPDLC, ADS-B, LDACS) was analysed earlier in Automation
+      Programme II area C.
+lfv_role:
+  en: LFV leads the project and provides real surveillance data and the ATS system perspective.
+conclusions:
+  pending: true
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Assessed from the project description.
+flagships:
+- virtualisation-cyber
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '9.1'
+  rationale:
+    en: Detecting anomalies and threats in ADS-B/ADS-C surveillance data is the secured surveillance functionality of SDO
+      9.1.
+cp1: []
+development_priorities: []
+builds_on:
+- project: automation-programme-2
+  how:
+    en: Continues AP II area C's analysis of cyber risks in ATM datalinks such as ADS-B (assessed from content).
+related:
+- project: sec-airspace
+  note:
+    en: SEC-AIRSPACE (SESAR 3) works on cybersecurity risk assessment and training for future ATM; MONAD adds detection in
+      operational surveillance data.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5415
+- https://www.lfv.se/om-oss/innovation/monad
+last_verified: '2026-12-04'

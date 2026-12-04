@@ -161,6 +161,10 @@
         <div class="card pad facts">
           <div class="fact"><div class="fact-label">Period</div><div>{{ period(p) }}</div></div>
           <div class="fact"><div class="fact-label">Programme</div><div>{{ p.programme }}</div></div>
+          <div v-if="p.trv" class="fact"><div class="fact-label">{{ p.group === 'trv' ? 'Trafikverket funding' : 'National co-funding' }}</div>
+            <div>Trafikverket, aviation research portfolio<template v-if="p.trv.grant_id"> ({{ p.trv.grant_id }})</template></div>
+            <div v-if="p.trv.total_budget" class="small">Budget {{ p.trv.total_budget.amount.toLocaleString('en-GB') }} {{ p.trv.total_budget.currency }}</div>
+            <div v-if="t(p.trv.note)" class="tiny muted">{{ t(p.trv.note) }}</div></div>
           <div v-if="themeById[p.theme]" class="fact"><div class="fact-label">Theme</div><div><span class="dot" :style="{ background: themeColor(p.theme) }" /> {{ t(themeById[p.theme].name) }}</div></div>
           <div v-if="p.coordinator" class="fact"><div class="fact-label">Coordinator</div><div>{{ p.coordinator }}</div></div>
           <div v-if="p.lfvEc" class="fact"><div class="fact-label">EU funding to LFV</div><div class="big">{{ money(p.lfvEc, { compact: false }) }}</div></div>
@@ -168,7 +172,7 @@
           <div v-if="p.lfvShare" class="fact"><div class="fact-label">LFV share of EU funding</div><div class="big">{{ pct(p.lfvShare) }}</div>
             <div class="sbar"><span :style="{ width: p.lfvShare * 100 + '%' }" /></div>
             <div class="tiny muted">Rank {{ shareRank }} of {{ withShare }} projects by LFV share</div></div>
-          <div v-else-if="!p.lfvEc" class="fact"><div class="fact-label">EU funding to LFV</div><div class="small muted">Not reported in CORDIS for this project.</div></div>
+          <div v-else-if="!p.lfvEc && p.group !== 'trv'" class="fact"><div class="fact-label">EU funding to LFV</div><div class="small muted">Not reported in CORDIS for this project.</div></div>
           <div v-if="p.totalCost" class="fact"><div class="fact-label">Total cost</div><div>{{ money(p.totalCost, { compact: false }) }}</div></div>
           <div class="fact">
             <div class="fact-label">Technology readiness</div>
@@ -179,6 +183,7 @@
           </div>
           <div class="fact links">
             <a v-if="p.cordisUrl" :href="p.cordisUrl" target="_blank" rel="noopener">Project on CORDIS ↗</a>
+            <a v-if="p.trvUrl" :href="p.trvUrl" target="_blank" rel="noopener">Project at Trafikverket ↗</a>
           </div>
         </div>
         <div class="card pad sources tiny muted">

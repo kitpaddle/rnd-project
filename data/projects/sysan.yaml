@@ -1,0 +1,86 @@
+# Trafikverket-funded (FUD-info project 4327). Facts from the project page and the report (2020, Swedish).
+
+id: sysan
+acronym: SYSAN
+title:
+  en: SYSAN – systematic analysis of the investigation of operational occurrences
+status: completed
+theme: programme-support
+period:
+  start: '2019-02-01'
+  end: '2020-03-01'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/35202
+  fudinfo_id: '4327'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Used a scientific method to find "blind spots" in how LFV investigates operational occurrences, and turned them
+      into improvement activities – with lessons for other transport modes.
+  long:
+    en: |
+      Air navigation service providers are "ultra-safe", and investigations have shifted from individual root causes to
+      organisational factors. But investigations face the same kind of pressures as operational work: some questions may
+      not be examined, some recommendations avoided, not implemented or not followed up. Taking a Safety-II perspective –
+      investigation work as done versus as imagined – SYSAN analysed the investigation process step by step with
+      investigators to identify weak areas and actions, and to test the method's usefulness for other transport modes.
+summary:
+  short:
+    en: Workshops with experienced investigators produced 16 discussion cards on blind spots – such as fragmentation,
+      resistance to and uncomfortable recommendations, focusing on what is easy to understand, and resources – and 18
+      targeted activities for LFV.
+  long:
+    en: |
+      The blind spots covered fragmentation (ownership of technical systems, a market shared by several ANSPs in Sweden,
+      international rules, internal conditions), resistance to recommendations, relationally or organisationally
+      uncomfortable recommendations, the "stop rule" between analysis and recommendations, focusing on one's own areas or
+      on what one understands or can find facts about, focusing on symptoms, resources and workload, prioritisation,
+      minimum safety levels, and information sharing and secrecy. The eight highest-priority cards were turned into 18
+      activities.
+lfv_role:
+  en: LFV ran the study with its own occurrence investigators.
+conclusions:
+  overall:
+    en: The method made blind spots in safety investigations visible and actionable.
+  worked:
+  - point:
+      en: Concrete, prioritised improvement activities.
+    why:
+      en: Investigators themselves worked through discussion cards and ranked them.
+  did_not_work:
+  - point:
+      en: Effects of the activities were not evaluated within the project.
+    why:
+      en: The short project ended once the activities were defined.
+  recommendations:
+  - en: Apply the method in other transport modes' investigation work.
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Safety management method; no technology.
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related: []
+documents:
+- title: Rapport projekt SYSAN (Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_004301_004400/Publikation_004363/Systematisk%20analys%20utredning%20av%20operativa%20avvikelser_Slutrapport.pdf
+  date: 2020-08-28
+  language: sv
+review:
+  status: needs-review
+  questions:
+  - en: None of the eight themes fits safety management well; "Programme support" is a stand-in. Keep it, or add a theme?
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4327
+- Rapport projekt SYSAN (LFV, 2020)
+last_verified: '2026-12-04'

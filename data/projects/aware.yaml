@@ -13,6 +13,11 @@ funding:
 - funder: sesar-ju
   programme: SESAR 3 – Exploratory Research (2023)
   grant_id: '101167442'
+- funder: trafikverket
+  programme: AWARE (national co-funding)
+  fudinfo_id: '5501'
+  note:
+    en: 'Trafikverket co-funds LFV''s work in the SESAR 3 exploratory research project AWARE.'
 description:
   short:
     en: SESAR 3 exploratory research project developing an AI assistant with "artificial situational awareness"
@@ -109,6 +114,7 @@ documents:
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e52c70ae34&appId=PPGMS
   language: en
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5501
 - https://cordis.europa.eu/project/id/101167442
 - AWARE Exploratory Research Report (ed. 01.00)
 - AWARE Report on Integration of the Improved ASA System with ATC Simulator

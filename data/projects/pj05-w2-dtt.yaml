@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: SESAR 2020 Wave 2
   grant_id: '874470'
+- funder: trafikverket
+  programme: LFV SESAR 2020 (Wave 2)
+  grant_id: TRV 2020/138955
+  fudinfo_id: '4809'
+  note:
+    en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
 description:
   short:
     en: SESAR 2020 Wave 2 project bringing the remote tower centre – with flexible allocation of aerodromes to remote
@@ -49,6 +55,8 @@ lfv_role:
     Malmö/Sturup (ESMS)** – with coastal, inland and mountain characteristics, combined three at a time.
     During transfers between modules the controllers confirmed control explicitly by aerodrome name (e.g.
     "My control at Malmö airport").
+
+    According to LFV's Wave 2 report to Trafikverket, LFV was **solution lead for Solution 35** and responsible for its deliveries and validation; its exercise tested allocation of aerodromes within one multiple remote tower module and transfers between two modules.
 conclusions:
   overall:
     en: Flexible allocation of aerodromes within a remote tower centre is mature and ready for industrialisation;
@@ -105,7 +113,14 @@ documents:
   type: deliverable
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fcff4aa9&appId=PPGMS
   language: en
+- title: LFV SESAR 2020 Wave 2 – final report to Trafikverket (LFV's work in all its Wave 2 projects)
+  type: other
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007901_008000/Publikation_007918/SESAR2020%20wave2%20-%20Slutrapport.pdf
+  date: 2024-09-15
+  language: en
 sources:
+- LFV SESAR 2020 Wave 2 final report to Trafikverket (LFV, 2024)
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4809
 - https://cordis.europa.eu/project/id/874470
 - PJ05-W2-35 V3 VALR (D2.1.060)
 - PJ.05-W2 DTT Final Project Report (D1.4)

@@ -1,0 +1,85 @@
+# Trafikverket-funded (FUD-info project 4333). Facts from the project page and the final report (2021).
+
+id: etra
+acronym: ETRA
+title:
+  en: Risk analysis using eye-movement measurement (ETRA)
+status: completed
+theme: remote-virtual
+period:
+  start: '2019-02-01'
+  end: '2021-02-01'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/36675
+  fudinfo_id: '4333'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Method for objective risk analysis using eye tracking – how tower controllers spread their attention between
+      strips, radar, the out-of-the-window view and weather – as input to safety assessments of new technology.
+  long:
+    en: |
+      Digitalisation, such as remote and digital towers, changes how controllers gather information. ETRA explored using
+      eye-tracking data, visual scan patterns and visual safety metrics to produce objective data for the safety
+      assessment of new operational environments.
+summary:
+  short:
+    en: ETRA built a process model of how a tower controller maintains situational awareness, derived visual safety
+      metrics (head-down time, runway and radar check-ups, monitoring time, repetition of work patterns) and tested them
+      in interviews and a field study at Linköping City Airport.
+  long:
+    en: |
+      Failure modes were assumed for each step of the process model, giving a list of ways in which work patterns could
+      degrade the controller's ability to detect and handle threats; from these the visual safety metrics were derived.
+      Three studies validated the approach: open interviews with three controllers, structured interviews in which two
+      controllers reconstructed their work patterns from simulator eye-tracking video, and a sequence analysis of scan
+      patterns from three controllers in the field at Linköping City Airport, using a tool that recognises areas of
+      interest in video automatically. Recurring scan patterns could be detected and quantified; the variance in how
+      controllers guided their attention was itself an important finding.
+lfv_role:
+  en: LFV ran the project and the field study at Linköping City Airport with its tower controllers.
+conclusions:
+  overall:
+    en: Eye tracking can give objective indicators of tower controllers' safety performance; the metrics need larger
+      studies before use in safety cases.
+  worked:
+  - point:
+      en: Recurring scan patterns could be detected and quantified automatically from video.
+    why:
+      en: Automatic area-of-interest recognition made the field analysis practical.
+  did_not_work:
+  - point:
+      en: Small samples.
+    why:
+      en: Only a handful of controllers took part in each study.
+  recommendations:
+  - en: Collect baseline data from more controllers and towers (taken up in Safe Tower Baseline).
+trl:
+  start: 1
+  end: 3
+flagships:
+- virtualisation-cyber
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: pj05-w2-dtt
+  note:
+    en: Remote tower centres change how controllers scan their environment; ETRA's metrics address the safety assessment
+      of such changes.
+documents:
+- title: Final report ETRA
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_005701_005800/Publikation_005787/IL%20100%20Slutrapport%20ETRA%20(Eye%20Tracking%20for%20Risk%20Assessment)%20v1.0.pdf
+  date: 2021-11-09
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4333
+- Final report ETRA (LFV, 2021)
+last_verified: '2026-12-04'

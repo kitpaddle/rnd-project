@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: SESAR 2020 Wave 1
   grant_id: '730195'
+- funder: trafikverket
+  programme: LFV SESAR 2020 (Wave 1)
+  grant_id: TRV 2016/101822
+  fudinfo_id: '3778'
+  note:
+    en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
 description:
   short:
     en: SESAR 2020 Wave 1 project taking remote tower from single airports to "multiple" and "centre" settings,
@@ -148,12 +154,19 @@ documents:
   type: deliverable
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5c9cad79a&appId=PPGMS
   language: en
+- title: LFV SESAR 2020 Wave 1 – final report to Trafikverket (LFV's work in all its Wave 1 projects)
+  type: other
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_006001_006100/Publikation_006046/SESAR%202020%20wave%201_slutrapport.pdf
+  date: 2021-06-17
+  language: en
 review:
   status: reviewed
   reviewed: '2026-12-01'
   note:
     en: LFV confirmed that it ran multiple remote tower validations at the LFV Research Centre in Malmö.
 sources:
+- LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778
 - https://cordis.europa.eu/project/id/730195
 - PJ05-02 V3 VALR (3.15), EXE-05.02-V3-002
 - PJ05-03 V2 VALR (D3.1.007)

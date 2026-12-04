@@ -1,0 +1,108 @@
+# Trafikverket-funded (FUD-info project 4332). Facts from the project page and the final report (2024).
+
+id: pbn4utm
+acronym: PBN4UTM
+title:
+  en: Performance-based navigation for unmanned traffic management (PBN4UTM)
+status: completed
+theme: new-users
+period:
+  start: '2019-01-01'
+  end: '2024-04-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/36482
+  fudinfo_id: '4332'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Algorithms that bring the performance-based navigation idea from conventional aviation to drone traffic –
+      sectorising airspace by drone capability, risk-aware routing, and strategic deconfliction with payment mechanisms.
+  long:
+    en: |
+      PBN4UTM's main topic was optimising geofencing for performance-based navigation in UTM: dividing airspace into zones
+      with different rules for drones' navigation capability, and safe, efficient route planning. A second theme was
+      economic mechanisms for agent-based strategic flow planning. It built on the earlier Trafikverket project UTM-OK.
+summary:
+  short:
+    en: The project produced a modular set of algorithms – sectorisation by conflict-resolution performance, zones with a
+      single altitude reference, risk-aware routing minimising people exposed on the ground, payment-based strategic
+      deconfliction and large-scale operations planning (pandemic test deliveries).
+  long:
+    en: |
+      Each algorithm can be used alone or combined. Sectorisation lets cheaper, less capable drones fly in less busy
+      areas while high navigation performance is required in dense city centres. Altitude-aware zoning addresses the
+      common altitude reference (CARS) dilemma discussed by EUROCONTROL and EASA by giving each zone one reference
+      altitude. A quantitative method estimates and minimises the risk to uninvolved people on the ground – needed to
+      digitalise route planning and risk assessment. Strategic deconfliction lets operators influence the priority of
+      their flights through payments that encourage truthful bidding.
+
+      The LiU research group also took part in the SESAR-funded projects AiRMOUR, Metropolis 2 and CORUS-XUAM to coordinate
+      and disseminate the results.
+lfv_role:
+  en: LFV owned the project and worked closely with Linköping University's research group, providing operational and
+    regulatory input.
+conclusions:
+  overall:
+    en: PBN principles can make future drone airspace safer and more inclusive; the project supplied algorithms for
+      several missing pieces of a UTM system.
+  worked:
+  - point:
+      en: Algorithms for several missing UTM components, implemented and evaluated.
+    why:
+      en: A modular approach allowed each problem to be solved separately and then combined.
+  - point:
+      en: Results tied to current European regulation and debate.
+    why:
+      en: The team followed U-space regulations and EUROCONTROL/EASA discussions (e.g. CARS) closely and took part in SESAR
+        projects.
+  did_not_work:
+  - point:
+      en: Results remain algorithms and simulations rather than an operational system.
+    why:
+      en: The project targeted research questions, not integration into U-space services.
+  recommendations:
+  - en: Combine the algorithms into U-space service prototypes and test them with operators.
+trl:
+  start: 1
+  end: 3
+flagships:
+- u-space-uam
+- capacity-dynamic-airspace
+sesar_solutions: []
+sdo_assessed:
+- action: '10.2'
+  rationale:
+    en: Strategic deconfliction, risk-aware route planning and geo-awareness zoning are building blocks of the U-space
+      services deployed under SDO 10.2.
+cp1: []
+development_priorities: []
+builds_on:
+- external: UTM-OK – capacity optimisation (LFV–LiU, 2016–2020)
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3783
+  how:
+    en: Builds on UTM-OK's results on drone airspace capacity.
+related:
+- project: corus-xuam
+  note:
+    en: The LiU research group took part in CORUS-XUAM to coordinate and share results; PBN4UTM's zoning relates to the
+      geofencing in the CORUS concept of operations.
+- project: airmour
+  note:
+    en: The LiU research group also took part in AiRMOUR; both address safe drone operations for medical deliveries.
+- project: utm-city
+  note:
+    en: Parallel LFV–LiU work on drone airspace design in cities.
+documents:
+- title: Performance-Based Navigation for Unmanned Traffic Management (PBN4UTM) – final report
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007701_007800/Publikation_007800/PBN4UTM%20slutrapport.pdf
+  date: 2024-01-20
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4332
+- PBN4UTM final report (LFV, 2024)
+last_verified: '2026-12-04'

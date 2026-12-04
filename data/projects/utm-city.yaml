@@ -1,0 +1,126 @@
+# Trafikverket-funded (FUD-info project 4326). Facts from the project page, the final report (2024, Swedish) and two papers.
+
+id: utm-city
+acronym: UTM-CITY
+title:
+  en: UTM-CITY – simulating future drone traffic management in and between cities
+status: completed
+theme: new-users
+period:
+  start: '2019-01-01'
+  end: '2024-05-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/35194
+  fudinfo_id: '4326'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Research-through-design project that built the UTM City simulator to explore how drone and urban air mobility
+      traffic could be managed in and between cities – first Linköping–Norrköping, then other Swedish regions, Dubai and
+      Brazil.
+  long:
+    en: |
+      UTM-CITY addressed urban air mobility – electric drone services in cities – where cities need knowledge and planning
+      while regulations are still taking shape. It used research through design (as in the earlier UTM 50 project): a
+      design (a UTM concept) is built together with a context (a simulated city with drone traffic) and evaluated with
+      problem owners and stakeholders in workshops.
+
+      UTM stands both for unmanned traffic management and for unified traffic management of manned and unmanned
+      aircraft. The project designed three concepts: point-to-point navigation between and into geofences, grid-based
+      navigation, and mixed airspace in which geofences are replaced by rule areas.
+summary:
+  short:
+    en: The UTM City simulator became a widely used tool – presented to 800–1,000 people, demonstrated about 25 times and
+      applied to around ten environments, including spin-offs in Stockholm, Skåne, Jämtland/Härjedalen, Västra Götaland,
+      Dubai and Brazil. A version of it, UTM Explore, was used in the SESAR CORUS-XUAM demonstration.
+  long:
+    en: |
+      All three UTM concepts were implemented in the simulator. The Linköping–Norrköping region was the starting point;
+      spin-off projects applied it to other Swedish regions and, with partners, to Dubai and Brazil. A development of
+      the simulator, UTM Explore (CORUS Explore), let visitors explore the consequences of drone services interactively
+      in the CORUS-XUAM very large demonstration.
+
+      Two papers came out of the project: on combining no-fly zones and flight grids into airspace design elements with
+      automatic end-to-end route planning, and on which properties an autonomous system needs to be resilient.
+
+      The report concludes that drone services are within reach and could bring great benefit to society, but regulation
+      must develop, the aviation industry must understand the new users, and municipalities and regions – likely future
+      drone operators themselves – need much more knowledge. Simulators like UTM City help build that knowledge and
+      public acceptance.
+lfv_role:
+  en: LFV owned the project and the simulator together with Linköping University, ran the workshops and demonstrations,
+    and brought the simulator into spin-off projects and the CORUS-XUAM demonstration.
+conclusions:
+  overall:
+    en: An interactive simulator proved an effective way to build understanding of drone traffic management among cities,
+      authorities and the public; regulation and knowledge, not technology, are the main obstacles.
+  worked:
+  - point:
+      en: The simulator was in demand and reused widely, nationally and internationally.
+    why:
+      en: Interactive scenarios made concepts tangible to non-experts, and functionality had been built up since UTM 50
+        (2016).
+  - point:
+      en: All three planned UTM concepts were implemented.
+    why:
+      en: Research through design developed concepts and the simulated city context together with stakeholders.
+  did_not_work:
+  - point:
+      en: Regulations and stakeholders' knowledge lag behind the technology.
+    why:
+      en: U-space rules were still being established and many new actors (municipalities, regions) are new to aviation.
+  recommendations:
+  - en: Keep developing the platform with easier interfaces, and use it to build knowledge in municipalities and regions.
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Simulator and concepts evaluated with stakeholders (assessed).
+flagships:
+- u-space-uam
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '10.2'
+  rationale:
+    en: UTM-CITY explores how foundational and initial U-space services (U1–U2, per the CORUS concept and EU regulation
+      2021/664) could work in Swedish cities, and builds the local knowledge needed to deploy them.
+cp1: []
+development_priorities: []
+builds_on:
+- external: UTM 50 (LFV–LiU, 2016–2018)
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3786
+  how:
+    en: Continues UTM 50's research-through-design method and its simulator.
+related:
+- project: airmour
+  note:
+    en: UTM-CITY draws on AiRMOUR's results on regulation and public acceptance of urban air mobility.
+- project: haiku
+  note:
+    en: HAIKU's urban air mobility use case (LFV and LiU) studied a digital assistant for a future UAM coordinator in
+      Stockholm – the same city-scale drone traffic setting.
+documents:
+- title: UTM City – final report (Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007843/6891_UTM%20City%20Final%20Report.pdf
+  date: 2024-05-30
+  language: sv
+- title: No robot is an island – what properties should an autonomous system have in order to be resilient?
+  type: publication
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007901_008000/Publikation_007910/6891_No%20robot%20is%20an%20island.pdf
+  date: 2024-09-02
+  language: en
+- title: End-to-end drone route planning in flexible airspace design
+  type: publication
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007901_008000/Publikation_007911/6891_End%20to%20end%20drone%20route.pdf
+  date: 2024-09-01
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4326
+- UTM City – final report (LFV, 2024)
+last_verified: '2026-12-04'

@@ -1,0 +1,87 @@
+# Trafikverket-funded (FUD-info project 4715). Facts from the project page and the final report (2022, Swedish).
+
+id: modelflyg
+acronym: MODELflyg
+title:
+  en: MODELflyg – infrastructure modelling for large-scale introduction of electric aviation and air traffic management
+status: completed
+theme: airport
+period:
+  start: '2020-10-01'
+  end: '2022-04-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2020/49822
+  fudinfo_id: '4715'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: rise, role: partner }
+description:
+  short:
+    en: Simulation model that estimates how many chargers and how much electrical power airports need if today's traffic
+      flows – or new schedules – are flown with battery-electric aircraft.
+  long:
+    en: |
+      Battery-electric aircraft could mean zero operational greenhouse gas emissions, high energy efficiency, lower fuel
+      and maintenance costs, less noise and shorter runways – but only if airports have the infrastructure to charge them.
+      MODELflyg developed an analysis tool, using real flight data, for electrifying different air transport flows, and
+      discussed what electric aviation implies for air traffic management.
+summary:
+  short:
+    en: A flexible Python model simulates a 19-seat electric aircraft (CS/FAR-23) on real or new routes and computes the
+      chargers and power each airport needs – with a smart-charging algorithm that cuts power peaks when several aircraft
+      charge at once.
+  long:
+    en: |
+      The model follows each aircraft's full chain of movements during a day. Charging needs at each airport depend on
+      battery level, energy used, arrival time and next departure, taxi times and a charging curve (C-rate versus state of
+      charge). Flights can come from historical data, user-defined routes, or historical routes adapted to electric
+      aircraft. Besides uncontrolled fast charging, an algorithm limits chargers' power over time to avoid unnecessary
+      total power peaks. Flight distances, flight and turnaround times and passenger numbers decide how electrifiable a
+      traffic flow is, and the number of aircraft charging at the same time drives infrastructure needs.
+lfv_role:
+  en: LFV led the project and contributed the flight data and the air traffic management perspective; RISE developed the
+    simulation model.
+conclusions:
+  overall:
+    en: Charging infrastructure needs can be estimated per airport from traffic data; smart charging can lower the
+      required power substantially.
+  worked:
+  - point:
+      en: A reusable, generic model for charger and power needs.
+    why:
+      en: It combines an electric aircraft model, flexible traffic input and a charging model.
+  - point:
+      en: Smart charging reduced power peaks.
+    why:
+      en: Limiting chargers' power over time spreads simultaneous charging.
+  did_not_work:
+  - point:
+      en: Results depend on assumed aircraft performance.
+    why:
+      en: No electric aircraft were in commercial service, so performance had to be modelled.
+  recommendations:
+  - en: Use the model to plan airport power capacity as electric aircraft types mature.
+trl:
+  start: 2
+  end: 3
+flagships:
+- green-deal
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related: []
+documents:
+- title: (MODELflyg) Infrastrukturmodellering för storskalig introduktion av elflyg och flygtrafikledning (final report,
+    Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_006101_006200/Publikation_006114/MODELflyg_slutrapport.pdf
+  date: 2022-06-22
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4715
+- MODELflyg final report (LFV/RISE, 2022)
+last_verified: '2026-12-04'

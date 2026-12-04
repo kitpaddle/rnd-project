@@ -1,0 +1,134 @@
+# Trafikverket-funded (FUD-info project 4970). Facts from the project page and the final report (2023, in Swedish).
+
+id: advanced-autoplanner-2
+acronym: AAP 2
+title:
+  en: Advanced Autoplanner 2 – an AI assistant to en-route air traffic controllers
+status: completed
+theme: automation
+period:
+  start: '2021-09-01'
+  end: '2023-09-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2020/119004
+  fudinfo_id: '4970'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+- { org: rise, role: partner }
+description:
+  short:
+    en: Follow-on to Advanced Auto Planner that turned the AI model into an advisory tool – it looks ahead for
+      future conflicts and proposes resolutions to the en-route controller through its own interface.
+  long:
+    en: |
+      AAP 2 built on the first Advanced Auto Planner. Where AAP solved conflicts autonomously and immediately, AAP 2
+      added look-ahead – algorithms that search for future conflicts and propose a plan that the controller can accept
+      – and studied how such advice affects the controller's work processes and performance.
+
+      The demonstrator combined the rule-based solver from AAP with machine-learning methods (a hybrid meant to stay
+      safe and explainable). The proprietary modules from AAP were replaced with open-source ones, and the AI was
+      integrated tightly with LFV's NARSIM simulator at Malmö-Sturup, so it could be trained and validated with
+      controllers. Malmö sector W was used for development and validation. Principles for human–automation teaming
+      from the cross-domain project F AUTO were to be taken into account, to avoid automation surprises and keep
+      workload even.
+summary:
+  short:
+    en: AAP 2 produced an AI that proposed conflict resolutions to controllers in a NARSIM simulation of Malmö sector W.
+      Controllers found the advice easy to understand, but workload rose because they did not trust it enough. The
+      algorithm still caused many separation losses and preferred unnecessarily large altitude changes.
+  long:
+    en: |
+      The project delivered an AI that suggested conflict resolutions in an en-route sector, a simple interface for
+      controllers ("Advisory mode" and "Control mode") and a technical architecture that gave a stable platform for
+      validation with NARSIM.
+
+      In the evaluation, controllers found the information easy to understand, and it partly helped them spot potential
+      conflicts and anticipate traffic. But workload increased: controllers had to judge whether each suggestion was
+      appropriate and safe because they did not trust the tool enough. The interface was on a separate screen with its
+      own mouse and was not synchronised with what the controllers did on the radar display, which reduced situational
+      awareness. Controllers wanted the advice integrated in the radar display.
+
+      Technically, the algorithm struggled to find optimal solutions. Many separation losses occurred, and the model
+      almost always solved conflicts by changing the altitude of one or both aircraft, often by more than needed.
+      Relying on the simulator's own trajectory prediction proved a limitation, because the AI needs "virtual"
+      predictions to reason about hypothetical actions.
+lfv_role:
+  en: LFV led the project, provided operational controllers, the Malmö sector W scenario and the NARSIM simulator at
+    Sturup, and worked on the human–machine interaction together with Linköping University and RISE.
+conclusions:
+  overall:
+    en: Advisory AI for en-route conflict resolution is understandable to controllers, but it needs far better precision,
+      its own trajectory prediction and an interface integrated in the radar display before it reduces workload.
+  worked:
+  - point:
+      en: Controllers found the advice easy to understand and partly helpful for anticipating traffic.
+    why:
+      en: The interface showed proposed resolutions and their timing simply, and controllers took part in designing it.
+  - point:
+      en: A stable AI-assisted simulator platform for validation and AI training was created.
+    why:
+      en: The AI was integrated with NARSIM through a dedicated architecture, with open-source modules replacing
+        proprietary ones.
+  did_not_work:
+  - point:
+      en: Workload went up instead of down.
+    why:
+      en: Controllers did not trust the suggestions enough and had to check each one; the separate screen and mouse
+        were not synchronised with the radar display.
+  - point:
+      en: Many separation losses and unnecessarily large altitude changes.
+    why:
+      en: The cost model only weighed the size of an action, trajectory prediction relied on the simulator and linear
+        interpolation, and actions planned further ahead produced larger changes.
+  recommendations:
+  - en: Integrate the advice in the controller's radar display.
+  - en: Develop the AI's own trajectory prediction, including realistic climb and descent behaviour.
+  - en: Model more closely how controllers actually resolve conflicts and feed that into the algorithm.
+trl:
+  start: 3
+  end: 4
+  note:
+    en: The project description puts the starting point at TRL 3 and aims to reach TRL 4 at least partly.
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: advanced-autoplanner
+  how:
+    en: Continues the AAP model, adding look-ahead planning, an advisory interface and evaluation with controllers.
+related:
+- project: mahalo
+  note:
+    en: Same question in SESAR exploratory research – how controllers trust and accept machine-learning conflict
+      resolution advice. AAP 2's finding that low trust raised workload echoes MAHALO's results on conformance and
+      transparency.
+- project: aware
+  note:
+    en: AWARE continues the theme in SESAR 3 – an AI assistant that adapts to the controller's intent, addressing the
+      trust and synchronisation problems AAP 2 ran into.
+- project: hypersolver
+  note:
+    en: SESAR 3 exploratory research on AI (reinforcement learning) for conflict resolution, the algorithmic side of
+      the same problem.
+documents:
+- title: Slutrapport, Advanced Autoplanner II (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007401_007500/Publikation_007440/2020_119004,%20Advanced%20Autoplanner%20II.pdf
+  date: 2023-03-31
+  language: sv
+review:
+  status: needs-review
+  questions:
+  - en: Did the AAP 2 team feed results into MAHALO, AWARE or HYPERSOLVER directly? If so, the links could be
+      "builds on" rather than "related".
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4970
+- Slutrapport, Advanced Autoplanner II (LFV, 2023)
+last_verified: '2026-12-04'

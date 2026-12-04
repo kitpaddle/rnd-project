@@ -13,6 +13,11 @@ funding:
 - funder: sesar-ju
   programme: SESAR 3 – Exploratory Research (2023)
   grant_id: '101166935'
+- funder: trafikverket
+  programme: DEEPFLOW (national co-funding)
+  fudinfo_id: '5502'
+  note:
+    en: 'Trafikverket co-funds LFV''s work in the SESAR 3 exploratory research project DEEPFLOW.'
 description:
   short:
     en: SESAR 3 exploratory research project shifting flow and capacity management from sector hotspots to cross-border
@@ -88,6 +93,7 @@ review:
   note:
     en: LFV-specific tasks unknown; general LFV role added (operational ATM expertise).
 sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5502
 - https://cordis.europa.eu/project/id/101166935
 - DeepFlow Exploratory Research Report
 - DeepFlow D2.2 Concept Outline

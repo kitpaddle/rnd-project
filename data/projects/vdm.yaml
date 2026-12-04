@@ -1,0 +1,88 @@
+# Trafikverket-funded (FUD-info project 4617). Facts from the project page and the final report (2024).
+
+id: vdm
+acronym: VDM
+title:
+  en: Interactive visual data analysis of system monitoring data in air traffic management (VDM)
+status: completed
+theme: infrastructure
+period:
+  start: '2020-09-01'
+  end: '2022-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2020/26183
+  fudinfo_id: '4617'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Pre-study of visual data mining on monitoring data from LFV's radar stations, to predict faults and move from fixed
+      maintenance intervals towards predictive maintenance.
+  long:
+    en: |
+      LFV's radar, radio and navigation sites across Sweden – and lately camera towers – produce large amounts of
+      monitoring data, while maintenance is done at fixed intervals and when faults occur. Predictive maintenance based on
+      data has shown value in rail, but little such work had been done for ATM systems. VDM explored visual data mining,
+      which keeps the human in the loop, to find patterns in alarms and deviations.
+summary:
+  short:
+    en: The project built two visual interfaces for exploring radar system and weather data – one for single stations and
+      one map-based for several stations. The hypothesis that cold, wet or windy weather precedes radar anomalies could be
+      explored, but no consistent correlations were found.
+  long:
+    en: |
+      After mapping needs and available data, the project focused on radar messages and whether anomalies could be
+      predicted, especially those linked to weather – icing or sticky snow might change the radar's rotation time before a
+      stop alarm. Pre-processing and exploratory analysis were done with LFV experts.
+lfv_role:
+  en: LFV led the pre-study and provided radar monitoring data and technical experts; Linköping University developed the
+    visual analytics.
+conclusions:
+  overall:
+    en: Visual analytics makes radar monitoring data explorable, but the pre-study found no reliable weather predictors of
+      faults.
+  worked:
+  - point:
+      en: Interfaces that let experts compare many factors across stations.
+    why:
+      en: Time-series and spatio-temporal views were developed with LFV experts.
+  did_not_work:
+  - point:
+      en: No consistent correlations between weather and radar anomalies.
+    why:
+      en: The data did not show the hypothesised relationship in the explored variables.
+  recommendations:
+  - en: Explore other variables and data sources before building predictive maintenance models.
+trl:
+  start: 1
+  end: 3
+flagships:
+- virtualisation-cyber
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '9.3'
+  rationale:
+    en: Data-driven, more cost-effective maintenance of CNS equipment is part of SDO 9.3 (efficiency measures for
+      maintenance); VDM explored this for radar.
+cp1: []
+development_priorities: []
+builds_on: []
+related: []
+documents:
+- title: Interactive visual data analysis of system monitoring data in ATM (VDM) – final report
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007701_007800/Publikation_007748/Slutrapport_VDM_v0100.pdf
+  date: 2024-02-20
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: SDO 9.3 is about ILS rationalisation and maintenance efficiency; is the link to radar maintenance close enough?
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4617
+- VDM final report (LFV, 2024)
+last_verified: '2026-12-04'

@@ -1,0 +1,83 @@
+# Trafikverket- and Vinnova-funded (FUD-info project 4417). Facts from the project page and the final report (2021, Swedish).
+
+id: larc-test-arena
+acronym: LARC
+title:
+  en: Establishing a test arena at Örnsköldsvik (LFV Aviation Research Center, LARC)
+status: completed
+theme: airport
+period:
+  start: '2019-03-01'
+  end: '2021-01-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/53572
+  fudinfo_id: '4417'
+  note:
+    en: Funded 50% by Trafikverket's aviation portfolio and 50% by Vinnova (call for test beds for societal challenges).
+- funder: vinnova
+  programme: Vinnova – test beds for societal challenges
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Set up LARC, a test and research arena at Örnsköldsvik Airport – the world's first airport run by remote tower –
+      so that airport and drone research can be validated in a real operating environment.
+  long:
+    en: |
+      There was no test bed for airport research in Sweden. Örnsköldsvik Airport, run with Remote Tower Service since 2015,
+      had a modern but unused tower and daily traffic, making it a strong candidate. The application focused on automation
+      and digitalisation for airport operations, and over time came to include drones for public services, as LFV needs to
+      open airspace to these new users.
+summary:
+  short:
+    en: Premises were adapted, research infrastructure installed and routines set up for external testers; LARC hosted the
+      Automated Vehicles for Airports (AVAP) demonstration in 2019 with autonomous ground vehicles and drone perimeter
+      surveillance, and about 100 visitors.
+  long:
+    en: |
+      The establishment included adapting premises, dismantling and adapting operational environments for research,
+      acquiring technical and physical infrastructure, and processes for giving testers access to premises and zones and
+      for planning larger demonstrations. Much effort went into informing others about the test bed. The AVAP
+      demonstration was used, as planned, as a catalyst for safety and visitor routines.
+lfv_role:
+  en: LFV established and runs the test arena.
+conclusions:
+  overall:
+    en: LARC was established as a test bed at a live, remotely controlled airport and used for its first demonstrations.
+  worked:
+  - point:
+      en: A test bed in a real airport environment.
+    why:
+      en: Örnsköldsvik's remote tower operation and unused tower building offered both realism and space.
+  did_not_work:
+  - point:
+      en: Use by external actors still had to be built up.
+    why:
+      en: A new test bed needs time and outreach before regular use.
+  recommendations:
+  - en: Develop airspace and procedures for drone testing (taken up in ELV).
+trl:
+  start: 5
+  end: 6
+  note:
+    en: Infrastructure for demonstrations in a real environment (assessed).
+flagships:
+- u-space-uam
+- virtualisation-cyber
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related: []
+documents:
+- title: Etablering Testarena (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_005701_005800/Publikation_005769/Etablering%20testarena%20SLUTRAPPORT%201.0.pdf
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4417
+- Etablering Testarena (LFV, 2021)
+last_verified: '2026-12-04'

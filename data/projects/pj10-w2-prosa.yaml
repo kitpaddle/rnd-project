@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: SESAR 2020 Wave 2
   grant_id: '874464'
+- funder: trafikverket
+  programme: LFV SESAR 2020 (Wave 2)
+  grant_id: TRV 2020/138955
+  fudinfo_id: '4809'
+  note:
+    en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
 description:
   short:
     en: One of the large SESAR 2020 Wave 2 projects, developing working methods and tools that make the air traffic
@@ -73,6 +79,8 @@ lfv_role:
       this part together with NATS and Indra (after Skyguide withdrew in 2020) and reviewed the
       concept (OSED) and validation report. The V2 validation itself – a seven-day real-time
       simulation – was carried out by NATS in the UK.
+
+    According to LFV's Wave 2 report to Trafikverket, LFV's part in Solution 73 was preparing documentation, workshops and project management with three senior controllers.
 conclusions:
   overall:
     en: Delegating airspace between centres proved to work and to be accepted by controllers, and is now on its
@@ -181,12 +189,19 @@ documents:
   type: deliverable
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fd3a3418&appId=PPGMS
   language: en
+- title: LFV SESAR 2020 Wave 2 – final report to Trafikverket (LFV's work in all its Wave 2 projects)
+  type: other
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007901_008000/Publikation_007918/SESAR2020%20wave2%20-%20Slutrapport.pdf
+  date: 2024-09-15
+  language: en
 review:
   status: reviewed
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
 sources:
+- LFV SESAR 2020 Wave 2 final report to Trafikverket (LFV, 2024)
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4809
 - https://cordis.europa.eu/project/id/874464
 - 'PJ.10-W2-93 Final VALR V3 (D3.2.150), Appendix D: EXE-PJ.10-W2-93-V3-VALP-005 (COOPANS)'
 - PJ.10-W2-73 IFAV V2 Final VALR (D2.2.110) and OSED Part I (D2.2.030)

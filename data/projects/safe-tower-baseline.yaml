@@ -1,0 +1,88 @@
+# Trafikverket-funded (FUD-info project 4415). Facts from the project page and the final report (2021).
+
+id: safe-tower-baseline
+acronym: Safe Tower Baseline
+title:
+  en: Safe Tower Baseline
+status: completed
+theme: remote-virtual
+period:
+  start: '2019-09-01'
+  end: '2021-10-01'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/53547
+  fudinfo_id: '4415'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: eans, role: partner }
+description:
+  short:
+    en: Field study building an empirical baseline of tower controllers' performance-shaping factors – workload, stress,
+      fatigue, monotony – in conventional towers, as a reference for assessing remote towers.
+  long:
+    en: |
+      Digital ATS brings new functions and new challenges. To assess safety, enough data is needed, analysed from a
+      socio-technical perspective including cognitive performance. Capturing a baseline in conventional towers – of the
+      low-traffic kind that are typical candidates for remote tower – is a first step to understand how different tower
+      environments affect controllers. The study used scene cameras, face cameras, Microsoft Azure Kinect body tracking,
+      eye tracking and radio recordings; towers included Tartu and Tallinn in Estonia, under an agreement with EANS.
+summary:
+  short:
+    en: Data was collected in three towers over 11 days with 12 controllers, and tools for automatic metric extraction
+      were developed. Statistical analysis could not be completed within the project's resources.
+  long:
+    en: |
+      The project prepared sensors and methods, built a three-step pipeline (data collection; extraction of metrics with
+      anonymisation; statistical tests) and collected data during 19 day shifts and one night shift. Several sensors
+      failed partly (cameras, Kinect). Planning and running field studies, managing the data volumes, developing analysis
+      tools and analysing a safety-relevant event at Kiruna in January 2020 took the available resources, so the expected
+      results were addressed qualitatively.
+lfv_role:
+  en: LFV ran the field study, developed the analysis tools and organised the data collection in Swedish and Estonian
+    towers with EANS.
+conclusions:
+  overall:
+    en: The method and tools for a tower performance baseline exist, but the baseline itself was not yet statistically
+      established.
+  worked:
+  - point:
+      en: A complete measurement setup and analysis pipeline for controllers in position.
+    why:
+      en: Sensors and methods were tested and refined before the field study.
+  did_not_work:
+  - point:
+      en: No statistical results.
+    why:
+      en: Field logistics, data volumes, tool development and sensor failures used up the resources.
+  recommendations:
+  - en: Complete the statistical analysis and extend the baseline to remote tower environments.
+trl:
+  start: 1
+  end: 3
+flagships:
+- virtualisation-cyber
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: etra
+  how:
+    en: Takes ETRA's eye-tracking safety metrics into a larger field study across several towers (assessed).
+related:
+- project: pj05-w2-dtt
+  note:
+    en: A performance baseline in conventional towers is the reference needed to assess the human performance impact of
+      remote tower centres validated in PJ05-W2.
+documents:
+- title: Final report Safe Tower Baseline
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_005701_005800/Publikation_005786/IL%20106%20-%20Final%20Report%20Safe%20Tower%20Baseline.pdf
+  date: 2021-10-01
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4415
+- Final report Safe Tower Baseline (LFV, 2021)
+last_verified: '2026-12-04'

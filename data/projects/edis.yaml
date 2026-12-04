@@ -1,0 +1,90 @@
+# Trafikverket-funded (FUD-info project 4542). Facts from the project page and the final report (2023, Swedish).
+
+id: edis
+acronym: EDIS
+title:
+  en: EDIS – electric aircraft and drones in the service of society
+status: completed
+theme: new-users
+period:
+  start: '2020-04-01'
+  end: '2023-04-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/120145
+  fudinfo_id: '4542'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: guideline-geo, role: partner }
+description:
+  short:
+    en: Demonstrated a long-range, high-speed electric drone (eVTOL) on four real missions for society – such as rescue
+      services and power-grid work – including an airborne ground-penetrating radar.
+  long:
+    en: |
+      EDIS took drone technology from airports out into society. It used electric drones/eVTOL with long range and very
+      high speed, opening new uses in rescue services and routine work, for example in the power industry, where
+      helicopters or snowmobiles are used today. Beyond the drone itself, the demonstrations raised questions about
+      flying beyond visual line of sight (BVLOS), navigation, communication, permits and airspace.
+summary:
+  short:
+    en: All four missions were carried out with satisfactory results, and a ground-penetrating radar was adapted for
+      airborne use. The technology is ready; the main obstacle to large-scale use is that regulation is not yet adapted
+      to drone operations.
+  long:
+    en: |
+      The project developed a high-performance drone able to carry out four very different missions of public importance
+      in real environments and under realistic conditions. A ground-penetrating radar (GPR) was further developed and
+      adapted for airborne use with Guideline Geo. One conclusion from the missions was the value of being on site
+      quickly. The project concluded that many public-service tasks could be done faster, cheaper and more safely with
+      such drones, and laid a basis for research on drones, electric aviation and services for rural areas.
+lfv_role:
+  en: LFV led the project, planned the missions and handled the airspace and permit questions for BVLOS flights.
+conclusions:
+  overall:
+    en: Long-range electric drones can perform demanding public-service missions today; regulation is the bottleneck.
+  worked:
+  - point:
+      en: All four missions completed with satisfactory results.
+    why:
+      en: Existing cutting-edge technology was combined in a new constellation, with airborne GPR.
+  did_not_work:
+  - point:
+      en: No route to broad, large-scale use yet.
+    why:
+      en: Regulation for unmanned aviation is not yet adapted to such operations, and permits are cumbersome.
+  recommendations:
+  - en: Develop regulation and permit processes for BVLOS drone services.
+trl:
+  start: 4
+  end: 6
+  note:
+    en: Demonstrations in real environments under realistic conditions (assessed).
+flagships:
+- u-space-uam
+- green-deal
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: airmour
+  note:
+    en: Both study drones and eVTOL for emergency and public services; AiRMOUR from the cities' side, EDIS through
+      demonstration missions.
+- project: corus-xuam
+  note:
+    en: CORUS-XUAM demonstrated integrated drone and eVTOL operations with manned traffic, the airspace side of what EDIS
+      flew.
+documents:
+- title: Slutrapport EDIS – Elflyg och Drönare I Samhällets tjänst (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007501_007600/Publikation_007542/Slutrapport%20EDIS_.pdf
+  date: 2023-08-15
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4542
+- Slutrapport EDIS (LFV, 2023)
+last_verified: '2026-12-04'

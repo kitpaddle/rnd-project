@@ -1,0 +1,95 @@
+# Trafikverket-funded (FUD-info project 4388). Facts from the project page and the final report (2023, Swedish).
+
+id: remote-baggage-screening
+acronym: Remote baggage screening
+title:
+  en: Remote baggage screening and CSRA monitoring
+status: completed
+theme: airport
+period:
+  start: '2019-11-01'
+  end: '2023-03-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/73717
+  fudinfo_id: '4388'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: hemavan-airport, role: partner }
+description:
+  short:
+    en: Tests whether small airports can help each other by interpreting baggage X-ray images remotely and monitoring the
+      critical part of the security restricted area (CSRA) from a distance.
+  long:
+    en: |
+      Small airports face nearly the same rules as large ones on far smaller passenger numbers. Following LFV's 2017
+      pre-study on remote control of airport functions, this project tested whether today's infrastructure and technology
+      allow airports to interpret baggage X-ray images for each other over long distances and to monitor CSRA remotely,
+      and how the technology is best used – applying digital technology proven in remote towers to other airport
+      functions.
+summary:
+  short:
+    en: A real-time simulation at Hemavan Tärnaby Airport (November 2021) with six certified operators showed that remote
+      image interpretation of checked baggage from two airports can be acceptable if peaks are smoothed, communication
+      improved and feedback added. The pandemic stopped parts of the project.
+  long:
+    en: |
+      The simulation compared today's operation with remote interpretation of image flows from two airports with varying
+      overlap and intensity. Workload with two simultaneous flows could be acceptable if load peaks are evened out,
+      communication is improved and mechanisms for feedback and learning are added. Because of the pandemic not all parts
+      were carried out and the project was delayed; CSRA monitoring was not fully tested.
+lfv_role:
+  en: LFV led the project and ran the real-time simulation with the airport's certified security operators.
+conclusions:
+  overall:
+    en: Remote baggage image interpretation between airports is technically feasible and can give the intended savings;
+      the concept needs refinement and CSRA still needs testing.
+  worked:
+  - point:
+      en: Remote interpretation of two airports' baggage image flows was workable.
+    why:
+      en: Existing infrastructure and remote tower-style digital technology were sufficient.
+  did_not_work:
+  - point:
+      en: CSRA monitoring and some planned parts were not carried out.
+    why:
+      en: The pandemic delayed and limited the project.
+  - point:
+      en: Workload peaks were a problem.
+    why:
+      en: Overlapping flows from two airports created peaks without load balancing.
+  recommendations:
+  - en: Extend remote and autonomous functions to all parts of baggage screening and include CSRA.
+trl:
+  start: 4
+  end: 5
+  note:
+    en: Real-time simulation with certified operators at an airport (assessed).
+flagships:
+- virtualisation-cyber
+- multimodality-passenger
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- external: Remote control of airport functions – pre-study (LFV, 2016–2017)
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3789
+  how:
+    en: Tests in practice one of the functions the pre-study found most promising for remote operation.
+related:
+- project: pj04-w2-tam
+  note:
+    en: PJ04-W2 worked on collaborative management at regional airports and landside integration; remote shared
+      functions are another way to cut regional airport costs.
+documents:
+- title: Valideringsprojekt fjärrstyrd bagagescanning & CSRA-övervakning (final report, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007301_007400/Publikation_007394/Fj%c3%a4rrstyrd%20bagagescanning%20och%20CSRA%20%c3%b6vervakning.pdf
+  date: 2023-01-15
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4388
+- Valideringsprojekt fjärrstyrd bagagescanning & CSRA-övervakning (LFV, 2023)
+last_verified: '2026-12-04'

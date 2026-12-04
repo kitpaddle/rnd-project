@@ -1,0 +1,66 @@
+# Trafikverket-funded (FUD-info project 5181). Facts from the project page; no public results in the register.
+
+id: paam
+acronym: PAAM
+title:
+  en: PAAM – impact of Advanced Air Mobility
+status: completed
+theme: new-users
+period:
+  start: '2023-03-01'
+  end: '2025-12-15'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5181'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Study of the impact of future drone and advanced air mobility services – as described in the CORUS-XUAM concept –
+      on society, from emergency services and healthcare to mapping, inspection and passenger transport.
+  long:
+    en: |
+      Future drone services based on new technology and high automation are meant to use airspace efficiently and share
+      information better, as described in the CORUS-XUAM project. They could serve emergency services and healthcare,
+      mapping and inspection of power lines, forests and roads, and passenger transport, improve access to services in
+      cities, rural and sparsely populated areas, and, if done right, reduce environmental impact by replacing some road
+      transport.
+summary:
+  short:
+    en: PAAM studied the societal impact of advanced air mobility services. No final report is published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet.
+lfv_role:
+  en: LFV leads the project.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Impact study (assessed).
+flagships:
+- u-space-uam
+- multimodality-passenger
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: corus-xuam
+  how:
+    en: Takes the drone and urban air mobility services described in CORUS-XUAM's concept of operations as its starting
+      point for studying their impact in Sweden.
+related:
+- project: art
+  note:
+    en: Parallel LFV project on regional AAM services.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5181
+last_verified: '2026-12-04'

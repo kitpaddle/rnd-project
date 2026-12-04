@@ -4,7 +4,7 @@
       <div>
         <h1>LFV in European ATM research</h1>
         <p class="lead">
-          What LFV has researched in SESAR and Horizon projects since 2016, how the projects have built on each other,
+          What LFV has researched in SESAR, Horizon and Trafikverket-funded projects since 2016, how the projects have built on each other,
           and how they connect to the European ATM Master Plan and the coming Common Project 2.
         </p>
       </div>

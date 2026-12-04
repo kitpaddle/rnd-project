@@ -43,13 +43,15 @@ export const programmeGroups = [
   { id: 'er', label: 'SESAR 2020 Exploratory Research', short: 'SESAR 2020 ER' },
   { id: 's3', label: 'SESAR 3', short: 'SESAR 3' },
   { id: 'h', label: 'Horizon 2020 / Horizon Europe', short: 'Horizon' },
+  { id: 'trv', label: 'Trafikverket (national research)', short: 'Trafikverket' },
 ]
 export const programmeGroupById = indexBy(programmeGroups)
 export const themeColor = (id) => `var(--th-${id})`
 /** Flagships actually used by at least one project, in reference order. */
 export const usedFlagships = () => flagships.filter((f) => projects.some((p) => p.flagships.includes(f.id)))
 
-function programmeGroup(programme = '') {
+function programmeGroup(programme = '', funder = '') {
+  if (funder === 'trafikverket') return 'trv'
   if (programme.startsWith('SESAR 3')) return 's3'
   if (programme.includes('Wave 1')) return 'w1'
   if (programme.includes('Wave 2')) return 'w2'
@@ -107,16 +109,30 @@ export function orgName(p) {
 }
 
 // ---------- Projects ----------
+const orgRegistry = indexBy(reference.organisations ?? [])
+export const orgLabel = (id) => orgRegistry[id]?.short || orgRegistry[id]?.name || id
 export const projects = data.projects
   .map((p) => {
     const c = p.cordis?.[0] ?? null
     const participants = c?.participants ?? []
     const partners = participants.filter((o) => o.cordis_id !== LFV_CORDIS_ID)
-    const coordinator = participants.find((o) => o.role === 'coordinator')
+    const coordinator = participants.find((o) => o.role === 'coordinator') ??
+      (p.organisations ?? []).filter((o) => o.role === 'coordinator').map((o) => ({ name: orgRegistry[o.org]?.name, short: orgRegistry[o.org]?.short }))[0]
     const funding = p.funding?.[0] ?? {}
+    const trv = (p.funding ?? []).find((f) => f.funder === 'trafikverket') ?? null
+    // Partners from CORDIS, plus hand-written organisations (projects outside CORDIS, e.g. Trafikverket-funded)
+    const known = new Set(partners.map((o) => o.cordis_id))
+    for (const o of p.organisations ?? []) {
+      const reg = orgRegistry[o.org]
+      if (!reg || o.org === 'lfv' || ['trafikverket', 'sesar-ju', 'european-commission'].includes(o.org)) continue
+      if (reg.cordis_id && known.has(reg.cordis_id)) continue
+      partners.push({ cordis_id: reg.cordis_id ?? `org:${o.org}`, name: reg.name, short: reg.short, country: reg.country, role: o.role })
+    }
     return {
       ...p,
-      group: programmeGroup(funding.programme),
+      group: programmeGroup(funding.programme, funding.funder),
+      trv,
+      trvUrl: trv?.fudinfo_id ? `https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=${trv.fudinfo_id}` : null,
       programme: funding.programme ?? '',
       start: p.period?.start ? new Date(p.period.start) : null,
       end: p.period?.end ? new Date(p.period.end) : null,

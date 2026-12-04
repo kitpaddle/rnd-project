@@ -1,0 +1,69 @@
+# Trafikverket-funded (FUD-info project 5205). Facts from the project page; no public results in the register.
+
+id: qra
+acronym: QRA
+title:
+  en: Quantitative Risk Assessment (QRA) for drone operations
+status: completed
+theme: new-users
+period:
+  start: '2023-03-01'
+  end: '2025-09-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5205'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Quantitative, computable risk assessment for drone operations, as an alternative to the qualitative pen-and-paper
+      SORA method that blocks automation of approvals.
+  long:
+    en: |
+      Risk assessment is the core of approving drone operations. EU rules accept the SORA method (Specific Operations
+      Risk Assessment), which starts from initial ground and air risk classes and reduces them through mitigations. SORA
+      can be filled in with pen and paper and needs no calculations or simulations – easy for operators today, but it
+      closes the door to automation and adapts poorly to a future with many, often autonomous, drones over cities and
+      rural areas. QRA works on quantitative risk assessment instead.
+summary:
+  short:
+    en: QRA worked on quantitative risk models for drone operations. No final report is published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet. Quantitative risk assessment
+      for drones was also a planned topic in Automation Programme II part II.
+lfv_role:
+  en: LFV leads the project.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 3
+flagships:
+- u-space-uam
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: pbn4utm
+  how:
+    en: PBN4UTM developed a quantitative method for estimating and minimising the ground risk of drone operations, the
+      kind of computable risk model QRA pursues (assessed).
+related:
+- project: airmour
+  note:
+    en: AiRMOUR contributed an air-risk method for medical drone operations, illustrated for the Stockholm area.
+documents: []
+review:
+  status: needs-review
+  questions:
+  - en: Did QRA build directly on PBN4UTM's risk method (same research group)? The link is assessed from content.
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5205
+- Resultat Automationsprogrammet II del I och inriktning del II (LFV, 2022)
+last_verified: '2026-12-04'

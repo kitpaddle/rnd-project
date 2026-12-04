@@ -1,0 +1,79 @@
+# Trafikverket-funded (FUD-info project 4416). Facts from the project page and the research report (2020).
+
+id: hcl-baseline
+acronym: HCL Baseline
+title:
+  en: Lighting in digital ATS – Human Centric Lighting baseline study
+status: completed
+theme: remote-virtual
+period:
+  start: '2019-09-01'
+  end: '2020-03-01'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/53567
+  fudinfo_id: '4416'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Study of whether remote tower centres – rooms with little daylight, serving airports from north to south Sweden –
+      affect controllers' alertness and fatigue, and whether human centric lighting could counteract it.
+  long:
+    en: |
+      Remote tower centres put operators for airports with very different daylight conditions in the same room. HCL
+      Baseline asked how lighting there affects fatigue and alertness compared with conventional towers, and whether human
+      centric lighting (HCL) can counter the lack of daylight, support human and safety performance and well-being.
+summary:
+  short:
+    en: Lighting at the remote tower workplace was found to be fairly dark and unfavourable, with screens emitting much blue
+      light – a setting where fatigue can develop. An HCL concept was developed, and field measurements support that it
+      would improve the work environment.
+  long:
+    en: |
+      Three studies were run, adjusted for the pandemic: a theoretical HCL concept for remote towers, measurements of actual
+      lighting at remote and conventional tower workplaces, and field measurements of operational controllers' fatigue on
+      different shifts. The results suggest implementing HCL in remote tower workplaces and considering it in new
+      installations – also for other control rooms in transport.
+lfv_role:
+  en: LFV ran the study at its remote tower centre and conventional towers with operational controllers.
+conclusions:
+  overall:
+    en: Remote tower workplaces need better, human-centred lighting; HCL is a promising remedy.
+  worked:
+  - point:
+      en: Clear findings on lighting conditions and their risks.
+    why:
+      en: Lighting was measured directly at operational workplaces and combined with fatigue data.
+  did_not_work:
+  - point:
+      en: Schedule and scope had to be cut.
+    why:
+      en: The pandemic changed operations during the study.
+  recommendations:
+  - en: Implement the HCL concept in remote tower centres and consider it for new installations.
+trl:
+  start: 1
+  end: 3
+flagships:
+- virtualisation-cyber
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: pj05-w2-dtt
+  note:
+    en: Human factors of the remote tower centre environment that PJ05-W2 took to V3.
+documents:
+- title: HCL Baseline – research report
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_004501_004600/Publikation_004550/Finalreport_HCL_Baseline%20(002).pdf
+  date: 2020-07-01
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4416
+- HCL Baseline – research report (LFV, 2020)
+last_verified: '2026-12-04'

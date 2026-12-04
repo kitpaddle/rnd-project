@@ -1,0 +1,210 @@
+# Trafikverket-funded programme (FUD-info projects 4507 and areas A–D: 4527, 4528, 4529, 4530), merged into one entry.
+# Facts from the project pages, the part I summary report (2022) and the part I area reports A1–D8 (2020–2022).
+
+id: automation-programme-2
+acronym: AP II
+title:
+  en: Automation Programme II (Automationsprogrammet II)
+status: completed
+theme: automation
+period:
+  start: '2020-01-01'
+  end: '2025-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/53560
+  fudinfo_id: '4507'
+  note:
+    en: Run as an umbrella (TRV 2019/53560) with four areas registered separately – A human–system interaction
+      (TRV 2020/11714), B logistics and optimisation (TRV 2020/12059), C cybersecurity (TRV 2020/12802) and D
+      transversal activities (TRV 2020/13208).
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Five-year LFV–Linköping University research programme on automation in air traffic management – human–automation
+      interaction and visualisation, logistics and optimisation, cybersecurity, and safety and human performance.
+  long:
+    en: |
+      Automation Programme II (2020–2025) followed LFV's first automation programme with Linköping University
+      (2015–2019), which produced about 50 academic papers and two doctorates in automation and AI/machine learning.
+      AP II was split into part I (2020–2022) and part II (2022–2025) and four areas:
+
+      - **A – Human–system interaction, analysis and visualisation:** sonification of traffic data, the Joint Control
+        Framework for analysing human–automation interaction, and a Digital Tower Assistant (DiTA) for multiple
+        remote tower operations.
+      - **B – Logistics and optimisation:** frameworks for evaluating and optimising TMA and remote tower centre
+        operations, and concepts for U-space/UAM and en-route.
+      - **C – Cybersecurity:** cyber risks in ATM communication (CPDLC, ADS-B, LDACS) and simulated cyberattacks.
+      - **D – Transversal:** overviews of interfaces and human performance at high levels of automation, a model for
+        levels of automation, machine learning in ATM, safety and resilience, remote tower centres, VR in operations
+        and an HMI style guide.
+
+      Human performance, safety and the human's role in the total system were central throughout, with explicit aims
+      to share results with other modes of transport.
+summary:
+  short:
+    en: Part I (2020–2022) produced 21 deliverables in 14 public reports and about 35 papers – including the DiTA digital
+      tower assistant, the Joint Control Framework and HAIAT analysis tool, a model for levels of automation and a
+      cybersecurity analysis of ATM datalinks. Part II results are not yet published.
+  long:
+    en: |
+      According to the part I summary report, area A integrated sound into the traffic picture, developed the Joint
+      Control Framework (JCF) and the Human–Automation Interaction Analysis Tool (HAIAT), and built a first Digital Tower
+      Assistant (DiTA) tested with five controllers in a two-airport digital tower scenario. Area B built frameworks for
+      evaluating and optimising TMA and remote tower centre performance and for U-space/UAM. Area C raised awareness of
+      cyber risks in ATM communication, improved the ability to formulate requirements and evaluate prototypes, and ran
+      simulated cyberattacks with experts. Area D gave overviews of AI/ML, automation, interfaces, resilience and VR for
+      ATM. Around ten master's theses and several PhD projects were part of the work.
+
+      Part II was directed towards digital assistants for en-route (with Advanced Autoplanner 2) and UTM (with UTM-CITY),
+      a framework for limits of autonomy, TMA performance analysis for Stockholm and Gothenburg, sector capacity
+      estimation with weather data, and quantitative risk assessment for drones.
+lfv_role:
+  en: LFV coordinated the programme, set its direction with a reference group and published all area reports to
+    Trafikverket; Linköping University was the research partner across the areas.
+conclusions:
+  overall:
+    en: The programme built a broad Swedish knowledge base and research environment for automation in ATM; part I
+      delivered methods, concepts and overviews rather than operational tools, and part II results are not yet public.
+  worked:
+  - point:
+      en: Methods and concepts that were reused in other projects.
+    why:
+      en: JCF/HAIAT was applied in UTM-CITY, F AUTO and DiTA; DiTA led on to the DITA RTS project.
+  - point:
+      en: A high academic output from a stable LFV–LiU collaboration.
+    why:
+      en: Long-term programme funding allowed PhD and master's work alongside LFV's operational experts.
+  did_not_work:
+  - point:
+      en: Few results reached operational use.
+    why:
+      en: Most deliverables were overviews, mock-ups and early prototypes (low TRL) by design.
+  recommendations:
+  - en: Develop digital assistants for en-route and UTM, and a framework for the limits of autonomy (part II).
+trl:
+  start: 1
+  end: 3
+  note:
+    en: Mostly concept studies, mock-ups and early prototypes.
+flagships:
+- connected-automated-atm
+- ai
+- virtualisation-cyber
+sesar_solutions: []
+sdo_assessed:
+- action: '6.2'
+  rationale:
+    en: The Digital Tower Assistant (DiTA) and the remote tower centre interface report (D6) address one controller
+      handling simultaneous movements at several remote aerodromes – the multiple remote tower setting of SDO 6.2.
+cp1: []
+development_priorities: []
+builds_on:
+- external: Automation Programme I (LFV–LiU, 2015–2019)
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3298
+  how:
+    en: AP II continued the first programme's areas and team, adding cybersecurity.
+related:
+- project: pj05-w2-dtt
+  note:
+    en: AP II report D6 and DiTA study the same multiple remote tower centre setting that PJ05-W2 took to V3.
+- project: sec-airspace
+  note:
+    en: Area C's cyber risk work on ATM communication is the national counterpart to SESAR 3's cybersecurity research.
+- project: haiku
+  note:
+    en: The same LFV–Linköping University partnership worked on human–AI teaming in HAIKU's urban air mobility use case,
+      in parallel with AP II part II.
+documents:
+- title: Resultat Automationsprogrammet II del I och inriktning del II (summary, Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_006001_006100/Publikation_006045/Automatiosprogrammet%20resultat%20och%20inriktning%20fram%c3%a5t_2022.pdf
+  date: 2022-01-20
+  language: sv
+- title: The Digital Tower Assistant (DiTA) – report A4
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007867/Rapport_APII_A4_DiTA_22dec_FINAL_ver2.pdf
+  date: 2021-12-20
+  language: en
+- title: Sonification concepts of traffic data for use in ATM – report A1
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007868/Rapport%20APII_A1_Sonification_report_22%20dec%20ver%201.pdf
+  date: 2021-12-22
+  language: en
+- title: Human–automation–AI interaction analysis method and tool – reports A2, A3, A5
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007869/Rapport_AP%20II_A2%20A3%20A5_Human%20automation-AI%20interaction%20analysis%2014%20jan%20FINAL.pdf
+  date: 2021-12-16
+  language: en
+- title: Logistics and optimisation – reports B1–B7
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007870/Rapport%20AP2_B_2020-2021_B1-B7_14%20jan_FINAL.pdf
+  date: 2021-12-22
+  language: en
+- title: Cybersecurity aspects across transport, starting from ATM – report C1
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007880/Rapport%20AP2_%20Cybersecurity_C1_2020_14%20jan_FINAL.pdf
+  date: 2020-12-15
+  language: en
+- title: Potential areas for cybersecurity – report C2
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007881/Rapport%20AP2_Cybersecurity_C2_2021_22dec%20FINAL.pdf
+  date: 2021-12-22
+  language: en
+- title: User interface during high levels of automation – report D1
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007878/Rapport%20AP2_D1%20Gr%c3%a4nssnitt_22dec_FINAL.pdf
+  date: 2021-12-20
+  language: en
+- title: Effects on human performance during high levels of automation – report D2
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007879/Rapport%20AP2_D2%20Human%20performance_FINAL.pdf
+  date: 2021-12-15
+  language: en
+- title: Suggested model for automation levels – report D3
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007872/Rapport%20AP2_D3_Automationsniv%c3%a5er_22dec_FINAL.pdf
+  date: 2021-12-20
+  language: en
+- title: Potential areas for machine learning – report D4
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007873/Rapport%20AP2_D4_Potentiella%20omr%c3%a5den%20ML_FINAL.pdf
+  date: 2021-12-22
+  language: en
+- title: Flight safety performance, resilience and new technology – report D5
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007874/Rapport%20AP2_D5_Overview%20safety%20resilience%20new%20tech_22dec_FINAL.pdf
+  date: 2021-12-22
+  language: en
+- title: Remote TWR centre and multiple operations, new interfaces – report D6
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007875/Rapport%20AP2_D6%20Remote%20TWR%20Centre_%20FINAL.pdf
+  date: 2021-12-15
+  language: en
+- title: Demonstration of VR in an operational environment – D7 (Swedish)
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007876/Rapport%20AP2_D7_%20Demonstration%20VR_15%20jan%20FINAL.pdf
+  date: 2022-01-15
+  language: sv
+- title: Plan for updating the HMI/HCI style guide – report D8
+  type: deliverable
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007801_007900/Publikation_007877/Rapport%20AP2_D8%20Style%20guidelines_FINAL.pdf
+  date: 2021-12-15
+  language: en
+review:
+  status: needs-review
+  questions:
+  - en: AP II is registered as five Trafikverket projects (umbrella plus areas A–D). Is one entry on the site right, or
+      should the areas be separate?
+  - en: Are part II results (2022–2025) published anywhere yet?
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4507
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4527
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4528
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4529
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4530
+- Resultat Automationsprogrammet II del I och inriktning del II (LFV, 2022)
+last_verified: '2026-12-04'

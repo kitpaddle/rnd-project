@@ -1,0 +1,77 @@
+# Trafikverket-funded (FUD-info project 5278). Facts from the project page and the AP II report A4 (DiTA).
+
+id: dita-rts
+acronym: DITA RTS
+title:
+  en: Digital assistant for multiple remote tower – proof of concept (DITA RTS)
+status: ongoing
+theme: remote-virtual
+period:
+  start: '2023-09-15'
+  end: '2027-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5278'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Proof of concept of a digital assistant (DITA) that helps a remote tower controller handle simultaneous movements
+      at several airports – attention and instructions to aircraft and vehicles.
+  long:
+    en: |
+      Remote tower services allow one person to handle more than one airport at a time. Simultaneous movements at several
+      airports challenge the controller's attention (safety) and ability to give instructions (efficiency) to aircraft and
+      ground vehicles – challenges also found in other traffic management domains. The RESKILL project produced a first
+      concept for smart automation, a digital assistant later called DITA; Automation Programme II developed and tested a
+      Digital Tower Assistant with controllers. DITA RTS takes it to a proof of concept.
+summary:
+  short:
+    en: Ongoing. DITA RTS is developing a proof-of-concept digital assistant for multiple remote tower operation.
+  long:
+    en: |
+      No public results yet. In AP II, a first DiTA handled single arriving aircraft in a two-airport digital tower
+      scenario, including a standard delay such as snow clearance, and was tested with five controllers.
+lfv_role:
+  en: LFV leads the project and provides its remote tower services and controllers.
+conclusions:
+  pending: true
+trl:
+  start: 2
+  end: 4
+  note:
+    en: From first concept tests towards a proof of concept (assessed).
+flagships:
+- virtualisation-cyber
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed:
+- action: '6.2'
+  rationale:
+    en: A digital assistant for one controller serving several airports supports multiple remote tower operation – the
+      deployment objective of SDO 6.2.
+cp1: []
+development_priorities: []
+builds_on:
+- project: automation-programme-2
+  how:
+    en: Develops the Digital Tower Assistant (DiTA) concept and first controller test from AP II report A4.
+- external: RESKILL – pre-study (LFV, 2016)
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3833
+  how:
+    en: RESKILL produced the first concept for the digital assistant.
+related:
+- project: pj05-w2-dtt
+  note:
+    en: PJ05-W2 took flexible allocation of aerodromes in remote tower centres to V3; DITA adds automation support for the
+      controller handling several aerodromes.
+- project: haiku
+  note:
+    en: HAIKU's use cases included AI assistants for remote towers.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5278
+- The Digital Tower Assistant (DiTA) – AP II report A4 (LFV, 2021)
+last_verified: '2026-12-04'

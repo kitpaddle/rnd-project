@@ -1,0 +1,63 @@
+# Trafikverket-funded (FUD-info project 4810). Facts from the project page; no public results in the register.
+
+id: elv
+acronym: ELV
+title:
+  en: ELV – establishing airspace for validation (Green Fly Way to LARC)
+status: completed
+theme: new-users
+period:
+  start: '2020-02-01'
+  end: '2023-12-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '4810'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Airspace expertise for the drone and new-aviation test environments at Östersund (Green Fly Way) and the LFV
+      test arena (LARC) at Örnsköldsvik – procedures, safety analysis and airspace corridors between them.
+  long:
+    en: |
+      ELV supported the development and validation environments at Östersund (the Green Fly Way project) and LFV's test
+      arena LARC at Örnsköldsvik with airspace competence: existing regulations, operational air traffic services, flight
+      safety analysis, identifying where regulations need to develop, safe routines for testing different flying
+      platforms, and permits for segregated airspace for unmanned test flights. The project would develop new procedures
+      and airspace packages optimised for testing, taking other traffic into account, and airspace corridors between the
+      two sites so tests and demonstrations could be coordinated.
+summary:
+  short:
+    en: ELV provided airspace procedures and corridors for test flights of unmanned and new aircraft between Östersund and
+      Örnsköldsvik. No final report is published in the register.
+  long:
+    en: |
+      Trafikverket's register lists the project as completed but has no published results.
+lfv_role:
+  en: LFV led the project as the airspace and air traffic services expert for the two test sites.
+conclusions:
+  pending: true
+  pending_reason:
+    en: No final report is published in Trafikverket's register (checked December 2026).
+trl:
+  start: 3
+  end: 5
+  note:
+    en: Procedures and airspace for real test flights (assessed).
+flagships:
+- u-space-uam
+- capacity-dynamic-airspace
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: larc-test-arena
+  how:
+    en: Adds airspace procedures and corridors to the LARC test arena established at Örnsköldsvik.
+related: []
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4810
+last_verified: '2026-12-04'

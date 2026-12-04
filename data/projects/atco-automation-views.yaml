@@ -1,0 +1,97 @@
+# Trafikverket-funded (FUD-info project 4701). Facts from the project page and the report (2022).
+
+id: atco-automation-views
+acronym: ATCO views on automation
+title:
+  en: Air traffic control in Sweden – opportunities and concerns with automation
+status: completed
+theme: automation
+period:
+  start: '2020-06-01'
+  end: '2023-03-31'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2020/50939
+  fudinfo_id: '4701'
+organisations:
+- { org: lfv, role: coordinator }
+- { org: liu, role: partner }
+description:
+  short:
+    en: Questionnaire and focus-group study of what Swedish air traffic controllers expect and fear from higher levels
+      of automation.
+  long:
+    en: |
+      Automation only brings benefits if controllers accept it as a trustworthy team member. A 2019 questionnaire by
+      LFV/COOPANS and Linköping University in six countries reached fewer than 10% of Swedish controllers, so this project
+      followed up with a new questionnaire and focus groups in Sweden.
+summary:
+  short:
+    en: 113 controllers answered the questionnaire and 35 took part in focus groups. They expect more automation to make
+      their future work uncertain, raise workload and lower situational awareness and safety – and fear becoming the
+      backup when automation fails.
+  long:
+    en: |
+      Controllers saw capacity, cost efficiency and safety as the reasons for more automation, but worried that the
+      controller would become a backup system that has to take over a more complex traffic situation when automation
+      fails. They expected workload and automation to increase while safety and situational awareness decrease.
+      Today's tools, such as medium-term conflict detection giving false alerts that cannot easily be tuned, already
+      erode trust.
+
+      The report recommends involving controllers in every early stage of automation development, explaining how and
+      why automation behaves as it does and how it fails, extensive automation training, and repeated surveys to follow
+      controllers' concerns over time.
+lfv_role:
+  en: LFV ran the study with Linköping University, recruiting LFV's operational controllers for the questionnaire and
+    focus groups.
+conclusions:
+  overall:
+    en: Swedish controllers are sceptical of higher automation; acceptance depends on involvement, transparency and
+      training.
+  worked:
+  - point:
+      en: A much broader Swedish response than in 2019.
+    why:
+      en: Focus groups complemented the questionnaire, and controllers were given time to take part.
+  did_not_work:
+  - point:
+      en: Expectations of lower safety and situational awareness remain.
+    why:
+      en: Controllers' experience of today's tools (e.g. false alerts) and fear of being a backup shape their view of
+        future automation.
+  recommendations:
+  - en: Involve controllers from the idea stage, explain automation behaviour and failures, and provide extensive
+      training.
+  - en: Repeat the survey to track concerns over time.
+trl:
+  start: 1
+  end: 1
+  note:
+    en: User study; no technology developed.
+flagships:
+- connected-automated-atm
+- ai
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: mahalo
+  note:
+    en: MAHALO measured trust and acceptance of AI advice in simulations with LFV controllers; this study asked the
+      same controllers' general expectations.
+- project: advanced-autoplanner-2
+  note:
+    en: AAP 2's finding that low trust raised workload matches the concerns controllers expressed here.
+documents:
+- title: Möjligheter och farhågor med automation (report, English)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007401_007500/Publikation_007403/M%c3%b6jligheter%20och%20farh%c3%a5gor%20med%20automation.pdf
+  date: 2022-04-04
+  language: en
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4701
+- Möjligheter och farhågor med automation (LFV, 2022)
+last_verified: '2026-12-04'

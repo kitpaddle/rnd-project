@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: SESAR 2020 Wave 2
   grant_id: '874475'
+- funder: trafikverket
+  programme: LFV SESAR 2020 (Wave 2)
+  grant_id: TRV 2020/138955
+  fudinfo_id: '4809'
+  note:
+    en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
 description:
   short:
     en: SESAR 2020 Wave 2 transversal project maintaining the European ATM Master Plan, including the yearly Level
@@ -29,8 +35,10 @@ summary:
     en: Yearly Level 3 plans and reports from 2020 to 2023 tracked deployment of SESAR solutions across Europe,
       including Swedish airports and ACCs, and fed the Master Plan 2025 and its strategic deployment objectives.
 lfv_role:
-  en: LFV was a partner (EU contribution approx. €114,000), contributing Swedish implementation status to the Level
-    3 plans and reports. The public documents do not describe further LFV-specific tasks.
+  en: |
+    LFV was a partner (EU contribution approx. €114,000), contributing Swedish implementation status to the Level 3 plans and reports. The public documents do not describe further LFV-specific tasks.
+
+    According to LFV's Wave 2 report to Trafikverket, LFV contributed to the proposed update of the ATM Master Plan: reviewing the ATM vision and performance ambition, the SESAR rollout plan, the deployment roadmaps (including the air/ground CNS and infrastructure roadmap) and standardisation and regulatory needs.
 conclusions:
   overall:
     en: PJ20-W2 provided the implementation monitoring that underpins the Master Plan 2025.
@@ -63,8 +71,15 @@ builds_on:
   how:
     en: Continues Master Plan maintenance from Wave 1.
 related: []
-documents: []
+documents:
+- title: LFV SESAR 2020 Wave 2 – final report to Trafikverket (LFV's work in all its Wave 2 projects)
+  type: other
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007901_008000/Publikation_007918/SESAR2020%20wave2%20-%20Slutrapport.pdf
+  date: 2024-09-15
+  language: en
 sources:
+- LFV SESAR 2020 Wave 2 final report to Trafikverket (LFV, 2024)
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4809
 - https://cordis.europa.eu/project/id/874475
 - European ATM Master Plan Level 3 Implementation Plans/Reports 2020–2023
 last_verified: '2026-11-30'

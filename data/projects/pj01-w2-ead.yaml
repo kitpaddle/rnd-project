@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: SESAR 2020 Wave 2
   grant_id: '872085'
+- funder: trafikverket
+  programme: LFV SESAR 2020 (Wave 2)
+  grant_id: TRV 2020/138955
+  fudinfo_id: '4809'
+  note:
+    en: 'LFV''s work in SESAR 2020 Wave 2 was co-funded nationally by Trafikverket through the programme "LFV SESAR 2020" (2020–2024); described in LFV''s Wave 2 final report to Trafikverket (2024).'
 description:
   short:
     en: 'SESAR 2020 Wave 2 continuation of PJ01: optimising arrival and departure flows in busy terminal areas –
@@ -55,6 +61,8 @@ lfv_role:
     **Stockholm-Arlanda (ARN) and its TMA**, including integration of departures from airports within the AMAN
     horizon and processing of constraints by both ground and aircraft. LFV also co-authored the solutions'
     safety and human performance assessments.
+
+    According to LFV's Wave 2 report to Trafikverket, the five-day simulation used six controller positions in three adjacent en-route sectors south of Stockholm-Arlanda, with five reference and five solution scenarios.
 conclusions:
   overall:
     en: 'Automatic controlled times of arrival, set even before departure, are promising: the Arlanda simulation
@@ -134,7 +142,14 @@ documents:
   type: deliverable
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5fde34ecd&appId=PPGMS
   language: en
+- title: LFV SESAR 2020 Wave 2 – final report to Trafikverket (LFV's work in all its Wave 2 projects)
+  type: other
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_007901_008000/Publikation_007918/SESAR2020%20wave2%20-%20Slutrapport.pdf
+  date: 2024-09-15
+  language: en
 sources:
+- LFV SESAR 2020 Wave 2 final report to Trafikverket (LFV, 2024)
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4809
 - https://cordis.europa.eu/project/id/872085
 - PJ.01-W2-08A1/08A2 V3 VALR (D2.1.400)
 - PJ.01-W2-08A2 V2 OSED Parts IV–VI

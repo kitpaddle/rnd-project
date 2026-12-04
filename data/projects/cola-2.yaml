@@ -1,0 +1,62 @@
+# Trafikverket-funded (FUD-info project 5031). Facts from the project page; no public results yet.
+
+id: cola-2
+acronym: COLA II
+title:
+  en: COLA II – alertness monitoring in operational air traffic control
+status: completed
+theme: automation
+period:
+  start: '2022-01-01'
+  end: '2026-06-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5031'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Follow-on to COLA measuring how low pandemic workload and adapted rosters affect controller fatigue, extending
+      the study to the Stockholm-Arlanda tower and testing contactless fatigue monitoring through eye blinks.
+  long:
+    en: |
+      COLA II had four aims: quantify how the low workload during the pandemic affected controller fatigue; test in
+      practice whether a fatigue-adapted roster reduces fatigue, as COLA's data suggested; study fatigue in a tower
+      environment (Stockholm-Arlanda); and develop a contactless method for monitoring fatigue using blink rate and
+      frequency instead of conventional measures. All field studies used COLA's design so the results can be compared.
+summary:
+  short:
+    en: COLA II ran field studies of controller fatigue in en-route and at the Arlanda tower and tested contactless
+      fatigue measurement. No final report is published yet.
+  long:
+    en: |
+      The project is listed as ongoing in Trafikverket's register, which has no published results yet.
+lfv_role:
+  en: LFV runs the study with its own operational controllers, including at the Stockholm-Arlanda tower.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 3
+  note:
+    en: Contactless fatigue monitoring aims at an early prototype (assessed).
+flagships:
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on:
+- project: cola
+  how:
+    en: Uses COLA's study design and baseline, adding a tower environment, adapted rosters and contactless monitoring.
+related: []
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5031
+- COLA I – final research report (LFV, 2023)
+last_verified: '2026-12-04'

@@ -13,6 +13,12 @@ funding:
 - funder: sesar-ju
   programme: SESAR 2020 Wave 1
   grant_id: '734160'
+- funder: trafikverket
+  programme: LFV SESAR 2020 (Wave 1)
+  grant_id: TRV 2016/101822
+  fudinfo_id: '3778'
+  note:
+    en: 'LFV''s work in SESAR 2020 Wave 1 was co-funded nationally by Trafikverket through the programme "SESAR 2020" (2016–2020); described in LFV''s Wave 1 final report to Trafikverket (2021).'
 description:
   short:
     en: SESAR 2020 Wave 1 project that defined and validated six "common services" – ATM functions that several
@@ -123,12 +129,19 @@ documents:
   type: deliverable
   url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5ca6f3583&appId=PPGMS
   language: en
+- title: LFV SESAR 2020 Wave 1 – final report to Trafikverket (LFV's work in all its Wave 1 projects)
+  type: other
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_006001_006100/Publikation_006046/SESAR%202020%20wave%201_slutrapport.pdf
+  date: 2021-06-17
+  language: en
 review:
   status: reviewed
   reviewed: '2026-12-01'
   note:
     en: No further information available; text kept as based on public documents.
 sources:
+- LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778
 - https://cordis.europa.eu/project/id/734160
 - PJ.15 Final Project Report v1.0.0
 - PJ15-09 OSED V3.1.4

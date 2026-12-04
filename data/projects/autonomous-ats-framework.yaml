@@ -1,0 +1,71 @@
+# Trafikverket-funded (FUD-info project 5305). Facts from the project page; no public results yet.
+
+id: autonomous-ats-framework
+acronym: Autonomous ATS framework
+title:
+  en: Framework for fully autonomous systems in air traffic services
+status: completed
+theme: automation
+period:
+  start: '2023-10-25'
+  end: '2025-05-15'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  fudinfo_id: '5305'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Research on fully automated control of en-route traffic and what it means for the human's role and for the
+      properties of the whole functional system.
+  long:
+    en: |
+      At the top of the automation ladder are fully autonomous systems that gather information, analyse and decide
+      without human input – but always within set limits. The project asked questions not yet answered for air traffic
+      control: what is the human's role when algorithms do many of today's tasks but the human keeps overall
+      responsibility; what counts as "normal" in an autonomous system; how dependability, availability and safety affect
+      which tasks to automate; and what benefits fully autonomous algorithms could bring.
+summary:
+  short:
+    en: The project studied a framework for fully autonomous en-route ATC and the human's role in it. No final report is
+      published yet.
+  long:
+    en: |
+      Trafikverket's register lists the project as ongoing and has no published results yet.
+lfv_role:
+  en: LFV ran the project.
+conclusions:
+  pending: true
+  pending_reason:
+    en: The planned end date has passed, but Trafikverket's register still lists the project as ongoing and no final
+      report has been published (checked December 2026).
+trl:
+  start: 1
+  end: 2
+  note:
+    en: Conceptual framework (assessed).
+flagships:
+- ai
+- connected-automated-atm
+sesar_solutions: []
+sdo_assessed: []
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: ehra
+  note:
+    en: EHRA (SESAR 3) assesses the human–automation interface in highly automated civil and military ATM – the same
+      question of the human's role and limits of autonomy.
+- project: automation-programme-2
+  note:
+    en: AP II part II set out to develop a framework for the limits of autonomy (LACC–LOA), close to this project's aim.
+- project: hypersolver
+  note:
+    en: HYPERSOLVER tests an AI that handles flow management and control together – an example of the highly autonomous
+      functions this framework addresses.
+documents: []
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5305
+last_verified: '2026-12-04'

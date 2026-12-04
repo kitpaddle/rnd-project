@@ -1,6 +1,7 @@
 # R&D Projects
 
-LFV's participation in European ATM research (SESAR 2020, SESAR 3, Horizon) – 64 projects from CORDIS, how they built on
+LFV's participation in European ATM research (SESAR 2020, SESAR 3, Horizon) – 64 projects from CORDIS – and 41 national
+research projects funded by Trafikverket (2019 onwards), how they built on
 each other, what they cost, and how they connect to the European ATM Master Plan 2025 (SDOs, CP1, the CP2 proposal).
 
 Live: https://kitpaddle.github.io/rnd-project/
@@ -42,7 +43,8 @@ Push to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds and publi
 - **Highlight**: the theme chip row (`src/components/ColorLens.vue`, state in `src/lib/lens.js`) greys out other themes on
   Timeline, Network, Funding and TRL. The selection is shared across those pages.
 - **Topics** = SRIA flagships (`flagships.yaml`). A project usually has several, none is "primary", and they are never coloured.
-- **Programme** (Wave 1/2/3, SESAR 2020 ER, SESAR 3, Horizon) is derived from `funding.programme` in `src/lib/data.js`.
+- **Programme** (Wave 1/2/3, SESAR 2020 ER, SESAR 3, Horizon, Trafikverket) is derived from the first `funding` entry in
+  `src/lib/data.js` – `funder: trafikverket` gives the Trafikverket group.
 - The SDO → CP2 Sankey splits a project's weight equally over its SDOs.
 
 ## Data
@@ -77,6 +79,22 @@ data/
   seven Wave 1 projects (PJ14-W2 I-CNSS, PJ03a SUMO, PJ04 TAM, PJ09 DCB, PJ14 EECNS, PJ17 SWIM-TI, PJ24 NCM); the site shows
   these as "not reported".
 
+### Trafikverket (national funding)
+
+- **Trafikverket-only projects** (`funding[0].funder: trafikverket`) come from Trafikverket's research register FUD-info
+  (aviation portfolio, LFV as performer, start 2019 or later) plus BÄVER (not yet in the register). `fudinfo_id` links the
+  project page; `grant_id` holds the TRV case number when a published report gives it. Partners are hand-written in
+  `organisations` (ids in `organisations.yaml`, with `cordis_id` where the same organisation appears in CORDIS) and are
+  merged into the Partners page. These projects have no EU figures and are left out of the Funding page.
+- **Co-funded SESAR/Horizon projects** have a second `funding` entry for Trafikverket (with a `note`): the LFV programmes
+  "SESAR 2020" (Wave 1, FUD-info 3778), "LFV SESAR 2020" (Wave 2, 4809), "LFV SESAR3" (5272) and separate entries for
+  HAIKU, AiRMOUR, AWARE and DEEPFLOW. LFV's Wave 1 and Wave 2 final reports to Trafikverket are linked on those projects.
+- Automation Programme II is registered as five projects (umbrella + areas A–D) and is one entry here.
+- Links between Trafikverket and SESAR projects are assessed from the reports; each cites its basis in `how`/`note`.
+  Documented ones: UTM-CITY → CORUS-XUAM (UTM Explore), CORUS-XUAM → PAAM, AAP → AAP 2, UTM-CITY → ART.
+- Several Trafikverket projects past their end date are still "ongoing" in the register with no report; they are marked
+  completed with `conclusions.pending_reason`. Recheck them when reports appear.
+
 ### Content rules
 
 - Public sources only (CORDIS, SESAR JU, EUR-Lex, published deliverables). Facts confirmed directly by LFV are marked
@@ -98,10 +116,18 @@ added in a later dedicated translation pass (with a language toggle).
 
 ## Open items
 
-- About 10 Trafikverket-funded (TRV) projects are not in CORDIS and not yet in the data.
+- Trafikverket projects without published reports (COLA II, OWL, AI-assisted ATC PhD, autonomous ATS framework, ART,
+  PAAM, QRA, ELFLYSVE, ATM & future airspace integration, HCL Aurora, TMA KPIs, Safe Integration of UA, ELV,
+  cross-domain validation, and ongoing AI-PRAT, MONAD, DITA RTS, BÄVER): add conclusions when reports appear.
+- DAA (Detect and Avoid within air mobility) and GRÄNSLAND from the old sheet are not in FUD-info and have no public
+  sources yet; AI-SMARTSCRIPT was a proposal. Add them when public.
+- PJ05-W2 DTT: our conclusions (from the VALR) say abnormal situations were not part of the COOPANS exercise, but LFV's
+  Wave 2 report to Trafikverket says nominal and non-nominal scenarios were tested – recheck the VALR.
+- Trafikverket projects before 2019 (about 45 in FUD-info, many pre-studies) are not included.
 - Swedish translation and a language toggle.
 - Re-check IRINA and ATC-TBO when CORDIS publishes their deliverables; the same goes for the 2026 SESAR 3 projects
   (no public results yet).
-- Fill in LFV funding for the seven Wave 1 projects above if LFV confirms the figures.
+- Fill in LFV funding for the seven Wave 1 projects above if LFV confirms the figures. LFV's Wave 1 report to Trafikverket
+  describes LFV work in PJ17 (SWIM runtime registry, now in pj17-swim-ti) but not in the other six.
 - Update `cp2.yaml` (and the Guide text) when the Commission adopts CP2 as a regulation; update `sdo.yaml` and
   `development-priorities.yaml` when a new Master Plan edition is published.

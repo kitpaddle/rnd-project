@@ -1,0 +1,88 @@
+# Trafikverket-funded (FUD-info project 4387). Facts from the project page and the report (2020, Swedish).
+
+id: i4kv
+acronym: I4Kv
+title:
+  en: Injection of 4K video – real-time mixed reality overlays for ATC simulators
+status: completed
+theme: remote-virtual
+period:
+  start: '2019-06-24'
+  end: '2020-01-30'
+funding:
+- funder: trafikverket
+  programme: Trafikverket FoI – aviation portfolio
+  grant_id: TRV 2019/73558
+  fudinfo_id: '4387'
+organisations:
+- { org: lfv, role: coordinator }
+description:
+  short:
+    en: Demonstrator that overlays new graphics on large real-time video streams in existing simulators – runway contours
+      in fog, labels next to moving aircraft, attention guidance – without changing the simulator software.
+  long:
+    en: |
+      Real-time video is increasingly important in air traffic control, for example from digital towers, and opens
+      possibilities to augment what the controller sees – such as recognising animals or drones on an airport and
+      highlighting them. I4Kv investigated the technical questions, opportunities and obstacles for systems that overlay
+      graphics on large video streams in real time ("mixed reality"), by building a working demonstrator on top of
+      existing simulators.
+summary:
+  short:
+    en: The demonstrator overlays video objects on the simulator's screens in real time without significant changes to the
+      simulator software – drawing runway contours in fog (3D), labels by aircraft and extra cues on the radar display.
+      It became a tool for evaluating AI-based attention guidance and for training.
+  long:
+    en: |
+      The chosen technique makes it easy to overlay objects on the simulator's various screens without interfering with
+      its software. The system became an important resource for evaluating and validating AI solutions for attention
+      guidance and can be used in LFV's research projects and controller training.
+lfv_role:
+  en: LFV ran the project and built the demonstrator on its tower simulators.
+conclusions:
+  overall:
+    en: Real-time overlays on existing simulator video are technically straightforward and give a test bed for attention
+      guidance.
+  worked:
+  - point:
+      en: Overlays without changing simulator software.
+    why:
+      en: Video was augmented after rendering, on the existing screens.
+  did_not_work:
+  - point:
+      en: Operational value not yet tested.
+    why:
+      en: The short project focused on the technical demonstrator.
+  recommendations:
+  - en: Use the system to evaluate AI-based attention guidance and in training.
+trl:
+  start: 2
+  end: 4
+  note:
+    en: Working demonstrator in a simulator environment (assessed).
+flagships:
+- virtualisation-cyber
+- ai
+sesar_solutions: []
+sdo_assessed:
+- action: '4.2'
+  rationale:
+    en: The demonstrator is a test bed for attention guidance (AG), one of the controller-support capabilities in SDO 4.2.
+cp1: []
+development_priorities: []
+builds_on: []
+related:
+- project: pj05-w2-dtt
+  note:
+    en: PJ05-W2 validated new HMI interaction modes for the tower; I4Kv provides a way to test visual augmentation of
+      tower video.
+documents:
+- title: I4Kv – Injektering 4K-video, rapport 2020 (Swedish)
+  type: final-report
+  url: https://fudinfo.trafikverket.se/fudinfoexternwebb/Publikationer/Publikationer_005701_005800/Publikation_005705/Slutrapport_Injektering%204K-video.pdf
+  date: 2020-01-15
+  language: sv
+sources:
+- https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=4387
+- I4Kv – Injektering 4K-video, rapport 2020 (LFV)
+last_verified: '2026-12-04'
