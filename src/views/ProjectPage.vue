@@ -66,7 +66,6 @@
 
         <section class="block card pad">
           <h2>Links to the European ATM Master Plan</h2>
-          <p class="small muted">Official links follow from the SESAR solutions LFV contributed to (Master Plan 2025, SDO supporting material). Assessed links are our judgement, with the reasoning shown.</p>
           <div v-if="!p.derived.sdo_links.length" class="muted small">No direct link to a Strategic Deployment Objective.</div>
           <div v-for="l in p.derived.sdo_links" :key="l.action" class="sdo-link" :class="l.basis">
             <div class="sdo-head">
