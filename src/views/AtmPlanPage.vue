@@ -2,6 +2,42 @@
   <div class="page">
     <PageHead :title="L('From research to the ATM Master Plan')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
 
+    <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#next' }" />
+
+    <h2 id="cp1" class="section-title">{{ L('Common Project 1 – the regulation in force') }}</h2>
+    <p class="muted small"><span v-html="L(CP1_INTRO)" /></p>
+    <div class="kinds tiny muted">
+      <span v-for="(k, id) in cp1Kinds" :key="id" :title="L(k.note)"><span class="kglyph">{{ k.glyph }}</span> {{ L(k.en) }} – {{ L(k.note).toLowerCase() }}</span>
+    </div>
+    <section class="card sdo-list">
+      <div v-for="f in cp1Functionalities" :key="f.id" class="sdo">
+        <div class="sdo-head">
+          <span class="sdo-num">{{ f.id }}</span>
+          <h3>{{ t(f.name) }}</h3>
+          <span class="sdo-count tiny muted">{{ nProj(cp1ProjectCount(f)) }}</span>
+        </div>
+        <div v-for="x in f.sub" :key="x.id" class="arow">
+          <div class="atext small">
+            <strong>{{ x.id }}</strong> {{ t(x.name) }}
+            <div class="tiny muted cp1-meta">
+              {{ L('Deadline {d}', { d: x.deadline.slice(0, 4) }) }}<span v-if="x.arlanda" class="badge arl" :title="t(x.scope)">{{ L('Stockholm-Arlanda in scope') }}</span>
+            </div>
+          </div>
+          <div class="chips-wrap">
+            <RouterLink v-for="c in cp1Contributors[x.id] ?? []" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="'k-' + c.kind"
+              @mouseenter="(e) => showTooltip(e, c.p.acronym, [L(cp1Kinds[c.kind].en), t(c.rationale)], themeColor(c.p.theme))"
+              @mousemove="moveTooltip" @mouseleave="hideTooltip">
+              <span class="kglyph">{{ cp1Kinds[c.kind].glyph }}</span><span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
+            </RouterLink>
+            <span v-if="!cp1Contributors[x.id]" class="tiny muted">–</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <h2 id="next" class="section-title">{{ L('What comes next: the Master Plan 2025 and CP2') }}</h2>
+    <p class="muted small"><span v-html="L(NEXT_INTRO)" /></p>
+
     <section class="card sankey-card">
       <div class="cols tiny muted"><span>{{ L('Theme') }}</span><span>{{ L('Strategic Deployment Objective') }}</span><span>{{ L('Common Project 2 (proposal)') }}</span></div>
       <div ref="wrap" class="sankey-wrap">
@@ -34,7 +70,7 @@
       </div>
     </section>
 
-    <h2 class="section-title">{{ L('The ten Strategic Deployment Objectives') }}</h2>
+    <h2 id="sdos" class="section-title">{{ L('The ten Strategic Deployment Objectives') }}</h2>
     <p class="muted small"><span v-html="L(LEGEND)" /> <RouterLink to="/guide">{{ L('See the guide') }}</RouterLink>.</p>
     <section class="card sdo-list">
       <div v-for="s in sdos" :key="s.id" class="sdo">
@@ -61,36 +97,6 @@
       </div>
     </section>
 
-    <h2 id="cp1" class="section-title">{{ L('Common Project 1 – the regulation in force') }}</h2>
-    <p class="muted small"><span v-html="L(CP1_INTRO)" /></p>
-    <div class="kinds tiny muted">
-      <span v-for="(k, id) in cp1Kinds" :key="id" :title="L(k.note)"><span class="kglyph">{{ k.glyph }}</span> {{ L(k.en) }} – {{ L(k.note).toLowerCase() }}</span>
-    </div>
-    <section class="card sdo-list">
-      <div v-for="f in cp1Functionalities" :key="f.id" class="sdo">
-        <div class="sdo-head">
-          <span class="sdo-num">{{ f.id }}</span>
-          <h3>{{ t(f.name) }}</h3>
-          <span class="sdo-count tiny muted">{{ nProj(cp1ProjectCount(f)) }}</span>
-        </div>
-        <div v-for="x in f.sub" :key="x.id" class="arow">
-          <div class="atext small">
-            <strong>{{ x.id }}</strong> {{ t(x.name) }}
-            <div class="tiny muted cp1-meta">
-              {{ L('Deadline {d}', { d: x.deadline.slice(0, 4) }) }}<span v-if="x.arlanda" class="badge arl" :title="t(x.scope)">{{ L('Stockholm-Arlanda in scope') }}</span>
-            </div>
-          </div>
-          <div class="chips-wrap">
-            <RouterLink v-for="c in cp1Contributors[x.id] ?? []" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="'k-' + c.kind"
-              @mouseenter="(e) => showTooltip(e, c.p.acronym, [L(cp1Kinds[c.kind].en), t(c.rationale)], themeColor(c.p.theme))"
-              @mousemove="moveTooltip" @mouseleave="hideTooltip">
-              <span class="kglyph">{{ cp1Kinds[c.kind].glyph }}</span><span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
-            </RouterLink>
-            <span v-if="!cp1Contributors[x.id]" class="tiny muted">–</span>
-          </div>
-        </div>
-      </div>
-    </section>
   </div>
 </template>
 
@@ -98,8 +104,10 @@
 import { L } from '../lib/i18n.js'
 const nProj = (n) => (n === 1 ? L('1 project') : L('{n} projects', { n }))
 const LEGEND = `Solid border = official link (LFV contributed to a SESAR solution listed for the deployment action). Dashed = assessed link (our judgement, reasoning on the project page). New to SDOs and Common Projects?`
-const INTRO = `How LFV's research themes flow into the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be deployed by 2035) and on into the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040). Flow width = number of projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.`
+const INTRO = `How LFV's research connects to European ATM deployment – first to <strong>Common Project 1</strong>, the regulation in force today, and then to what comes next: the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be deployed by 2035) and the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040).`
+const NEXT_INTRO = `How LFV's research themes flow into the ten SDOs and on into the CP2 proposal. Flow width = number of projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.`
 import PageHead from '../components/PageHead.vue'
+import RegTimeline from '../components/RegTimeline.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
 import { projects, sdos, sdoById, themes, themeById, cp2Functionalities, cp1Functionalities, cp1Kinds, themeColor, t } from '../lib/data.js'
@@ -200,11 +208,11 @@ const headStats = (() => {
   const cp2Subs = cp2Functionalities.flatMap((f) => f.sub)
   const cp2Hit = new Set(projects.flatMap((p) => p.derived.cp2.map((c) => c.id)))
   return [
+    { num: `${Object.keys(cp1Contributors).length}/${cp1Functionalities.flatMap((f) => f.sub).length}`, label: L('CP1 sub-functionalities with LFV research') },
     { num: `${sdoSet.size}/${sdos.length}`, label: L('SDOs addressed') },
     { num: projects.filter((p) => p.derived.sdos.length).length, label: L('projects linked to an SDO') },
     { num: `${new Set(links.map((l) => l.action)).size}/${sdos.flatMap((s) => s.actions).length}`, label: L('SDO actions addressed') },
     { num: `${cp2Hit.size}/${cp2Subs.length}`, label: L('CP2 sub-functionalities reached') },
-    { num: `${Object.keys(cp1Contributors).length}/${cp1Functionalities.flatMap((f) => f.sub).length}`, label: L('CP1 sub-functionalities with LFV research') },
   ]
 })()
 </script>
@@ -226,8 +234,8 @@ svg { display: block; font-family: var(--font); }
 .clear { margin-left: auto; background: none; border: none; color: var(--accent); cursor: pointer; }
 .chips-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
 .chips-wrap .chip { text-decoration: none; }
-.section-title { margin: 8px 0 4px; }
-.sdo-list { padding: 4px 18px; }
+.section-title { margin: 8px 0 4px; scroll-margin-top: 72px; }
+.sdo-list { padding: 4px 18px; margin-bottom: 26px; }
 .sdo { padding: 14px 0; border-top: 1px solid var(--border); display: grid; gap: 6px; }
 .sdo:first-child { border-top: none; }
 .sdo-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }

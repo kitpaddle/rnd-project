@@ -16,6 +16,8 @@
       <div class="step"><div class="step-k">Lag</div><strong>Common Projects</strong><span class="small muted">EU-förordningar som gör utvalda delar obligatoriska: CP1 nu, CP2 härnäst</span></div>
     </section>
 
+    <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#cp2' }" />
+
     <section class="cards">
       <article class="card pad">
         <h2>SESAR</h2>
@@ -42,17 +44,6 @@
       </article>
 
       <article class="card pad">
-        <h2>Strategic Deployment Objectives (SDO:er)</h2>
-        <p>Masterplanen 2025 delar in det som ska vara infört till 2035 i <strong>tio SDO:er</strong> (strategiska införandemål). Varje SDO bryts ner i
-          <strong>införandeåtgärder</strong> (numrerade 1.1, 2.1 osv.), och varje åtgärd listar de SESAR-lösningar som gör den möjlig.
-          Så kopplas ett forskningsprojekt till planen: har projektet bidragit till en listad lösning, bidrar det till den åtgärden.</p>
-        <p class="links">
-          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">Underlag om SDO:erna (PDF) ↗</a>
-          <a href="#sdos">Alla SDO:er och åtgärder ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
         <h2>Common Project 1 (CP1)</h2>
         <p>En EU-förordning, <strong>genomförandeförordning (EU) 2021/116</strong>, som gör sex ATM-funktioner obligatoriska för
           angivna flygplatser, flygtrafiktjänstleverantörer, nätverksförvaltaren och luftrumsanvändare, med tidsfrister. Den ersatte
@@ -64,6 +55,17 @@
         <p class="links">
           <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Förordning (EU) 2021/116 på EUR-Lex ↗</a>
           <a href="#cp1">De sex funktionerna ↓</a>
+        </p>
+      </article>
+
+      <article class="card pad">
+        <h2>Strategic Deployment Objectives (SDO:er)</h2>
+        <p>Masterplanen 2025 delar in det som ska vara infört till 2035 i <strong>tio SDO:er</strong> (strategiska införandemål). Varje SDO bryts ner i
+          <strong>införandeåtgärder</strong> (numrerade 1.1, 2.1 osv.), och varje åtgärd listar de SESAR-lösningar som gör den möjlig.
+          Så kopplas ett forskningsprojekt till planen: har projektet bidragit till en listad lösning, bidrar det till den åtgärden.</p>
+        <p class="links">
+          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">Underlag om SDO:erna (PDF) ↗</a>
+          <a href="#sdos">Alla SDO:er och åtgärder ↓</a>
         </p>
       </article>
 
@@ -108,6 +110,8 @@
       <div class="step"><div class="step-k">Law</div><strong>Common Projects</strong><span class="small muted">EU regulations making selected parts mandatory: CP1 now, CP2 next</span></div>
     </section>
 
+    <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#cp2' }" />
+
     <section class="cards">
       <article class="card pad">
         <h2>SESAR</h2>
@@ -134,17 +138,6 @@
       </article>
 
       <article class="card pad">
-        <h2>Strategic Deployment Objectives (SDOs)</h2>
-        <p>The Master Plan 2025 groups what should be deployed by 2035 into <strong>ten SDOs</strong>. Each SDO is broken down into
-          <strong>deployment actions</strong> (numbered 1.1, 2.1 and so on), and each action lists the SESAR solutions that make it possible.
-          That is how a research project connects to the plan: if a project contributed to a listed solution, it contributes to that action.</p>
-        <p class="links">
-          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">SDO supporting material (PDF) ↗</a>
-          <a href="#sdos">All SDOs and actions ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
         <h2>Common Project 1 (CP1)</h2>
         <p>An EU regulation, <strong>Implementing Regulation (EU) 2021/116</strong>, that makes six ATM functionalities mandatory for
           specified airports, air navigation service providers, the Network Manager and airspace users, with deadlines. It replaced the
@@ -156,6 +149,17 @@
         <p class="links">
           <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Regulation (EU) 2021/116 on EUR-Lex ↗</a>
           <a href="#cp1">The six functionalities ↓</a>
+        </p>
+      </article>
+
+      <article class="card pad">
+        <h2>Strategic Deployment Objectives (SDOs)</h2>
+        <p>The Master Plan 2025 groups what should be deployed by 2035 into <strong>ten SDOs</strong>. Each SDO is broken down into
+          <strong>deployment actions</strong> (numbered 1.1, 2.1 and so on), and each action lists the SESAR solutions that make it possible.
+          That is how a research project connects to the plan: if a project contributed to a listed solution, it contributes to that action.</p>
+        <p class="links">
+          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">SDO supporting material (PDF) ↗</a>
+          <a href="#sdos">All SDOs and actions ↓</a>
         </p>
       </article>
 
@@ -185,24 +189,6 @@
 
     </template>
 
-    <h2 id="sdos" class="section-title anchor">{{ L('The ten SDOs and their deployment actions') }}</h2>
-    <p class="small muted">{{ L('From the ATM Master Plan 2025. The number after each action is how many LFV projects contribute to it.') }}</p>
-    <section class="card ref">
-      <div v-for="s in sdos" :key="s.id" :id="`sdo-${s.number}`" class="ref-block anchor">
-        <div class="ref-head">
-          <span class="sdo-num">SDO {{ s.number }}</span>
-          <h3>{{ t(s.name) }}</h3>
-          <a v-for="f in cp2For(s.id)" :key="f.id" :href="`#cp2-${f.id}`" class="badge" :title="t(f.name)">CP2 {{ f.id }}</a>
-        </div>
-        <div v-for="a in s.actions" :key="a.id" :id="`da-${a.id.replace('.', '-')}`" class="ref-row anchor">
-          <strong class="rid">{{ a.id }}</strong>
-          <span class="small">{{ t(a.text) }}</span>
-          <RouterLink v-if="count[a.id]" to="/atm-plan" class="rcount tiny" :title="L('{n} LFV project(s)', { n: count[a.id] })">{{ count[a.id] }} LFV</RouterLink>
-          <span v-else class="rcount tiny muted">–</span>
-        </div>
-      </div>
-    </section>
-
     <h2 id="cp1" class="section-title anchor">{{ L('CP1: the six ATM functionalities and their sub-functionalities') }}</h2>
     <p class="small muted">{{ L('Mandatory today under Regulation (EU) 2021/116 – sub-functionalities, who must deploy them and by when. The number after the deadline is how many LFV projects contributed (see the ATM Master Plan page).') }}</p>
     <section class="card ref">
@@ -218,6 +204,24 @@
             {{ L('by {y}', { y: x.deadline.slice(0, 4) }) }}
             <RouterLink v-if="cp1Count[x.id]" to="/atm-plan#cp1" :title="L('{n} LFV project(s)', { n: cp1Count[x.id] })"> · {{ cp1Count[x.id] }} LFV</RouterLink>
           </span>
+        </div>
+      </div>
+    </section>
+
+    <h2 id="sdos" class="section-title anchor">{{ L('The ten SDOs and their deployment actions') }}</h2>
+    <p class="small muted">{{ L('From the ATM Master Plan 2025. The number after each action is how many LFV projects contribute to it.') }}</p>
+    <section class="card ref">
+      <div v-for="s in sdos" :key="s.id" :id="`sdo-${s.number}`" class="ref-block anchor">
+        <div class="ref-head">
+          <span class="sdo-num">SDO {{ s.number }}</span>
+          <h3>{{ t(s.name) }}</h3>
+          <a v-for="f in cp2For(s.id)" :key="f.id" :href="`#cp2-${f.id}`" class="badge" :title="t(f.name)">CP2 {{ f.id }}</a>
+        </div>
+        <div v-for="a in s.actions" :key="a.id" :id="`da-${a.id.replace('.', '-')}`" class="ref-row anchor">
+          <strong class="rid">{{ a.id }}</strong>
+          <span class="small">{{ t(a.text) }}</span>
+          <RouterLink v-if="count[a.id]" to="/atm-plan" class="rcount tiny" :title="L('{n} LFV project(s)', { n: count[a.id] })">{{ count[a.id] }} LFV</RouterLink>
+          <span v-else class="rcount tiny muted">–</span>
         </div>
       </div>
     </section>
@@ -245,6 +249,7 @@
 
 <script setup>
 import { locale, L } from '../lib/i18n.js'
+import RegTimeline from '../components/RegTimeline.vue'
 import { projects, sdos, sdoById, cp2Functionalities, reference, t } from '../lib/data.js'
 
 const cp1 = reference.cp1
