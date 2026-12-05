@@ -35,8 +35,6 @@
 
     </template>
 
-    <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#cp2' }" />
-
     <section class="card concepts">
       <article v-for="c in CONCEPTS" :key="c.key" class="concept">
         <div class="c-title">
@@ -116,7 +114,6 @@
 
 <script setup>
 import { locale, L } from '../lib/i18n.js'
-import RegTimeline from '../components/RegTimeline.vue'
 import { projects, sdos, sdoById, cp2Functionalities, reference, t } from '../lib/data.js'
 
 const STATUS = {
