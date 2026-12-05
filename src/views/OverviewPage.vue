@@ -1,6 +1,7 @@
 <template>
   <div class="page">
-    <PageHead :title="L('LFV in European ATM research')" :stats="headStats">{{ L(INTRO) }}</PageHead>
+    <PageHead :title="L('LFV in European ATM research')" :stats="headStats">{{ L(INTRO) }}
+      <span class="newcomer">{{ L('New to SESAR, the Master Plan and Common Projects?') }} <RouterLink to="/sesar-explained">{{ L('Start with SESAR Explained') }} →</RouterLink></span></PageHead>
 
     <section class="filters card">
       <div class="filter-row">
@@ -98,6 +99,7 @@ const list = computed(() => {
 </script>
 
 <style scoped>
+.newcomer { display: block; margin-top: 6px; }
 .filters { padding: 12px 14px; display: grid; gap: 8px; margin-bottom: 12px; }
 .filter-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .search { flex: 1 1 220px; }

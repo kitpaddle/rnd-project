@@ -1,6 +1,6 @@
 <template>
   <div class="page">
-    <PageHead :title="L('From research to the ATM Master Plan')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
+    <PageHead :title="L('From research to deployment')" :stats="headStats"><span v-html="L(INTRO)" /></PageHead>
 
     <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#next' }" />
 
@@ -71,7 +71,7 @@
     </section>
 
     <h2 id="sdos" class="section-title">{{ L('The ten Strategic Deployment Objectives') }}</h2>
-    <p class="muted small"><span v-html="L(LEGEND)" /> <RouterLink to="/guide">{{ L('See the guide') }}</RouterLink>.</p>
+    <p class="muted small"><span v-html="L(LEGEND)" /> <RouterLink to="/sesar-explained">{{ L('Read SESAR Explained') }}</RouterLink>.</p>
     <section class="card sdo-list">
       <div v-for="s in sdos" :key="s.id" class="sdo">
         <div class="sdo-head">
@@ -92,7 +92,7 @@
         </div>
         <div v-if="s.actions.some((a) => !contributors[a.id])" class="anone tiny muted">
           {{ L('No LFV project yet:') }}
-          <RouterLink v-for="a in s.actions.filter((a) => !contributors[a.id])" :key="a.id" :to="`/guide#da-${a.id.replace('.', '-')}`" class="aid" :title="t(a.text)">{{ a.id }}</RouterLink>
+          <RouterLink v-for="a in s.actions.filter((a) => !contributors[a.id])" :key="a.id" :to="`/sesar-explained#da-${a.id.replace('.', '-')}`" class="aid" :title="t(a.text)">{{ a.id }}</RouterLink>
         </div>
       </div>
     </section>

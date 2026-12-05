@@ -7,12 +7,11 @@
           <span class="brand-text">{{ L('Research & Innovation') }}</span>
         </RouterLink>
         <nav class="nav" :aria-label="L('Main')">
-          <RouterLink v-for="l in links" :key="l.to" :to="l.to" class="nav-link" :class="{ active: isActive(l.to) }">{{ L(l.label) }}</RouterLink>
+          <template v-for="(l, i) in links" :key="l.to">
+            <span v-if="i && l.group !== links[i - 1].group" class="nav-sep" aria-hidden="true" />
+            <RouterLink :to="l.to" class="nav-link" :class="{ active: isActive(l.to) }">{{ L(l.label) }}</RouterLink>
+          </template>
         </nav>
-        <RouterLink to="/guide" class="nav-link guide-link" :class="{ active: isActive('/guide') }" :title="L('What SESAR, the ATM Master Plan, SDOs, CP1 and CP2 are')">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
-          {{ L('Guide') }}
-        </RouterLink>
         <div class="lang" role="group" :aria-label="L('Language')">
           <button :class="{ active: locale === 'en' }" :aria-pressed="locale === 'en'" lang="en" title="English" @click="setLocale('en')">EN</button>
           <button :class="{ active: locale === 'sv' }" :aria-pressed="locale === 'sv'" lang="sv" title="Svenska" @click="setLocale('sv')">SV</button>
@@ -47,14 +46,16 @@ const FOOTER = `LFV's participation in SESAR, Horizon and Trafikverket-funded re
   <a href="https://www.sesarju.eu/masterplan" target="_blank" rel="noopener">European ATM Master Plan 2025</a> and the CP2 proposal.`
 
 const route = useRoute()
+// Grouped by the question each page answers: what LFV worked on | what it led to | money and partners | the framework.
 const links = [
-  { to: '/', label: 'Projects' },
-  { to: '/timeline', label: 'Timeline' },
-  { to: '/atm-plan', label: 'ATM Master Plan' },
-  { to: '/network', label: 'Network' },
-  { to: '/funding', label: 'Funding' },
-  { to: '/trl', label: 'TRL' },
-  { to: '/partners', label: 'Partners' },
+  { to: '/', label: 'Projects', group: 'work' },
+  { to: '/timeline', label: 'Timeline', group: 'work' },
+  { to: '/network', label: 'Network', group: 'work' },
+  { to: '/atm-plan', label: 'ATM Master Plan', group: 'outcome' },
+  { to: '/trl', label: 'TRL', group: 'outcome' },
+  { to: '/funding', label: 'Funding', group: 'resources' },
+  { to: '/partners', label: 'Partners', group: 'resources' },
+  { to: '/sesar-explained', label: 'SESAR Explained', group: 'framework' },
 ]
 const isActive = (to) => (to === '/' ? route.path === '/' || route.path.startsWith('/project') : route.path.startsWith(to))
 
@@ -93,7 +94,8 @@ main { flex: 1; }
 .nav-link { padding: 6px 12px; border-radius: 8px; color: var(--text-2); font-size: 0.9rem; font-weight: 500; white-space: nowrap; text-decoration: none; }
 .nav-link:hover { background: var(--surface-2); color: var(--text); text-decoration: none; }
 .nav-link.active { color: var(--text); background: var(--surface-2); }
-.guide-link { flex: none; display: inline-flex; align-items: center; gap: 6px; }
+.nav { align-items: center; }
+.nav-sep { flex: none; width: 1px; height: 18px; margin: 0 6px; background: var(--border-strong); }
 .lang { flex: none; display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
 .lang button { border: none; background: none; padding: 0 9px; height: 32px; cursor: pointer; color: var(--text-2); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.03em; }
 .lang button.active { background: var(--accent-soft); color: var(--text); }

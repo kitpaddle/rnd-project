@@ -19,21 +19,23 @@ npm run validate   # check the YAML data only
 ## Deploy
 
 Push to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds and publishes to GitHub Pages
-(and copies `index.html` to `404.html` so deep links like `/rnd-project/guide` work).
+(and copies `index.html` to `404.html` so deep links like `/rnd-project/sesar-explained` work).
 
 ## The site
+
+Menu order (grouped by question, with dividers): Projects · Timeline · Network | ATM Master Plan · TRL | Funding · Partners | SESAR Explained.
 
 | Page | Route | What it shows |
 |---|---|---|
 | Projects | `/` | Stat tiles, filters (search, SDO, sort, theme, programme, status), project cards |
 | Project | `/project/:id` | Summary, LFV's role, results/conclusions, Master Plan links, lineage, partners, documents |
 | Timeline | `/timeline` | Bars over time, grouped by programme (default) or theme, with lineage arrows |
-| ATM Master Plan | `/atm-plan` | Sankey theme → SDO → CP2, and a compact list of SDO actions with contributing projects |
+| ATM Master Plan | `/atm-plan` | Title "From research to deployment": timeline strip, CP1 sub-functionalities with contributing projects, then Sankey theme → SDO → CP2 and the SDO action list |
 | Network | `/network` | Force graph of lineage/related links; arrange by start year (default), year × theme, theme, around SDOs, by coordinator, or free |
 | Funding | `/funding` | Scatter of project EU funding (x, log; circle size) vs LFV share (y), plus a sortable table |
 | Partners | `/partners` | Most frequent partner organisations, countries |
 | TRL | `/trl` | Heatmap of end TRL by topic/theme/programme, and start→end per project |
-| Guide | `/guide` | Short explainer of SESAR, the Master Plan, SDOs, CP1, CP2, with links to the source documents; anchors `#sdo-N`, `#da-N-M`, `#cp1-AFn`, `#cp2-X` |
+| SESAR Explained | `/sesar-explained` (old `/guide` redirects) | Explainer of SESAR, the Master Plan, CP1, SDOs, CP2 (GuidePage.vue), with links to the source documents; anchors `#sdo-N`, `#da-N-M`, `#cp1-AFn`, `#cp2-X` |
 
 ### Colour and grouping conventions
 
@@ -75,7 +77,7 @@ data/
 - **CP1 links** (`cp1` in a project file) are assessed links to CP1 sub-functionalities (`cp1.yaml`, 20 subs from
   Regulation (EU) 2021/116 with deadlines and whether Stockholm-Arlanda is named): `{ sub, kind, rationale }`, where
   kind is `matured` (research that matured the capability), `demonstrated` (large-scale/live demonstration) or `beyond`
-  (next step building on it). Shown on the ATM Master Plan page, the Guide and project pages.
+  (next step building on it). Shown on the ATM Master Plan page, SESAR Explained and project pages.
 - **Lineage**: `builds_on` lists predecessors – an LFV project (`project:`) or an outside one (`external:`), each with a `how`
   text and a source. "Led to" is derived automatically. `related` holds thematic links. Links were found by reading the
   projects' public documents (OSEDs, plans, final reports); each entry cites its source.
@@ -125,7 +127,7 @@ English is the default and source language; Swedish is a full translation, switc
   reformatting the file (JSON shape: `{ "data/projects/x.yaml": { "summary.short": "...", ... } }`).
 - **UI strings:** wrapped in `L('English text')` in the components; the Swedish is in `src/lib/sv.js`, keyed by the
   English text (`{name}` placeholders allowed). A missing key shows the English. Longer intros are constants
-  (`INTRO`, `LEGEND`, …) passed to `L()`. The Guide page has a Swedish copy of its prose in the template.
+  (`INTRO`, `LEGEND`, …) passed to `L()`. SESAR Explained (GuidePage.vue) keeps its concept rows as `{ en, sv }` data in the script; its intro flow has a Swedish copy in the template.
 - Changing language re-renders the current page (`<RouterView :key="locale">`).
 
 ## Open items
@@ -142,5 +144,5 @@ English is the default and source language; Swedish is a full translation, switc
   (no public results yet).
 - Fill in LFV funding for the seven Wave 1 projects above if LFV confirms the figures. LFV's Wave 1 report to Trafikverket
   describes LFV work in PJ17 (SWIM runtime registry, now in pj17-swim-ti) but not in the other six.
-- Update `cp2.yaml` (and the Guide text) when the Commission adopts CP2 as a regulation; update `sdo.yaml` and
+- Update `cp2.yaml` (and the SESAR Explained text) when the Commission adopts CP2 as a regulation; update `sdo.yaml` and
   `development-priorities.yaml` when a new Master Plan edition is published.

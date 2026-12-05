@@ -9,7 +9,8 @@ const routes = [
   { path: '/network', name: 'Network', component: () => import('./views/NetworkPage.vue') },
   { path: '/funding', name: 'Funding', component: () => import('./views/FundingPage.vue') },
   { path: '/partners', name: 'Partners', component: () => import('./views/PartnersPage.vue') },
-  { path: '/guide', name: 'Guide', component: () => import('./views/GuidePage.vue') },
+  { path: '/sesar-explained', name: 'SesarExplained', component: () => import('./views/GuidePage.vue') },
+  { path: '/guide', redirect: (to) => ({ path: '/sesar-explained', hash: to.hash }) },
   { path: '/trl', name: 'Trl', component: () => import('./views/TrlPage.vue') },
   { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
