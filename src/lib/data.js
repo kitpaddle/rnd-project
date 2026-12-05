@@ -25,6 +25,14 @@ export const sdoActionById = {}
 for (const s of sdos) for (const a of s.actions) sdoActionById[a.id] = { ...a, sdo: s }
 
 export const cp1ById = indexBy(reference.cp1)
+export const cp1Functionalities = reference.cp1
+export const cp1SubById = {}
+for (const f of reference.cp1) for (const x of f.sub ?? []) cp1SubById[x.id] = { ...x, af: f }
+export const cp1Kinds = {
+  matured: { glyph: '●', en: 'Matured', note: 'Research that matured the capability towards deployment' },
+  demonstrated: { glyph: '▲', en: 'Demonstrated', note: 'Large-scale or live demonstration of the capability' },
+  beyond: { glyph: '→', en: 'Goes beyond', note: 'Next step that builds on the CP1 capability' },
+}
 export const cp2Functionalities = reference.cp2.functionalities ?? []
 export const cp2FunctionalityById = indexBy(cp2Functionalities)
 export const cp2SubById = {}

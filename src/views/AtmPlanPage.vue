@@ -60,6 +60,37 @@
         </div>
       </div>
     </section>
+
+    <h2 id="cp1" class="section-title">{{ L('Common Project 1 – the regulation in force') }}</h2>
+    <p class="muted small"><span v-html="L(CP1_INTRO)" /></p>
+    <div class="kinds tiny muted">
+      <span v-for="(k, id) in cp1Kinds" :key="id" :title="L(k.note)"><span class="kglyph">{{ k.glyph }}</span> {{ L(k.en) }} – {{ L(k.note).toLowerCase() }}</span>
+    </div>
+    <section class="card sdo-list">
+      <div v-for="f in cp1Functionalities" :key="f.id" class="sdo">
+        <div class="sdo-head">
+          <span class="sdo-num">{{ f.id }}</span>
+          <h3>{{ t(f.name) }}</h3>
+          <span class="sdo-count tiny muted">{{ nProj(cp1ProjectCount(f)) }}</span>
+        </div>
+        <div v-for="x in f.sub" :key="x.id" class="arow">
+          <div class="atext small">
+            <strong>{{ x.id }}</strong> {{ t(x.name) }}
+            <div class="tiny muted cp1-meta">
+              {{ L('Deadline {d}', { d: x.deadline.slice(0, 4) }) }}<span v-if="x.arlanda" class="badge arl" :title="t(x.scope)">{{ L('Stockholm-Arlanda in scope') }}</span>
+            </div>
+          </div>
+          <div class="chips-wrap">
+            <RouterLink v-for="c in cp1Contributors[x.id] ?? []" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="'k-' + c.kind"
+              @mouseenter="(e) => showTooltip(e, c.p.acronym, [L(cp1Kinds[c.kind].en), t(c.rationale)], themeColor(c.p.theme))"
+              @mousemove="moveTooltip" @mouseleave="hideTooltip">
+              <span class="kglyph">{{ cp1Kinds[c.kind].glyph }}</span><span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
+            </RouterLink>
+            <span v-if="!cp1Contributors[x.id]" class="tiny muted">–</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
 </template>
 
@@ -71,7 +102,7 @@ const INTRO = `How LFV's research themes flow into the Master Plan 2025's ten <s
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { sankey, sankeyLinkHorizontal } from 'd3-sankey'
-import { projects, sdos, sdoById, themes, themeById, cp2Functionalities, themeColor, t } from '../lib/data.js'
+import { projects, sdos, sdoById, themes, themeById, cp2Functionalities, cp1Functionalities, cp1Kinds, themeColor, t } from '../lib/data.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const wrap = ref(null)
@@ -85,6 +116,13 @@ const contributors = {}
 for (const p of projects) for (const l of p.derived.sdo_links) (contributors[l.action] ??= []).push({ p, basis: l.basis })
 for (const k in contributors) contributors[k].sort((a, b) => (a.basis === b.basis ? a.p.start - b.p.start : a.basis === 'official' ? -1 : 1))
 
+// CP1 sub-functionality → contributing projects (assessed links in project files)
+const KIND_ORDER = { matured: 0, demonstrated: 1, beyond: 2 }
+const cp1Contributors = {}
+for (const p of projects) for (const c of p.cp1 ?? []) (cp1Contributors[c.sub] ??= []).push({ p, kind: c.kind, rationale: c.rationale })
+for (const k in cp1Contributors) cp1Contributors[k].sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || a.p.start - b.p.start)
+const cp1ProjectCount = (f) => new Set(f.sub.flatMap((x) => (cp1Contributors[x.id] ?? []).map((c) => c.p.id))).size
+const CP1_INTRO = `CP1 (Regulation (EU) 2021/116) makes six ATM functionalities mandatory, with 20 sub-functionalities and deadlines from 2022 to 2027. Stockholm-Arlanda is one of the named airports, and as an air navigation service provider LFV is in scope for almost all of it. The links show which LFV projects matured, demonstrated or went beyond each requirement – all assessed from the projects' public documents.`
 const sdoProjectCount = (s) => new Set(s.actions.flatMap((a) => (contributors[a.id] ?? []).map((c) => c.p.id))).size
 const cp2For = (sdoId) => cp2Functionalities.filter((f) => f.sdo === sdoId)
 const shorten = (s) => (s.length > 150 ? s.slice(0, 147).replace(/\s+\S*$/, '') + '…' : s)
@@ -166,6 +204,7 @@ const headStats = (() => {
     { num: projects.filter((p) => p.derived.sdos.length).length, label: L('projects linked to an SDO') },
     { num: `${new Set(links.map((l) => l.action)).size}/${sdos.flatMap((s) => s.actions).length}`, label: L('SDO actions addressed') },
     { num: `${cp2Hit.size}/${cp2Subs.length}`, label: L('CP2 sub-functionalities reached') },
+    { num: `${Object.keys(cp1Contributors).length}/${cp1Functionalities.flatMap((f) => f.sub).length}`, label: L('CP1 sub-functionalities with LFV research') },
   ]
 })()
 </script>
@@ -201,6 +240,11 @@ svg { display: block; font-family: var(--font); }
 .aid { margin-left: 6px; }
 @media (max-width: 760px) { .arow { grid-template-columns: 1fr; gap: 4px; } }
 .pchip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; border: 1.5px solid var(--border-strong); color: var(--text); text-decoration: none; }
+.kinds { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 2px 0 8px; }
+.kglyph { font-size: 0.8em; color: var(--text-2); }
+.cp1-meta { margin-top: 2px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.badge.arl { font-size: 0.72rem; }
+.pchip.k-beyond { border-style: dashed; }
 .pchip.assessed { border-style: dashed; color: var(--text-2); }
 .pchip:hover { text-decoration: none; border-color: var(--accent); }
 </style>

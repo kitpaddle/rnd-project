@@ -150,8 +150,11 @@ sdo_assessed:
       inbound flights; automatic CTA including pre-departure flights in the AMAN horizon serves exactly this.
     sv: "SDO 2.4 omfattar bättre hantering av ankomstrestriktioner mellan E-AMAN-enheter och integrering av inkommande flygningar från andra områden; automatisk CTA, även för flygningar före avgång inom AMAN-horisonten, tjänar just detta."
 cp1:
-- AF1
-- AF6
+- sub: '1.1.1'
+  kind: beyond
+  rationale:
+    en: "Takes extended arrival management a step further with automatic controlled times of arrival uplinked to aircraft, including aircraft still on the ground (LFV's Arlanda simulation)."
+    sv: "För utökad ankomstplanering ett steg längre med automatiska kontrollerade ankomsttider som skickas upp till luftfartygen, även till dem som står kvar på marken (LFV:s Arlanda-simulering)."
 development_priorities:
 - IR-1-01
 - IR-1-03

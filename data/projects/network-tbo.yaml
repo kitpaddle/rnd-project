@@ -134,8 +134,16 @@ sdo_assessed:
       0567 brings aircraft EPP data into Network Manager trajectory prediction.
     sv: "SDO 5.6 syftar till att förbättra beräkningen av trafiklast och nätverkets prestanda med rikare trajektorietjänster; 0567 för in luftfartygens EPP-data i nätverksförvaltarens trajektorieprognoser."
 cp1:
-- AF5
-- AF6
+- sub: '6.1.2'
+  kind: beyond
+  rationale:
+    en: "Brings aircraft ADS-C EPP data into the Network Manager's trajectory prediction (solution 0567, TRL6) – building on CP1's NM trajectory information enhancement."
+    sv: "För in luftfartygens ADS-C EPP-data i nätverksförvaltarens trajektorieprognoser (lösning 0567, TRL6) – baserat på CP1:s förbättrade trajektorieinformation hos nätverksförvaltaren."
+- sub: '5.1.6'
+  kind: beyond
+  rationale:
+    en: "Exchanges ATC–ATC coordination data with the Network Manager via SWIM (solution 0442)."
+    sv: "Utbyter samordningsdata mellan ATC-enheter med nätverksförvaltaren via SWIM (lösning 0442)."
 development_priorities:
 - IR-1-02
 - IR-1-03

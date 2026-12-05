@@ -172,8 +172,7 @@ sdo_assessed:
       airports. Curved GNSS approaches with continuous descent and a controller spacing tool are part of this family
       of procedures (cf. PJ.02-W2-14.2/14.3/14.5 listed under 2.5).
     sv: "SDO 2.5 omfattar optimerade inflygningar och avancerade inflygningsprocedurer för att minska miljöpåverkan runt flygplatser. Kurvade GNSS-inflygningar med kontinuerlig sjunkning och ett verktyg för avståndsstöd ingår i denna familj av procedurer (jfr PJ.02-W2-14.2/14.3/14.5 under 2.5)."
-cp1:
-- AF1
+cp1: []
 development_priorities:
 - IR-3-07
 - IR-3-08

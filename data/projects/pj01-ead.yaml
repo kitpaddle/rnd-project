@@ -167,8 +167,11 @@ sdo_assessed:
       exactly this (cf. PJ.25-01/02 listed under 2.4).
     sv: "SDO 2.4 omfattar hantering av ankomstrestriktioner mellan olika E-AMAN-enheter över gränser och integrering av inkommande flygningar från andra områden; PJ.01-01:s överlappande AMAN-drift för Stockholm, Helsingfors och Tallinn handlar om just detta (jfr PJ.25-01/02 under 2.4)."
 cp1:
-- AF1
-- AF6
+- sub: '1.1.1'
+  kind: matured
+  rationale:
+    en: "PJ.01-01 matured extended arrival management into en-route airspace, including LFV's Malmö simulations of E-AMAN for Stockholm-Arlanda, Bromma, Helsinki and Tallinn – the capability CP1 requires at Arlanda by 2024."
+    sv: "PJ.01-01 mognade ankomstplanering utökad till underväg, bland annat LFV:s simuleringar i Malmö av E-AMAN för Stockholm-Arlanda, Bromma, Helsingfors och Tallinn – den förmåga som CP1 kräver på Arlanda till 2024."
 development_priorities:
 - IR-1-01
 builds_on: []

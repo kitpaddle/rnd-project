@@ -103,7 +103,12 @@ sesar_solutions:
     start: TRL4
     end: TRL6
 sdo_assessed: []
-cp1: []
+cp1:
+- sub: '3.1.1'
+  kind: beyond
+  rationale:
+    en: "Develops dynamic airspace configuration and capacity on demand, the next step after CP1's airspace management (and part of CP2)."
+    sv: "Utvecklar dynamisk luftrumskonfiguration och kapacitet vid behov, nästa steg efter CP1:s luftrumshantering (och en del av CP2)."
 development_priorities:
 - IR-3-01
 - IR-3-05

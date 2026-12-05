@@ -31,6 +31,7 @@ const known = {
   theme: ids(reference.themes),
   eoc: ids(reference.eoc),
   cp1: ids(reference.cp1),
+  cp1Sub: new Set(reference.cp1.flatMap((f) => (f.sub ?? []).map((x) => String(x.id)))),
   org: ids(reference.organisations),
   sdoAction: new Set(reference.sdo.flatMap((s) => s.actions.map((a) => a.id))),
   dp: new Set(reference.developmentPriorities.flatMap((g) => [g.id, ...(g.items ?? []).map((i) => i.id)])),
@@ -137,7 +138,14 @@ const projects = files.map((f) => {
   if (!p.draft && !p.theme) err(file, 'theme krävs (se reference/themes.yaml)')
   if (p.theme && !known.theme.has(p.theme)) err(file, `okänt tema "${p.theme}"`)
   for (const x of p.flagships ?? []) if (!known.flagship.has(x)) err(file, `okänt flaggskepp "${x}"`)
-  for (const x of p.cp1 ?? []) if (!known.cp1.has(x)) err(file, `okänd CP1-funktion "${x}"`)
+  for (const x of p.cp1 ?? []) {
+    // { sub: '1.1.1', kind: matured | demonstrated | beyond, rationale: { en, sv } }
+    if (typeof x !== 'object' || !known.cp1Sub.has(String(x.sub))) err(file, `cp1: okänd CP1-delfunktion "${x?.sub ?? x}"`)
+    else {
+      if (!['matured', 'demonstrated', 'beyond'].includes(x.kind)) err(file, `cp1 ${x.sub}: kind måste vara matured, demonstrated eller beyond`)
+      if (!hasText(x.rationale)) err(file, `cp1 ${x.sub}: rationale { en } krävs`)
+    }
+  }
   for (const a of p.sdo_assessed ?? []) {
     if (!known.sdoAction.has(String(a.action))) err(file, `sdo_assessed: okänd SDO-åtgärd "${a.action}"`)
     if (!hasText(a.rationale)) err(file, `sdo_assessed ${a.action}: rationale { en } krävs för bedömda kopplingar`)

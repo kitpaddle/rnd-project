@@ -57,6 +57,10 @@
         <p>En EU-förordning, <strong>genomförandeförordning (EU) 2021/116</strong>, som gör sex ATM-funktioner obligatoriska för
           angivna flygplatser, flygtrafiktjänstleverantörer, nätverksförvaltaren och luftrumsanvändare, med tidsfrister. Den ersatte
           det tidigare Pilot Common Project från 2014. SESAR Deployment Manager samordnar införandet.</p>
+        <p>De sex funktionerna är uppdelade i <strong>20 delfunktioner</strong> med tidsfrister 2022–2027. Stockholm-Arlanda
+          är en av de namngivna flygplatserna, så LFV måste införa utökad ankomstplanering, avgångsplanering, den operativa
+          flygplatsplanen, säkerhetsnät på flygplatsen och SWIM där – och som flygtrafiktjänstleverantör omfattas LFV också
+          av fri ruttplanering, nätverksstyrning och delning av trajektorier.</p>
         <p class="links">
           <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Förordning (EU) 2021/116 på EUR-Lex ↗</a>
           <a href="#cp1">De sex funktionerna ↓</a>
@@ -145,6 +149,10 @@
         <p>An EU regulation, <strong>Implementing Regulation (EU) 2021/116</strong>, that makes six ATM functionalities mandatory for
           specified airports, air navigation service providers, the Network Manager and airspace users, with deadlines. It replaced the
           earlier Pilot Common Project from 2014. Coordinating its deployment is the job of the SESAR Deployment Manager.</p>
+        <p>The six functionalities are split into <strong>20 sub-functionalities</strong> with deadlines from 2022 to 2027.
+          Stockholm-Arlanda is one of the named airports, so LFV must deploy extended arrival management, departure
+          management, the airport operations plan, airport safety nets and SWIM there – and as an air navigation service
+          provider LFV is also bound by free route, network management and trajectory sharing.</p>
         <p class="links">
           <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Regulation (EU) 2021/116 on EUR-Lex ↗</a>
           <a href="#cp1">The six functionalities ↓</a>
@@ -195,11 +203,22 @@
       </div>
     </section>
 
-    <h2 id="cp1" class="section-title anchor">{{ L('CP1: the six ATM functionalities') }}</h2>
-    <p class="small muted">{{ L('Mandatory today under Regulation (EU) 2021/116.') }}</p>
+    <h2 id="cp1" class="section-title anchor">{{ L('CP1: the six ATM functionalities and their sub-functionalities') }}</h2>
+    <p class="small muted">{{ L('Mandatory today under Regulation (EU) 2021/116 – sub-functionalities, who must deploy them and by when. The number after the deadline is how many LFV projects contributed (see the ATM Master Plan page).') }}</p>
     <section class="card ref">
-      <div v-for="f in cp1" :key="f.id" :id="`cp1-${f.id}`" class="ref-row two anchor">
-        <strong class="rid">{{ f.id }}</strong><span class="small">{{ t(f.name) }}</span>
+      <div v-for="f in cp1" :key="f.id" :id="`cp1-${f.id}`" class="ref-block anchor">
+        <div class="ref-head">
+          <span class="sdo-num">{{ f.id }}</span>
+          <h3>{{ t(f.name) }}</h3>
+        </div>
+        <div v-for="x in f.sub" :key="x.id" class="ref-row">
+          <strong class="rid">{{ x.id }}</strong>
+          <span class="small">{{ t(x.name) }} <span class="tiny muted">– {{ t(x.scope) }}</span></span>
+          <span class="rcount tiny" :class="{ muted: !cp1Count[x.id] }">
+            {{ L('by {y}', { y: x.deadline.slice(0, 4) }) }}
+            <RouterLink v-if="cp1Count[x.id]" to="/atm-plan#cp1" :title="L('{n} LFV project(s)', { n: cp1Count[x.id] })"> · {{ cp1Count[x.id] }} LFV</RouterLink>
+          </span>
+        </div>
       </div>
     </section>
 
@@ -229,6 +248,8 @@ import { locale, L } from '../lib/i18n.js'
 import { projects, sdos, sdoById, cp2Functionalities, reference, t } from '../lib/data.js'
 
 const cp1 = reference.cp1
+const cp1Count = {}
+for (const p of projects) for (const c of p.cp1 ?? []) cp1Count[c.sub] = (cp1Count[c.sub] ?? 0) + 1
 const cp2For = (sdoId) => cp2Functionalities.filter((f) => f.sdo === sdoId)
 const count = {}
 for (const p of projects) for (const a of new Set(p.derived.sdo_links.map((l) => l.action))) count[a] = (count[a] || 0) + 1

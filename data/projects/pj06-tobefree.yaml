@@ -80,7 +80,11 @@ flagships:
 sesar_solutions: []
 sdo_assessed: []
 cp1:
-- AF3
+- sub: '3.1.2'
+  kind: matured
+  rationale:
+    en: "Validated free route airspace in high-complexity and cross-border airspace – CP1 requires cross-border free route by 2025."
+    sv: "Validerade luftrum med fri ruttplanering i komplext och gränsöverskridande luftrum – CP1 kräver gränsöverskridande fri ruttplanering till 2025."
 development_priorities:
 - IR-3-05
 builds_on: []

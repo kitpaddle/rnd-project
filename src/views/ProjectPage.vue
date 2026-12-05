@@ -88,7 +88,11 @@
             </div>
             <div v-if="p.cp1?.length">
               <div class="kv-label tiny muted">{{ L('Common Project 1 (in force)') }}</div>
-              <div v-for="c in p.cp1" :key="c" class="small"><strong>{{ c }}</strong> {{ t(cp1ById[c].name) }}</div>
+              <div v-for="c in p.cp1" :key="c.sub" class="small cp1-item">
+                <strong>{{ c.sub }}</strong> {{ t(cp1SubById[c.sub].name) }}
+                <span class="tiny muted">({{ cp1SubById[c.sub].af.id }} · {{ L(cp1Kinds[c.kind].en).toLowerCase() }})</span>
+                <div class="tiny muted">{{ t(c.rationale) }}</div>
+              </div>
             </div>
             <div v-if="p.development_priorities?.length">
               <div class="kv-label tiny muted">{{ L('Phase D development priorities') }}</div>
@@ -202,7 +206,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import {
   t, projects, projectById, flagshipById, themeColor, sdoActionById, cp1ById, cp2SubById, devPriorityById,
-  programmeGroupById, orgName, themeById,
+  programmeGroupById, orgName, themeById, cp1SubById, cp1Kinds,
 } from '../lib/data.js'
 import { md, money, period, statusLabel, pct } from '../lib/format.js'
 
@@ -245,6 +249,7 @@ h3.ok, h3.nok { display: flex; align-items: center; gap: 8px; }
 .sdo-link.assessed { border-style: dashed; }
 .sdo-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .rationale { color: var(--text-2); font-style: italic; }
+.cp1-item { margin-bottom: 6px; }
 .kv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 16px; }
 .kv-label { text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; font-weight: 600; }
 .lineage { display: grid; gap: 14px; }

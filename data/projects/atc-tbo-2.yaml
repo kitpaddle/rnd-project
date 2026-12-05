@@ -77,7 +77,11 @@ sdo_assessed:
       listed under SDO 5.2) to TRL6 en-route and into the TMA.
     sv: "Lösningarna DLE och DLT för synkroniseringen av trajektorier mellan luft och mark via CPDLC (ATC-TBO-lösning 0469, listad under SDO 5.2) till TRL6 i underväg och in i TMA."
 cp1:
-- AF6
+- sub: '6.1.1'
+  kind: beyond
+  rationale:
+    en: "Extends air–ground trajectory synchronisation via CPDLC and EFB/FMS interaction beyond CP1's initial trajectory sharing."
+    sv: "Utvidgar synkroniseringen av trajektorier mellan luft och mark via CPDLC och samspel med EFB/FMS bortom CP1:s inledande trajektoriedelning."
 development_priorities:
 - IR-1-01
 - IR-1-04

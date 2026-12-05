@@ -157,8 +157,11 @@ sdo_assessed:
       showed a potential 12.5% gain from integrated arrival–departure sequencing.
     sv: "SDO 2.6 omfattar nya förmågor för att öka banornas kapacitet för ankomster och avgångar; Arlanda-demonstrationen visade en möjlig ökning med 12,5 % från integrerad sekvensering av ankomster och avgångar."
 cp1:
-- AF1
-- AF2
+- sub: '1.1.2'
+  kind: demonstrated
+  rationale:
+    en: "Demonstrated integrated AMAN/DMAN sequencing at Stockholm-Arlanda in shadow mode with live traffic (Arlanda itself is not in the CP1 scope for 1.1.2)."
+    sv: "Demonstrerade integrerad AMAN/DMAN-sekvensering på Stockholm-Arlanda i skuggdrift med verklig trafik (Arlanda ingår själv inte i CP1:s omfattning för 1.1.2)."
 development_priorities:
 - IR-4-06
 builds_on:

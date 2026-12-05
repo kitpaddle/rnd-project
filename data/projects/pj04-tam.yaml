@@ -97,8 +97,16 @@ sdo_assessed:
       which is listed under SDO 2.1.
     sv: "PJ04:s utvidgning av AOP och automatiska milstolpar är föregångare till PJ.04-W2-28.1 \"Uppkopplade regionala flygplatser\", som finns under SDO 2.1."
 cp1:
-- AF2
-- AF4
+- sub: '2.1.2'
+  kind: matured
+  rationale:
+    en: "Extended the Airport Operations Plan with passenger, PRM and baggage processes (LFV participated formally)."
+    sv: "Utvidgade den operativa flygplatsplanen med passagerar-, PRM- och bagageprocesser (LFV deltog formellt)."
+- sub: '4.1.4'
+  kind: matured
+  rationale:
+    en: "Developed the airport operations plan's integration with the Network Operations Plan (LFV participated formally)."
+    sv: "Utvecklade integreringen av den operativa flygplatsplanen med nätverksplanen (LFV deltog formellt)."
 development_priorities:
 - IR-4-01
 builds_on: []

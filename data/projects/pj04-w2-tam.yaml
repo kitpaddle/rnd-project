@@ -112,7 +112,11 @@ sesar_solutions:
     end: V3
 sdo_assessed: []
 cp1:
-- AF4
+- sub: '4.1.4'
+  kind: beyond
+  rationale:
+    en: "Connects regional airports – outside CP1's 28 airports – to the Network Manager with departure planning information, validated at Göteborg Landvetter with LFV controllers."
+    sv: "Kopplar regionala flygplatser – utanför CP1:s 28 flygplatser – till nätverksförvaltaren med avgångsplaneringsinformation, validerat på Göteborg Landvetter med LFV:s flygledare."
 development_priorities:
 - IR-4-01
 builds_on:

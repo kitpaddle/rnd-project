@@ -1,28 +1,137 @@
-# Common Project One (CP1) – ATM-funktioner som är lagkrav att införa.
-# Källa: Kommissionens genomförandeförordning (EU) 2021/116.
+# Common Project One (CP1) – ATM functionalities that are mandatory to deploy.
+# Source: Commission Implementing Regulation (EU) 2021/116, Annex (read 2026-12-05).
 # https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj
+# sub: the regulation's ATM sub-functionalities (numbered x.1.y in the Annex).
+# deadline: deployment target date in the regulation. arlanda: Stockholm-Arlanda (and so LFV as ATS provider) is named
+# in the geographic scope. scope: short summary of who must deploy.
 
 - id: AF1
   name:
-    sv: Utökad ankomstplanering (AMAN) och PBN i högtrafikerade TMA
-    en: Extended Arrival Management and Performance Based Navigation in the High Density TMAs
+    sv: Utökad ankomstplanering och integrerad AMAN/DMAN i högtrafikerade terminalområden
+    en: Extended arrival management and integrated AMAN/DMAN in the high-density TMAs
+  sub:
+  - id: '1.1.1'
+    name: { en: "Arrival management extended to en-route airspace", sv: "Ankomstplanering utökad till undervägsluftrummet" }
+    deadline: '2024-12-31'
+    arlanda: true
+    scope: { en: "18 airports incl. Stockholm-Arlanda and their en-route sectors; ATS providers and the Network Manager", sv: "18 flygplatser inkl. Stockholm-Arlanda och deras undervägssektorer; flygtrafiktjänstleverantörer och nätverksförvaltaren" }
+  - id: '1.1.2'
+    name: { en: "AMAN/DMAN integration", sv: "Integrering av AMAN och DMAN" }
+    deadline: '2027-12-31'
+    arlanda: false
+    scope: { en: "5 airports (Berlin, Düsseldorf, Milan-Malpensa, Nice, Paris-CDG) and their approach and en-route sectors", sv: "5 flygplatser (Berlin, Düsseldorf, Milano-Malpensa, Nice, Paris-CDG) och deras inflygnings- och undervägssektorer" }
 - id: AF2
   name:
     sv: Flygplatsintegration och kapacitet
-    en: Airport Integration and Throughput
+    en: Airport integration and throughput
+  sub:
+  - id: '2.1.1'
+    name: { en: "Departure management synchronised with pre-departure sequencing", sv: "Avgångsplanering synkroniserad med sekvensering före avgång" }
+    deadline: '2022-12-31'
+    arlanda: true
+    scope: { en: "The same 18 airports as AF1; ATS providers and airport operators", sv: "Samma 18 flygplatser som AF1; flygtrafiktjänstleverantörer och flygplatsoperatörer" }
+  - id: '2.1.2'
+    name: { en: "Airport operations plan (AOP)", sv: "Operativ flygplatsplan (AOP)" }
+    deadline: '2027-12-31'
+    arlanda: true
+    scope: { en: "Initial AOP at 18 airports by 2023; full AOP at 28 airports (incl. Stockholm-Arlanda) by 2027", sv: "Inledande AOP på 18 flygplatser till 2023; full AOP på 28 flygplatser (inkl. Stockholm-Arlanda) till 2027" }
+  - id: '2.1.3'
+    name: { en: "Airport safety nets", sv: "Säkerhetsnät på flygplatsen" }
+    deadline: '2025-12-31'
+    arlanda: true
+    scope: { en: "The same 18 airports as AF1", sv: "Samma 18 flygplatser som AF1" }
 - id: AF3
   name:
-    sv: Flexibel luftrumshantering och fri ruttplanering (Free Route)
-    en: Flexible Airspace Management and Free Route Airspace
+    sv: Flexibel luftrumshantering och luftrum med fri ruttplanering
+    en: Flexible airspace management and free route airspace
+  sub:
+  - id: '3.1.1'
+    name: { en: "Airspace management and advanced flexible use of airspace", sv: "Luftrumshantering och avancerad flexibel användning av luftrummet" }
+    deadline: '2022-12-31'
+    arlanda: false
+    scope: { en: "All Single European Sky airspace; Network Manager and civil and military operational stakeholders", sv: "Hela det gemensamma europeiska luftrummet; nätverksförvaltaren och civila och militära operativa aktörer" }
+  - id: '3.1.2'
+    name: { en: "Free route airspace", sv: "Luftrum med fri ruttplanering" }
+    deadline: '2025-12-31'
+    arlanda: false
+    scope: { en: "All SES airspace at least above FL305; initial FRA by 2022, cross-border FRA and connectivity with TMAs by 2025", sv: "Hela SES-luftrummet åtminstone över FL305; inledande FRA till 2022, gränsöverskridande FRA och koppling till TMA till 2025" }
 - id: AF4
   name:
-    sv: Samverkande nätverkshantering
-    en: Network Collaborative Management
+    sv: Samverkande nätverksstyrning
+    en: Network collaborative management
+  sub:
+  - id: '4.1.1'
+    name: { en: "Enhanced short-term ATFCM measures", sv: "Förbättrade kortsiktiga ATFCM-åtgärder" }
+    deadline: '2022-12-31'
+    arlanda: false
+    scope: { en: "The whole European ATM network; Network Manager and operational stakeholders", sv: "Hela det europeiska ATM-nätverket; nätverksförvaltaren och operativa aktörer" }
+  - id: '4.1.2'
+    name: { en: "Collaborative NOP", sv: "Samverkande nätverksplan (NOP)" }
+    deadline: '2023-12-31'
+    arlanda: true
+    scope: { en: "The 18 AF1 airports and the Network Manager", sv: "De 18 flygplatserna i AF1 och nätverksförvaltaren" }
+  - id: '4.1.3'
+    name: { en: "Automated support for traffic complexity assessment", sv: "Automatiserat stöd för bedömning av trafikkomplexitet" }
+    deadline: '2022-12-31'
+    arlanda: false
+    scope: { en: "The whole European ATM network; Network Manager and operational stakeholders", sv: "Hela det europeiska ATM-nätverket; nätverksförvaltaren och operativa aktörer" }
+  - id: '4.1.4'
+    name: { en: "AOP/NOP integration", sv: "Integrering av AOP och NOP" }
+    deadline: '2027-12-31'
+    arlanda: true
+    scope: { en: "The 28 AOP airports (incl. Stockholm-Arlanda) and the Network Manager", sv: "De 28 AOP-flygplatserna (inkl. Stockholm-Arlanda) och nätverksförvaltaren" }
 - id: AF5
   name:
-    sv: Systemövergripande informationshantering (iSWIM)
-    en: System Wide Information Management (iSWIM)
+    sv: Systemövergripande informationshantering (SWIM)
+    en: System wide information management (SWIM)
+  sub:
+  - id: '5.1.1'
+    name: { en: "Common infrastructure components (registry and PKI)", sv: "Gemensamma infrastrukturkomponenter (register och PKI)" }
+    deadline: '2024-12-31'
+    arlanda: false
+    scope: { en: "Common components for the whole European ATM network", sv: "Gemensamma komponenter för hela det europeiska ATM-nätverket" }
+  - id: '5.1.2'
+    name: { en: "SWIM yellow profile technical infrastructure and specifications", sv: "Teknisk infrastruktur och specifikationer för SWIM yellow profile" }
+    deadline: '2025-12-31'
+    arlanda: true
+    scope: { en: "All European ACCs, the 18 AF1 airports, the AIS provider and the Network Manager", sv: "Alla europeiska ACC, de 18 flygplatserna i AF1, AIS-leverantören och nätverksförvaltaren" }
+  - id: '5.1.3'
+    name: { en: "Aeronautical information exchange", sv: "Utbyte av flyginformation (AIS)" }
+    deadline: '2025-12-31'
+    arlanda: true
+    scope: { en: "All European ACCs, the 18 AF1 airports, the AIS provider and the Network Manager", sv: "Alla europeiska ACC, de 18 flygplatserna i AF1, AIS-leverantören och nätverksförvaltaren" }
+  - id: '5.1.4'
+    name: { en: "Meteorological information exchange", sv: "Utbyte av meteorologisk information" }
+    deadline: '2025-12-31'
+    arlanda: true
+    scope: { en: "As 5.1.2, plus MET service providers", sv: "Som 5.1.2, plus leverantörer av meteorologiska tjänster" }
+  - id: '5.1.5'
+    name: { en: "Cooperative network information exchange", sv: "Utbyte av samverkande nätverksinformation" }
+    deadline: '2025-12-31'
+    arlanda: true
+    scope: { en: "All European ACCs, the 18 AF1 airports and the Network Manager", sv: "Alla europeiska ACC, de 18 flygplatserna i AF1 och nätverksförvaltaren" }
+  - id: '5.1.6'
+    name: { en: "Flight information exchange (yellow profile)", sv: "Utbyte av färdinformation (yellow profile)" }
+    deadline: '2025-12-31'
+    arlanda: true
+    scope: { en: "All European ACCs, the 18 AF1 airports and the Network Manager", sv: "Alla europeiska ACC, de 18 flygplatserna i AF1 och nätverksförvaltaren" }
 - id: AF6
   name:
-    sv: Initial delning av färdvägsinformation (i4D)
-    en: Initial Trajectory Information Sharing (i4D)
+    sv: Inledande delning av trajektorieinformation
+    en: Initial trajectory information sharing
+  sub:
+  - id: '6.1.1'
+    name: { en: "Initial air–ground trajectory information sharing", sv: "Inledande delning av trajektorieinformation mellan luft och mark" }
+    deadline: '2027-12-31'
+    arlanda: false
+    scope: { en: "All ATS units and the Network Manager above FL285 by 2027; new aircraft from 2028 with ADS-C EPP (ATS B2)", sv: "Alla flygtrafikledningsenheter och nätverksförvaltaren över FL285 till 2027; nya luftfartyg från 2028 med ADS-C EPP (ATS B2)" }
+  - id: '6.1.2'
+    name: { en: "Network Manager trajectory information enhancement", sv: "Förbättrad trajektorieinformation hos nätverksförvaltaren" }
+    deadline: '2027-12-31'
+    arlanda: false
+    scope: { en: "Network Manager and ATS providers", sv: "Nätverksförvaltaren och flygtrafiktjänstleverantörerna" }
+  - id: '6.1.3'
+    name: { en: "Initial trajectory information sharing ground distribution", sv: "Distribution av inledande trajektorieinformation på marken" }
+    deadline: '2027-12-31'
+    arlanda: false
+    scope: { en: "ATS units and the Network Manager", sv: "Flygtrafikledningsenheter och nätverksförvaltaren" }

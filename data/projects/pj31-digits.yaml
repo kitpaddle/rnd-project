@@ -108,7 +108,11 @@ sdo_assessed:
     en: Downlinked EPP data are the basis of the CD&R tools in SDO 5.1 (PJ.18-W2-53B).
     sv: "Nedskickade EPP-data är grunden för CD&R-verktygen i SDO 5.1 (PJ.18-W2-53B)."
 cp1:
-- AF6
+- sub: '6.1.1'
+  kind: demonstrated
+  rationale:
+    en: "Flew the first certified ADS-C EPP (ATS B2) avionics on 91 commercial aircraft – the airborne side of CP1's initial trajectory sharing; LFV was one of the COOPANS ANSPs in the DIGITS airspace."
+    sv: "Flög den första certifierade avioniken för ADS-C EPP (ATS B2) i 91 kommersiella flygplan – den luftburna sidan av CP1:s inledande trajektoriedelning; LFV var en av COOPANS-leverantörerna i DIGITS-luftrummet."
 development_priorities:
 - IR-1-01
 builds_on: []

@@ -79,7 +79,11 @@ sdo_assessed:
     en: Flight object interoperability underpins seamless ATC–ATC coordination (SDO 5.7).
     sv: "Interoperabilitet för flight object är grunden för sömlös samordning mellan ATC-enheter (SDO 5.7)."
 cp1:
-- AF5
+- sub: '5.1.6'
+  kind: demonstrated
+  rationale:
+    en: "Demonstrated sharing a common flight object between ATC centres – flight information exchange between ATC systems."
+    sv: "Demonstrerade delning av ett gemensamt flight object mellan ATC-centraler – utbyte av färdinformation mellan ATC-system."
 development_priorities:
 - IR-3-01
 builds_on: []

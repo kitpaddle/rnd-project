@@ -159,7 +159,12 @@ sdo_assessed:
       between ATSUs in a virtual centre – the operational counterpart of PJ.10-W2-93, which is listed under SDO
       6.1.
     sv: "PJ32-W3-01 definierar de procedurer för flödes- och kapacitetsplanering som behövs för att besluta om och samordna delegering mellan flygtrafikledningsenheter i en virtuell central – den operativa motsvarigheten till PJ.10-W2-93, som finns under SDO 6.1."
-cp1: []
+cp1:
+- sub: '4.1.1'
+  kind: beyond
+  rationale:
+    en: "Uses short-term ATFCM measures when deciding on delegating airspace between centres – LFV's Copenhagen–Malmö exercise."
+    sv: "Använder kortsiktiga ATFCM-åtgärder vid beslut om att delegera luftrum mellan centraler – LFV:s övning Köpenhamn–Malmö."
 development_priorities:
 - IR-3-05
 builds_on:

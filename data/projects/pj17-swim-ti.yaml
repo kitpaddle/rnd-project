@@ -84,7 +84,11 @@ flagships:
 sesar_solutions: []
 sdo_assessed: []
 cp1:
-- AF5
+- sub: '5.1.1'
+  kind: matured
+  rationale:
+    en: "LFV specified the SWIM runtime registry (PJ.17-08); a registry is one of CP1's common SWIM infrastructure components."
+    sv: "LFV specificerade SWIM:s registertjänst för körtid (PJ.17-08); ett register är en av CP1:s gemensamma infrastrukturkomponenter för SWIM."
 development_priorities:
 - IR-3-01
 builds_on: []

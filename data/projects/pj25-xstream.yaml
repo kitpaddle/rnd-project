@@ -83,7 +83,11 @@ sdo_assessed:
       is not documented, so the link is recorded at project level.
     sv: "xStream tog fram de gränsöverskridande E-AMAN-lösningarna PJ.25-01/02 som finns under SDO 2.4; LFV:s konkreta bidrag är inte dokumenterat, så kopplingen anges på projektnivå."
 cp1:
-- AF1
+- sub: '1.1.1'
+  kind: demonstrated
+  rationale:
+    en: "Demonstrated cross-border extended arrival management in live operations with ANSPs, the Network Manager and airlines."
+    sv: "Demonstrerade gränsöverskridande utökad ankomstplanering i skarp drift med flygtrafiktjänstleverantörer, nätverksförvaltaren och flygbolag."
 development_priorities:
 - IR-1-03
 builds_on: []

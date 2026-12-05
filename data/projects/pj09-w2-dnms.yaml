@@ -121,8 +121,11 @@ sesar_solutions:
     end: V3
 sdo_assessed: []
 cp1:
-- AF3
-- AF4
+- sub: '3.1.1'
+  kind: beyond
+  rationale:
+    en: "Dynamic airspace configuration integrated with demand–capacity balancing goes beyond CP1's airspace management and flexible use of airspace; validated on Danish/Swedish airspace with LFV."
+    sv: "Dynamisk luftrumskonfiguration integrerad med balansering av efterfrågan och kapacitet går längre än CP1:s luftrumshantering och flexibla användning av luftrummet; validerat i danskt/svenskt luftrum med LFV."
 development_priorities:
 - IR-3-05
 builds_on:

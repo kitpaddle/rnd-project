@@ -180,8 +180,11 @@ sdo_assessed:
       curved GNSS approaches with continuous descent continued as PJ.02-W2-14.x solutions listed under 2.5.
     sv: "SDO 2.5 omfattar optimerade inflygningar och avancerade inflygningsprocedurer för att minska miljöpåverkan; PJ02-11:s kurvade GNSS-inflygningar med kontinuerlig sjunkning fortsatte som lösningarna PJ.02-W2-14.x under 2.5."
 cp1:
-- AF1
-- AF2
+- sub: '1.1.2'
+  kind: matured
+  rationale:
+    en: "PJ02-08, led by LFV/COOPANS, took the Integrated Runway Sequence Function – integrated arrival and departure management – to V3 with an Arlanda simulation."
+    sv: "PJ02-08, som LFV/COOPANS ledde, förde den integrerade banssekvenseringsfunktionen – integrerad ankomst- och avgångsplanering – till V3 med en Arlanda-simulering."
 development_priorities:
 - IR-4-06
 builds_on: []

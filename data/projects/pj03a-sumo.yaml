@@ -69,8 +69,7 @@ flagships:
 - connected-automated-atm
 sesar_solutions: []
 sdo_assessed: []
-cp1:
-- AF2
+cp1: []
 development_priorities:
 - IR-4-01
 builds_on: []
