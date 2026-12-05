@@ -16,83 +16,6 @@
       <div class="step"><div class="step-k">Lag</div><strong>Common Projects</strong><span class="small muted">EU-förordningar som gör utvalda delar obligatoriska: CP1 nu, CP2 härnäst</span></div>
     </section>
 
-    <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#cp2' }" />
-
-    <section class="cards">
-      <article class="card pad">
-        <h2>SESAR</h2>
-        <p>Single European Sky ATM Research: EU:s gemensamma forskningssatsning för att modernisera flygtrafikledningen.
-          Den drivs av <strong>SESAR Joint Undertaking</strong>, ett partnerskap mellan EU, Eurocontrol och industrin, där även
-          flygtrafiktjänstleverantörer som LFV ingår. Forskningen har bedrivits i tre program: SESAR 1 (2008–2016), <strong>SESAR 2020</strong>
-          (2016–2023, i Wave 1, Wave 2, Wave 3, mycket stora demonstrationer och utforskande forskning) och <strong>SESAR 3</strong> (från 2022).</p>
-        <p>Projekten mognar idéer steg för steg, från utforskande forskning till storskaliga demonstrationer. Mognaden mäts på
-          TRL-skalan (1–9) eller med SESAR:s V-faser (V1 koncept, V2 genomförbarhet, V3 förindustriell). Ett koncept som klarar V3 blir en
-          <strong>SESAR-lösning</strong> med en beteckning som PJ.02-W2-21.1.</p>
-        <p class="links"><a href="https://www.sesarju.eu" target="_blank" rel="noopener">SESAR Joint Undertaking ↗</a></p>
-      </article>
-
-      <article class="card pad">
-        <h2>Den europeiska ATM-masterplanen</h2>
-        <p>Den färdplan för att modernisera flygtrafikledningen som EU, medlemsstaterna och flygbranschen kommer överens om. Den uppdateras
-          med några års mellanrum; webbplatsen utgår från <strong>2025 års utgåva</strong>. Den anger vilka SESAR-lösningar som ska införas, av vem och när,
-          och vilken forskning som fortfarande behövs.</p>
-        <p>Masterplanen är inte lag i sig. Den är den gemensamma plan som regleringen (Common Projects) och finansieringen bygger på.</p>
-        <p class="links">
-          <a href="https://www.sesarju.eu/sites/default/files/documents/reports/European%20ATM%20Master%20Plan%202025.pdf" target="_blank" rel="noopener">ATM-masterplanen 2025 (PDF) ↗</a>
-          <a href="https://www.sesarju.eu/masterplan" target="_blank" rel="noopener">Masterplanens portal ↗</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Common Project 1 (CP1)</h2>
-        <p>En EU-förordning, <strong>genomförandeförordning (EU) 2021/116</strong>, som gör sex ATM-funktioner obligatoriska för
-          angivna flygplatser, flygtrafiktjänstleverantörer, nätverksförvaltaren och luftrumsanvändare, med tidsfrister. Den ersatte
-          det tidigare Pilot Common Project från 2014. SESAR Deployment Manager samordnar införandet.</p>
-        <p>De sex funktionerna är uppdelade i <strong>20 delfunktioner</strong> med tidsfrister 2022–2027. Stockholm-Arlanda
-          är en av de namngivna flygplatserna, så LFV måste införa utökad ankomstplanering, avgångsplanering, den operativa
-          flygplatsplanen, säkerhetsnät på flygplatsen och SWIM där – och som flygtrafiktjänstleverantör omfattas LFV också
-          av fri ruttplanering, nätverksstyrning och delning av trajektorier.</p>
-        <p class="links">
-          <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Förordning (EU) 2021/116 på EUR-Lex ↗</a>
-          <a href="#cp1">De sex funktionerna ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Strategic Deployment Objectives (SDO:er)</h2>
-        <p>Masterplanen 2025 delar in det som ska vara infört till 2035 i <strong>tio SDO:er</strong> (strategiska införandemål). Varje SDO bryts ner i
-          <strong>införandeåtgärder</strong> (numrerade 1.1, 2.1 osv.), och varje åtgärd listar de SESAR-lösningar som gör den möjlig.
-          Så kopplas ett forskningsprojekt till planen: har projektet bidragit till en listad lösning, bidrar det till den åtgärden.</p>
-        <p class="links">
-          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">Underlag om SDO:erna (PDF) ↗</a>
-          <a href="#sdos">Alla SDO:er och åtgärder ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Common Project 2 (CP2)</h2>
-        <p>Nästa Common Project. SESAR 3 Joint Undertaking lämnade sitt <strong>förslag</strong> till Europeiska kommissionen i
-          oktober 2026; det blir bindande först när kommissionen antar det som förordning. Införandet planeras till
-          <strong>2028–2040</strong>. Var och en av de sju funktionerna (A–G) genomför en SDO, så CP2 är i praktiken den obligatoriska delen av masterplanens SDO:er.</p>
-        <p class="links">
-          <a href="https://www.sesarju.eu/sites/default/files/documents/CP2%20final%20proposal.pdf" target="_blank" rel="noopener">CP2-förslaget (PDF) ↗</a>
-          <a href="#cp2">De sju funktionerna ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Hur webbplatsen kopplar projekten till planen</h2>
-        <ul>
-          <li><span class="badge official">Officiell</span> koppling: LFV:s projekt bidrog till en SESAR-lösning som masterplanen listar under en införandeåtgärd.</li>
-          <li><span class="badge assessed">Bedömd</span> koppling: vår egen bedömning där det inte finns någon listad lösning, med motiveringen på projektsidan.</li>
-          <li>CP2-kopplingarna följer av SDO-kopplingarna: ett projekt som är kopplat till en SDO-åtgärd kopplas till den CP2-funktion som genomför den.</li>
-          <li><strong>Teman</strong> (färgerna) är webbplatsens egen indelning efter verksamhetsområde. <strong>Ämnen</strong> är SESAR:s forskningsflaggskepp ur den strategiska forsknings- och innovationsagendan (SRIA).</li>
-          <li><strong>Trafikverket</strong> finansierar LFV:s nationella flygforskning och samfinansierar LFV:s arbete i många SESAR-projekt. Projekt som bara finansieras av Trafikverket har oftast inga SESAR-lösningar, så deras kopplingar till planen är bedömda.</li>
-        </ul>
-        <p class="links"><RouterLink to="/atm-plan">Se LFV:s projekt mot planen →</RouterLink></p>
-      </article>
-    </section>
-
     </template>
     <template v-else>
     <header class="page-head">
@@ -110,84 +33,28 @@
       <div class="step"><div class="step-k">Law</div><strong>Common Projects</strong><span class="small muted">EU regulations making selected parts mandatory: CP1 now, CP2 next</span></div>
     </section>
 
+    </template>
+
     <RegTimeline :anchors="{ cp1: '#cp1', sdos: '#sdos', cp2: '#cp2' }" />
 
-    <section class="cards">
-      <article class="card pad">
-        <h2>SESAR</h2>
-        <p>The Single European Sky ATM Research programme: the EU's joint research effort to modernise air traffic management.
-          It is run by the <strong>SESAR Joint Undertaking</strong>, a partnership of the EU, Eurocontrol and the industry, including
-          air navigation service providers such as LFV. Research has run in three programmes: SESAR 1 (2008–2016), <strong>SESAR 2020</strong>
-          (2016–2023, in Wave 1, Wave 2, Wave 3, very large demonstrations and exploratory research) and <strong>SESAR 3</strong> (from 2022).</p>
-        <p>Projects mature ideas step by step, from exploratory research to large-scale demonstrations. Maturity is measured on the
-          TRL scale (1–9) or the SESAR V-phases (V1 concept, V2 feasibility, V3 pre-industrial). A concept that passes V3 becomes a
-          <strong>SESAR solution</strong> with an ID such as PJ.02-W2-21.1.</p>
-        <p class="links"><a href="https://www.sesarju.eu" target="_blank" rel="noopener">SESAR Joint Undertaking ↗</a></p>
-      </article>
-
-      <article class="card pad">
-        <h2>The European ATM Master Plan</h2>
-        <p>The roadmap that the EU, its Member States and the aviation industry agree on for modernising ATM. It is updated every few
-          years; this site uses the <strong>2025 edition</strong>. It says which SESAR solutions should be deployed, by whom and by when,
-          and which research is still needed.</p>
-        <p>The Master Plan is not law on its own. It is the shared plan that regulations (the Common Projects) and funding are based on.</p>
-        <p class="links">
-          <a href="https://www.sesarju.eu/sites/default/files/documents/reports/European%20ATM%20Master%20Plan%202025.pdf" target="_blank" rel="noopener">ATM Master Plan 2025 (PDF) ↗</a>
-          <a href="https://www.sesarju.eu/masterplan" target="_blank" rel="noopener">Master Plan portal ↗</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Common Project 1 (CP1)</h2>
-        <p>An EU regulation, <strong>Implementing Regulation (EU) 2021/116</strong>, that makes six ATM functionalities mandatory for
-          specified airports, air navigation service providers, the Network Manager and airspace users, with deadlines. It replaced the
-          earlier Pilot Common Project from 2014. Coordinating its deployment is the job of the SESAR Deployment Manager.</p>
-        <p>The six functionalities are split into <strong>20 sub-functionalities</strong> with deadlines from 2022 to 2027.
-          Stockholm-Arlanda is one of the named airports, so LFV must deploy extended arrival management, departure
-          management, the airport operations plan, airport safety nets and SWIM there – and as an air navigation service
-          provider LFV is also bound by free route, network management and trajectory sharing.</p>
-        <p class="links">
-          <a href="https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj" target="_blank" rel="noopener">Regulation (EU) 2021/116 on EUR-Lex ↗</a>
-          <a href="#cp1">The six functionalities ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Strategic Deployment Objectives (SDOs)</h2>
-        <p>The Master Plan 2025 groups what should be deployed by 2035 into <strong>ten SDOs</strong>. Each SDO is broken down into
-          <strong>deployment actions</strong> (numbered 1.1, 2.1 and so on), and each action lists the SESAR solutions that make it possible.
-          That is how a research project connects to the plan: if a project contributed to a listed solution, it contributes to that action.</p>
-        <p class="links">
-          <a href="https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf" target="_blank" rel="noopener">SDO supporting material (PDF) ↗</a>
-          <a href="#sdos">All SDOs and actions ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>Common Project 2 (CP2)</h2>
-        <p>The next Common Project. The SESAR 3 Joint Undertaking sent its <strong>proposal</strong> to the European Commission in
-          October 2026; it becomes binding only when the Commission adopts it as a regulation. Deployment is planned for
-          <strong>2028–2040</strong>. Its seven functionalities (A–G) each implement one SDO, so CP2 is in effect the mandatory part of the Master Plan's SDOs.</p>
-        <p class="links">
-          <a href="https://www.sesarju.eu/sites/default/files/documents/CP2%20final%20proposal.pdf" target="_blank" rel="noopener">CP2 proposal (PDF) ↗</a>
-          <a href="#cp2">The seven functionalities ↓</a>
-        </p>
-      </article>
-
-      <article class="card pad">
-        <h2>How this site links projects to the plan</h2>
-        <ul>
-          <li><span class="badge official">Official</span> link: LFV's project contributed to a SESAR solution that the Master Plan lists under a deployment action.</li>
-          <li><span class="badge assessed">Assessed</span> link: our own judgement where no listed solution exists, with the reasoning on the project page.</li>
-          <li>CP2 links follow from the SDO links: a project linked to an SDO action is linked to the CP2 functionality that implements it.</li>
-          <li><strong>Themes</strong> (the colours) are this site's own grouping by operational area. <strong>Topics</strong> are the SESAR research flagships from the Strategic Research and Innovation Agenda.</li>
-          <li><strong>Trafikverket</strong> funds LFV's national aviation research and co-funds LFV's work in many SESAR projects. Projects funded only by Trafikverket usually have no SESAR solutions, so their links to the plan are assessed.</li>
-        </ul>
-        <p class="links"><RouterLink to="/atm-plan">See LFV's projects against the plan →</RouterLink></p>
+    <section class="card concepts">
+      <article v-for="c in CONCEPTS" :key="c.key" class="concept">
+        <div class="c-title">
+          <div class="c-kind">{{ t(c.kind) }}</div>
+          <h2>{{ t(c.title) }}</h2>
+          <span class="status" :class="c.status">{{ t(STATUS[c.status]) }}</span>
+        </div>
+        <div class="c-body">
+          <p v-html="t(c.body)" />
+          <p class="links">
+            <a v-for="l in c.links" :key="l.href" :href="l.href" v-bind="l.href.startsWith('#') ? {} : { target: '_blank', rel: 'noopener' }">{{ t(l.label) }}</a>
+          </p>
+        </div>
+        <dl class="facts">
+          <div v-for="f in c.facts" :key="f.k.en"><dt>{{ t(f.k) }}</dt><dd>{{ t(f.v) }}</dd></div>
+        </dl>
       </article>
     </section>
-
-    </template>
 
     <h2 id="cp1" class="section-title anchor">{{ L('CP1: the six ATM functionalities and their sub-functionalities') }}</h2>
     <p class="small muted">{{ L('Mandatory today under Regulation (EU) 2021/116 – sub-functionalities, who must deploy them and by when. The number after the deadline is how many LFV projects contributed (see the ATM Master Plan page).') }}</p>
@@ -252,6 +119,102 @@ import { locale, L } from '../lib/i18n.js'
 import RegTimeline from '../components/RegTimeline.vue'
 import { projects, sdos, sdoById, cp2Functionalities, reference, t } from '../lib/data.js'
 
+const STATUS = {
+  research: { en: 'Research – not binding', sv: 'Forskning – inte bindande' },
+  plan: { en: 'Agreed plan – not law', sv: 'Gemensam plan – inte lag' },
+  law: { en: 'Law in force', sv: 'Gällande lag' },
+  proposal: { en: 'Proposal – not yet law', sv: 'Förslag – ännu inte lag' },
+}
+const CONCEPTS = [
+  {
+    key: 'sesar', status: 'research',
+    kind: { en: 'Research', sv: 'Forskning' },
+    title: { en: 'SESAR', sv: 'SESAR' },
+    body: {
+      en: `The Single European Sky ATM Research programme: the EU's joint effort to modernise air traffic management – a partnership of the EU, Eurocontrol and the industry, in which air navigation service providers such as LFV take part. Projects mature ideas step by step, from exploratory research to large-scale demonstrations. A concept that passes V3 becomes a <strong>SESAR solution</strong> with an ID such as PJ.02-W2-21.1.`,
+      sv: `Single European Sky ATM Research: EU:s gemensamma satsning för att modernisera flygtrafikledningen – ett partnerskap mellan EU, Eurocontrol och industrin, där flygtrafiktjänstleverantörer som LFV deltar. Projekten mognar idéer steg för steg, från utforskande forskning till storskaliga demonstrationer. Ett koncept som klarar V3 blir en <strong>SESAR-lösning</strong> med en beteckning som PJ.02-W2-21.1.`,
+    },
+    facts: [
+      { k: { en: 'Run by', sv: 'Drivs av' }, v: { en: 'SESAR Joint Undertaking', sv: 'SESAR Joint Undertaking' } },
+      { k: { en: 'Programmes', sv: 'Program' }, v: { en: 'SESAR 1 (2008–2016), SESAR 2020 (2016–2023, Waves 1–3), SESAR 3 (from 2022)', sv: 'SESAR 1 (2008–2016), SESAR 2020 (2016–2023, Wave 1–3), SESAR 3 (från 2022)' } },
+      { k: { en: 'Maturity', sv: 'Mognad' }, v: { en: 'TRL 1–9, or V1 concept → V2 feasibility → V3 pre-industrial', sv: 'TRL 1–9, eller V1 koncept → V2 genomförbarhet → V3 förindustriell' } },
+    ],
+    links: [{ href: 'https://www.sesarju.eu', label: { en: 'SESAR Joint Undertaking ↗', sv: 'SESAR Joint Undertaking ↗' } }],
+  },
+  {
+    key: 'mp', status: 'plan',
+    kind: { en: 'Plan', sv: 'Plan' },
+    title: { en: 'The European ATM Master Plan', sv: 'Den europeiska ATM-masterplanen' },
+    body: {
+      en: `The roadmap for modernising ATM that the EU, its Member States and the aviation industry agree on, updated every few years. It says which SESAR solutions should be deployed, by whom and by when, and which research is still needed. It is not law on its own – it is the shared plan that the Common Projects and funding are based on.`,
+      sv: `Den färdplan för att modernisera flygtrafikledningen som EU, medlemsstaterna och flygbranschen kommer överens om, och som uppdateras med några års mellanrum. Den anger vilka SESAR-lösningar som ska införas, av vem och när, och vilken forskning som fortfarande behövs. Masterplanen är inte lag i sig – den är den gemensamma plan som Common Projects och finansieringen bygger på.`,
+    },
+    facts: [
+      { k: { en: 'Agreed by', sv: 'Beslutas av' }, v: { en: 'The EU, its Member States and the aviation industry', sv: 'EU, medlemsstaterna och flygbranschen' } },
+      { k: { en: 'Edition used here', sv: 'Utgåva på webbplatsen' }, v: { en: '2025', sv: '2025' } },
+      { k: { en: 'Structure', sv: 'Uppbyggnad' }, v: { en: 'Ten SDOs, each with deployment actions', sv: 'Tio SDO:er, var och en med införandeåtgärder' } },
+    ],
+    links: [
+      { href: 'https://www.sesarju.eu/sites/default/files/documents/reports/European%20ATM%20Master%20Plan%202025.pdf', label: { en: 'ATM Master Plan 2025 (PDF) ↗', sv: 'ATM-masterplanen 2025 (PDF) ↗' } },
+      { href: 'https://www.sesarju.eu/masterplan', label: { en: 'Master Plan portal ↗', sv: 'Masterplanens portal ↗' } },
+    ],
+  },
+  {
+    key: 'cp1', status: 'law',
+    kind: { en: 'Regulation', sv: 'Förordning' },
+    title: { en: 'Common Project 1 (CP1)', sv: 'Common Project 1 (CP1)' },
+    body: {
+      en: `Makes six ATM functionalities, split into <strong>20 sub-functionalities</strong>, mandatory for named airports, air navigation service providers, the Network Manager and airspace users. Stockholm-Arlanda is one of the named airports, so LFV must deploy extended arrival management, departure management, the airport operations plan, airport safety nets and SWIM there – and as an air navigation service provider LFV is also bound by free route, network management and trajectory sharing.`,
+      sv: `Gör sex ATM-funktioner, uppdelade i <strong>20 delfunktioner</strong>, obligatoriska för angivna flygplatser, flygtrafiktjänstleverantörer, nätverksförvaltaren och luftrumsanvändare. Stockholm-Arlanda är en av de namngivna flygplatserna, så LFV måste införa utökad ankomstplanering, avgångsplanering, den operativa flygplatsplanen, säkerhetsnät på flygplatsen och SWIM där – och som flygtrafiktjänstleverantör omfattas LFV också av fri ruttplanering, nätverksstyrning och delning av trajektorier.`,
+    },
+    facts: [
+      { k: { en: 'Legal act', sv: 'Rättsakt' }, v: { en: 'Implementing Regulation (EU) 2021/116; replaced the Pilot Common Project from 2014', sv: 'Genomförandeförordning (EU) 2021/116; ersatte Pilot Common Project från 2014' } },
+      { k: { en: 'Deadlines', sv: 'Tidsfrister' }, v: { en: '2022–2027', sv: '2022–2027' } },
+      { k: { en: 'Coordinated by', sv: 'Samordnas av' }, v: { en: 'SESAR Deployment Manager', sv: 'SESAR Deployment Manager' } },
+    ],
+    links: [
+      { href: 'https://eur-lex.europa.eu/eli/reg_impl/2021/116/oj', label: { en: 'Regulation (EU) 2021/116 on EUR-Lex ↗', sv: 'Förordning (EU) 2021/116 på EUR-Lex ↗' } },
+      { href: '#cp1', label: { en: 'The six functionalities ↓', sv: 'De sex funktionerna ↓' } },
+    ],
+  },
+  {
+    key: 'sdo', status: 'plan',
+    kind: { en: 'Plan', sv: 'Plan' },
+    title: { en: 'Strategic Deployment Objectives (SDOs)', sv: 'Strategic Deployment Objectives (SDO:er)' },
+    body: {
+      en: `The Master Plan 2025 groups what should be deployed by 2035 into ten SDOs. Each SDO is broken down into <strong>deployment actions</strong> (numbered 1.1, 2.1 and so on), and each action lists the SESAR solutions that make it possible. That is how a research project connects to the plan: if a project contributed to a listed solution, it contributes to that action.`,
+      sv: `Masterplanen 2025 delar in det som ska vara infört till 2035 i tio SDO:er (strategiska införandemål). Varje SDO bryts ner i <strong>införandeåtgärder</strong> (numrerade 1.1, 2.1 osv.), och varje åtgärd listar de SESAR-lösningar som gör den möjlig. Så kopplas ett forskningsprojekt till planen: har projektet bidragit till en listad lösning, bidrar det till den åtgärden.`,
+    },
+    facts: [
+      { k: { en: 'Part of', sv: 'Del av' }, v: { en: 'ATM Master Plan 2025', sv: 'ATM-masterplanen 2025' } },
+      { k: { en: 'Content', sv: 'Innehåll' }, v: { en: '10 objectives, broken down into deployment actions', sv: '10 mål, nedbrutna i införandeåtgärder' } },
+      { k: { en: 'Deploy by', sv: 'Införs senast' }, v: { en: '2035', sv: '2035' } },
+    ],
+    links: [
+      { href: 'https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf', label: { en: 'SDO supporting material (PDF) ↗', sv: 'Underlag om SDO:erna (PDF) ↗' } },
+      { href: '#sdos', label: { en: 'All SDOs and actions ↓', sv: 'Alla SDO:er och åtgärder ↓' } },
+    ],
+  },
+  {
+    key: 'cp2', status: 'proposal',
+    kind: { en: 'Regulation (proposal)', sv: 'Förordning (förslag)' },
+    title: { en: 'Common Project 2 (CP2)', sv: 'Common Project 2 (CP2)' },
+    body: {
+      en: `The next Common Project. The SESAR 3 Joint Undertaking has sent its <strong>proposal</strong> to the European Commission; it becomes binding only when the Commission adopts it as a regulation. Each of its seven functionalities (A–G) implements one SDO, so CP2 is in effect the mandatory part of the Master Plan's SDOs.`,
+      sv: `Nästa Common Project. SESAR 3 Joint Undertaking har lämnat sitt <strong>förslag</strong> till Europeiska kommissionen; det blir bindande först när kommissionen antar det som förordning. Var och en av de sju funktionerna (A–G) genomför en SDO, så CP2 är i praktiken den obligatoriska delen av masterplanens SDO:er.`,
+    },
+    facts: [
+      { k: { en: 'Proposed', sv: 'Föreslogs' }, v: { en: 'October 2026, by the SESAR 3 Joint Undertaking', sv: 'Oktober 2026, av SESAR 3 Joint Undertaking' } },
+      { k: { en: 'Content', sv: 'Innehåll' }, v: { en: '7 functionalities (A–G), one per SDO', sv: '7 funktioner (A–G), en per SDO' } },
+      { k: { en: 'Deployment', sv: 'Införande' }, v: { en: '2028–2040', sv: '2028–2040' } },
+    ],
+    links: [
+      { href: 'https://www.sesarju.eu/sites/default/files/documents/CP2%20final%20proposal.pdf', label: { en: 'CP2 proposal (PDF) ↗', sv: 'CP2-förslaget (PDF) ↗' } },
+      { href: '#cp2', label: { en: 'The seven functionalities ↓', sv: 'De sju funktionerna ↓' } },
+    ],
+  },
+]
+
 const cp1 = reference.cp1
 const cp1Count = {}
 for (const p of projects) for (const c of p.cp1 ?? []) cp1Count[c.sub] = (cp1Count[c.sub] ?? 0) + 1
@@ -266,11 +229,18 @@ for (const p of projects) for (const a of new Set(p.derived.sdo_links.map((l) =>
 .step { display: grid; gap: 2px; align-content: start; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); }
 .step-k { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); font-weight: 700; }
 .arrow { align-self: center; color: var(--text-3); font-size: 1.2rem; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; margin-bottom: 28px; }
-.cards h2 { margin: 0 0 6px; font-size: 1.1rem; }
-.cards p, .cards li { color: var(--text-2); font-size: 0.92rem; line-height: 1.55; }
-.cards p { margin: 0 0 8px; }
-.cards ul { margin: 0 0 8px; padding-left: 18px; display: grid; gap: 6px; }
+.concepts { padding: 2px 20px; margin-bottom: 28px; }
+.concept { display: grid; grid-template-columns: 190px minmax(0, 1fr) 270px; gap: 10px 28px; align-items: start; padding: 18px 0; border-top: 1px solid var(--border); }
+.concept:first-child { border-top: none; }
+.c-kind { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); font-weight: 700; }
+.c-title h2 { margin: 2px 0 8px; font-size: 1.1rem; line-height: 1.3; }
+.status { display: inline-block; font-size: 0.75rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border-strong); color: var(--text-2); white-space: nowrap; }
+.status.law { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.status.proposal { border-style: dashed; }
+.c-body p { margin: 0 0 8px; color: var(--text-2); font-size: 0.92rem; line-height: 1.55; }
+.facts { margin: 0; display: grid; gap: 8px; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); }
+.facts dt { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-3); font-weight: 700; }
+.facts dd { margin: 1px 0 0; font-size: 0.84rem; line-height: 1.4; color: var(--text); }
 .links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 4px !important; font-weight: 500; }
 .section-title { margin: 8px 0 4px; }
 .ref { padding: 4px 18px; margin: 8px 0 24px; }
@@ -289,6 +259,9 @@ for (const p of projects) for (const a of new Set(p.derived.sdo_links.map((l) =>
 .dlink { margin-left: 6px; }
 .anchor { scroll-margin-top: 72px; }
 .anchor:target { background: var(--accent-soft); }
+@media (max-width: 960px) {
+  .concept { grid-template-columns: 1fr; gap: 8px; }
+}
 @media (max-width: 900px) {
   .flow { grid-template-columns: 1fr; }
   .arrow { transform: rotate(90deg); justify-self: center; }
