@@ -40,6 +40,9 @@
         <div class="c-title">
           <div class="c-kind">{{ t(c.kind) }}</div>
           <h2>{{ t(c.title) }}</h2>
+          <div class="c-when">
+            <div v-for="(w, i) in c.when.lines" :key="i"><span v-if="c.when.k && i === 0" class="c-when-k">{{ t(c.when.k) }}</span> {{ t(w) }}</div>
+          </div>
           <span class="status" :class="c.status">{{ t(STATUS[c.status]) }}</span>
         </div>
         <div class="c-body">
@@ -125,6 +128,7 @@ const STATUS = {
 const CONCEPTS = [
   {
     key: 'sesar', status: 'research',
+    when: { lines: [{ en: 'SESAR 1 · 2008–2016', sv: 'SESAR 1 · 2008–2016' }, { en: 'SESAR 2020 · 2016–2023', sv: 'SESAR 2020 · 2016–2023' }, { en: 'SESAR 3 · from 2022', sv: 'SESAR 3 · från 2022' }] },
     kind: { en: 'Research', sv: 'Forskning' },
     title: { en: 'SESAR', sv: 'SESAR' },
     body: {
@@ -133,13 +137,13 @@ const CONCEPTS = [
     },
     facts: [
       { k: { en: 'Run by', sv: 'Drivs av' }, v: { en: 'SESAR Joint Undertaking', sv: 'SESAR Joint Undertaking' } },
-      { k: { en: 'Programmes', sv: 'Program' }, v: { en: 'SESAR 1 (2008–2016), SESAR 2020 (2016–2023, Waves 1–3), SESAR 3 (from 2022)', sv: 'SESAR 1 (2008–2016), SESAR 2020 (2016–2023, Wave 1–3), SESAR 3 (från 2022)' } },
       { k: { en: 'Maturity', sv: 'Mognad' }, v: { en: 'TRL 1–9, or V1 concept → V2 feasibility → V3 pre-industrial', sv: 'TRL 1–9, eller V1 koncept → V2 genomförbarhet → V3 förindustriell' } },
     ],
     links: [{ href: 'https://www.sesarju.eu', label: { en: 'SESAR Joint Undertaking ↗', sv: 'SESAR Joint Undertaking ↗' } }],
   },
   {
     key: 'mp', status: 'plan',
+    when: { k: { en: 'Edition', sv: 'Utgåva' }, lines: [{ en: '2025', sv: '2025' }] },
     kind: { en: 'Plan', sv: 'Plan' },
     title: { en: 'The European ATM Master Plan', sv: 'Den europeiska ATM-masterplanen' },
     body: {
@@ -148,7 +152,6 @@ const CONCEPTS = [
     },
     facts: [
       { k: { en: 'Agreed by', sv: 'Beslutas av' }, v: { en: 'The EU, its Member States and the aviation industry', sv: 'EU, medlemsstaterna och flygbranschen' } },
-      { k: { en: 'Edition used here', sv: 'Utgåva på webbplatsen' }, v: { en: '2025', sv: '2025' } },
       { k: { en: 'Structure', sv: 'Uppbyggnad' }, v: { en: 'Ten SDOs, each with deployment actions', sv: 'Tio SDO:er, var och en med införandeåtgärder' } },
     ],
     links: [
@@ -158,6 +161,7 @@ const CONCEPTS = [
   },
   {
     key: 'cp1', status: 'law',
+    when: { k: { en: 'Deadlines', sv: 'Tidsfrister' }, lines: [{ en: '2022–2027', sv: '2022–2027' }] },
     kind: { en: 'Regulation', sv: 'Förordning' },
     title: { en: 'Common Project 1 (CP1)', sv: 'Common Project 1 (CP1)' },
     body: {
@@ -166,7 +170,6 @@ const CONCEPTS = [
     },
     facts: [
       { k: { en: 'Legal act', sv: 'Rättsakt' }, v: { en: 'Implementing Regulation (EU) 2021/116; replaced the Pilot Common Project from 2014', sv: 'Genomförandeförordning (EU) 2021/116; ersatte Pilot Common Project från 2014' } },
-      { k: { en: 'Deadlines', sv: 'Tidsfrister' }, v: { en: '2022–2027', sv: '2022–2027' } },
       { k: { en: 'Coordinated by', sv: 'Samordnas av' }, v: { en: 'SESAR Deployment Manager', sv: 'SESAR Deployment Manager' } },
     ],
     links: [
@@ -176,6 +179,7 @@ const CONCEPTS = [
   },
   {
     key: 'sdo', status: 'plan',
+    when: { k: { en: 'Deploy by', sv: 'Införs senast' }, lines: [{ en: '2035', sv: '2035' }] },
     kind: { en: 'Plan', sv: 'Plan' },
     title: { en: 'Strategic Deployment Objectives (SDOs)', sv: 'Strategic Deployment Objectives (SDO:er)' },
     body: {
@@ -185,7 +189,6 @@ const CONCEPTS = [
     facts: [
       { k: { en: 'Part of', sv: 'Del av' }, v: { en: 'ATM Master Plan 2025', sv: 'ATM-masterplanen 2025' } },
       { k: { en: 'Content', sv: 'Innehåll' }, v: { en: '10 objectives, broken down into deployment actions', sv: '10 mål, nedbrutna i införandeåtgärder' } },
-      { k: { en: 'Deploy by', sv: 'Införs senast' }, v: { en: '2035', sv: '2035' } },
     ],
     links: [
       { href: 'https://sesarju.eu/sites/default/files/documents/reports/Strategic%20deployment%20objectives%20-%20supporting%20material.pdf', label: { en: 'SDO supporting material (PDF) ↗', sv: 'Underlag om SDO:erna (PDF) ↗' } },
@@ -194,6 +197,7 @@ const CONCEPTS = [
   },
   {
     key: 'cp2', status: 'proposal',
+    when: { k: { en: 'Deployment', sv: 'Införande' }, lines: [{ en: '2028–2040', sv: '2028–2040' }] },
     kind: { en: 'Regulation (proposal)', sv: 'Förordning (förslag)' },
     title: { en: 'Common Project 2 (CP2)', sv: 'Common Project 2 (CP2)' },
     body: {
@@ -203,7 +207,6 @@ const CONCEPTS = [
     facts: [
       { k: { en: 'Proposed', sv: 'Föreslogs' }, v: { en: 'October 2026, by the SESAR 3 Joint Undertaking', sv: 'Oktober 2026, av SESAR 3 Joint Undertaking' } },
       { k: { en: 'Content', sv: 'Innehåll' }, v: { en: '7 functionalities (A–G), one per SDO', sv: '7 funktioner (A–G), en per SDO' } },
-      { k: { en: 'Deployment', sv: 'Införande' }, v: { en: '2028–2040', sv: '2028–2040' } },
     ],
     links: [
       { href: 'https://www.sesarju.eu/sites/default/files/documents/CP2%20final%20proposal.pdf', label: { en: 'CP2 proposal (PDF) ↗', sv: 'CP2-förslaget (PDF) ↗' } },
@@ -227,10 +230,12 @@ for (const p of projects) for (const a of new Set(p.derived.sdo_links.map((l) =>
 .step-k { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); font-weight: 700; }
 .arrow { align-self: center; color: var(--text-3); font-size: 1.2rem; }
 .concepts { padding: 2px 20px; margin-bottom: 28px; }
-.concept { display: grid; grid-template-columns: 190px minmax(0, 1fr) 270px; gap: 10px 28px; align-items: start; padding: 18px 0; border-top: 1px solid var(--border); }
+.concept { display: grid; grid-template-columns: 200px minmax(0, 1fr) 270px; gap: 10px 28px; align-items: start; padding: 14px 0; border-top: 1px solid var(--border); }
 .concept:first-child { border-top: none; }
 .c-kind { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); font-weight: 700; }
-.c-title h2 { margin: 2px 0 8px; font-size: 1.1rem; line-height: 1.3; }
+.c-title h2 { margin: 2px 0 4px; font-size: 1.1rem; line-height: 1.3; }
+.c-when { margin: 0 0 8px; font-size: 0.84rem; font-weight: 600; color: var(--text); line-height: 1.45; font-variant-numeric: tabular-nums; }
+.c-when-k { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-3); font-weight: 700; margin-right: 2px; }
 .status { display: inline-block; font-size: 0.75rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border-strong); color: var(--text-2); white-space: nowrap; }
 .status.law { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-weight: 600; }
 .status.proposal { border-style: dashed; }
