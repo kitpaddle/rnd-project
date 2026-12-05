@@ -69,8 +69,8 @@
           <div v-if="!p.derived.sdo_links.length" class="muted small">{{ L('No direct link to a Strategic Deployment Objective.') }}</div>
           <div v-for="l in p.derived.sdo_links" :key="l.action" class="sdo-link">
             <div class="sdo-head">
-              <strong>SDO {{ l.action }}</strong>
-              <span class="muted small">{{ t(sdoActionById[l.action].sdo.name) }}</span>
+              <RouterLink :to="defLink('da', l.action)" class="def" :title="L('Definition in SESAR Explained')">SDO {{ l.action }}</RouterLink>
+              <RouterLink :to="`/sesar-explained#sdo-${sdoActionById[l.action].sdo.number}`" class="muted small sdo-name">{{ t(sdoActionById[l.action].sdo.name) }}</RouterLink>
             </div>
             <div class="small">{{ t(sdoActionById[l.action].text) }}</div>
             <div v-if="l.via?.length" class="tiny muted">{{ L('Via SESAR solution') }} {{ l.via.join(', ') }}</div>
@@ -82,14 +82,14 @@
             <div v-if="p.derived.cp2.length">
               <div class="kv-label tiny muted">{{ L('Common Project 2 (proposal)') }}</div>
               <div v-for="c in p.derived.cp2" :key="c.id" class="small">
-                <strong>{{ c.id }}</strong> {{ t(cp2SubById[c.id].name) }}
+                <RouterLink :to="defLink('cp2', c.id)" class="def" :title="L('Definition in SESAR Explained')">{{ c.id }}</RouterLink> {{ t(cp2SubById[c.id].name) }}
               </div>
             </div>
             <div v-if="p.cp1?.length">
               <div class="kv-label tiny muted">{{ L('Common Project 1 (in force)') }}</div>
               <div v-for="c in p.cp1" :key="c.sub" class="small cp1-item">
-                <strong>{{ c.sub }}</strong> {{ t(cp1SubById[c.sub].name) }}
-                <span class="tiny muted">({{ cp1SubById[c.sub].af.id }} · {{ L(cp1Kinds[c.kind].en).toLowerCase() }})</span>
+                <RouterLink :to="defLink('cp1', c.sub)" class="def" :title="L('Definition in SESAR Explained')">{{ c.sub }}</RouterLink> {{ t(cp1SubById[c.sub].name) }}
+                <span class="tiny muted">(<RouterLink :to="`/sesar-explained#cp1-${cp1SubById[c.sub].af.id}`" class="muted">{{ cp1SubById[c.sub].af.id }}</RouterLink> · {{ L(cp1Kinds[c.kind].en).toLowerCase() }})</span>
                 <div class="tiny muted">{{ t(c.rationale) }}</div>
               </div>
             </div>
@@ -208,6 +208,8 @@ import {
   programmeGroupById, orgName, themeById, cp1SubById, cp1Kinds,
 } from '../lib/data.js'
 import { md, money, period, statusLabel, pct } from '../lib/format.js'
+// Anchor on SESAR Explained for an SDO action ('da'), CP1 sub-functionality or CP2 sub-functionality: 3.1 → #da-3-1
+const defLink = (kind, id) => `/sesar-explained#${kind}-${String(id).replaceAll('.', '-')}`
 
 const route = useRoute()
 const p = computed(() => projectById[route.params.id])
@@ -246,6 +248,9 @@ h3.ok, h3.nok { display: flex; align-items: center; gap: 8px; }
 .recs ul { margin: 6px 0 0; padding-left: 1.2em; font-size: 0.92rem; }
 .sdo-link { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; margin-top: 10px; display: grid; gap: 4px; }
 .sdo-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.def { font-weight: 700; }
+.sdo-name { color: var(--text-2); }
+.sdo-name:hover { color: var(--accent); }
 .rationale { color: var(--text-2); font-style: italic; }
 .cp1-item { margin-bottom: 6px; }
 .kv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 16px; }

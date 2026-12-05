@@ -302,4 +302,5 @@ export default {
   "Read SESAR Explained": "Läs SESAR förklarat",
   "New to SESAR, the Master Plan and Common Projects?": "Ny inför SESAR, masterplanen och Common Projects?",
   "Start with SESAR Explained": "Börja med SESAR förklarat",
+  "Definition in SESAR Explained": "Definition i SESAR förklarat",
 }

@@ -65,7 +65,7 @@
           <span class="sdo-num">{{ f.id }}</span>
           <h3>{{ t(f.name) }}</h3>
         </div>
-        <div v-for="x in f.sub" :key="x.id" class="ref-row">
+        <div v-for="x in f.sub" :key="x.id" :id="`cp1-${x.id.replaceAll('.', '-')}`" class="ref-row anchor">
           <strong class="rid">{{ x.id }}</strong>
           <span class="small">{{ t(x.name) }} <span class="tiny muted">– {{ t(x.scope) }}</span></span>
           <span class="rcount tiny" :class="{ muted: !cp1Count[x.id] }">
@@ -103,7 +103,7 @@
           <h3>{{ t(f.name) }}</h3>
           <a :href="`#sdo-${sdoById[f.sdo].number}`" class="badge">SDO {{ sdoById[f.sdo].number }}</a>
         </div>
-        <div v-for="sub in f.sub" :key="sub.id" class="ref-row">
+        <div v-for="sub in f.sub" :key="sub.id" :id="`cp2-${sub.id.replaceAll('.', '-')}`" class="ref-row anchor">
           <strong class="rid">{{ sub.id }}</strong>
           <span class="small">{{ t(sub.name) }}</span>
           <span class="rcount tiny">
