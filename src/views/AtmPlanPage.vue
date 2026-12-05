@@ -83,8 +83,8 @@
         <div v-for="a in s.actions.filter((a) => contributors[a.id])" :key="a.id" class="arow">
           <div class="atext small"><strong>{{ a.id }}</strong> {{ shorten(t(a.text)) }}</div>
           <div class="chips-wrap">
-            <RouterLink v-for="c in contributors[a.id]" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny" :class="c.basis"
-              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.basis === 'official' ? L('Official link') : L('Assessed link'), c.p.titleText], themeColor(c.p.theme))"
+            <RouterLink v-for="c in contributors[a.id]" :key="c.p.id" :to="`/project/${c.p.id}`" class="pchip tiny"
+              @mouseenter="(e) => showTooltip(e, c.p.acronym, [c.p.titleText], themeColor(c.p.theme))"
               @mousemove="moveTooltip" @mouseleave="hideTooltip">
               <span class="dot" :style="{ background: themeColor(c.p.theme) }" />{{ c.p.acronym }}
             </RouterLink>
@@ -103,7 +103,7 @@
 <script setup>
 import { L } from '../lib/i18n.js'
 const nProj = (n) => (n === 1 ? L('1 project') : L('{n} projects', { n }))
-const LEGEND = `Solid border = official link (LFV contributed to a SESAR solution listed for the deployment action). Dashed = assessed link (our judgement, reasoning on the project page). New to SDOs and Common Projects?`
+const LEGEND = `New to SDOs and Common Projects?`
 const INTRO = `How LFV's research connects to European ATM deployment – first to <strong>Common Project 1</strong>, the regulation in force today, and then to what comes next: the Master Plan 2025's ten <strong>Strategic Deployment Objectives</strong> (SDOs, to be deployed by 2035) and the <strong>Common Project 2</strong> proposal (future regulation, 2028–2040).`
 const NEXT_INTRO = `How LFV's research themes flow into the ten SDOs and on into the CP2 proposal. Flow width = number of projects; a project that addresses several SDOs is split equally between them. Click a node to list its projects.`
 import PageHead from '../components/PageHead.vue'
@@ -121,16 +121,16 @@ const select = (id) => (selected.value = selected.value === id ? null : id)
 
 // SDO action → contributing projects
 const contributors = {}
-for (const p of projects) for (const l of p.derived.sdo_links) (contributors[l.action] ??= []).push({ p, basis: l.basis })
-for (const k in contributors) contributors[k].sort((a, b) => (a.basis === b.basis ? a.p.start - b.p.start : a.basis === 'official' ? -1 : 1))
+for (const p of projects) for (const l of p.derived.sdo_links) (contributors[l.action] ??= []).push({ p })
+for (const k in contributors) contributors[k].sort((a, b) => a.p.start - b.p.start)
 
-// CP1 sub-functionality → contributing projects (assessed links in project files)
+// CP1 sub-functionality → contributing projects (cp1 links in project files)
 const KIND_ORDER = { matured: 0, demonstrated: 1, beyond: 2 }
 const cp1Contributors = {}
 for (const p of projects) for (const c of p.cp1 ?? []) (cp1Contributors[c.sub] ??= []).push({ p, kind: c.kind, rationale: c.rationale })
 for (const k in cp1Contributors) cp1Contributors[k].sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || a.p.start - b.p.start)
 const cp1ProjectCount = (f) => new Set(f.sub.flatMap((x) => (cp1Contributors[x.id] ?? []).map((c) => c.p.id))).size
-const CP1_INTRO = `CP1 (Regulation (EU) 2021/116) makes six ATM functionalities mandatory, with 20 sub-functionalities and deadlines from 2022 to 2027. Stockholm-Arlanda is one of the named airports, and as an air navigation service provider LFV is in scope for almost all of it. The links show which LFV projects matured, demonstrated or went beyond each requirement – all assessed from the projects' public documents.`
+const CP1_INTRO = `CP1 (Regulation (EU) 2021/116) makes six ATM functionalities mandatory, with 20 sub-functionalities and deadlines from 2022 to 2027. Stockholm-Arlanda is one of the named airports, and as an air navigation service provider LFV is in scope for almost all of it. The links show which LFV projects matured, demonstrated or went beyond each requirement.`
 const sdoProjectCount = (s) => new Set(s.actions.flatMap((a) => (contributors[a.id] ?? []).map((c) => c.p.id))).size
 const cp2For = (sdoId) => cp2Functionalities.filter((f) => f.sdo === sdoId)
 const shorten = (s) => (s.length > 150 ? s.slice(0, 147).replace(/\s+\S*$/, '') + '…' : s)
@@ -253,6 +253,5 @@ svg { display: block; font-family: var(--font); }
 .cp1-meta { margin-top: 2px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .badge.arl { font-size: 0.72rem; }
 .pchip.k-beyond { border-style: dashed; }
-.pchip.assessed { border-style: dashed; color: var(--text-2); }
 .pchip:hover { text-decoration: none; border-color: var(--accent); }
 </style>

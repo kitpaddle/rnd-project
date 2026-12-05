@@ -71,6 +71,7 @@ data/
 
 - **SDO links** come in two kinds: **official** (a project's `sesar_solutions` match solutions listed under an SDO action)
   and **assessed** (`sdo_assessed`, with a required rationale). CP2 links are derived from the SDO links.
+  The site does not show which kind a link is (user's choice, 2026-12-05) – only the rationale text, on project pages.
 - **CP1 links** (`cp1` in a project file) are assessed links to CP1 sub-functionalities (`cp1.yaml`, 20 subs from
   Regulation (EU) 2021/116 with deadlines and whether Stockholm-Arlanda is named): `{ sub, kind, rationale }`, where
   kind is `matured` (research that matured the capability), `demonstrated` (large-scale/live demonstration) or `beyond`

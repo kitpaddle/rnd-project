@@ -67,9 +67,8 @@
         <section class="block card pad">
           <h2>{{ L('Links to the European ATM Master Plan') }}</h2>
           <div v-if="!p.derived.sdo_links.length" class="muted small">{{ L('No direct link to a Strategic Deployment Objective.') }}</div>
-          <div v-for="l in p.derived.sdo_links" :key="l.action" class="sdo-link" :class="l.basis">
+          <div v-for="l in p.derived.sdo_links" :key="l.action" class="sdo-link">
             <div class="sdo-head">
-              <span class="badge" :class="l.basis">{{ l.basis === 'official' ? L('Official') : L('Assessed') }}</span>
               <strong>SDO {{ l.action }}</strong>
               <span class="muted small">{{ t(sdoActionById[l.action].sdo.name) }}</span>
             </div>
@@ -83,7 +82,7 @@
             <div v-if="p.derived.cp2.length">
               <div class="kv-label tiny muted">{{ L('Common Project 2 (proposal)') }}</div>
               <div v-for="c in p.derived.cp2" :key="c.id" class="small">
-                <strong>{{ c.id }}</strong> {{ t(cp2SubById[c.id].name) }} <span class="tiny muted">({{ c.basis === 'official' ? L('official') : L('assessed') }})</span>
+                <strong>{{ c.id }}</strong> {{ t(cp2SubById[c.id].name) }}
               </div>
             </div>
             <div v-if="p.cp1?.length">
@@ -246,7 +245,6 @@ h3.ok, h3.nok { display: flex; align-items: center; gap: 8px; }
 .recs { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 12px; }
 .recs ul { margin: 6px 0 0; padding-left: 1.2em; font-size: 0.92rem; }
 .sdo-link { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; margin-top: 10px; display: grid; gap: 4px; }
-.sdo-link.assessed { border-style: dashed; }
 .sdo-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .rationale { color: var(--text-2); font-style: italic; }
 .cp1-item { margin-bottom: 6px; }
