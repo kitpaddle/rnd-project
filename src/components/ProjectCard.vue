@@ -18,7 +18,7 @@
         <span class="muted trl">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
       </div>
       <div v-if="p.group === 'trv'" class="pcard-money tiny">
-        <span class="muted">{{ L('Funded by Trafikverket (aviation research portfolio)') }}</span>
+        <span class="muted">{{ L('Funded by Trafikverket') }}</span>
       </div>
       <div v-else class="pcard-money tiny">
         <span :title="L('EU funding for the whole project')"><span class="muted">{{ L('Project') }}</span> {{ money(p.ecMax) }}</span>

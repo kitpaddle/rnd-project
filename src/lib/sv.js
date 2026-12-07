@@ -218,7 +218,7 @@ export default {
   "Highlight theme": "Markera tema",
   "Colour = theme": "Färg = tema",
   "Also co-funded nationally by Trafikverket": "Även samfinansierat nationellt av Trafikverket",
-  "Funded by Trafikverket (aviation research portfolio)": "Finansierat av Trafikverket (FoI-portföljen för luftfart)",
+  "Funded by Trafikverket": "Finansierat av Trafikverket",
   "EU funding for the whole project": "EU-finansiering för hela projektet",
   "CORDIS reports no EU contribution to LFV for this project": "CORDIS redovisar inget EU-bidrag till LFV för det här projektet",
   "LFV funding not reported": "LFV:s finansiering redovisas inte",
