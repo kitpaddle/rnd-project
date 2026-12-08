@@ -78,7 +78,7 @@ const svgEl = ref(null)
 const W = ref(1100)
 const H = 680
 const showStandalone = ref(false)
-const layoutMode = ref('year')
+const layoutMode = ref('lanes')
 const modes = [
   { id: 'year', label: 'By start year', title: 'Left to right by start date' },
   { id: 'lanes', label: 'Year × theme', title: 'Start date left to right, one lane per theme' },
