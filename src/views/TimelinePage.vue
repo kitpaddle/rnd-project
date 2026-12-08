@@ -4,8 +4,8 @@
 
     <div class="toolbar">
       <div class="seg" role="group" :aria-label="L('Group by')">
-        <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">{{ L('Group by programme') }}</button>
         <button :class="{ active: mode === 'theme' }" @click="mode = 'theme'">{{ L('Group by theme') }}</button>
+        <button :class="{ active: mode === 'programme' }" @click="mode = 'programme'">{{ L('Group by programme') }}</button>
       </div>
       <ColorLens class="inline">
           <span><svg width="26" height="10"><path d="M1 5 H20" stroke="var(--text-3)" stroke-width="1.5" marker-end="url(#arrow-legend)" /><defs><marker id="arrow-legend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="var(--text-3)" /></marker></defs></svg>{{ L('builds on') }}</span>
@@ -81,7 +81,7 @@ import { period, money } from '../lib/format.js'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 
 const router = useRouter()
-const mode = ref('programme')
+const mode = ref('theme')
 const wrap = ref(null)
 const W = ref(1100)
 const LABEL_W = 150

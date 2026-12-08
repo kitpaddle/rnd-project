@@ -29,7 +29,7 @@ Menu order (grouped by question, with dividers): Projects · Timeline · Network
 |---|---|---|
 | Projects | `/` | Stat tiles, filters (search, SDO, sort, theme, programme, status), project cards |
 | Project | `/project/:id` | Summary, LFV's role, results/conclusions, Master Plan links, lineage, partners, documents |
-| Timeline | `/timeline` | Bars over time, grouped by programme (default) or theme, with lineage arrows |
+| Timeline | `/timeline` | Bars over time, grouped by theme (default) or programme, with lineage arrows |
 | ATM Master Plan | `/atm-plan` | Title "From research to deployment": timeline strip, CP1 sub-functionalities with contributing projects, then Sankey theme → SDO → CP2 and the SDO action list |
 | Network | `/network` | Force graph of lineage/related links; arrange by start year (default), year × theme, theme, around SDOs, by coordinator, or free |
 | Funding | `/funding` | Scatter of project EU funding (x, log; circle size) vs LFV share (y), plus a sortable table |
