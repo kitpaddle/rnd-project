@@ -73,8 +73,10 @@ import { L } from '../lib/i18n.js'
 const INTRO = `How mature the concepts were when LFV's projects started and finished, on the Technology Readiness Level scale (TRL 1 = basic principles, 6 = validated in a relevant environment, 8–9 = ready for and proven in operations).`
 import PageHead from '../components/PageHead.vue'
 import { ref, computed, onBeforeUnmount } from 'vue'
-import { projects, usedFlagships as usedFl, programmeGroups, themes, themeColor, t } from '../lib/data.js'
+import { projects as allProjects, usedFlagships as usedFl, programmeGroups, themes, themeColor, t } from '../lib/data.js'
 import { markColor } from '../lib/lens.js'
+// Projects with trl.na (e.g. transversal PJ19/PJ20) have no maturity to plot.
+const projects = allProjects.filter((p) => !p.trl.na)
 import ColorLens from '../components/ColorLens.vue'
 import { showTooltip, moveTooltip, hideTooltip } from '../lib/tooltip.js'
 

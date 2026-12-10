@@ -54,6 +54,7 @@ trl:                           # obligatoriskt (utom utkast); mognad per lösnin
   start: 2
   end: 4
   note: { en: (valfritt) t.ex. "V1 → V3 för lösning 93; V1 → V2 för lösning 73". }
+  # na: true                 # i stället för start/end när projektet saknar egen mognad (t.ex. tvärgående PJ19/PJ20); kräver note
 
 # --- Kopplingar till ATM-planen ---
 flagships: [connected-automated-atm]   # SRIA-flaggskepp, se reference/flagships.yaml (minst ett)

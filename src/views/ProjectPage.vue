@@ -178,7 +178,8 @@
           <div v-if="p.totalCost" class="fact"><div class="fact-label">{{ L('Total cost') }}</div><div>{{ money(p.totalCost, { compact: false }) }}</div></div>
           <div class="fact">
             <div class="fact-label">{{ L('Technology readiness') }}</div>
-            <div class="trl">
+            <div v-if="p.trl.na" class="small">{{ L('Not applicable') }}</div>
+            <div v-else class="trl">
               <span v-for="n in 9" :key="n" class="trl-cell" :class="{ on: n >= p.trl.start && n <= p.trl.end }">{{ n }}</span>
             </div>
             <div v-if="t(p.trl.note)" class="tiny muted">{{ t(p.trl.note) }}</div>

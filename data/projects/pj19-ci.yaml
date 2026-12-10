@@ -88,8 +88,7 @@ conclusions:
   - en: Continue content integration, performance management and business case development in Wave 2 (PJ19-W2).
     sv: "Fortsätt innehållsintegrering, prestandastyrning och utveckling av affärsfall i Wave 2 (PJ19-W2)."
 trl:
-  start: 1
-  end: 1
+  na: true
   note:
     en: Transversal project – no solution maturity of its own.
     sv: "Tvärgående projekt – ingen egen lösningsmognad."

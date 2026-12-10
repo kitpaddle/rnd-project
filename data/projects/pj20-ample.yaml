@@ -69,8 +69,7 @@ conclusions:
   - en: Continue Master Plan maintenance in Wave 2 (PJ20-W2).
     sv: "Fortsätt förvaltningen av masterplanen i Wave 2 (PJ20-W2)."
 trl:
-  start: 1
-  end: 1
+  na: true
   note:
     en: Transversal project.
     sv: "Tvärgående projekt."

@@ -79,8 +79,7 @@ conclusions:
   - en: Use the performance gap analysis to steer SESAR 3 research priorities (reflected in the Master Plan 2025).
     sv: "Använd gapanalysen av prestanda för att styra forskningsprioriteringarna i SESAR 3 (återspeglas i masterplanen 2025)."
 trl:
-  start: 1
-  end: 1
+  na: true
   note:
     en: Transversal project – no solution maturity of its own.
     sv: "Tvärgående projekt – ingen egen lösningsmognad."

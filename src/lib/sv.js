@@ -180,6 +180,8 @@ export default {
   "Rank {r} of {n} projects by LFV share": "Plats {r} av {n} projekt efter LFV:s andel",
   "Not reported in CORDIS for this project.": "Redovisas inte i CORDIS för det här projektet.",
   "Technology readiness": "Teknisk mognad",
+  "Not applicable": "Ej tillämpligt",
+  "n/a": "ej tillämpligt",
   "Project on CORDIS ↗": "Projektet på CORDIS ↗",
   "Project at Trafikverket ↗": "Projektet hos Trafikverket ↗",
   "Sources": "Källor",

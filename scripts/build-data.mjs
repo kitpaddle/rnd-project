@@ -94,7 +94,8 @@ const projects = files.map((f) => {
   if (!p.draft) {
     if (!hasText(p.lfv_role)) err(file, 'lfv_role { en } saknas')
     const t = p.trl
-    if (!t || !Number.isInteger(t.start) || !Number.isInteger(t.end) || t.start < 1 || t.end > 9 || t.start > t.end)
+    if (t?.na) { if (!hasText(t.note)) err(file, 'trl { na: true } kräver note { en } som förklarar varför') }
+    else if (!t || !Number.isInteger(t.start) || !Number.isInteger(t.end) || t.start < 1 || t.end > 9 || t.start > t.end)
       err(file, 'trl { start, end } (heltal 1–9, start ≤ end) saknas eller är ogiltigt')
     const c = p.conclusions
     if (p.status === 'completed') {

@@ -15,7 +15,8 @@
         <span v-if="p.derived.sdos.length" class="sdo-list">
           <span v-for="s in p.derived.sdos" :key="s" class="sdo" :title="t(sdoById[s].name)">{{ s.replace('SDO', 'SDO ') }}</span>
         </span>
-        <span class="muted trl">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
+        <span v-if="p.trl.na" class="muted trl">TRL {{ L('n/a') }}</span>
+        <span v-else class="muted trl">TRL {{ p.trl.start }}<template v-if="p.trl.end !== p.trl.start">→{{ p.trl.end }}</template></span>
       </div>
       <div v-if="p.group === 'trv'" class="pcard-money tiny">
         <span class="muted">{{ L('Funded by Trafikverket') }}</span>

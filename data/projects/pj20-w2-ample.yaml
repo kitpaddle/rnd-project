@@ -71,8 +71,7 @@ conclusions:
   - en: Continue strategic deployment planning and monitoring (now APOLLO).
     sv: "Fortsätt den strategiska planeringen och uppföljningen av införandet (nu APOLLO)."
 trl:
-  start: 1
-  end: 1
+  na: true
   note:
     en: Transversal project.
     sv: "Tvärgående projekt."
