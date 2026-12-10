@@ -74,11 +74,10 @@ conclusions:
       towers.
     sv: "Utveckla utbildning i cyberresiliens för flygledare och uppdatera riskbedömningen för virtuella centraler och fjärrstyrda torn."
 trl:
-  start: 1
-  end: 1
+  na: true
   note:
-    en: TRL0 → TRL1.
-    sv: "TRL0 → TRL1."
+    en: Exploratory research below the TRL scale used here (the project's own reports describe TRL0 → TRL1).
+    sv: "Utforskande forskning under den TRL-skala som används här (projektets egna rapporter beskriver TRL0 → TRL1)."
 flagships:
 - virtualisation-cyber
 sesar_solutions: []
