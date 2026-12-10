@@ -73,7 +73,7 @@ conclusions:
   - en: Plan migration to high U-space traffic gradually, considering timing and economics.
     sv: "Planera övergången till hög U-space-trafik stegvis, med hänsyn till tidpunkt och ekonomi."
 trl:
-  start: 1
+  start: 2
   end: 2
   note:
     en: Solution 2 to V1.
