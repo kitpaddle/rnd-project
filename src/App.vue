@@ -52,7 +52,7 @@ const links = [
   { to: '/timeline', label: 'Timeline', group: 'work' },
   { to: '/network', label: 'Network', group: 'work' },
   { to: '/atm-plan', label: 'ATM Master Plan', group: 'outcome' },
-  // { to: '/trl', label: 'TRL', group: 'outcome' },  // hidden until TRL values are reviewed
+  { to: '/trl', label: 'TRL', group: 'outcome' },
   { to: '/funding', label: 'Funding', group: 'resources' },
   { to: '/partners', label: 'Partners', group: 'resources' },
   { to: '/sesar-explained', label: 'SESAR Explained', group: 'framework' },

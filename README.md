@@ -24,7 +24,7 @@ Push to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds and publi
 
 ## The site
 
-Menu order (grouped by question, with dividers): Projects · Timeline · Network | ATM Master Plan | Funding · Partners | SESAR Explained.
+Menu order (grouped by question, with dividers): Projects · Timeline · Network | ATM Master Plan · TRL | Funding · Partners | SESAR Explained.
 
 | Page | Route | What it shows |
 |---|---|---|
@@ -35,7 +35,7 @@ Menu order (grouped by question, with dividers): Projects · Timeline · Network
 | Network | `/network` | Force graph of lineage/related links; arrange by year × theme (default), start year, theme, around SDOs, by coordinator, or free |
 | Funding | `/funding` | Scatter of project EU funding (x, log; circle size) vs LFV share (y), plus a sortable table |
 | Partners | `/partners` | Most frequent partner organisations, countries |
-| TRL (hidden 2026-12-10 until TRL values are reviewed; route and menu link commented out) | `/trl` | Heatmap of end TRL by topic/theme/programme, and start→end per project |
+| TRL | `/trl` | Heatmap of end TRL by topic/theme/programme, and start→end per project |
 | SESAR Explained | `/sesar-explained` (old `/guide` redirects) | Explainer of SESAR, the Master Plan, CP1, SDOs, CP2 (GuidePage.vue), with links to the source documents; anchors `#sdo-N`, `#da-N-M`, `#cp1-AFn`, `#cp2-X` |
 
 ### Colour and grouping conventions
