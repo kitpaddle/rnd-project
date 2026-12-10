@@ -94,10 +94,10 @@ conclusions:
     sv: "Använd nedskickade EPP-data i markverktyg (konfliktdetektering, trajektorieprognoser) – fortsatte i 4D Skyways och ATC-TBO."
 trl:
   start: 6
-  end: 8
+  end: 7
   note:
-    en: Pre-operational demonstration (MUAC TRL8).
-    sv: "Förproduktionsdemonstration (MUAC TRL8)."
+    en: Large-scale demonstration. Parts of the project that LFV was not involved in reached TRL8 – MUAC used the downlinked trajectories in pre-operational service.
+    sv: "Storskalig demonstration. Delar av projektet som LFV inte var med i nådde TRL8 – MUAC använde de nedskickade trajektorierna i förproduktionsdrift."
 flagships:
 - air-ground-integration
 - connected-automated-atm
