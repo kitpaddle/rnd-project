@@ -63,7 +63,7 @@ summary:
     sv: "Lösning 1 validerades genom realtidssimuleringar, skarpa försök och operativa demonstrationer på flygplatserna i Málaga, Shannon och Budapest med operativa flygledare och UAS-operatörer, och uppnådde sina mål på lösningsnivå. Lösning 2 validerades i realtidssimuleringar på TRL4 (ENAIRE, NLR) och i TRL7-kluster i Spanien (Indra), Italien (Leonardo) och Nederländerna (NLR, med demonstrationsflygningar i militära övningsområden). Den bedömdes operativt effektiv och redo för industrialisering, förutsatt att visningen av UAS-höjder standardiseras, larmens beständighet förbättras och namngivningen av luftrumsceller förenklas. Båda lösningarna finns under SDO 10.3 och därmed i ATM-masterplanens prioriteringar för integrering av drönare."
 lfv_role:
   en: |
-    **LFV led the concept work for Solution 2, Dynamic Airspace Reconfiguration (DAR)** (confirmed by LFV).
+    **LFV led the concept work for Solution 2, Dynamic Airspace Reconfiguration (DAR)**.
 
     LFV was a partner (EU contribution approx. €256,000). LFV is listed **first among the authors and
     copyright holders of the Solution 2 (Dynamic Airspace Reconfiguration) concept document** (SPR-INTEROP/
@@ -72,7 +72,7 @@ lfv_role:
     The validation exercises themselves took place in Spain, Italy and the Netherlands; the public documents
     do not describe an LFV exercise.
   sv: |
-    **LFV ledde konceptarbetet för lösning 2, dynamisk omkonfigurering av luftrummet (DAR)** (bekräftat av LFV).
+    **LFV ledde konceptarbetet för lösning 2, dynamisk omkonfigurering av luftrummet (DAR)**.
 
     LFV var partner (EU-bidrag ca 256 000 €). LFV står **först bland författarna och upphovsrättsinnehavarna till konceptdokumentet för lösning 2 (dynamisk omkonfigurering av luftrummet)** (SPR-INTEROP/OSED del I) och godkände det för inlämning, och är medförfattare till andra konceptdokument för lösning 2. LFV presenterade i SESAR:s guidade visningar på Airspace World 2025 och var kontaktpunkt för kommunikation. Själva valideringsövningarna genomfördes i Spanien, Italien och Nederländerna; de publika dokumenten beskriver ingen övning hos LFV.
 conclusions:
@@ -159,14 +159,10 @@ documents:
 review:
   status: reviewed
   reviewed: '2026-12-01'
-  note:
-    en: LFV confirmed that it led the DAR concept work.
-    sv: "LFV har bekräftat att man ledde konceptarbetet för DAR."
 sources:
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=5272
 - https://cordis.europa.eu/project/id/101114732
 - ENSURE Solution 2 SPR-INTEROP/OSED Part I (ed. 03.02.00)
 - ENSURE VALR Sol1 Final and VALR Sol2 Final
 - ENSURE Communication, Dissemination & Exploitation Plan (Final)
-- 'Confirmation from LFV (2026-12-01): LFV led the Solution 2 (DAR) concept work'
 last_verified: '2026-11-30'

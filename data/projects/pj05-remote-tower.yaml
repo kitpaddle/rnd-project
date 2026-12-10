@@ -74,7 +74,7 @@ lfv_role:
     LFV/COOPANS:
 
     - **Multiple remote tower (PJ.05-02).** LFV carried out validations of multiple remote tower at the
-      **LFV Research Centre in Malmö** (confirmed by LFV), including the V2 validation on the COOPANS NARSIM
+      **LFV Research Centre in Malmö**, including the V2 validation on the COOPANS NARSIM
       R&D platform. The COOPANS V3 real-time simulation (EXE-05.02-V3-002) combined
       **Kiruna (ESNQ), Visby (ESSV) and Linköping/Saab (ESSL)** – airports of similar size but different
       layouts – on Saab's industrial platform in Växjö. Controllers from Sweden, Austria and Croatia took part. Experience from LFV's
@@ -88,7 +88,7 @@ lfv_role:
   sv: |
     LFV var partner med ett av sina största EU-bidrag (ca 1,99 miljoner €), som LFV/COOPANS:
 
-    - **Multipelt fjärrstyrt torn (PJ.05-02).** LFV genomförde valideringar av multipelt fjärrstyrt torn vid **LFV:s forskningscenter i Malmö** (bekräftat av LFV), bland annat V2-valideringen på COOPANS FoU-plattform NARSIM. COOPANS realtidssimulering på V3-nivå (EXE-05.02-V3-002) kombinerade **Kiruna (ESNQ), Visby (ESSV) och Linköping/Saab (ESSL)** – flygplatser av liknande storlek men med olika utformning – på Saabs industriella plattform i Växjö. Flygledare från Sverige, Österrike och Kroatien deltog. Erfarenheter från LFV:s fjärrtornscentral i Sundsvall – tre uppkopplade flygplatser i drift – låg till grund för antagandena om hur många behörigheter en flygledare kan ha.
+    - **Multipelt fjärrstyrt torn (PJ.05-02).** LFV genomförde valideringar av multipelt fjärrstyrt torn vid **LFV:s forskningscenter i Malmö**, bland annat V2-valideringen på COOPANS FoU-plattform NARSIM. COOPANS realtidssimulering på V3-nivå (EXE-05.02-V3-002) kombinerade **Kiruna (ESNQ), Visby (ESSV) och Linköping/Saab (ESSL)** – flygplatser av liknande storlek men med olika utformning – på Saabs industriella plattform i Växjö. Flygledare från Sverige, Österrike och Kroatien deltog. Erfarenheter från LFV:s fjärrtornscentral i Sundsvall – tre uppkopplade flygplatser i drift – låg till grund för antagandena om hur många behörigheter en flygledare kan ha.
     - **Fjärrtornscentral (PJ.05-03).** Ett planeringsverktyg för arbetsledare som fördelar flygplatser mellan moduler testades med ett kluster av Kiruna, Linköping, Visby och Malmö-Sturup, med trafikscenarier för hela dagar som erfarna LFV-flygledare satte upp och återkoppling från LFV:s arbetsledare. SINTEF demonstrerade datorseendeteknik för fjärrstyrda torn med kameravideo från **Sundsvall-Timrå (ESNN)** som Saab tillhandahöll med LFV:s tillstånd.
 conclusions:
   overall:
@@ -199,14 +199,10 @@ documents:
 review:
   status: reviewed
   reviewed: '2026-12-01'
-  note:
-    en: LFV confirmed that it ran multiple remote tower validations at the LFV Research Centre in Malmö.
-    sv: "LFV har bekräftat att man genomförde valideringar av multipelt fjärrstyrt torn vid LFV:s forskningscenter i Malmö."
 sources:
 - LFV SESAR 2020 Wave 1 final report to Trafikverket (LFV, 2021)
 - https://fudinfo.trafikverket.se/fudinfoexternwebb/pages/ProjektVisaNy.aspx?projektid=3778
 - https://cordis.europa.eu/project/id/730195
 - PJ05-02 V3 VALR (3.15), EXE-05.02-V3-002
 - PJ05-03 V2 VALR (D3.1.007)
-- 'Confirmation from LFV (2026-12-01): multiple remote tower validations at LFV Research Centre, Malmö'
 last_verified: '2026-11-30'

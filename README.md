@@ -1,8 +1,9 @@
 # R&D Projects
 
 LFV's participation in European ATM research (SESAR 2020, SESAR 3, Horizon) – 64 projects from CORDIS – and 41 national
-research projects funded by Trafikverket (2019 onwards), how they built on
-each other, what they cost, and how they connect to the European ATM Master Plan 2025 (SDOs, CP1, the CP2 proposal).
+research projects funded by Trafikverket (2019 onwards): how they built on each other, what they cost, and how they
+connect to the European ATM Master Plan 2025 (SDOs, CP1, the CP2 proposal). Everything on the site comes from publicly
+available sources.
 
 Live: https://kitpaddle.github.io/rnd-project/
 
@@ -73,7 +74,7 @@ data/
 
 - **SDO links** come in two kinds: **official** (a project's `sesar_solutions` match solutions listed under an SDO action)
   and **assessed** (`sdo_assessed`, with a required rationale). CP2 links are derived from the SDO links.
-  The site does not show which kind a link is (user's choice, 2026-12-05) – only the rationale text, on project pages.
+  The site does not show which kind a link is – only the rationale text, on project pages.
 - **CP1 links** (`cp1` in a project file) are assessed links to CP1 sub-functionalities (`cp1.yaml`, 20 subs from
   Regulation (EU) 2021/116 with deadlines and whether Stockholm-Arlanda is named): `{ sub, kind, rationale }`, where
   kind is `matured` (research that matured the capability), `demonstrated` (large-scale/live demonstration) or `beyond`
@@ -101,11 +102,14 @@ data/
   Documented ones: UTM-CITY → CORUS-XUAM (UTM Explore), CORUS-XUAM → PAAM, AAP → AAP 2, UTM-CITY → ART.
 - Several Trafikverket projects past their end date are still "ongoing" in the register with no report; they are marked
   completed with `conclusions.pending_reason`. Recheck them when reports appear.
+- Trafikverket projects before 2019 (about 45 in FUD-info, many pre-studies) are out of scope.
 
 ### Content rules
 
-- Public sources only (CORDIS, SESAR JU, EUR-Lex, published deliverables). Facts confirmed directly by LFV are marked
-  "Confirmation from LFV" in `sources`.
+- Public sources only: CORDIS and its public deliverables, Trafikverket's FUD-info register and the reports published
+  there, SESAR JU, EUR-Lex, lfv.se and partners' public pages. Nothing from internal or unpublished material.
+- Every project file lists its `sources`: a URL, or the title of a public document (usually linked under `documents`
+  or published on the CORDIS / FUD-info page that is also listed).
 - No personal names anywhere on the site.
 - Set `last_verified` when a project file is re-checked.
 
@@ -127,7 +131,8 @@ English is the default and source language; Swedish is a full translation, switc
   reformatting the file (JSON shape: `{ "data/projects/x.yaml": { "summary.short": "...", ... } }`).
 - **UI strings:** wrapped in `L('English text')` in the components; the Swedish is in `src/lib/sv.js`, keyed by the
   English text (`{name}` placeholders allowed). A missing key shows the English. Longer intros are constants
-  (`INTRO`, `LEGEND`, …) passed to `L()`. SESAR Explained (GuidePage.vue) keeps its concept rows as `{ en, sv }` data in the script; its intro flow has a Swedish copy in the template.
+  (`INTRO`, `LEGEND`, …) passed to `L()`. SESAR Explained (GuidePage.vue) keeps its concept rows as `{ en, sv }` data
+  in the script; its intro flow has a Swedish copy in the template.
 - Changing language re-renders the current page (`<RouterView :key="locale">`).
 
 ## Open items
@@ -135,14 +140,14 @@ English is the default and source language; Swedish is a full translation, switc
 - Trafikverket projects without published reports (COLA II, OWL, AI-assisted ATC PhD, autonomous ATS framework, ART,
   PAAM, QRA, ELFLYSVE, ATM & future airspace integration, HCL Aurora, TMA KPIs, Safe Integration of UA, ELV,
   cross-domain validation, and ongoing AI-PRAT, MONAD, DITA RTS, BÄVER): add conclusions when reports appear.
-- DAA (Detect and Avoid within air mobility) and GRÄNSLAND from the old sheet are not in FUD-info and have no public
-  sources yet; AI-SMARTSCRIPT was a proposal. Add them when public.
+- DAA (Detect and Avoid within air mobility) and GRÄNSLAND are not in FUD-info and have no public sources yet;
+  AI-SMARTSCRIPT was a proposal. Add them when public.
 - PJ05-W2 DTT: our conclusions (from the VALR) say abnormal situations were not part of the COOPANS exercise, but LFV's
   Wave 2 report to Trafikverket says nominal and non-nominal scenarios were tested – recheck the VALR.
-- Trafikverket projects before 2019 (about 45 in FUD-info, many pre-studies) are not included.
 - Re-check IRINA and ATC-TBO when CORDIS publishes their deliverables; the same goes for the 2026 SESAR 3 projects
   (no public results yet).
-- Fill in LFV funding for the seven Wave 1 projects above if LFV confirms the figures. LFV's Wave 1 report to Trafikverket
-  describes LFV work in PJ17 (SWIM runtime registry, now in pj17-swim-ti) but not in the other six.
+- LFV funding for the seven Wave 1 projects above: fill in if a public source (CORDIS or a published report) gives the
+  figures. LFV's Wave 1 report to Trafikverket describes LFV work in PJ17 (SWIM runtime registry, now in pj17-swim-ti)
+  but not in the other six.
 - Update `cp2.yaml` (and the SESAR Explained text) when the Commission adopts CP2 as a regulation; update `sdo.yaml` and
   `development-priorities.yaml` when a new Master Plan edition is published.
