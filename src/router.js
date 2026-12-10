@@ -11,7 +11,8 @@ const routes = [
   { path: '/partners', name: 'Partners', component: () => import('./views/PartnersPage.vue') },
   { path: '/sesar-explained', name: 'SesarExplained', component: () => import('./views/GuidePage.vue') },
   { path: '/guide', redirect: (to) => ({ path: '/sesar-explained', hash: to.hash }) },
-  { path: '/trl', name: 'Trl', component: () => import('./views/TrlPage.vue') },
+  // TRL page hidden 2026-12-10 until the TRL values are reviewed; /trl falls through to the redirect below.
+  // { path: '/trl', name: 'Trl', component: () => import('./views/TrlPage.vue') },
   { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
 

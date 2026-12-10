@@ -79,7 +79,7 @@ conclusions:
   - en: Analyse the full dataset in a follow-up and test the approach in real competence checks.
     sv: "Analysera hela datamängden i ett uppföljningsprojekt och pröva metoden i verkliga kompetenskontroller."
 trl:
-  start: 1
+  start: 2
   end: 3
 flagships:
 - ai

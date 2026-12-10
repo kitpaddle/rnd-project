@@ -71,7 +71,7 @@ conclusions:
   - en: Complete the statistical analysis and extend the baseline to remote tower environments.
     sv: "Slutför den statistiska analysen och utvidga referensen till fjärrtornsmiljöer."
 trl:
-  start: 1
+  start: 2
   end: 3
 flagships:
 - virtualisation-cyber

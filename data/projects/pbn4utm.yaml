@@ -84,7 +84,7 @@ conclusions:
   - en: Combine the algorithms into U-space service prototypes and test them with operators.
     sv: "Kombinera algoritmerna i prototyper av U-space-tjänster och testa dem med operatörer."
 trl:
-  start: 1
+  start: 2
   end: 3
 flagships:
 - u-space-uam

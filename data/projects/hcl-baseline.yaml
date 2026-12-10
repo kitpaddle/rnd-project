@@ -66,7 +66,7 @@ conclusions:
   - en: Implement the HCL concept in remote tower centres and consider it for new installations.
     sv: "Inför HCL-konceptet i fjärrtornscentraler och beakta det vid nya installationer."
 trl:
-  start: 1
+  start: 2
   end: 3
 flagships:
 - virtualisation-cyber

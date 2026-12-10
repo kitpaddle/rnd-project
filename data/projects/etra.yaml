@@ -70,7 +70,7 @@ conclusions:
   - en: Collect baseline data from more controllers and towers (taken up in Safe Tower Baseline).
     sv: "Samla in referensdata från fler flygledare och torn (togs upp i Safe Tower Baseline)."
 trl:
-  start: 1
+  start: 2
   end: 3
 flagships:
 - virtualisation-cyber

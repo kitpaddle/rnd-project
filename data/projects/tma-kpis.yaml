@@ -48,7 +48,7 @@ conclusions:
       report has been published (checked December 2026).
     sv: "Det planerade slutdatumet har passerat, men Trafikverkets register anger fortfarande projektet som pågående och ingen slutrapport har publicerats (kontrollerat december 2026)."
 trl:
-  start: 1
+  start: 2
   end: 3
 flagships:
 - green-deal

@@ -85,7 +85,7 @@ conclusions:
       on explainability.
     sv: "Utforma AI-assistenter så att de avbryter så lite som möjligt och gör roller och ansvar tydliga; fortsätt arbetet med förklarbarhet."
 trl:
-  start: 1
+  start: 2
   end: 3
   note:
     en: Exploratory prototypes (low TRL).
