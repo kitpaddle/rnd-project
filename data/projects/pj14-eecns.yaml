@@ -72,7 +72,7 @@ conclusions:
   - en: Continue towards TRL6 for the main CNS enablers in Wave 2 (PJ14-W2 I-CNSS).
     sv: "Fortsätt mot TRL6 för de viktigaste CNS-möjliggörarna i Wave 2 (PJ14-W2 I-CNSS)."
 trl:
-  start: 1
+  start: 2
   end: 6
   note:
     en: Various CNS solutions at V1–V3 / TRL2–TRL6.

@@ -44,11 +44,10 @@ lfv_role:
 conclusions:
   pending: true
 trl:
-  start: 1
-  end: 2
+  na: true
   note:
-    en: Target maturity per CORDIS; to be confirmed when results are published.
-    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
+    en: Develops an assessment method for the human–automation interface rather than a technology – no TRL of its own.
+    sv: "Utvecklar en bedömningsmetod för gränssnittet mellan människa och automation snarare än en teknik – ingen egen TRL."
 flagships:
 - ai
 - connected-automated-atm

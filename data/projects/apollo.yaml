@@ -43,11 +43,10 @@ lfv_role:
 conclusions:
   pending: true
 trl:
-  start: 1
-  end: 1
+  na: true
   note:
-    en: Target maturity per CORDIS; to be confirmed when results are published.
-    sv: "Målmognad enligt CORDIS; bekräftas när resultat publiceras."
+    en: Support project that maintains the SESAR architecture and tracks other projects – no solution maturity of its own.
+    sv: "Stödprojekt som förvaltar SESAR-arkitekturen och följer upp andra projekt – ingen egen lösningsmognad."
 flagships:
 - connected-automated-atm
 sesar_solutions: []

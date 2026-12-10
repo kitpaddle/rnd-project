@@ -144,7 +144,7 @@ conclusions:
   - en: Take ASR and attention guidance to TRL6 (PJ.10-W2-96) and investigate tower CWP interaction (PJ.05-97).
     sv: "För ASR och uppmärksamhetsstyrning till TRL6 (PJ.10-W2-96) och undersök interaktionen vid tornets arbetsplats (PJ.05-97)."
 trl:
-  start: 1
+  start: 2
   end: 6
   note:
     en: PJ.16-03 TRL0 → TRL6; all five PJ.16-04 interaction modes TRL0 → TRL4.
